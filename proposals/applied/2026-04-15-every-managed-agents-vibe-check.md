@@ -15,13 +15,13 @@ The captured page also contains sidebars on energy-based models, new AI vocabula
 
 ## Intended changes
 
-- [ ] **Update** `wiki/tools/claude-managed-agents.md` — add Every as a second source, refresh `as_of`, and add public-beta / dashboard / Spiral usage notes
+- [x] **Update** `wiki/tools/claude-managed-agents.md` — add Every as a second source, refresh `as_of`, and add public-beta / dashboard / Spiral usage notes
   > See diff snippets below.
 
-- [ ] **Update** `wiki/state-of/agents.md` — refresh the Claude Managed Agents line with the Every public-beta / infrastructure-offload signal, add the source to frontmatter, and add a Recent changes entry
+- [x] **Update** `wiki/state-of/agents.md` — refresh the Claude Managed Agents line with the Every public-beta / infrastructure-offload signal, add the source to frontmatter, and add a Recent changes entry
   > See diff snippets below.
 
-- [ ] **Create** `wiki/sources/articles/every-managed-agents-vibe-check.md` — source summary page for the Every article
+- [x] **Create** `wiki/sources/articles/every-managed-agents-vibe-check.md` — source summary page for the Every article
   > See full draft below.
 
 ## Page drafts
@@ -176,3 +176,4 @@ None.
 ## Open questions
 
 - Should the sidebars on energy-based models and new AI vocabulary be ignored permanently, or should they become a separate triage item if you want the wiki to track those topics?
+	- Please ignore them.
