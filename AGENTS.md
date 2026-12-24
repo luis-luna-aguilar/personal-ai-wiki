@@ -257,10 +257,20 @@ The word targets above (150–300 words for routine pages) are writing targets. 
 - The new page gets its own frontmatter, with `as_of` set to the newest source-backed claim that moved, and `sources:` limited to the sources that back the moved content.
 - The origin page keeps a one-paragraph pointer where the content used to be, recomputes its `as_of` from the content that remains, and gets a Recent-changes entry naming the split. Recent-changes entries about the moved content move with it (spill the origin page's cap from the live list afterwards, as usual).
 - Every source page whose Influenced-pages list named the origin page for the moved content is re-pointed to the new page.
-- `wiki/index.md` gains the new page and its count moves; state-of pages that listed the origin page are checked for lines that should now point at the new page.
+- `wiki/index.md` gains the new page and its count moves; state-of pages and maps that listed the origin page are checked for lines that should now point at the new page, and the new page gets its own map line.
 - Run `scripts/link_check.py` and `scripts/page_length.py` on both pages before reporting done.
 
 `"check page length"` / `"split candidates"` runs the lint. The script reports; it never splits. Findings are marked `[warn]` (within 110%), plain (split candidate), or `split required` (above 150%). Only non-warning findings make the script exit 1. Splitting below 150% is a judgment call the user makes from the report or from a proposal's Open questions. Above 150%, the next proposal that touches the page must include the split as a checkbox item.
+
+### Navigation layer (maps)
+
+Between `wiki/index.md` and the pages sits a middle layer: the state-of dashboards plus **map pages**, marked `hub: true` in frontmatter. Maps group a directory or cluster by theme, one line per page saying which question the page answers and naming the terms that appear only in its body (study names, products, metrics, aliases), because searchers find pages through those words.
+
+- Current maps: [`concepts/agent-design-map.md`](wiki/concepts/agent-design-map.md), [`concepts/evals-and-benchmarks-map.md`](wiki/concepts/evals-and-benchmarks-map.md), [`concepts/model-research-map.md`](wiki/concepts/model-research-map.md), [`concepts/knowledge-architectures.md`](wiki/concepts/knowledge-architectures.md) (also the vocabulary hub), [`trends/trends-map.md`](wiki/trends/trends-map.md), [`training/training-map.md`](wiki/training/training-map.md).
+- **Every content page is linked from at least one state-of page or map.** A proposal that creates a page adds its line to the right map (or state-of subcategory) in the same change; an update that adds a distinctive new term to a page refreshes that page's map line when the term is something a reader would search for.
+- Maps carry no claims of their own and no dates in lines; their `as_of` moves when their lines change.
+- `wiki/index.md` opens with a "How to find things" routing table that points each kind of question at a state-of page, a map, or a grep; keep it in sync when a map is added.
+- `scripts/nav_check.py` enforces reachability and index freshness; `evals/retrieval/` holds the end-to-end retrieval test (see its README).
 
 ### Robotics pages
 
@@ -634,7 +644,7 @@ Triggered by **"apply this proposal"** / **"apply proposals/xxx.md"**.
 **Steps:**
 1. Re-read the proposal file **from disk, as it is now, immediately before applying** (the user may have edited it externally).
 2. Determine the approved set: if the `**Approve all**` box (at the end of `In short`) is checked, every item under `## Intended changes` and `## Schema / vocabulary additions` is approved; otherwise only the individually checked items are. For each approved item, read the **live** target page from `wiki/` now, then apply the draft **as it now appears in the file** using the rebase rules below.
-3. Update `wiki/index.md` with any new pages.
+3. Update `wiki/index.md` with any new pages, and give each new page a line on its map or state-of page (see "Navigation layer").
 4. Update `wiki/_schema/` files for any approved vocabulary additions.
 5. Append a log entry: `- [YYYY-MM-DD] **ingest** | <source title> | <N> pages updated, <M> created`.
 6. Move the proposal file to `proposals/applied/`.
@@ -664,8 +674,8 @@ Triggered by **"reject this proposal"**. Move the file to `proposals/rejected/` 
 Triggered by **"ask:"**, **"based on the wiki..."**, or similar question-shaped prompts.
 
 **Steps:**
-1. Read `wiki/index.md` first.
-2. Identify relevant pages (usually a state-of page + 2–5 specific pages, and training pages when the question is about adoption or enablement).
+1. Read `wiki/index.md` first, all of it (page through it if a read is truncated), starting with its "How to find things" routing table.
+2. Identify relevant pages (usually a state-of page or map + 2–5 specific pages, and training pages when the question is about adoption or enablement). If the question's key term is in no index line, grep `wiki/` for it before concluding it is missing; facts from a specific article or newsletter live on `wiki/sources/` pages, which the index does not list.
 3. Read only those pages. Do not walk the tree.
 4. Synthesize an answer with links to sources.
 5. **Always include a confidence header** based on the freshness of the underlying pages:
@@ -719,6 +729,8 @@ All maintenance operations are defined in [`MAINTENANCE.md`](./MAINTENANCE.md). 
 - `"check source orphans"` → `python scripts/source_orphans.py`
 - `"check cap"` / `"recent changes cap"` → `python scripts/recent_changes_cap.py`
 - `"check page length"` / `"split candidates"` → `python3 scripts/page_length.py`
+- `"check navigation"` / `"nav check"` → `python3 scripts/nav_check.py` (every page reachable from a state-of page or map; index freshness and size)
+- `"run retrieval eval"` → follow `evals/retrieval/README.md`
 - `"check raw orphans"` / `"untriaged sources"` → `python3 scripts/raw_orphans.py` (every raw file must trace to a triage, proposal, or source page)
 - `"build podcast files"` / `"rebuild podcast"` → `bash scripts/build_podcast.sh all`
 - `"run maintenance"` / `"do a maintenance pass"` → follow the full pass procedure in `MAINTENANCE.md`
@@ -766,7 +778,7 @@ Once out of bootstrap:
 
 1. **Always read `wiki/index.md` first** before creating anything.
 2. **Prefer updating over creating.** Look for existing pages that could absorb the new information.
-3. **New page only when**: the entity/concept does not exist yet, or extending an existing page would make it incoherent.
+3. **New page only when**: the entity/concept does not exist yet, or extending an existing page would make it incoherent. Every new page also gets a line on a state-of page or map (see "Navigation layer").
 4. **Never create a page per source.** Sources get a tiny summary in `wiki/sources/<type>/`. They drive updates to conceptual pages; they are not conceptual pages themselves.
 5. **Vocabulary is controlled.** Pick from `wiki/_schema/`. New tags/domains/subcategories require explicit approval in a proposal.
 6. **Subcategories can have multiple top players.** Do not force single winners.
