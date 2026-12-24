@@ -13,6 +13,8 @@ Current state of agentic systems — tool use, multi-step autonomy, orchestratio
 
 _Coding-agent leadership is tracked in [Coding](../state-of/coding.md). This page only includes coding-adjacent systems when they are also relevant as agent orchestration, framework, or deployment surfaces._
 
+**Maps:** [Agent design map](../concepts/agent-design-map.md), [Evals and benchmarks map](../concepts/evals-and-benchmarks-map.md), [Knowledge architectures](../concepts/knowledge-architectures.md), [Training map](../training/training-map.md).
+
 ## Subcategories
 
 ### Agent orchestration
@@ -47,7 +49,7 @@ SDKs and development kits for building custom agents with tools, multi-agent pat
 - [Gemini](../tools/gemini.md) / Gemini API managed agents — Google; hosted managed-agent interface with MCP support, background execution, custom function calling, credential refresh, and Interactions API statefulness *(as of 2026-07-08)*
 - [Google ADK](../tools/google-adk.md) — Google; open-source ADK now positioned as the developer layer inside Gemini Enterprise Agent Platform; Agent Studio adds a low-code wrapper, and Model Garden expands the surrounding stack to 200+ models *(as of 2026-04-23)*
 - [Hermes Agent](../tools/hermes-agent.md) — NousResearch; open-source; brain+muscle architecture (separate reasoning and execution layers); Kanban supervision dashboard, weekly automated skill pruning, local-first memory, and 118 bundled skills *(as of 2026-05-13)*
-- [LangChain / LangSmith](../tools/langchain-langsmith.md) — LangChain; open-source agent framework and observability platform; LangSmith Engine closes the trace→improvement loop automatically; SmithDB is a purpose-built agent-trace database *(as of 2026-05-15)*
+- [LangChain / LangSmith](../tools/langchain-langsmith.md) — LangChain; open-source agent framework and observability platform; LangSmith Engine closes the trace→improvement loop automatically and keeps a per-agent knowledge factory; SmithDB is a purpose-built agent-trace database *(as of 2026-11-21)*
 - [eve](../tools/eve.md) — Vercel; prescriptive agent framework built around model/provider switching, fallbacks, resumability, filesystem agents, skills, compaction, subagents, sandboxes, long-running jobs, observability, and evals *(as of 2026-07-03)*
 - [OpenAI Agents SDK](../tools/openai-agents-sdk.md) — model-native harness with native sandbox execution, durable checkpoint / rehydration, and provider-neutral manifests *(as of 2026-04-15)*
 - **OpenClaw** — viral open-source framework (345K stars); deep messaging-app integrations; **security advisory (May 2026):** 341 malicious registry entries planted in coordinated attack; Microsoft recommends enterprise customers avoid on work machines *(as of 2026-05-13)*

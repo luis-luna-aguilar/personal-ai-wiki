@@ -17,3 +17,7 @@
 ## Archived from current page on 2026-11-23
 
 - [2026-07-01] Added software-factory/FDE rollout pattern: enterprise agent adoption needs workflow integration capacity, not only developer tooling.
+
+## Archived from current page on 2026-11-29
+
+- [2026-07-08] Added AI PR/code-review workflow as a first-class enablement concern: historical PR replay, local review standards, and understanding-preserving review artifacts.

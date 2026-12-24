@@ -16,7 +16,7 @@ Latent Space interview with Glean co-founder Arvind Jain on why model routing ha
 ## Influenced pages
 
 - [Glean](../../tools/glean.md) — new page
-- [Cost-aware routing: evidence from practice](../../training/cost-aware-routing-evidence.md) — new Evidence-from-practice bullet
+- [Routing as infrastructure: evidence from practice](../../training/routing-infrastructure-evidence.md) — new Evidence-from-practice bullet (moved from Cost-aware routing evidence)
 
 ## Key claims extracted
 

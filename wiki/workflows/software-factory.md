@@ -4,8 +4,8 @@ type: workflow
 domains: [agents, coding]
 subcategory: agentic-orchestration-patterns
 tags: [agentic]
-as_of: 2026-10-25
-sources: [gas-city-software-factory-2026-05, aiewf-loops-debate-2026-07-03, software-factories-fde-2026-07, aiewf-2026-five-trends-latentspace, latent-space-pr-not-welcome-2026-09-01, ubereng-software-factory-2026-08-28, composio-anti-slop-software-factory-2026-10-12, rauchg-gdp-ts-2026-10, thorstenball-how-i-work-with-agents-2026-10-25, claude-ai-native-sdlc-playbook-2026-08-21]
+as_of: 2026-11-16
+sources: [gas-city-software-factory-2026-05, aiewf-loops-debate-2026-07-03, software-factories-fde-2026-07, aiewf-2026-five-trends-latentspace, latent-space-pr-not-welcome-2026-09-01, ubereng-software-factory-2026-08-28, composio-anti-slop-software-factory-2026-10-12, rauchg-gdp-ts-2026-10, thorstenball-how-i-work-with-agents-2026-10-25, claude-ai-native-sdlc-playbook-2026-08-21, zachlloyd-software-factory-adoption-2026-11-16]
 ---
 
 # Software factory
@@ -71,6 +71,12 @@ Anthropic's AI-native SDLC playbook (also called the agentic SDLC, AI SDLC or ag
 - **FDE work is integration and ROI management.** AI Engineer World's Fair 2026 gave the software-factory/forward-deployed-engineer (FDE) pattern named examples: Sierra's Natalie Meurer described FDE work as managing "all the integrations and all the teams that contribute to the agent"; Cursor's Pauline Brunet framed FDE engagements around a "strict ROI" bar so customers don't turn the agents off after the engagement ends; Warp CEO Zach Lloyd described Oz, a software-factory platform where organizations choose which lifecycle stages to automate and where humans stay in the loop for high-risk changes.
 - **Running a factory efficiently at scale.** Uber frames its internal agent stack as a software factory; its efficiency patterns (an AI Context Graph that grounds agents in a queryable graph of internal systems, and code-mode tool batching) are on [Agentic orchestration patterns](agentic-orchestration-patterns.md).
 
+### Adoption
+
+- **Engineers design the factory; they don't work the line.** Warp CEO Zach Lloyd argues that the harder part of rolling out a software factory is getting developers to want one, and that the name works against it: "factory" suggests an assembly line turning out identical products. His reframing for teams is that the engineer's job becomes designing the factory, which turns out bespoke software. The only part of the metaphor he keeps is the factory mindset of maximizing throughput while holding cost down and quality up.
+- **Agent setups move from personal cockpits to team-owned infrastructure.** Developers have always tuned a private toolkit, and with agents that means each person's own harness, model, skills and MCP servers, with work going public only at the PR. Lloyd argues this stops scaling once leaders care which model is spending the tokens, whether a skill lets a prompt-injected agent act as the developer, and why output varies so widely between engineers. A factory moves agent behaviour off laptops into cloud infrastructure, defined in code and owned by the team, so improvements are shared and work happens in public by default. This is the opposite bet from Composio's "Repository as the factory" above, which lets each contributor bring their own agent and puts the standards in the repo.
+- **Expect pushback from senior engineers, and hold the line.** The cost is lost autonomy, and engineers with finely tuned local setups may get less done at first. Lloyd's advice to engineering leaders and platform teams: acknowledge the transition friction, frame building the shared setup as an engineering problem the team solves together, and take a firm stand that shared agent infrastructure, not individual setups, is the end state. *Source: Zach Lloyd, Warp (2026-11-16)*
+
 ## Failure modes
 
 - Building the factory before the control layer: unbounded cost, unreviewed changes, and no recovery path.
@@ -79,6 +85,7 @@ Anthropic's AI-native SDLC playbook (also called the agentic SDLC, AI SDLC or ag
 
 ## Recent changes
 
+- [2026-11-16] Added "Adoption": Zach Lloyd's (Warp) reframing of engineers as factory designers, the move from personal agent setups to team-owned cloud agent infrastructure (contrasted with Composio's bring-your-own-agent repo), and advice on senior-engineer pushback.
 - [2026-10-25] Added "Lifecycle legibility" (agents see and act on logs, deploys, rollouts, flags, bug reports, and customer email through SDLC plugins; remote machines over local dev) and Thorsten Ball's dissent on the slop failure mode.
 - [2026-10-19] Added the "make unsafe agent code fail to compile" prerequisite, with gdp-ts as the example.
 - [2026-10-19] Page created, split out of [Agentic orchestration patterns](agentic-orchestration-patterns.md): the dark/light factory, control-layer, software-factory-loop, and PRs-closed-by-default patterns, plus the AI Engineer World's Fair FDE examples.
@@ -108,3 +115,4 @@ Anthropic's AI-native SDLC playbook (also called the agentic SDLC, AI SDLC or ag
 - [rauchg/gdp-ts — Ghosts of Departed Proofs for TypeScript (GitHub)](../sources/repos/rauchg-gdp-ts-2026-10.md)
 - [Thorsten Ball (@thorstenball) — How I work with Agents](../sources/tweets/thorstenball-how-i-work-with-agents-2026-10-25.md)
 - [Anthropic — The AI-native SDLC playbook](../sources/articles/claude-ai-native-sdlc-playbook-2026-08-21.md)
+- [Zach Lloyd (@zachlloydtweets) — Overcoming challenges in software factory adoption](../sources/tweets/zachlloyd-software-factory-adoption-2026-11-16.md)

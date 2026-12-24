@@ -13,7 +13,7 @@ domains: [models]
 A news item in Every's 2026-11-19 Context Window ("What We Let Our Agents Buy") on Anthropic's first day of trading.
 
 ## Influenced pages
-- [Compute infrastructure as decisive competitive moat](../../trends/compute-infrastructure.md) — opening price and market cap
+- [Compute economics](../../trends/compute-economics.md) — opening price and market cap (moved from Compute infrastructure)
 
 ## Key claims extracted
 - Anthropic opened at $111.50 a share, about a $2 trillion market cap

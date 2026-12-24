@@ -11,6 +11,8 @@ sources: [legacy-ai-tools-roadmap-xlsx, seedance-2, luma-dream-machine, heygen-h
 
 Current state of AI creative tools — video generation, avatar video, slide generation, and UI-generation surfaces. Organized by subcategory.
 
+**Maps:** [Trends map](../trends/trends-map.md), [Training map](../training/training-map.md).
+
 ## Subcategories
 
 ### AI video generation

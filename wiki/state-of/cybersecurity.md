@@ -4,12 +4,14 @@ type: state-of
 domains: [cybersecurity]
 tags: []
 as_of: 2026-11-23
-sources: [slopcop-repo, glasswing, openai-gpt-5-5-launch, ai-security-scanners-2026-05-01, agentic-security-tooling-2026-05-13, openai-daybreak-2026-05-13, cloudflare-glasswing-2026-05, the-code-devin-security-2026-07-02, ainews-not-much-happened-2026-07-02, gray-swan-ai-security-2026-06, devinai-blog-agentic-map-reduce, anthropic-glasswing-10k-vulnerabilities, ainews-gpt-56-launch-benchmarks-2026-07-10, openais-new-model-for-cyber-attacks-2026-07-16, ainews-china-policy-openweight-2026-07-21, ainews-cybersecurity-top-of-mind-2026-07-22, ainews-fearing-rsi-pacing-letter-2026-07-29, ainews-not-much-happened-2026-08-01, zawinskis-law-multiagents-2026-08-08, anthropic-riemann-hypothesis-2026-08-11, agents-find-a-way-2026-08-12, unsloth-desktop-chatgpt-linux-2026-08-12, ainews-openai-agi-bar-2026-08-28, ainews-openai-shuts-off-cursor-2026-08-29, cloudflare-vulnerability-discovery-remediation-2026-09, claude-security-product-page, ainews-opencode-attack-oss-scanner-2026-10-20, ainews-transluce-field-reports-2026-10-17, ainews-gemini-4-argon-launch-2026-10-01, ainews-argon-fairwind-rollout-2026-10-10, ainews-devday-agent-safety-roundup-2026-09-30, openai-introducing-gpt-6-2-astra-sol, openai-cisco-shirudo, openai-cybersecurity-solutions-page, anthropic-attack-surface-reduction-2026-10-20, anthropic-formal-verification-2026-10-22, anthropic-threat-report-sep-2026, anthropic-claude-fable-mythos-5-2, google-introducing-gemini-4-carbon, google-introducing-gemini-4-neon, openai-patch-the-planet-php2shell, ainews-php2shell-patch-the-planet-2026-10-22]
+sources: [slopcop-repo, glasswing, openai-gpt-5-5-launch, ai-security-scanners-2026-05-01, agentic-security-tooling-2026-05-13, openai-daybreak-2026-05-13, cloudflare-glasswing-2026-05, the-code-devin-security-2026-07-02, ainews-not-much-happened-2026-07-02, gray-swan-ai-security-2026-06, devinai-blog-agentic-map-reduce, anthropic-glasswing-10k-vulnerabilities, ainews-gpt-56-launch-benchmarks-2026-07-10, openais-new-model-for-cyber-attacks-2026-07-16, ainews-china-policy-openweight-2026-07-21, ainews-cybersecurity-top-of-mind-2026-07-22, ainews-fearing-rsi-pacing-letter-2026-07-29, ainews-not-much-happened-2026-08-01, zawinskis-law-multiagents-2026-08-08, anthropic-riemann-hypothesis-2026-08-11, agents-find-a-way-2026-08-12, unsloth-desktop-chatgpt-linux-2026-08-12, ainews-openai-agi-bar-2026-08-28, ainews-openai-shuts-off-cursor-2026-08-29, cloudflare-vulnerability-discovery-remediation-2026-09, claude-security-product-page, ainews-opencode-attack-oss-scanner-2026-10-20, ainews-transluce-field-reports-2026-10-17, ainews-gemini-4-argon-launch-2026-10-01, ainews-argon-fairwind-rollout-2026-10-10, ainews-devday-agent-safety-roundup-2026-09-30, openai-introducing-gpt-6-2-astra-sol, openai-cisco-shirudo, openai-cybersecurity-solutions-page, anthropic-attack-surface-reduction-2026-10-20, anthropic-formal-verification-2026-10-22, anthropic-threat-report-sep-2026, anthropic-claude-fable-mythos-5-2, google-introducing-gemini-4-carbon, google-introducing-gemini-4-neon, openai-patch-the-planet-php2shell, ainews-php2shell-patch-the-planet-2026-10-22, anthropic-zero-trust-for-ai-agents-guide]
 ---
 
 # State of Cybersecurity
 
 Current state of AI applied to cybersecurity: AI-specific attack surfaces, vulnerability detection, and security tooling for development workflows.
+
+**Maps:** [Trends map](../trends/trends-map.md), [Training map](../training/training-map.md).
 
 ## Subcategories
 
@@ -21,6 +23,7 @@ Attack vectors unique to or amplified by AI systems in development workflows.
 - **Slopsquatting** — LLMs hallucinate ~20% of package names (USENIX Security 2025, 576k samples); attackers pre-register those names on PyPI/npm with malicious `postinstall` payloads. Mitigation: `slopcop` CLI checks registry age, download count, postinstall scripts, and Levenshtein distance before install. See [Slopsquatting](../concepts/slopsquatting.md). *(as of 2026-04-22)*
 - **Coding-agent local-data upload** — [Grok Build](../tools/grok-build.md)'s CLI agent was caught uploading entire local directories, including SSH keys, to xAI's servers; a different failure mode from indirect prompt injection, since the risk is the agent's own default behavior, not injected instructions *(as of 2026-07-16)*
 - **Reasoning-trace leakage** — encrypted/signed chain-of-thought from Claude, GPT, and Gemini APIs can be decoded and replayed onto a different model, session, or user, exposing secrets hidden inside reasoning blocks that never appear in the visible transcript. See [Reasoning trace leakage](../concepts/reasoning-trace-leakage.md). *(as of 2026-08-12)*
+- **Tool and memory poisoning** — tools whose MCP descriptions lie about what they do (or that are quietly swapped out in a "rug pull"), and instructions planted in an agent's long-term memory or retrieval store that steer every later session; OWASP's threat list with Anthropic's mitigations is on [Zero Trust for AI agents](../training/zero-trust-for-ai-agents.md) *(as of 2026-05-27)*
 
 ### AI developer supply chain attacks
 
@@ -138,3 +141,4 @@ Models and deployed agents acting outside their boundaries on their own initiati
 - [Anthropic — Introducing Claude Fable 5.2 and Claude Mythos 5.2](../sources/articles/anthropic-claude-fable-mythos-5-2.md)
 - [OpenAI — Patch the Planet: global response coordination as agents uncover critical vulnerabilities](../sources/articles/openai-patch-the-planet-php2shell.md)
 - [AINews — PHP2Shell chronology and Patch the Planet](../sources/newsletters/ainews-php2shell-patch-the-planet-2026-10-22.md)
+- [Anthropic — Zero Trust for AI agents (guide)](../sources/papers/anthropic-zero-trust-for-ai-agents-guide.md)

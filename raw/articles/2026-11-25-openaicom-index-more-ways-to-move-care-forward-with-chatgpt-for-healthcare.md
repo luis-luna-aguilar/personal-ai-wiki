@@ -1,0 +1,224 @@
+---
+title: 'More ways to move care forward with ChatGPT for Healthcare'
+url: https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare/
+type: source
+source_type: article
+published: 2026-11-16
+fetched: 2026-11-25
+note: rendered via aside
+---
+
+More ways to move care forward with ChatGPT for Healthcare | OpenAI
+
+November 16, 2026
+
+Product
+More ways to move care forward with ChatGPT for Healthcare
+
+Introducing computer-use agents, a new healthcare model configuration, and new healthcare plugins that work across healthcare software to get real work done.
+
+Contact our sales team
+Listen to article
+7:45
+Share
+Carry work forward across healthcare systems with computer-use agents
+Stronger clinical answers, everywhere teams work
+Bring healthcare tools into one conversation
+Availability and next steps
+
+Healthcare teams need to piece together information from the EHR, hospital policies, scheduling systems, and payer portals to deliver care and manage operations. With ChatGPT for Healthcare, we’re bringing the tools teams already use and the medical evidence they need into one platform to help them spend less time navigating systems and more time caring for patients.
+
+Today, we’re sharing advances in computer use that help AI agents carry out multi-step work across existing healthcare software. We’re also improving how trusted clinical search finds, evaluates, and cites medical evidence. A new healthcare model configuration in the Responses API lets developers build trusted clinical search into their own applications. And we’re expanding our healthcare plugin ecosystem with more than 20 new plugins.
+
+Together, these capabilities help healthcare teams find the information they need, make decisions grounded in medical evidence, and carry out next steps across the systems they already use.
+
+Carry work forward across healthcare systems with computer-use agents
+
+Organizations often need to move information between disconnected systems to prepare documentation, coordinate care, and complete administrative tasks. Computer-use agents can help with these steps by navigating the software that teams already use: reading screens, clicking, typing, and moving between applications.
+
+Today, we’re sharing advances in computer-use agents for healthcare, including more capable, safe, and affordable models for clinical and administrative workflows, and access controls and audit logs for secure deployments. We’re also sharing our work with healthcare organizations that are deploying agents, including Abridge, Ambience, Cigna Healthcare, and CVS Health, to process referrals, move documents between systems, and bring together the information care teams need. In the demo below, a clinician uses Voice in the ChatGPT app to ask for help following up on an MRI request. The agent reviews the chart and drafts an order and patient reply for review.
+
+A clinician uses voice to ask an agent to review a chart and draft an MRI order and patient reply for review.
+
+00:00
+
+Healthcare organizations can start with a workflow that spans existing applications, set which applications agents can access, and establish clear controls for which steps require human review. To support HIPAA-compliant workflows involving protected health information, organizations must use eligible services covered by their BAA with OpenAI, apply required security and retention settings, and extend protections to connected systems. Content shared with ChatGPT for Healthcare is not used to train models.
+
+Read more about our computer use research, customer stories, and demonstrations in Advancing computer-use agents for healthcare teams⁠.
+
+Stronger clinical answers, everywhere teams work
+
+We’re improving trusted clinical search in ChatGPT for Healthcare and ChatGPT for Clinicians, including how ChatGPT finds, evaluates, and cites medical evidence. These updates help clinicians connect relevant evidence to clinical questions and translate it into practical next steps, with citations they can inspect.
+
+To measure the impact of these updates, in a blind evaluation, physicians reviewed responses to real-world clinical questions across multiple specialties, including multi-turn conversations. In over 1300 reviews, physicians rated the updated experience more highly across all eight dimensions evaluated, including factual correctness, safety, actionability, and source authoritativeness.
+
+Build trusted clinical search into your applications with Healthcare model configuration
+
+Developers can now bring cited medical evidence into their applications with a healthcare configuration of select OpenAI models, including GPT‑6.2 Astra and GPT‑6.2 Sol. Available through the Responses API today, the configuration pairs the models with a harness tailored to clinical questions and trusted clinical search.
+
+GPT‑6.2 Astra with the healthcare configuration ranked first among the systems we evaluated on HealthBench Professional, a benchmark of 525 challenging tasks written by physicians to test how well AI can answer questions about patient care, draft clinical documentation, and synthesize medical evidence. It earned a length-adjusted score of 74.4%, 6.3 percentage points ahead of the highest-scoring non-OpenAI system, Claude Fable 5.2 with web search.
+
+All model configurations have web search enabled and are evaluated at their highest reasoning effort.
+
+During a visit, clinicians rely on rapid point-of-care responses. On HealthBench Professional, GPT‑6.2 Astra configured for healthcare delivered higher-quality responses in an average of 23 seconds, compared with nearly three minutes for the same model using general-purpose web search even when using its highest reasoning setting.
+
+For developers deploying these tools at scale, cost per response matters too. In a separate comparison on the same benchmark, Astra with the healthcare configuration scored higher than Claude Fable 5.2 with web search at less than half the API cost per scored response ($1.37 vs. $2.90), with both systems at their highest reasoning settings.
+
+Customers are already seeing the value of building with the new model configuration.
+
+1 of 4
+“
+We’re building an intelligence layer to improve care quality and lower healthcare costs. Our agents bring together medical records and billing information to support more accurate clinical and payment decisions. In our internal benchmark, giving our agents access to the new healthcare model configuration delivered the highest clinical accuracy of any configuration we tested. This brings us closer to a healthcare system that better serves patients.”
+— Danielle Clanaman, Founder & CEO, Akita Health
+Akita Health
+Stanford Health Care
+Pomelo Care
+Elation Health
+Akita Health
+Stanford Health Care
+Pomelo Care
+Elation Health
+
+The healthcare configuration builds on the API’s existing privacy and data controls. Organizations can support HIPAA-compliant workflows with an applicable Business Associate Agreement with OpenAI.
+
+Bring healthcare tools into one conversation
+
+We’re expanding our healthcare plugin ecosystem with more than 20 new healthcare plugins from leading companies across clinical care, care coordination, and business operations. All of these are available today in ChatGPT for Healthcare, including through ChartGPT, which brings ChatGPT into the EHR workflow⁠.
+
+Aiva
+Amion
+(opens in a new window)
+Assort Health
+Availity Extend
+Elation Health
+EliseAI Healthcare
+(opens in a new window)
+Ferry
+IMO Health MCP Server
+Infinitus Relay
+(opens in a new window)
+K Health
+Luma Health
+Metriport
+(opens in a new window)
+Notable Integration Specs
+Oracle HDI Overview
+PenguinAI Medical Coding
+Photon
+Redox
+(opens in a new window)
+Stedi
+Subsalt
+Trizetto
+(opens in a new window)
+Turquoise
+UpToDate Expert AI
+
+
+These plugins let teams bring more of their work into the same conversation: reviewing patient records and hospital protocols, preparing prescriptions for clinician review, coordinating patient outreach, checking insurance eligibility, and analyzing healthcare costs and operational performance.
+
+See how healthcare teams can use these plugins together in ChatGPT.
+
+Care coordinator | Resolve barriers before the visit
+
+Use 
+Luma Health to find tomorrow’s appointments that still need confirmation, then check those patients’ insurance eligibility with 
+TriZetto. Build a call list showing what I need to confirm or resolve with each patient before their visit.
+
+Primary care physician | Follow up after a hospital stay
+
+My patient was hospitalized elsewhere for heart failure - find the discharge summary using 
+Metriport. Which medications changed? What follow-up monitoring does 
+UpToDate recommend for those changes? Link me to both sources.
+
+Inpatient nurse | Navigate complex care
+
+I’m admitting a patient who uses their own insulin pump, and the admitting team has requested endocrinology input. Pull up our hospital’s inpatient pump policy in 
+AIVA, including required nursing checks and documentation, and use 
+Amion to find the covering endocrinologist and how to reach them.
+
+Care navigator | Compare two sites for an MRI
+
+My patient can get a knee MRI without contrast at either of these two hospitals. Use 
+IMO Health to identify the matching procedure code, check their insurance eligibility and benefits in 
+Stedi, then show me their plan’s negotiated rate for that code at each hospital using 
+Turquoise Health. Also identify any additional information needed to estimate what the patient would owe.
+
+Referral manager | Review referrals and scheduling follow-ups
+
+For our weekly referral review, use 
+Assort Health to summarize referral volume, conversion trends, and our main referring practices. Use 
+Ferry Health to show appointment tasks by status and link to those awaiting follow-up. Put the referral trends and outstanding scheduling work into a brief my team can use to prioritize patient follow-up.
+
+Care coordinator | Resolve barriers before the visit
+
+Use 
+Luma Health to find tomorrow’s appointments that still need confirmation, then check those patients’ insurance eligibility with 
+TriZetto. Build a call list showing what I need to confirm or resolve with each patient before their visit.
+
+Primary care physician | Follow up after a hospital stay
+
+My patient was hospitalized elsewhere for heart failure - find the discharge summary using 
+Metriport. Which medications changed? What follow-up monitoring does 
+UpToDate recommend for those changes? Link me to both sources.
+
+Inpatient nurse | Navigate complex care
+
+I’m admitting a patient who uses their own insulin pump, and the admitting team has requested endocrinology input. Pull up our hospital’s inpatient pump policy in 
+AIVA, including required nursing checks and documentation, and use 
+Amion to find the covering endocrinologist and how to reach them.
+
+Care navigator | Compare two sites for an MRI
+
+My patient can get a knee MRI without contrast at either of these two hospitals. Use 
+IMO Health to identify the matching procedure code, check their insurance eligibility and benefits in 
+Stedi, then show me their plan’s negotiated rate for that code at each hospital using 
+Turquoise Health. Also identify any additional information needed to estimate what the patient would owe.
+
+Referral manager | Review referrals and scheduling follow-ups
+
+For our weekly referral review, use 
+Assort Health to summarize referral volume, conversion trends, and our main referring practices. Use 
+Ferry Health to show appointment tasks by status and link to those awaiting follow-up. Put the referral trends and outstanding scheduling work into a brief my team can use to prioritize patient follow-up.
+
+The new plugins join ChatGPT’s broader ecosystem of plugins supporting work across industries, from healthcare data and research⁠ to documents, presentations, and software development.
+
+With our plugin partners, we’re making it easier for care teams to bring clinical evidence, patient information, and their everyday tools into ChatGPT. We’re continuing to invest in this ecosystem and inviting more healthcare companies to build with us.
+
+Availability and next steps
+
+ChatGPT for Healthcare supports clinical, research, and administrative teams in a governed workspace. ChatGPT for Clinicians is free for eligible, verified clinicians in the U.S. to review medical evidence and prepare clinical documentation. Both products offer customers a Business Associate Agreement (BAA) with OpenAI to support HIPAA-compliant workflows.
+
+ChatGPT for Healthcare customers: Computer-use agents in ChatGPT Work and Codex and improved trusted clinical search are available today, subject to workspace settings. Ask your workspace administrator to enable new healthcare plugins.
+
+Individual clinicians: Computer-use agents in ChatGPT Work and Codex and improved trusted clinical search are available today. Select plugins are also available. To get started, sign up for a free ChatGPT for Clinicians account⁠
+(opens in a new window)
+.
+
+Developers: Computer-use agent capability is available in the OpenAI API for Healthcare, ChatGPT Work, and Codex. Contact our sales team⁠ to discuss using these capabilities in your clinical and administrative workflows. The healthcare model configuration is available today as part of the OpenAI API for Healthcare.
+
+Plugin ecosystem partners: If you are interested in joining our plugin ecosystem, register here⁠.
+
+To purchase ChatGPT for Healthcare directly or through an AWS Marketplace private offer, contact our sales team⁠.
+
+2026
+ChatGPT
+API Platform
+Author
+OpenAI
+Keep reading
+View all
+Introducing GPT-6.2 Astra and Sol
+
+Product
+Nov 17, 2026
+
+Introducing ChatGPT for Sales
+
+Product
+Nov 17, 2026
+
+Advancing computer-use agents for healthcare teams
+
+Product
+Nov 16, 2026

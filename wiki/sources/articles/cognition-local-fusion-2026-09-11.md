@@ -15,7 +15,7 @@ Cognition brings Fusion, its lead-plus-sidekick harness, from Devin Cloud to Dev
 
 ## Influenced pages
 - [Devin](../../tools/devin.md) — Fusion availability and current numbers
-- [Cost-aware routing evidence](../../training/cost-aware-routing-evidence.md) — per-task vs per-token sidekick finding
+- [Routing as infrastructure: evidence from practice](../../training/routing-infrastructure-evidence.md) — per-task vs per-token sidekick finding (moved from Cost-aware routing evidence)
 
 ## Key claims extracted
 - The user picks a frontier lead (planning, ambiguity, review) and a cost-effective sidekick (exploration, implementation, tests). They exchange briefs, results and feedback, not whole conversations, and each keeps its own cached context.

@@ -14,7 +14,7 @@ SemiAnalysis compute cost analysis, leaked OpenAI FY2025 financials, and Scale's
 
 ## Influenced pages
 
-- [Compute infrastructure](../../trends/compute-infrastructure.md) — lab and subscription economics section (moved from State of Models' economics snapshot)
+- [Compute economics](../../trends/compute-economics.md) — lab and subscription economics section (moved from State of Models' economics snapshot) (moved from Compute infrastructure)
 
 ## Key claims extracted
 

@@ -15,7 +15,7 @@ Every's Context Window edition on cutting the Every Agent's token cost, plus Eve
 
 ## Influenced pages
 
-- [Cost-aware routing: evidence from practice](../../training/cost-aware-routing-evidence.md) — coordinator-router failure, cache-key bug, four-step audit
+- [Routing as infrastructure: evidence from practice](../../training/routing-infrastructure-evidence.md) — coordinator-router failure, cache-key bug, four-step audit (moved from Cost-aware routing evidence)
 - [AI work delegation modes](../../training/ai-work-delegation-modes.md) — reasons personal agents died off; work/home agent split
 - [Claude Managed Agents](../../tools/claude-managed-agents.md) — supporting source for the production bullet
 

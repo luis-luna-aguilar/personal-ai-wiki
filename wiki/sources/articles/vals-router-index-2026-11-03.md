@@ -14,7 +14,7 @@ domains: [agents, models]
 Vals AI's leaderboard comparing six commercial model routers, each at its default settings, with every single model on the Vals Index's eight agentic finance, coding, law and tax benchmarks (about 1,250 tasks). None of the routers sits on the cost-accuracy frontier. Date is the page's last-update stamp (3 November, when Nexus Auto with Sol was added); AINews first reported a five-router version on 2026-10-21.
 
 ## Influenced pages
-- [Cost-aware routing: evidence from practice](../../training/cost-aware-routing-evidence.md) — new Router Index bullet
+- [Routing as infrastructure: evidence from practice](../../training/routing-infrastructure-evidence.md) — new Router Index bullet (moved from Cost-aware routing evidence)
 
 ## Key claims extracted
 - Routers: OpenRouter Auto Router, Fireworks Nexus Auto (Sol pool and Opus pool), Ramp Router, Jev Router (TypeSafe, via OpenRouter), Sakana Fugu Max

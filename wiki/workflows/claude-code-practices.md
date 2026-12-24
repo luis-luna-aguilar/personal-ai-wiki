@@ -4,13 +4,13 @@ type: workflow
 domains: [coding, agents]
 subcategory: agentic-orchestration-patterns
 tags: [anthropic, agentic]
-as_of: 2026-05-18
-sources: [anthropic-claude-code-best-practices-2026-05, claude-code-ultrareview]
+as_of: 2026-11-16
+sources: [anthropic-claude-code-best-practices-2026-05, claude-code-ultrareview, claudedev-claude-code-team-verification-2026-11-25]
 ---
 
 # Claude Code practices
 
-How to work with [Claude Code](../tools/claude-code.md) day to day: Anthropic's engineering best practices for context, verification, and the explore-plan-code loop, plus when to use `/ultrareview`, its cloud multi-agent review. Split out of the Claude Code tool page, which keeps the product's current state.
+How to work with [Claude Code](../tools/claude-code.md) day to day: Anthropic's engineering best practices for context, verification, and the explore-plan-code loop, how the Claude Code team itself verifies agent-written changes, and when to use `/ultrareview`, its cloud multi-agent review. Split out of the Claude Code tool page, which keeps the product's current state.
 
 ## Best practices (Anthropic engineering)
 
@@ -34,6 +34,28 @@ Anthropic's engineering guidance for getting reliable work out of Claude Code (M
 - The Claude Chrome extension lets Claude take screenshots of the running app to verify visual output
 - Closes the loop between a code change and the rendered result without requiring a human to look
 
+## How the Claude Code team verifies changes
+
+On the Claude Code team, Claude writes and reviews about 90% of the code. The team's view is that verification loops set how much work can be delegated: without them a person checks everything and can supervise one or two sessions; with them, dozens can run in parallel. Which test types to invest in is on [Acceptance contracts and test oracles](../training/acceptance-contracts-and-test-oracles.md); how the team runs review is on [AI PR and code review](ai-pr-code-review.md).
+
+### Run the change with a verify skill
+
+- Verification means running the app end to end, not only the tests: the Claude Chrome extension for web changes, an iOS or Android MCP for mobile, computer use for desktop, a local run of the service for backend work.
+- Write the boot-and-drive steps as a skill named `verify` in a `.claude/skills/` folder, as close to the relevant code as possible, with as many as the repo needs. Claude uses it before committing.
+- Treat the verify skill as the smoke-test harness: have Claude iterate on it and stress-test it until it is fast and reliable.
+
+### Cheap checks first, failures to a person
+
+- Claude runs the tests, build and linter before opening a pull request, so shared review and CI time isn't spent on bugs it could catch itself. Enforce it with a hook that runs the tests when Claude finishes, or a `/goal` of a passing suite.
+- Claude tries to fix failing checks; a check still failing after three rounds stops the session and brings in a person. Failures are one way the team decides which changes need human attention.
+- When a repeated failure has a known cause, add a hook or a more explicit CLAUDE.md rule so it mostly stops recurring.
+
+### Commit gates, observe mode first
+
+- Every commit is stamped with how it was verified, including "none", so unverified commits can be queried.
+- A commit gate can block a commit when the session ran neither `/verify` nor `/code-review`. It has off, observe and enforce modes: observe logs what would have been blocked so false positives can be reviewed before anyone is affected.
+- Under enforce, a commit message can explain why the change wasn't verified, and after two blocks in a session the next commit goes through so Claude doesn't get stuck.
+
 ## /ultrareview
 
 Cloud multi-agent code review, introduced in v2.1.86 as a research preview. Unlike `/review` (single-pass, seconds, runs locally), ultrareview launches a fleet of reviewer agents in a remote sandbox that independently reproduces and verifies each finding before reporting it — so results focus on real bugs rather than style suggestions.
@@ -51,14 +73,18 @@ Use `/review` for fast feedback while iterating. Use `/ultrareview` before mergi
 
 ## Recent changes
 
+- [2026-11-16] Added how the Claude Code team verifies changes: a `verify` skill that runs the app, cheap checks before a PR, a three-round hand-off to a person, and a commit gate rolled out in observe mode with per-commit verification stamps.
 - [2026-10-21] Page created, split out of [Claude Code](../tools/claude-code.md): the "Best practices (Anthropic engineering)" and "/ultrareview" sections.
 
 ## Related
 
 - [Claude Code](../tools/claude-code.md) — the tool these practices apply to
 - [Agent loop design](agent-loop-design.md) — loop taxonomy mapped onto Claude Code primitives
+- [Acceptance contracts and test oracles](../training/acceptance-contracts-and-test-oracles.md) — which tests to invest in: E2E, property, differential
+- [AI PR and code review](ai-pr-code-review.md) — how the Claude Code team runs and grades review
 
 ## Sources
 
 - [Claude Code at scale — Anthropic engineering best practices](../sources/articles/anthropic-claude-code-best-practices-2026-05.md)
 - [Find bugs with ultrareview](../sources/articles/claude-code-ultrareview.md)
+- [How the Claude Code team thinks about verification](../sources/articles/claudedev-claude-code-team-verification-2026-11-25.md)

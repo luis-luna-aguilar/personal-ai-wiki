@@ -14,7 +14,7 @@ domains: [models]
 Every's Context Window recap of Anthropic's S-1. It centres on the filing's dependence on new models and the risk that users stop noticing the difference between them.
 
 ## Influenced pages
-- [Compute infrastructure as decisive competitive moat](../../trends/compute-infrastructure.md) — six-month shelf life, discernment-horizon risk
+- [Compute economics](../../trends/compute-economics.md) — six-month shelf life, discernment-horizon risk (moved from Compute infrastructure)
 
 ## Key claims extracted
 - Models older than six months earn less than 20% of Anthropic's revenue

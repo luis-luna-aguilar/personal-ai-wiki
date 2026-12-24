@@ -27,7 +27,7 @@ The `WeightSpace` optimizer hands a small model's weights to a "writer" LLM (GPT
 ## Influenced pages
 - [Weight-space programming](../../concepts/weight-space-programming.md) — tooling bullet
 - [Decision models](../../concepts/decision-models.md) — tuning-after-release bullet
-- [Agent improvement loop](../../concepts/agent-improvement-loop.md) — named as the packaged tool
+- [Autoresearch over models and AI research](../../concepts/autoresearch-over-models.md) — named as the packaged tool
 
 ## Key claims extracted
 - `dspy-wsp` improved every one of five open decision models tested

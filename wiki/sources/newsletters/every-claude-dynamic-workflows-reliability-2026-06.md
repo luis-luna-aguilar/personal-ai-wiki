@@ -15,7 +15,7 @@ Every describes Dynamic Workflows as a reliability improvement for multi-agent C
 
 ## Influenced pages
 
-- [Claude Code](../../tools/claude-code.md) - practical Dynamic Workflows use cases
+- [Claude Code dynamic workflows](../../tools/claude-code-dynamic-workflows.md) - practical Dynamic Workflows use cases (moved from Claude Code)
 - [Multi-agent coordination](../../workflows/multi-agent-coordination.md) - scripted subagent orchestration pattern
 
 ## Key claims extracted

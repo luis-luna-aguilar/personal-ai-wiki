@@ -27,7 +27,7 @@ Treat weights like code: read them to understand what a network computes, edit t
 
 ## Influenced pages
 - [Weight-space programming](../../concepts/weight-space-programming.md) — new concept page
-- [Agent improvement loop](../../concepts/agent-improvement-loop.md) — direct weight edits as an alternative to training runs
+- [Autoresearch over models and AI research](../../concepts/autoresearch-over-models.md) — direct weight edits as an alternative to training runs
 
 ## Key claims extracted
 - GPT-6 Astra edited 0.016% of Qwen3.5-0.8B's weights; MATH-500 7.9% → 48.1%

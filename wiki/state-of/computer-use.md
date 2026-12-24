@@ -4,12 +4,14 @@ type: state-of
 domains: [computer-use]
 tags: []
 as_of: 2026-11-24
-sources: [perplexity-computer-plaid, open-weight-momentum-early-april, claude-computer-use-late-march, perplexity-personal-computer, desktop-mobile-computer-use-february, pig-homepage, legacy-ai-tools-roadmap-xlsx, codex-for-work-2026-05-01, amazon-quick-work-context-assistant-2026-04-29, gemini-downloadable-files-2026-04-30, knowledge-work-os-agent-apps-2026-04-28, peekaboo-repo-2026-05-13, website-future-agent-readable-2026-07-02, vercel-agents-new-software-2026-07-03, codex-general-work-agents-2026-07, agent-ready-saas-mcp-2026-06, gemini-computer-use-aside-2026-06, cloudflare-agent-internet-monetization-2026-07, expand-fetch-launch-2026-10, weinstein-computer-use-180-degrees-2026-09-30, cua-spaces-connect-your-agent-docs, trycua-cua-repo-2026-11, ainews-cua-s1-forms-2026-09-19, perplexity-computer-local-mac-2026-10-20, vals-cua-bench-2026-10-13]
+sources: [perplexity-computer-plaid, open-weight-momentum-early-april, claude-computer-use-late-march, perplexity-personal-computer, desktop-mobile-computer-use-february, pig-homepage, legacy-ai-tools-roadmap-xlsx, codex-for-work-2026-05-01, amazon-quick-work-context-assistant-2026-04-29, gemini-downloadable-files-2026-04-30, knowledge-work-os-agent-apps-2026-04-28, peekaboo-repo-2026-05-13, website-future-agent-readable-2026-07-02, vercel-agents-new-software-2026-07-03, codex-general-work-agents-2026-07, agent-ready-saas-mcp-2026-06, gemini-computer-use-aside-2026-06, cloudflare-agent-internet-monetization-2026-07, expand-fetch-launch-2026-10, weinstein-computer-use-180-degrees-2026-09-30, cua-spaces-connect-your-agent-docs, trycua-cua-repo-2026-11, ainews-cua-s1-forms-2026-09-19, perplexity-computer-local-mac-2026-10-20, vals-cua-bench-2026-10-13, openai-computer-use-healthcare-2026-11-16]
 ---
 
 # State of Computer Use
 
 Current state of AI agents that operate through real application UIs, interact with third-party services, and execute multi-step workflows on behalf of users — going beyond API tool-calling to interact with systems as a human would.
+
+**Maps:** [Agent design map](../concepts/agent-design-map.md), [Evals and benchmarks map](../concepts/evals-and-benchmarks-map.md), [Training map](../training/training-map.md).
 
 ## Subcategories
 
@@ -33,6 +35,8 @@ Computer use is also broadening into thinner action layers: desktop Electron app
 
 **How far raw computer use still has to go:** on Vals AI's [CUA-bench](../sources/articles/vals-cua-bench-2026-10-13.md), where agents play six commercial games (three held out) from pixels, keyboard and mouse in real time, no tested model averages 20 of 100; GPT-6 Astra leads *(as of 2026-10-13)*.
 
+**Vertical deployment:** [ChatGPT for Healthcare](../tools/chatgpt-for-healthcare.md) puts OpenAI's computer-use agents into EHRs and insurer portals, with per-application access and audit logs; CVS Health and Cigna run them in production, and GPT-6 Luna scored 91.8% on Stanford's HealthAdminBench at 8.5 cents per task *(as of 2026-11-16)*.
+
 ### Agent-readable web infrastructure
 
 Web surfaces optimized for agents rather than only for humans.
@@ -50,6 +54,7 @@ The reader side of the agent-readable web: APIs that fetch and clean arbitrary p
 ## Recent changes
 
 - [2026-11-24] Added [Cua](../tools/cua.md): Cua Spaces lets coding agents create and drive their own macOS/Linux desktops over MCP, and its open CUA-S1-FORMS model scores form-filling decisions for computer use.
+- [2026-11-16] OpenAI ships computer-use agents for healthcare: EHR and payer-portal work in ChatGPT for Healthcare, Codex and the API; CVS Health clears backlogs and runs tens of thousands of consults a day through them.
 - [2026-10-20] Perplexity Computer can run fully local on Apple-silicon Macs: model, harness and execution on-device across local files and Mac apps, no credits used, open to Pro, Max and Enterprise.
 - [2026-10-14] Added `Agent web data extraction` with [Expand Fetch](../tools/expand-fetch.md), the reader-side counterpart to sites serving agent-native Markdown.
 - [2026-10-13] Vals AI's CUA-bench: real-time play of six commercial games (three held out) from pixels only; no tested model averages 20 of 100.
@@ -58,7 +63,6 @@ The reader side of the agent-readable web: APIs that fetch and clean arbitrary p
 - [2026-07-03] Added agent-readable web concept: Vercel reports serving Markdown directly to detected agent requests, signaling a split between human and machine website experiences.
 - [2026-07-01] Every adds Codex examples outside coding: inbox/CRM cleanup, healthcare coordination, writing setups, meeting notes, and personal folders.
 - [2026-06-29] Added agent-ready SaaS framing: products should expose docs, APIs, auth, and MCP servers for external agents.
-- [2026-06-25] Gemini 3.5 Flash computer use moves browser/desktop/mobile action into a mainstream Gemini API tool; Aside launches as a browser-native computer-use product.
 
 ## Sources
 
@@ -79,3 +83,4 @@ The reader side of the agent-readable web: APIs that fetch and clean arbitrary p
 - [trycua/cua GitHub README](../sources/repos/trycua-cua-repo-2026-11.md)
 - [Perplexity — Perplexity Computer now runs fully local on Mac](../sources/articles/perplexity-computer-local-mac-2026-10-20.md)
 - [Vals AI — CUA-bench leaderboard and methodology](../sources/articles/vals-cua-bench-2026-10-13.md)
+- [OpenAI — Advancing computer-use agents for healthcare teams](../sources/articles/openai-computer-use-healthcare-2026-11-16.md)

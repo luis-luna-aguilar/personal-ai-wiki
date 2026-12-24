@@ -4,7 +4,7 @@ type: concept
 domains: [cybersecurity, agents]
 tags: [agentic]
 as_of: 2026-06-22
-sources: [gray-swan-ai-security-2026-06, lennysan-simonw-interview]
+sources: [gray-swan-ai-security-2026-06, lennysan-simonw-interview, anthropic-zero-trust-for-ai-agents-guide]
 ---
 
 # Prompt injection
@@ -16,6 +16,7 @@ Prompt injection is an attack where instructions from untrusted content override
 - The risk is highest when an agent combines untrusted content, private data, and authority to take actions or exfiltrate information.
 - Coding agents and computer-use agents are especially exposed because they routinely read repos, webpages, logs, issues, browser state, and other externally controlled text.
 - Prompt injection is not solved by asking the model to "ignore malicious instructions"; production systems need permissions, data boundaries, tool controls, guardrails, and adversarial tests.
+- Measured defenses help but do not close the gap: Microsoft's Spotlighting, which marks untrusted content so the model treats it as data rather than instructions, cut indirect-injection success from over 50% to under 2%, and Anthropic's constitutional classifiers (AI filters trained against a written set of rules) blocked 95% of jailbreak attempts in testing. Anthropic pairs them with input isolation, escalation triggers and limiting who can reach the agent; the full control set is on [Zero Trust for AI agents](../training/zero-trust-for-ai-agents.md).
 
 ## The lethal trifecta
 
@@ -35,3 +36,4 @@ Prompt injection turns useful agent behavior into an attack surface. The same ca
 
 - [Gray Swan AI security interview](../sources/newsletters/gray-swan-ai-security-2026-06.md)
 - [Lenny Rachitsky — Simon Willison interview takeaways](../sources/tweets/lennysan-simonw-interview.md)
+- [Anthropic — Zero Trust for AI agents (guide)](../sources/papers/anthropic-zero-trust-for-ai-agents-guide.md)

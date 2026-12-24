@@ -1,8 +1,8 @@
 ---
 title: "AI adoption: evidence from practice"
 type: training
-as_of: 2026-10-02
-sources: [every-four-agents, ai-for-boring-businesses, ai-native-organizations-operating-model-2026-05-13, lennysan-netflix-cpto-2026-07-20, ramp-ai-adoption-playbook, vasuman-applied-ai-doesnt-work-2026-09-04, every-ai-sandwich-april-2026, superhuman-autonomous-growth-agent-2026-05-21, latent-space-airbnb-inside-out-ai-2026-10-02, openai-chatgpt-data-agent-2026-09-10]
+as_of: 2026-11-25
+sources: [every-four-agents, ai-for-boring-businesses, ai-native-organizations-operating-model-2026-05-13, lennysan-netflix-cpto-2026-07-20, ramp-ai-adoption-playbook, vasuman-applied-ai-doesnt-work-2026-09-04, every-ai-sandwich-april-2026, superhuman-autonomous-growth-agent-2026-05-21, latent-space-airbnb-inside-out-ai-2026-10-02, openai-chatgpt-data-agent-2026-09-10, anthropic-working-with-ai-2026-11]
 ---
 
 # AI adoption: evidence from practice
@@ -31,6 +31,16 @@ Practice-level case studies behind [Company-wide AI enablement](company-wide-ai-
 - **Boulton and Watt** argues operationally complex "boring businesses" such as funeral homes and aesthetic-clinic platforms may be stronger AI targets than software-native demos because software is becoming easier to build while real-world workflow complexity stays scarce. Their examples suggest AI compresses market research and iteration cycles materially, but reliability and integration into live systems remain the hard part. Their receptionist pilot found that customers churned more under AI even when error rates matched humans, reinforcing that perceived tolerance and trust shape adoption.
 - **Netflix CPTO Elizabeth Stone on systems thinking (via Lenny Rachitsky, July 2026).** Systems thinking — seeing across business domains and building shared scaffolding, not just optimizing your own task — is the most important AI-era skill in her framing, and it's learnable: habitually zoom out one level from the specific problem in front of you. Current role confusion ("what is my job anymore?") is a predictable "storming before forming" phase, not a sign of failure. Stone argues today's top AI labs converged on cultural traits (high agency, high talent density, bottom-up thinking) already present in Netflix's early culture; the "keeper's test" (would I fight to keep this person?) is used mainly as an entry point for positive performance conversations, not a firing mechanism. Netflix's AI-competence approach: one cross-level "AI fluency" aspiration rather than a rewritten career ladder per level.
 
+### Reorganizing around AI
+
+Cases from Anthropic's interviews with 58 of its enterprise customers (November 2026); the strategy framework is on [Agents reshape organizations](../trends/agents-reshape-organizations.md).
+
+- **Same tool, three outcomes at three law firms.** One automated its mailroom with two API calls (efficient, but the clerks' jobs are exposed). One stalled on uneven use, AI-drafted letters with errors and confidentiality worries. One redeployed IT staff to build secure app and context infrastructure, and paired junior lawyers with senior attorneys to mark up AI first drafts so juniors still learn what a good draft looks like.
+- **Experts resist building their replacement.** An approval-review agent meant to double reviewer output stalled on reviewer incentives; a law firm's conflict-check agent was shelved after it pushed hard conflicts back onto staff. Vendor-built, function-specific tools were repeatedly described as obsolete within months.
+- **Broadened roles and maintained agents.** Companies merged lead sourcing, account executive and customer success into one role, or collapsed designer, PM, engineer and QA. One engineer read every transcript of his production-alert agent for two months and sampled them every two weeks after; it grew into a company-wide Slack agent.
+- **Shared data moves analysis to the edges.** A trucking company's agent-readable data warehouse let managers run their own SQL instead of waiting "a year or two" in a BI queue; one reporting team that objected ended up advising rather than producing reports.
+- **New tasks appear.** CPAs grade an AI finance agent's outputs, marketing managers edit branding skill files instead of designing documents, IT decides which non-developer apps go to production, and production planners supply context for agents as data labelers.
+
 ## Autonomy and org-architecture cases
 
 Concrete mechanisms companies use to grant agents autonomy and to place humans around agent work; the trend-level signals stay on [Agents reshape organizations](../trends/agents-reshape-organizations.md), and the governance guidance on [Agent autonomy and governance](agent-autonomy-and-governance.md).
@@ -42,6 +52,7 @@ Concrete mechanisms companies use to grant agents autonomy and to place humans a
 
 ## Recent changes
 
+- [2026-11-25] Added "Reorganizing around AI" cases from Anthropic's 58-company customer interviews: three law firms, expert resistance to top-down agents, broadened roles, shared data warehouses, new review and context tasks.
 - [2026-10-19] Added an "Autonomy and org-architecture cases" section moved from [Agents reshape organizations](../trends/agents-reshape-organizations.md): Every's Claudie trust battery, the AI sandwich, Dan Shipper's two-org-models prediction, and Tempo's "AI head of growth" agent.
 - [2026-10-02] Added Airbnb's company-level case: AI resolves about half of support tickets after synthetic-data testing, the Everest context graph cut a new service from 8–9 months to ~6 weeks, and teams organized by outcomes rather than features.
 - [2026-09-10] Added OpenAI's internal self-serve data-analysis case (Data agent in ChatGPT Work) and the definitions, access rules and safeguards its data team put in place first.
@@ -69,3 +80,4 @@ Concrete mechanisms companies use to grant agents autonomy and to place humans a
 - [Meet the autonomous growth agent (Superhuman)](../sources/newsletters/superhuman-autonomous-growth-agent-2026-05-21.md)
 - [Latent Space — Inside-Out AI: Rebuilding Airbnb](../sources/newsletters/latent-space-airbnb-inside-out-ai-2026-10-02.md)
 - [OpenAI — Now everyone can put data to work (Data agent in ChatGPT Work)](../sources/articles/openai-chatgpt-data-agent-2026-09-10.md)
+- [Anthropic — Working with AI (58-company customer interviews)](../sources/articles/anthropic-working-with-ai-2026-11.md)

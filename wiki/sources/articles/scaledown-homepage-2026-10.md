@@ -14,7 +14,7 @@ Product homepage for ScaleDown, a self-described applied research lab selling fo
 
 ## Influenced pages
 
-- [Cost-aware routing: evidence from practice](../../training/cost-aware-routing-evidence.md) — evidence bullet under "Routing as infrastructure"
+- [Routing as infrastructure: evidence from practice](../../training/routing-infrastructure-evidence.md) — evidence bullet under "Routing as infrastructure" (moved from Cost-aware routing evidence)
 - [ScaleDown](../../models/scaledown.md) — pricing, model lineup, and positioning claims
 
 ## Key claims extracted

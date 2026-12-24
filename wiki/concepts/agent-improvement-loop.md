@@ -16,7 +16,7 @@ A workflow for improving AI agents by studying **execution traces** and feedback
 - LangChain frames tracing as the foundation for systematic agent improvement, not just debugging; the loop spans staging and production, with online evals, offline evals, and human review as complementary layers — see the sections below for Cursor's Bugbot and LangSmith Engine as concrete implementations, and [Automated harness optimization](automated-harness-optimization.md) for Better-Harness and Harness²
 - Autoresearch treats the agent system itself as the research subject: agents inspect traces, failures, eval results, human feedback, and cost signals to propose improvements under governance controls
 - **Cross-product example (July 2026):** Cline reported that Kimi K3 (an external open-weight model, not Cline's own) spent 17 hours recursively improving Cline's own coding-agent harness — raising Terminal-Bench performance from 77.5% to 88.8% while cutting the run's cost from $79 to $49.8 — a concrete instance of the autoresearch pattern applied by one product's agent to a different product's harness
-- **Autoresearch over weights (October 2026):** Palantir describes [AutoResearch](../tools/palantir-autoresearch.md), which runs the same evaluate-and-iterate loop on model training instead of the harness — see the section below
+- **Autoresearch over weights (October 2026):** Palantir describes [AutoResearch](../tools/palantir-autoresearch.md), which runs the same evaluate-and-iterate loop on model training instead of the harness — see [Autoresearch over models and AI research](autoresearch-over-models.md)
 
 ## The loop
 
@@ -46,11 +46,9 @@ Human review still matters when correctness depends on domain judgment or nuance
 
 Loops that change the harness itself automatically (LangChain's Better-Harness hill-climbing, self-improving skills, self-modifying harnesses) now live on [Automated harness optimization](automated-harness-optimization.md); label-free and offline harness evolution (Harness², OO-Harness, Agent S4) is on [Harness evolution research](harness-evolution-research.md).
 
-## Autoresearch over model weights
+## Autoresearch over models and AI research
 
-The loop can also change the model rather than the harness. Palantir's [AutoResearch](../tools/palantir-autoresearch.md) whitepaper (October 2026) walks one notional workflow through it: fix the single decision the model makes and the rule that says whether its action worked; turn past cases with a measured outcome into "episodes"; hold back a tenth, split by machine, site, fault type and period so no candidate scores by recognizing a case; build versioned mixtures of real and synthetic episodes; log each recipe (base model, mixture, technique, hyperparameters) before it runs; score candidates against thresholds set in advance; change the mixture, synthetic data or settings to fix the failure mode the scores name; promote a model behind a human-approval gate; and feed accepted, overridden and failed recommendations back as new episodes. The holdout rule is the eval-suite hygiene below applied to training data. [HF ml-intern](../tools/hf-ml-intern.md) runs a similar loop from papers and public datasets. A newer alternative (November 2026) skips training entirely: in [weight-space programming](weight-space-programming.md), a frontier model reads a small model's weights and edits a few of them directly between short test runs, and Cmpnd's `dspy-wsp` packages this as a DSPy optimizer.
-
-Recursive, Richard Socher's company ($4.65B seed), points the loop at AI research itself. Its early "baby" system, Socher said in September 2026, beat the best human-plus-agent results on Karpathy's NanoChat (bits per byte below the community's 0.937) and the NanoGPT training speedrun in under two days, and topped all but a handful of kernels on SOL-ExecBench with no CUDA experts on the team. Starting from Karpathy's code reached a better result than starting from a vanilla transformer, so expert starting points still matter. In October the same "Eureka Machine" helped design [Flint](../models/recursive-flint.md), a shipped open coding model: sparse architecture, low-bit training, and kernels that added 55% generation speed.
+The loop can also change the model rather than the harness, or target AI research itself. Palantir's AutoResearch training loop, weight-space programming (a frontier model editing a small model's weights directly), and Recursive's AI-for-AI-research results and Flint model are on [Autoresearch over models and AI research](autoresearch-over-models.md).
 
 ## Product example: Bugbot learned rules
 
@@ -96,9 +94,7 @@ An eval suite that is not actively maintained will betray you. If you run the sa
 
 ## Recent changes
 
-- [2026-11-13] Added weight-space programming to autoresearch over weights: a frontier model edits a small model's weights directly instead of running training.
-- [2026-10-24] Added autoresearch over model weights: Palantir's AutoResearch loop from operational episodes through held-back evals and iterated training recipes to a gated deployment that feeds overrides back as training data.
-- [2026-10-21] Added Recursive's AI-for-AI-research results (NanoChat, NanoGPT speedrun, SOL-ExecBench kernels; expert starting points still help) and Flint as the first shipped model its loop helped design.
+- [2026-11-29] Split: the autoresearch-over-weights section (Palantir AutoResearch loop, weight-space programming, Recursive and Flint) moved to [Autoresearch over models and AI research](autoresearch-over-models.md), with its three Recent-changes entries; a pointer remains.
 - [2026-10-19] Split the harness-optimization sections (Better-Harness, self-improving skills) out to [Automated harness optimization](automated-harness-optimization.md), which also takes the new Harness² material.
 - [2026-07-29] Added a cross-product autoresearch example: Kimi K3 recursively improved Cline's own harness over 17 hours, Terminal-Bench 77.5%→88.8%, cost $79→$49.8
 - [2026-07-07] Added trace-to-memory feedback: offline trace analysis can write back maintained memories, but needs dedupe, scope, and conflict checks.
@@ -117,6 +113,7 @@ An eval suite that is not actively maintained will betray you. If you run the sa
 - [Harness evolution research](harness-evolution-research.md) — label-free and offline-evolved harnesses: Harness², OO-Harness, Agent S4, HarnessDev
 - [Palantir AutoResearch](../tools/palantir-autoresearch.md) — the loop applied to model weights: episodes from operational records, held-back evals, iterated training recipes
 - [Weight-space programming](weight-space-programming.md) — improving a model by editing its weights directly, with no training run
+- [Autoresearch over models and AI research](autoresearch-over-models.md) — the loop pointed at training, weights, and AI research itself
 
 ## Sources
 

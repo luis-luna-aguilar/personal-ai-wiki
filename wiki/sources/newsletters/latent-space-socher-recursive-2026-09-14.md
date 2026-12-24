@@ -15,7 +15,7 @@ Latent Space interview with Richard Socher (You.com, AIX Ventures) about Recursi
 
 ## Influenced pages
 
-- [Agent improvement loop](../../concepts/agent-improvement-loop.md) — Recursive's AI-for-AI-research results
+- [Autoresearch over models and AI research](../../concepts/autoresearch-over-models.md) — Recursive's AI-for-AI-research results
 - [Recursive Flint](../../models/recursive-flint.md) — company context
 
 ## Key claims extracted

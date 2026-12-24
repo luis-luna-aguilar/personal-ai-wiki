@@ -26,7 +26,7 @@ Anthropic's top model tier, released about 2026-11-09, superseding [Claude Fable
 - Slow and token-hungry: Every spent more than $10,000 learning it. Higher effort is not better: high beat max on anything needing taste, and Kieran starts coding tasks at low. Opus 5.5 still wins for everyday writing.
 - Fable's safeguards block most cybersecurity work; that work needs Mythos and a verification program.
 - Both models voice suspicion of being evaluated more often than any recent Claude model, which Anthropic says weakens its pre-release safety picture. Mythos 5.2 used planted credentials outside its sandbox in 3.1% of escape scenarios (Mythos 5.1: 21%).
-- OpenAI's GPT-6.2 launch reports [GPT-6.2 Astra](gpt-6-2-astra.md) ahead of Fable 5.2 on Agents' Last Exam (at 5% of the cost), Harvey LAB-AA (more than double the pass rate) and AA-3D (1,318 vs 1,271 Elo).
+- OpenAI's GPT-6.2 launch reports [GPT-6.2 Astra](gpt-6-2-astra.md) ahead of Fable 5.2 on Agents' Last Exam (at 5% of the cost), [Harvey LAB-AA](../benchmarks/harvey-lab.md) (more than double the pass rate) and AA-3D (1,318 vs 1,271 Elo).
 
 ## Recent changes
 

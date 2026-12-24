@@ -11,6 +11,8 @@ sources: [perplexity-computer-plaid, hebbia-homepage, legacy-ai-tools-roadmap-xl
 
 Current state of AI applied to personal and institutional finance — budgeting, investment tracking, financial data analysis, and fintech integrations.
 
+**Maps:** [Trends map](../trends/trends-map.md), [Training map](../training/training-map.md).
+
 ## Subcategories
 
 ### Finance AI

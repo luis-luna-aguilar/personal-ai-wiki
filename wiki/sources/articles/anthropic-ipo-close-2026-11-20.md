@@ -14,7 +14,7 @@ domains: [models]
 Anthropic's announcement that its IPO closed, including the underwriters' full option, alongside a private sale of shares to seven compute and chip suppliers.
 
 ## Influenced pages
-- [Compute infrastructure as decisive competitive moat](../../trends/compute-infrastructure.md) — IPO outcome and supplier private placement
+- [Compute economics](../../trends/compute-economics.md) — IPO outcome and supplier private placement (moved from Compute infrastructure)
 
 ## Key claims extracted
 - 1,127,000,000 Class A shares sold at $83.00, including the underwriters' full 147,000,000-share option

@@ -4,23 +4,24 @@ type: tool
 domains: [coding, agents]
 subcategory: terminal-coding-agent
 tags: [anthropic, cli, agentic]
-as_of: 2026-11-23
-sources: [claude-code-monitor, claude-code-routines, claude-code-leak-architecture, claude-computer-use-late-march, anthropic-desktop-agent-expansion-late-march, coding-agents-review-and-orchestration-march, claude-code-scheduled-tasks-march, anthropic-persistent-workflow-surfaces-february, memory-vs-context-rot-february, thecode-april-22-2026, claude-code-worktree-autofix, claude-code-ultrareview, claude-code-one-time-scheduling, claude-code-product-management-2026-05-01, claude-code-goal-fastmode-fleetview-2026-05-13, claude-code-agent-view-2026-05-13, agent-native-product-management-2026-05-13, claude-code-fast-mode-default-2026-05, dynamic-workflows-claude-code, claude-code-getting-started-with-loops-2026-06-30, codex-general-work-agents-2026-07, ainews-opus-48-dynamic-workflows-2026-05, every-claude-dynamic-workflows-reliability-2026-06, claude-code-design-sync-2026-07, claude-sonnet-5-official-2026-06-30, every-urge-to-merge-2026-07-14, thecode-claude-code-effort-levels-2026-07-17, zawinskis-law-multiagents-2026-08-08, every-copilot-studio-microsoft-2026-08-03, claude-security-product-page, latent-space-thariq-claude-code-next-era-2026-09-29, claudedevs-cloud-sessions-ga-2026-09-23, ainews-claude-code-cloud-sessions-projects-2026-09-24, claude-projects-redesigned-2026-09-17, claudeai-projects-one-conversation-2026-09-17, emollick-claude-projects-mysteries-2026-09-17, tamaratran-fast-jev-compaction, claude-ship-launch-2026-11-23, ainews-claude-code-agents-md-2026-09-19, latent-space-claude-mods-2026-10-21, claudedevs-code-mode-2026-11-17]
+as_of: 2026-11-25
+sources: [claude-code-monitor, claude-code-routines, claude-code-leak-architecture, claude-computer-use-late-march, anthropic-desktop-agent-expansion-late-march, coding-agents-review-and-orchestration-march, claude-code-scheduled-tasks-march, anthropic-persistent-workflow-surfaces-february, memory-vs-context-rot-february, thecode-april-22-2026, claude-code-worktree-autofix, claude-code-ultrareview, claude-code-one-time-scheduling, claude-code-product-management-2026-05-01, claude-code-goal-fastmode-fleetview-2026-05-13, claude-code-agent-view-2026-05-13, agent-native-product-management-2026-05-13, claude-code-fast-mode-default-2026-05, dynamic-workflows-claude-code, claude-code-getting-started-with-loops-2026-06-30, codex-general-work-agents-2026-07, ainews-opus-48-dynamic-workflows-2026-05, every-claude-dynamic-workflows-reliability-2026-06, claude-code-design-sync-2026-07, claude-sonnet-5-official-2026-06-30, every-urge-to-merge-2026-07-14, thecode-claude-code-effort-levels-2026-07-17, zawinskis-law-multiagents-2026-08-08, every-copilot-studio-microsoft-2026-08-03, claude-security-product-page, latent-space-thariq-claude-code-next-era-2026-09-29, claudedevs-cloud-sessions-ga-2026-09-23, ainews-claude-code-cloud-sessions-projects-2026-09-24, claude-projects-redesigned-2026-09-17, claudeai-projects-one-conversation-2026-09-17, emollick-claude-projects-mysteries-2026-09-17, tamaratran-fast-jev-compaction, claude-ship-launch-2026-11-23, ainews-claude-code-agents-md-2026-09-19, latent-space-claude-mods-2026-10-21, claudedevs-code-mode-2026-11-17, claude-code-code-mode-docs-2026-11-25]
 ---
 
 # Claude Code
 
 Anthropic's terminal-first AI coding agent. Runs in the shell, operates autonomously on files, shell commands, and tool calls, and is expanding toward supervised multi-session workflows; users increasingly treat it as a general-purpose agent harness for product, research, and operational work when those workflows can be represented as files, commands, skills, and review artifacts.
 
-## Current status (as of 2026-11-17)
+## Current status (as of 2026-11-25)
 
 - Terminal CLI agent with persistent project context via `CLAUDE.md` (or `AGENTS.md` when no CLAUDE.md exists) and project-local auto-memory (`MEMORY.md` plus topic files); most-used AI coding tool at 63% of respondents per Pragmatic Engineer's May 2025–Feb 2026 developer survey
 - Supports subagents, hooks, and background/event-driven flows; `--worktree` gives each session its own isolated git worktree for parallel work
 - Current model lineup: Claude Sonnet 5 and Claude Fable 5 (restored 2026-07-02) alongside Opus 4.8, selectable via fast mode
 - Remote Control (`claude remote-control`) and Agent View (`claude agents`) extend supervision to mobile and multi-session dispatch; cloud sessions (GA 2026-09-23) keep work running on Anthropic's infrastructure with the laptop closed
 - Auto mode is now the default permission mode for Pro/Max/Team, backed by a classifier plus per-session budgets and mid-session advisor models
-- Dedicated subsystems below cover the rest: Monitor (event-driven wake), Routines (scheduled/hosted workflows), Dynamic workflows (parallel orchestration), and `/ultrareview` (cloud multi-agent review, detailed on [Claude Code practices](../workflows/claude-code-practices.md))
-- **Code Mode (experimental, 2026-11-17):** Claude writes one script that chains its tool calls instead of one call per round trip, and can answer while long commands still run. Opt in with `CLAUDE_CODE_EXPERIMENTAL_CODE_MODE=1` (v2.1.323+); compare `/cost` with it off and on. The general pattern is on [Agentic orchestration patterns](../workflows/agentic-orchestration-patterns.md).
+- Dedicated subsystems below cover the rest: Monitor (event-driven wake), Routines (scheduled/hosted workflows), [Dynamic workflows](claude-code-dynamic-workflows.md) (parallel orchestration), and `/ultrareview` (cloud multi-agent review, detailed on [Claude Code practices](../workflows/claude-code-practices.md))
+- **Claude Design sync:** Claude Code and Claude Design sync both directions through `/design-sync` — pull a design system into the repo, or push built work back into a Claude Design canvas.
+- **Code Mode (experimental):** Claude writes JavaScript that chains several tool calls in one step; opt in with `CLAUDE_CODE_EXPERIMENTAL_CODE_MODE=1` and compare `/cost` with it off and on. Requirements and control caveats are in [Code Mode](#code-mode) below; the general pattern is on [Agentic orchestration patterns](../workflows/agentic-orchestration-patterns.md).
 
 ## Monitor tool
 
@@ -37,19 +38,15 @@ Routines extend Claude Code from local terminal sessions into repeatable hosted 
 
 ## Dynamic workflows
 
-Dynamic workflows (research preview, announced 2026-05-28) let Claude **dynamically write orchestration scripts** that run tens to hundreds of parallel subagents in a single session. Claude plans the task, breaks it into subtasks, fans them out, and verifies each result before folding it back in — agents attack the problem from independent angles while other agents try to refute their findings, and the run iterates until the answers converge, reaching results a single pass cannot.
+Dynamic workflows (research preview since 2026-05-28) let Claude write orchestration scripts that fan a task out to tens or hundreds of verified parallel subagents, with checkpointed, resumable runs; the Bun Zig-to-Rust port is the flagship example. Use cases, how to run it, availability, cost and the Every reliability case study are on [Claude Code dynamic workflows](claude-code-dynamic-workflows.md).
 
-- **Built for long-running, parallel work** — runs extend into hours or days, doing complex engineering work that previously took weeks.
-- **Durable by default** — progress is checkpointed as the run proceeds, so an interrupted job resumes where it left off; coordination lives outside the conversation, so the plan stays on track as the task grows.
-- **Typical use cases** — codebase-wide bug hunts, profiler-guided optimization audits, security/hardening passes, large migrations and language ports across thousands of files, and high-stakes work you want independently double-checked.
-- **How to run** — turn on auto mode, then either ask Claude to "create a workflow" or enable the `ultracode` setting from the effort menu (sets effort to xhigh and lets Claude decide when a workflow is warranted).
-- **Higher cost** — consumes substantially more tokens than a typical session; the first time a workflow triggers, Claude Code shows what is about to run and asks for confirmation. Org admins can disable workflows via managed settings.
-- **Availability** — research preview in the Claude Code CLI, Desktop, and VS Code extension, and on the Claude API, Amazon Bedrock, Vertex AI, and Microsoft Foundry. On by default for Max and Team (and the API); off by default for Enterprise at launch (admin can enable in settings).
+## Code Mode
 
-- **Reliability pattern:** Every's June 18 case study frames Dynamic Workflows as the productized version of manually coordinating a lead agent plus reviewer subagents — Claude writes an orchestration script that instantiates subagents and verification steps instead of hoping a prompt reproduces that structure. Every also used it to split a large Figma redesign into 11 sections across dedicated subagents (extract, generate, compare to source).
-- **Claude Design sync:** Claude Code and Claude Design now sync both directions through `/design-sync` — pull a design system into the repo, or push built work back into a Claude Design canvas.
+Experimental and off by default. Instead of one tool call per turn, Claude writes JavaScript that calls Bash, Read, Edit and other tools: it can run commands in parallel, pass one result into the next call, and return only the output Claude needs. Claude Code runs the script in the session. The user sees the tool calls, and the code sits behind Ctrl+O. Best for edits repeated across files, searches that need filtering, and independent commands.
 
-**Flagship example — Bun rewrite:** Jarred Sumner used dynamic workflows to port Bun from Zig to Rust (~750,000 lines, 99.8% of the test suite passing, 11 days first-commit-to-merge): one workflow mapped Rust lifetimes per struct field, the next ported each file with hundreds of parallel agents and two reviewers each, then a fix loop and an overnight cleanup pass closed it out. (Not yet in production.)
+- **Requirements:** v2.1.323+ (v2.1.331+ on cloud providers), an interactive terminal session, and Opus 5.5, Sonnet 5.5, Haiku 5.5 or Fable 5.2. Not available through gateways, with HIPAA or zero data retention, or in VS Code, Desktop or cloud sessions. Code Mode sessions resume only with it on. Subagents opt in by listing the `REPL` tool. Admins can block it by setting the variable to `0` in managed settings.
+- **Run time:** Claude waits up to ten minutes for code, or lets it run up to two hours in the background in auto or bypassPermissions mode.
+- **Control:** permission rules and PreToolUse hooks still apply to each call, and hooks on `REPL` can review scripts or redact output. But the auto-mode classifier reviews the script, not each call, and does not see values computed at run time. The sandbox covers only shell commands, not the JavaScript or its file, web and MCP calls.
 
 ## Loop taxonomy
 
@@ -101,6 +98,8 @@ That matters because it shifts the product story away from "Anthropic has a stro
 
 ## Recent changes
 
+- [2026-11-29] Split: the Dynamic workflows section (use cases, how to run, availability, cost, Every reliability pattern, Bun rewrite) moved to [Claude Code dynamic workflows](claude-code-dynamic-workflows.md); a one-paragraph pointer remains.
+- [2026-11-25] Code Mode docs: JavaScript tool scripts via the `REPL` tool, limited to Opus/Sonnet/Haiku 5.5 and Fable 5.2 in interactive terminal sessions; ten-minute wait or two-hour background runs; the auto-mode classifier reviews scripts, not calls, and the sandbox covers only shell commands.
 - [2026-11-24] Split: Claude Mods (function hooks, built-in mods, the unsandboxed-mods caveat) moved to [Claude Code Mods](claude-code-mods.md) and Projects to [Claude Code Projects](claude-code-projects.md); short pointers remain.
 - [2026-11-23] `/ship` command added (beta): pushes the change, opens the PR, and hands it to [Claude Ship](claude-ship.md) for review, fixes, and an approval decision.
 - [2026-11-17] Experimental Code Mode (`CLAUDE_CODE_EXPERIMENTAL_CODE_MODE=1`): Claude chains tool calls in one script and can reply while long commands run.
@@ -152,3 +151,4 @@ That matters because it shifts the product story away from "Anthropic has a stro
 - [AINews — Claude Code reads AGENTS.md (v2.1.277)](../sources/newsletters/ainews-claude-code-agents-md-2026-09-19.md)
 - [Latent Space — Claude Mods: Flipping the Harness Inside Out](../sources/newsletters/latent-space-claude-mods-2026-10-21.md)
 - [ClaudeDevs — Code Mode (experimental)](../sources/tweets/claudedevs-code-mode-2026-11-17.md)
+- [Claude Code docs — Run tool calls from code with Code Mode](../sources/articles/claude-code-code-mode-docs-2026-11-25.md)

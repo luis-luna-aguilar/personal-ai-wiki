@@ -15,7 +15,7 @@ Latent Space interview with SF Compute CEO Evan Conrad, recorded at AI Engineer 
 
 ## Influenced pages
 
-- [Compute infrastructure as decisive competitive moat](../../trends/compute-infrastructure.md) — new Compute markets section
+- [Compute economics](../../trends/compute-economics.md) — new Compute markets section (moved from Compute infrastructure)
 
 ## Key claims extracted
 

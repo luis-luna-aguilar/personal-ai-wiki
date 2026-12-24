@@ -11,6 +11,8 @@ sources: [curiosity-driven-imagination, noetik-cancer-trials, gpt-rosalind-launc
 
 Current state of AI applied to scientific research — data analysis at scale, experiment automation, and accelerating discovery across domains.
 
+**Maps:** [Trends map](../trends/trends-map.md), [Model research map](../concepts/model-research-map.md), [Training map](../training/training-map.md).
+
 ## Subcategories
 
 ### Science agent platforms
