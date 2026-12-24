@@ -42,7 +42,7 @@ proposals/             # Pending wiki changes, awaiting human approval
 │  applied/            # Already-approved proposals (moved here after merge)
 │  rejected/           # Proposals that were reviewed and declined
 
-personal/              # Personal notes — structure tracked, content private
+personal/              # Personal notes — local only, not in the repo
 │  philosophies/       # Long-form thinking and principles
 │  takes/              # Short opinions and reactions
 
@@ -103,7 +103,7 @@ All tunable behavior lives in [`config.yml`](./config.yml). Edit values there �
 
 ## Personal folder
 
-The `personal/` directory is tracked in git so contributors can keep the same structure for their own notes, but its contents are gitignored. Add your own files freely — they will never be committed.
+The `personal/` directory is not part of the repository and is gitignored. Create it locally (with `philosophies/` and `takes/`) to keep your own notes — they will never be committed.
 
 ## LLM agent rules (summary)
 

@@ -23,10 +23,8 @@ __pycache__/
 # Podcast build output (generated from wiki content)
 podcast/out/
 
-# Private personal notes — track structure, not content
-personal/**
-!personal/**/
-!personal/**/.gitkeep
+# Private personal notes — local only, never committed
+personal/
 
 # Agents MCP runtime artifacts
 agents/logs/
