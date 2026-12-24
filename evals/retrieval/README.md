@@ -27,5 +27,11 @@ Accuracy saturates quickly on a wiki this size; compare `gold found`, `mean read
 | after maps + index regroup (2026-11-24) | dev, free | 16/16 | 13/14 | 1.4 | 0.8 |
 | after maps + index regroup (2026-11-24) | holdout, nav | 7/8 | 5/7 | 1.0 | 0.0 |
 | after maps + index regroup (2026-11-24) | holdout, free | 8/8 | 5/7 | 1.0 | 1.2 |
+| after catalog split (2026-12-24) | dev, nav | 16/16 | 13/14 | 2.4 | 0.0 |
+| after catalog split (2026-12-24) | dev, free | 15/16 | 13/14 | 1.2 | 1.1 |
+| after catalog split (2026-12-24) | holdout, nav | 7/8 | 5/7 | 1.8 | 0.0 |
+| after catalog split (2026-12-24) | holdout, free | 8/8 | 5/7 | 1.2 | 1.4 |
 
 Findings (2026-11-24): answers were already near-perfect before the restructure because `wiki/index.md` descriptions carry most answers; the change shows up as structure (120 pages unreachable from any dashboard or map → 0) rather than as accuracy. No searcher opened a map page in the "after" run: the index lines were enough for every question in this set, so the maps are untested by it; add questions whose key term appears in no index line to exercise them. One holdout multi-hop question was marked wrong in the nav condition in both runs (scored by the token heuristic, not hand-checked). Source-page facts are unreachable without grep by design. A default agent file read stops at about 46 KB (the "first 245 lines" / "first 337 lines" reports both end there); `wiki/index.md` is about 86 KB, so searchers see only about half of it unless they page through.
+
+Findings (2026-12-24): splitting `wiki/index.md` into a router plus `wiki/catalog/` left accuracy about level and cost roughly one extra read without search (the catalog hop); with search, reads to gold did not rise. The worst case was d01 without search (8 reads): the answer's catalog line is in `catalog/benchmarks-and-workflows.md`, which the router describes too vaguely to suggest it.
