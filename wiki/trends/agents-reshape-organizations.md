@@ -3,8 +3,8 @@ title: Agents reshape organizations (leverage moves from individual to org)
 type: trend
 domains: [agents, coding]
 tags: [agentic]
-as_of: 2026-10-19
-sources: [harvey-legal-is-next, ramp-ai-adoption-playbook, postman-ai-org-chart, mckinsey-agentic-org, ai-adoption-is-management, agent-native-organizations-early-april, agent-coworkers-operating-pattern, cursor-third-era, knowledge-work-os-agent-apps-2026-04-28, frontier-labs-deployment-services-2026-05-13, ai-native-organizations-operating-model-2026-05-13, stanford-labor-june-2026, ainews-fable5-june-2026, github-kyle-daigle-june-2026, software-factories-fde-2026-07, anthropic-81k-economics, satya-nadella-no-priors-june-2026, anthropic-employment-report-2026-10]
+as_of: 2026-11-25
+sources: [harvey-legal-is-next, ramp-ai-adoption-playbook, postman-ai-org-chart, mckinsey-agentic-org, ai-adoption-is-management, agent-native-organizations-early-april, agent-coworkers-operating-pattern, cursor-third-era, knowledge-work-os-agent-apps-2026-04-28, frontier-labs-deployment-services-2026-05-13, ai-native-organizations-operating-model-2026-05-13, stanford-labor-june-2026, ainews-fable5-june-2026, github-kyle-daigle-june-2026, software-factories-fde-2026-07, anthropic-81k-economics, satya-nadella-no-priors-june-2026, anthropic-employment-report-2026-10, anthropic-working-with-ai-2026-11]
 ---
 
 # Agents reshape organizations (leverage moves from individual to org)
@@ -42,6 +42,7 @@ Adoption, labor-market, and productivity statistics (a16z, Ramp, McKinsey, Stanf
 - **The org model itself changes.** Ramp describes a central team owning platforms, connectors, and enablement while functional teams build on top, which is exactly the kind of operating redesign this trend predicts.
 - **The org-chart argument is spreading.** A thin signal relayed from Postman's founder argues AI-era teams should run with wider spans of control and fewer layers between leaders and ICs. This fits the same direction of travel, but the current source quality here is weak.
 - **AI-native organization framing is becoming more operational.** Agent-only startup rhetoric, agent architect roles, company expectations that employees use AI natively, and the delegation/collaboration split all point to humans allocating attention and review rather than personally executing every step.
+- **Value tracks how much the org changes (Anthropic customer interviews, November 2026).** Across ~300 AI applications at 58 companies, light-touch uses that fit the existing structure were mostly rated low value; high-value ones changed processes or roles, and most value came from producing more rather than cutting costs. The authors sort strategies into three: top-down automation (cuts hiring but meets expert resistance and surveillance fears, and vendor-built tools go stale as models improve), bottom-up experimentation (power users and personal apps that stall on review load, uneven adoption and functions that cannot keep up), and reorganizing around AI (broader roles that own whole workflows, people moved to the bottleneck tasks models cannot do yet, company data opened to everyone). Most bottlenecks were internal; customer skepticism and regulation were rarely cited. Case detail is on [AI adoption: evidence from practice](../training/ai-adoption-evidence.md).
 
 ### Autonomy, trust, and operating architecture
 
@@ -73,6 +74,7 @@ Adoption, labor-market, and productivity statistics (a16z, Ramp, McKinsey, Stanf
 
 ## Recent changes
 
+- [2026-11-25] Added Anthropic's 58-company customer interviews: high-value deployments require reorganization; top-down automation vs bottom-up experimentation vs reorganizing around AI; bottlenecks are mostly internal.
 - [2026-10-19] Moved practice-level autonomy examples (trust battery, AI sandwich, Shipper's org-model prediction, Tempo) to [AI adoption: evidence from practice](../training/ai-adoption-evidence.md); archived the March 2026 OpenClaw bullets to history; marked the "is this happening in practice" open question resolved.
 - [2026-10-19] Added Anthropic's first-party measurement of the human-attention bottleneck: 6:1 agent-to-human hours, ~80% agent idle time waiting on people, meta-work 10% → 22% of sessions, 8,500 standing agent instructions.
 - [2026-10-19] Split adoption, labor-market, and productivity statistics out to [AI labor-market effects](ai-labor-market-effects.md); this page keeps the organizational consequences.
@@ -98,3 +100,4 @@ Adoption, labor-market, and productivity statistics (a16z, Ramp, McKinsey, Stanf
 - ["GitHub's Plan for Agents" — Kyle Daigle on Latent Space (June 2)](../sources/newsletters/github-kyle-daigle-june-2026.md)
 - [Software factories and forward-deployed agent engineering](../sources/newsletters/software-factories-fde-2026-07.md)
 - [How employment is changing at Anthropic (Anthropic Institute)](../sources/articles/anthropic-employment-report-2026-10.md)
+- [Anthropic — Working with AI (58-company customer interviews)](../sources/articles/anthropic-working-with-ai-2026-11.md)

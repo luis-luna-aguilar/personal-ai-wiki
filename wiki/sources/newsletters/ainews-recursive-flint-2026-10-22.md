@@ -16,7 +16,7 @@ The Flint story from AINews's 2026-10-22 issue (Other News plus the r/LocalLlama
 ## Influenced pages
 
 - [Recursive Flint](../../models/recursive-flint.md) — local speeds, availability, community reception, Eureka Machine contribution
-- [Agent improvement loop](../../concepts/agent-improvement-loop.md) — Flint as a shipped model designed partly by an automated research loop
+- [Autoresearch over models and AI research](../../concepts/autoresearch-over-models.md) — Flint as a shipped model designed partly by an automated research loop
 
 ## Key claims extracted
 

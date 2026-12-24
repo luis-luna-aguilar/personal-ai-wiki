@@ -17,7 +17,7 @@ The 2026-10-10 AINews lead story: TypeSafe passes $100M ARR at a $7.5B valuation
 - [Decision models](../../concepts/decision-models.md) — vendor wave, Unsloth notebook
 - [Jev](../../models/jev.md) — ARR and valuation
 - [State of Models](../../state-of/models.md) — OpenAI Decisions API line
-- [Cost-aware routing: evidence from practice](../../training/cost-aware-routing-evidence.md) — LangChain 64% cost cut
+- [Routing as infrastructure: evidence from practice](../../training/routing-infrastructure-evidence.md) — LangChain 64% cost cut (moved from Cost-aware routing evidence)
 
 ## Key claims extracted
 - OpenAI Decisions API accepts text and images, runs on GPT-6 Luna, $0.10/M input, no output charge

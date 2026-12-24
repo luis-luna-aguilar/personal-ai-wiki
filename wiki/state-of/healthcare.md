@@ -3,13 +3,15 @@ title: State of Healthcare
 type: state-of
 domains: [healthcare]
 tags: []
-as_of: 2026-11-24
-sources: [legacy-ai-tools-roadmap-xlsx, dragon-copilot-launch, hippocratic-ai-homepage, tempus-homepage, zocdoc-zo, open-evidence-homepage, konko-kora-homepage, elevenlabs-scribe, 2026-06-16-metalearn-mystery-fatigue-ai, midjourney-medical-scanner-2026-06, ai-healthcare-triage-doctronic-2026-05, mistral-document-ai, bfl-flux-3-2026-07-24, ainews-spacexai-grok-46-and-grok-bot-2026-08-13, lion-ai-meddecider-27b, maziyarpanahi-openmed, artificial-analysis-healthbench-2026-11, ainews-healthbench-leaderboards-2026-10-21]
+as_of: 2026-11-25
+sources: [legacy-ai-tools-roadmap-xlsx, dragon-copilot-launch, hippocratic-ai-homepage, tempus-homepage, zocdoc-zo, open-evidence-homepage, konko-kora-homepage, elevenlabs-scribe, 2026-06-16-metalearn-mystery-fatigue-ai, midjourney-medical-scanner-2026-06, ai-healthcare-triage-doctronic-2026-05, mistral-document-ai, bfl-flux-3-2026-07-24, ainews-spacexai-grok-46-and-grok-bot-2026-08-13, lion-ai-meddecider-27b, maziyarpanahi-openmed, artificial-analysis-healthbench-2026-11, ainews-healthbench-leaderboards-2026-10-21, nolla-visual-medicine-benchmark, openai-chatgpt-for-healthcare-2026-11-16, openai-computer-use-healthcare-2026-11-16]
 ---
 
 # State of Healthcare
 
 Current state of AI in healthcare — clinical documentation, medical knowledge tools, patient-access operations, and healthcare-specific agent products. Organized by subcategory.
+
+**Maps:** [Evals and benchmarks map](../concepts/evals-and-benchmarks-map.md), [Trends map](../trends/trends-map.md), [Training map](../training/training-map.md).
 
 ## Subcategories
 
@@ -31,6 +33,7 @@ Current state of AI in healthcare — clinical documentation, medical knowledge 
 - [OpenEvidence](../tools/open-evidence.md) — physician-oriented evidence and medical-answer layer *(as of 2026-04-22)*
 - [Kora](../tools/kora.md) — healthcare operations assistant for scheduling and patient-service workflows *(as of 2026-04-22)*
 - [OpenMed](../tools/openmed.md) — open-source, local-first SDK for clinical NER and PII de-identification on laptops, phones, browsers, and self-hosted services; Apache-2.0 *(as of 2026-10-19)*
+- [ChatGPT for Healthcare](../tools/chatgpt-for-healthcare.md) — OpenAI's governed healthcare workspace and free ChatGPT for Clinicians tier: computer-use agents across EHRs and payer portals, cited clinical search, 20+ plugins, and a healthcare model configuration in the API; in production at CVS Health and Cigna *(as of 2026-11-16)*
 
 ### Domain-specialized models
 
@@ -39,6 +42,7 @@ Current state of AI in healthcare — clinical documentation, medical knowledge 
 ### Medical-knowledge benchmarks
 
 - [HealthBench](../benchmarks/healthbench.md) — OpenAI's physician-graded medical-conversation benchmark, run by Artificial Analysis; length-adjusted leaders: Claude Sonnet 5.5 (general, 62.1%) and [Claude Fable 5.2](../models/claude-fable-5-2.md) (clinician, 68.1%); DeepSeek V4.1 Flash close on general at a sixteenth of the cost *(as of 2026-11-24)*
+- [Nolla Visual Medicine Benchmark](../benchmarks/nolla-visual-medicine-benchmark.md) — diagnosis from clinical photos and simulated patient interviews, scored against physicians; Gemini 4 Argon leads image-only (46.5%), Claude Fable 5.2 leads interviews (86.4%); both beat a mostly out-of-specialty physician cohort *(as of 2026-11-25)*
 
 ### Document intelligence
 
@@ -58,7 +62,9 @@ AI products specialized for extracting, structuring, querying, or reasoning over
 
 ## Recent changes
 
+- [2026-11-25] Added the Nolla Visual Medicine Benchmark, the first image-diagnosis benchmark and the first with a physician comparison: Gemini 4 Argon leads photos, Claude Fable 5.2 leads simulated interviews, and specialists inside their own field reportedly still win.
 - [2026-11-24] Added HealthBench, the first medical-knowledge benchmark on the dashboard: Sonnet 5.5 leads the general set and Fable 5.2 the clinician set on Artificial Analysis' length-adjusted scores, and the length adjustment alone moves Opus 5.5 from first to mid-table.
+- [2026-11-16] Added [ChatGPT for Healthcare](../tools/chatgpt-for-healthcare.md): OpenAI brings computer-use agents, cited clinical search and 20+ plugins to healthcare teams; its API healthcare configuration of GPT-6.2 Astra reports 74.4% on HealthBench Professional with search.
 - [2026-10-19] Added MedDecider-27B, the first medical-specialized model on the dashboard: calibrated per-option probabilities for clinical decisions, strongest on robustness and planted-instruction resistance.
 - [2026-10-19] Added OpenMed, the first open-source, on-device entry: clinical NER and de-identification across Python, Apple, Android, browser, and REST runtimes.
 - [2026-08-13] Added Google's ResidencyRL — RL training over simulated telehealth encounters lifted diagnostic accuracy under adversarial conditions from 81% to 88% (secondary source; no primary writeup).
@@ -66,7 +72,6 @@ AI products specialized for extracting, structuring, querying, or reasoning over
 - [2026-06-18] Midjourney Medical Scanner added as a speculative imaging-infrastructure signal with strong validation and regulatory caveats.
 - [2026-06-16] Added "Patient-side AI" subcategory — frontier models documented to match/exceed PCP visits for ambiguous symptoms (Amy Deng, MetaLearn)
 - [2026-05-31] Doctronic prescription-renewal pilot and patient-side AI self-triage added as healthcare workflow signals.
-- [2026-04-22] Created the `healthcare` domain and added initial pages for clinical voice, medical knowledge, patient-access, and healthcare operations tools from the legacy workbook exception
 
 ## Sources
 
@@ -83,3 +88,6 @@ AI products specialized for extracting, structuring, querying, or reasoning over
 - [OpenMed GitHub repository](../sources/repos/maziyarpanahi-openmed.md)
 - [Artificial Analysis — HealthBench leaderboards](../sources/articles/artificial-analysis-healthbench-2026-11.md)
 - [AINews — HealthBench leaderboards launch (Oct 21)](../sources/newsletters/ainews-healthbench-leaderboards-2026-10-21.md)
+- [Nolla Health — Introducing the Visual Medicine Benchmark](../sources/articles/nolla-visual-medicine-benchmark.md)
+- [OpenAI — More ways to move care forward with ChatGPT for Healthcare](../sources/articles/openai-chatgpt-for-healthcare-2026-11-16.md)
+- [OpenAI — Advancing computer-use agents for healthcare teams](../sources/articles/openai-computer-use-healthcare-2026-11-16.md)

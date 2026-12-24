@@ -14,7 +14,7 @@ domains: [coding, agents]
 Anthropic announces dynamic workflows in Claude Code (research preview): Claude dynamically writes orchestration scripts that run tens to hundreds of parallel subagents in a single session, plans and splits the task, verifies each result (with adversarial agents trying to refute findings) before folding it in, and iterates until answers converge. Targets long-running parallel engineering work (hours to days) — bug hunts, audits, large migrations, double-checked critical work — and checkpoints progress so interrupted runs resume.
 
 ## Influenced pages
-- [Claude Code](../../tools/claude-code.md) — new `## Dynamic workflows` section, recent-change entry
+- [Claude Code dynamic workflows](../../tools/claude-code-dynamic-workflows.md) — the Dynamic workflows content (moved from Claude Code, which keeps a pointer)
 - [State of Coding](../../state-of/coding.md) — extended Claude Code leader line, recent-change entry
 - [Multi-agent coordination: evidence from practice](../../workflows/multi-agent-coordination-evidence.md) — dynamic workflows as a shipped instance (moved from Multi-agent coordination's "Where these patterns surfaced")
 

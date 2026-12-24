@@ -14,7 +14,7 @@ domains: [models]
 Evan Armstrong's same-day reading of Anthropic's S-1. He argues the filing shows the fastest scaling in the industry's history but a business that only works if each new model keeps outselling the last, because models behave like movies: they earn most of their revenue in the first six months. The article is paywalled after the section "The case for $2 trillion"; only the part before it was read.
 
 ## Influenced pages
-- [Compute infrastructure as decisive competitive moat](../../trends/compute-infrastructure.md) — S-1 subsection under Lab and subscription economics
+- [Compute economics](../../trends/compute-economics.md) — S-1 subsection under Lab and subscription economics (moved from Compute infrastructure)
 
 ## Key claims extracted
 - Revenue: $376M in Q1 2025, $11.6B in Q2 2026, Q3 around $16.8B (press-reported)

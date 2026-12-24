@@ -4,8 +4,8 @@ type: workflow
 domains: [agents, coding]
 subcategory: agentic-orchestration-patterns
 tags: [agentic]
-as_of: 2026-10-24
-sources: [loopcraft-june-2026, aiewf-loops-debate-2026-07-03, claude-code-getting-started-with-loops-2026-06-30, what-the-hell-is-a-loop-anyway, andy-matuschak-agent-loop-tempo-2026-07, every-compound-engineering-upgrade-2026-05, aiewf-2026-five-trends-latentspace, claude-fold-subagents-single-loop-2026-10]
+as_of: 2026-11-25
+sources: [loopcraft-june-2026, aiewf-loops-debate-2026-07-03, claude-code-getting-started-with-loops-2026-06-30, what-the-hell-is-a-loop-anyway, andy-matuschak-agent-loop-tempo-2026-07, every-compound-engineering-upgrade-2026-05, aiewf-2026-five-trends-latentspace, claude-fold-subagents-single-loop-2026-10, anthropic-messages-api-rust-migration-2026-11-25]
 ---
 
 # Agent loop design
@@ -23,6 +23,7 @@ Patterns for designing the loop a single agent runs inside — trigger, goal con
 - **Pipeline versus loop.** Fan-out patterns such as Agentic MapReduce (see [Multi-agent coordination](multi-agent-coordination.md)) are useful topologies inside loops, but dispatch → gather → validate is only a pipeline unless the result feeds back into another cycle with a named signal.
 - **Explicit stop criteria.** Goal-based and proactive loops work best when "done" is deterministic: tests pass, Lighthouse score clears a threshold, queue is empty, PR merges, or a turn cap is reached. Vague "make it better" loops increase both cost and drift.
 - **Compound engineering loop.** For product-building agents, the practical loop is now ideate → brainstorm → plan → work → review → polish → compound → repeat. The agentic middle can be delegated when context and verification are strong; humans spend more time choosing the frame and polishing the outcome.
+- **Verification loops at three speeds.** When a verifier exists but is slow, wrap it in loops of different speeds and put human review at the seams. In Anthropic's Messages API Rust migration, the inner loop gave each agent a cloud sandbox with both codebases and local checks: one built the prompt each version would send, in under a second and without calling the model, and one passed a scripted reply from a fake model through both versions. Agents saw only a difference's fingerprint, so they wrote their own requests to reproduce it, edited the code until the versions matched, and added a test that failed on the old code. A fix could leave the sandbox only after PR review. Then the outer loop compared production builds with and without the fix on requests of the same kind. The memory loop saved each reviewer correction as a note or rule for every later agent. Around 60 review comments became CLAUDE.md rules, and recurring problems became lints and a merge check that requires a matching Rust change for every Python change. Humans set what counts as correct and agents chose how to get there. As the system matured, engineers moved from the inner loop, to reviewing at the seam, to writing the rules at the edge.
 
 ## Claude Code loop taxonomy
 
@@ -61,6 +62,7 @@ Migrate one subagent at a time, starting with the most-used, tightly coupled pai
 
 ## Recent changes
 
+- [2026-11-25] Added "verification loops at three speeds" from Anthropic's Messages API Rust migration: a sandboxed inner loop, an outer production check, a memory loop, and human review at the seam.
 - [2026-10-24] Added "Folding subagents into one loop": Anthropic Applied AI's single-agent-with-skills design, the 30–50 tool ceiling with tool search, and one-at-a-time migration with flipped-task diffs.
 - [2026-10-19] Merged the Claude Code loop-taxonomy table (trigger, stop condition, primitive, best fit per loop type) and Anthropic's loop and code-quality guidance from [Claude Code](../tools/claude-code.md); folded the duplicate "where surfaced" bullet into it.
 - [2026-09-09] Page created, split out of [Agentic orchestration patterns](agentic-orchestration-patterns.md)'s flat pattern list: loop-first design, loop taxonomy, loop tempo selection, the four-layer loop stack, fresh-context/Ralph loops, the oversight loop, pipeline-vs-loop, explicit stop criteria, and the compound engineering loop.
@@ -87,3 +89,4 @@ Migrate one subagent at a time, starting with the most-used, tightly coupled pai
 - [Every - Compound Engineering Gets an Upgrade](../sources/newsletters/every-compound-engineering-upgrade-2026-05.md)
 - [5 Trends That Defined AI Engineering at World's Fair 2026 — Latent Space](../sources/newsletters/aiewf-2026-five-trends-latentspace.md)
 - [Claude — Building agents: When to fold subagents into your main agent loop](../sources/articles/claude-fold-subagents-single-loop-2026-10.md)
+- [Anthropic — Migrating our Messages API to Rust](../sources/articles/anthropic-messages-api-rust-migration-2026-11-25.md)

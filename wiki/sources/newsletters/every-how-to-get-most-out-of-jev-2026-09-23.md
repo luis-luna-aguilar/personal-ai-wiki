@@ -16,7 +16,7 @@ Every's practical guide to Jev (by Laura Entis, with Mike Taylor, Jack Cheng and
 ## Influenced pages
 - [Decision models](../../concepts/decision-models.md) — "How to use one" section
 - [Jev](../../models/jev.md) — price, text-only input
-- [Cost-aware routing: evidence from practice](../../training/cost-aware-routing-evidence.md) — 10-second routing rule
+- [Routing as infrastructure: evidence from practice](../../training/routing-infrastructure-evidence.md) — 10-second routing rule (moved from Cost-aware routing evidence)
 
 ## Key claims extracted
 - TypeSafe released Jev on 2026-09-15 after two years in stealth

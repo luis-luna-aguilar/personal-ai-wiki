@@ -55,6 +55,7 @@ The pattern carries over to any agent setup without labels: run, change one scop
 - [Harness evolution research](../../concepts/harness-evolution-research.md) — "Recursive harnessing without ground truth" section and Current-status bullet (moved from Automated harness optimization)
 - [Harness²](../../tools/harness2.md) — new tool page
 - [State of Agents](../../state-of/agents.md) — leader line under Agent frameworks
+- [Harvey LAB](../../benchmarks/harvey-lab.md) — LAB partial-credit gains from harness evolution
 
 ## Key claims extracted
 - Recursive agent harnessing = task-level recursion (refine the execution harness) + harnessing-level recursion (update the improvement harness/library)

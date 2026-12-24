@@ -3,32 +3,41 @@ title: AI labor-market effects
 type: trend
 domains: [agents, coding]
 tags: [agentic]
-as_of: 2026-11-13
-sources: [ai-adoption-is-management, ramp-ai-adoption-playbook, mckinsey-agentic-org, stanford-labor-june-2026, anthropic-81k-economics, ainews-fable5-june-2026, anthropic-employment-report-2026-10, karpathy-capability-funnel-2026-10-11, mckinsey-workforce-in-motion-2026-09, every-fde-openings-trueup-2026-11-13]
+as_of: 2026-11-25
+sources: [ai-adoption-is-management, ramp-ai-adoption-playbook, mckinsey-agentic-org, stanford-labor-june-2026, anthropic-81k-economics, ainews-fable5-june-2026, anthropic-employment-report-2026-10, karpathy-capability-funnel-2026-10-11, mckinsey-workforce-in-motion-2026-09, every-fde-openings-trueup-2026-11-13, anthropic-working-with-ai-2026-11]
 ---
 
 # AI labor-market effects
 
 What adoption, productivity, and hiring data say about AI's effect on work: how widely companies use AI, how much more people produce, and which roles are shrinking. Early-career technical and customer-service roles are the clearest early signal, and productivity gains show up as expanded scope as much as speed. The organizational consequences (where the bottleneck moves, how teams are redesigned) are tracked on [Agents reshape organizations](agents-reshape-organizations.md).
 
-## Current status (as of 2026-11-13)
+## Current status (as of 2026-11-25)
 
-- **Enterprise AI spend is already real, not just experimentation.** a16z reports nearly 30% of the Fortune 500 and roughly 20% of the Global 2000 are already live, paying customers of leading AI startups — a useful counterweight to blanket "AI pilots are failing" narratives.
-- **Ramp publishes concrete internal adoption numbers.** Ramp reports AI usage up 6,300% YoY, 99.5% of employees active on AI tools, 84% using coding agents weekly, 1,500+ apps shipped in six weeks by 800+ builders, and non-engineers accounting for 12% of human-initiated PRs on the production codebase.
-- **McKinsey names the bottleneck: workflow redesign, not technology.** "AI is Everywhere. The Agentic Organization Isn't Yet" (McKinsey, 2026) reports that 80%+ of companies are not seeing bottom-line impact from AI investments despite large spending, that 75% of roles need fundamental reshaping right now, and that nearly half of leaders report skill gaps in their organization — see [Agent autonomy and governance](../training/agent-autonomy-and-governance.md) for the full in-loop/above-the-loop framing and a worked example.
-- **First rigorous labor-market data on junior displacement.** Stanford's Digital Economy Lab (25,000 firms, June 2026): early-career workers aged 22-25 in AI-exposed occupations are declining at 3.8%/yr since 2022; least-exposed roles are growing at 2.0%. Junior software developers and customer service workers are the hardest-hit groups. Stanford labels these "early signals from a fixed sample," but the concern is not mass unemployment — it's a "hollow pipeline": if entry-level AI-exposed work disappears, the senior talent pipeline weakens roughly 5-10 years later.
-- **Anthropic's 81K-person economics survey (April 2026).** The largest direct survey of Claude users on AI's economic impact (80,508 respondents):
-  - Scope, not speed, is the primary productivity driver: 48% of users who described productivity gains cited expanded scope (doing new or previously impossible tasks); 40% cited speed. The common "AI makes you faster" framing understates the more significant "AI makes you capable of new things" effect.
-  - Mean self-reported productivity: 5.1/7 ("substantially more productive"). ~3% reported negative or neutral impact.
-  - Job threat correlates with observed AI exposure: people in occupations where Claude does the highest share of tasks worry about displacement 3× more often than those in low-exposure roles.
-  - U-shaped threat relationship with speedup: both those *slowed down* by AI (creative workers who find it stifling) and those experiencing the *largest speedups* express the most job displacement concern; the moderate-speedup middle group is least worried.
-  - Benefits flow to workers more than employers: most respondents who named a beneficiary cited themselves; only 10% said employers were extracting more work.
-  - Early-career workers are worse positioned: 60% of early-career respondents personally benefited from AI vs 80% of senior professionals, alongside significantly higher job-displacement concern.
-  - Wage-productivity relationship is U-shaped: highest-paid workers (software developers, management) report the largest gains, but some lowest-wage workers also report large gains, often for side projects or new capabilities; mid-tier scientific and legal professionals are the least enthusiastic.
-- **[Agents' Last Exam](../benchmarks/agents-last-exam.md) (ALE, 2026):** Labor-market-aligned benchmark across 1,500+ tasks and 55 occupations. Top agents score 2.6% on the hardest tier. Provides a grounded counterpoint to displacement narratives: agents can do some professional tasks autonomously, but the hardest tier of real occupation-scoped work remains largely out of reach.
-- **Anthropic's internal employment report (October 2026).** The Anthropic Institute's study of its own workforce: juniors fell from 21% to 14% of technical headcount since early 2025 and from 27% to 9% of technical hires; roughly a third of ML and a fifth of SWE managers report hiring less due to AI. Following 192 engineers who adopted coding agents against 74 who didn't, code output rose sharply after adoption with no difference in deletion or revert rates between agent-written and human-written code; sales reps closed more deals after adopting agents (the authors flag possible selection). Revenue per employee runs 2–4× Meta's and Google's at the same company age. Administrative functions stayed small as the company tripled in size, and non-technical staff went from 2 to 90 coding-agent sessions a month.
+### Adoption and spend
+
+- **Enterprise AI spend is real, not just experimentation.** a16z reports nearly 30% of the Fortune 500 and roughly 20% of the Global 2000 are live, paying customers of leading AI startups, a counterweight to blanket "AI pilots are failing" narratives.
+- **Ramp's internal adoption numbers.** AI usage up 6,300% YoY, 99.5% of employees active on AI tools, 84% using coding agents weekly, 1,500+ apps shipped in six weeks by 800+ builders, and non-engineers accounting for 12% of human-initiated PRs on the production codebase.
+- **McKinsey names the bottleneck: workflow redesign, not technology.** "AI is Everywhere. The Agentic Organization Isn't Yet" (2026): 80%+ of companies see no bottom-line impact from AI despite large spending, 75% of roles need fundamental reshaping now, and nearly half of leaders report skill gaps. See [Agent autonomy and governance](../training/agent-autonomy-and-governance.md) for the in-loop/above-the-loop framing and a worked example.
+- **Exposure is a steep funnel, not a split (Karpathy, October 2026).** About 6B people (~75%) have barely touched LLMs; 1–2B (~20%) are casual free-tier users treating them as a better search or writing aid, including many professionals outside math and code; about 20M (~0.2%) use frontier agents professionally in math and code and see weeks of work finished from a prompt; about 5,000 have internal access to unreleased systems. He traces the spread to problem ambition, capability that peaks in verifiable, commercially valuable domains, and access tier, and says the gap is widening.
+
+### Hiring and displacement
+
+- **First rigorous data on junior displacement.** Stanford's Digital Economy Lab (25,000 firms, June 2026): early-career workers aged 22-25 in AI-exposed occupations are declining 3.8%/yr since 2022, while least-exposed roles grow 2.0%. Junior software developers and customer service workers are hardest hit. Stanford calls these "early signals from a fixed sample"; the concern is not mass unemployment but a "hollow pipeline": if entry-level AI-exposed work disappears, the senior talent pipeline weakens roughly 5-10 years later.
+- **Anthropic's internal employment report (October 2026).** The Anthropic Institute's study of its own workforce: juniors fell from 21% to 14% of technical headcount since early 2025 and from 27% to 9% of technical hires; roughly a third of ML and a fifth of SWE managers report hiring less due to AI. Following 192 engineers who adopted coding agents against 74 who didn't, code output rose sharply after adoption with no difference in deletion or revert rates between agent-written and human-written code; sales reps closed more deals after adopting agents (the authors flag possible selection). Revenue per employee runs 2–4× Meta's and Google's at the same company age. Administrative functions stayed small as the company tripled, and non-technical staff went from 2 to 90 coding-agent sessions a month.
+- **Fewer hires, not layoffs (Anthropic customer interviews, November 2026).** In 66 interviews at 58 US companies using Claude, only two had seen AI automation eliminate a position and five had pushed out staff who would not adopt AI, while ten hired more, mostly for AI implementation and IT support. Two-thirds hire less because of AI, mostly growth they no longer need to staff ("we've added a lot of capacity by buying tokens instead of hiring people"), and nine cut contracted developers, support, legal review and back-office work, much of it already offshore, which the authors read as an early warning for international business services. Six AI-native startups estimated they would need four times as many employees without AI. The sample was chosen for range, not representativeness.
 - **Specialist engineering roles shrink as customer-facing ones grow.** Over the year to November 2026, open front-end roles fell 51% and iOS roles 46% while [forward-deployed engineer](../training/forward-deployed-engineering.md) openings grew 4.6x (TrueUp data, via Every).
-- **Exposure is a steep funnel, not a split (Karpathy, October 2026).** Andrej Karpathy's estimate: about 6B people (~75%) have barely touched LLMs; 1–2B (~20%) are casual free-tier users who treat them as a better search or writing aid, including many professionals outside math and code; about 20M (~0.2%) use frontier agents professionally in math and code and see weeks of work finished from a prompt; about 5,000 have internal access to unreleased systems. He traces the spread to problem ambition, capability that peaks in verifiable, commercially valuable domains, and access tier, and says the gap is widening.
+
+### Productivity and worker sentiment
+
+- **Anthropic's 81K-person economics survey (April 2026).** The largest direct survey of Claude users on AI's economic impact (80,508 respondents):
+  - Scope, not speed, drives productivity: 48% of those reporting gains cited expanded scope (new or previously impossible tasks), 40% speed. "AI makes you faster" understates "AI makes you capable of new things."
+  - Mean self-reported productivity: 5.1/7 ("substantially more productive"); ~3% reported negative or neutral impact.
+  - Job threat tracks observed AI exposure: people in occupations where Claude does the highest share of tasks worry about displacement 3× more than those in low-exposure roles.
+  - Threat is U-shaped in speedup: both those *slowed down* by AI (creative workers who find it stifling) and those with the *largest speedups* worry most; the moderate-speedup middle worries least.
+  - Benefits flow to workers more than employers: most respondents who named a beneficiary cited themselves; only 10% said employers were extracting more work.
+  - Early-career workers are worse positioned: 60% personally benefited vs 80% of senior professionals, with significantly higher displacement concern.
+  - Wage vs productivity is U-shaped: the highest-paid (software developers, management) report the largest gains, but some lowest-wage workers also report large gains, often for side projects or new capabilities; mid-tier scientific and legal professionals are least enthusiastic.
+- **[Agents' Last Exam](../benchmarks/agents-last-exam.md) (ALE, 2026):** a labor-market-aligned benchmark of 1,500+ tasks across 55 occupations; top agents score 2.6% on the hardest tier. A grounded counterpoint to displacement narratives: agents can do some professional tasks autonomously, but the hardest tier of real occupation-scoped work remains largely out of reach.
 
 ## Projected reallocation to 2035
 
@@ -48,6 +57,7 @@ McKinsey Global Institute's "Workforce in motion" report (September 2026) is a t
 
 ## Recent changes
 
+- [2026-11-25] Added Anthropic's 58-company customer interviews: two-thirds hiring less, two positions eliminated by automation, nine companies cutting (largely offshore) contractors.
 - [2026-11-13] Added TrueUp role data: front-end −51%, iOS −46%, forward-deployed engineer openings 4.6x over a year.
 - [2026-10-19] Page created, split out of [Agents reshape organizations](agents-reshape-organizations.md)'s "Adoption, labor, and economic evidence" subsection, which had grown into its own topic.
 - [2026-10-19] Added Anthropic's internal employment report: junior technical hiring share 27% → 9%, within-person productivity gains from coding-agent adoption with no measured quality drop.
@@ -68,3 +78,4 @@ McKinsey Global Institute's "Workforce in motion" report (September 2026) is a t
 - [Andrej Karpathy on X — the LLM capability funnel](../sources/tweets/karpathy-capability-funnel-2026-10-11.md)
 - [McKinsey Global Institute — "Workforce in motion: Skills and pathways to future jobs in the United States"](../sources/articles/mckinsey-workforce-in-motion-2026-09.md)
 - [Every — The engineering job that's up 4.6x](../sources/newsletters/every-fde-openings-trueup-2026-11-13.md)
+- [Anthropic — Working with AI (58-company customer interviews)](../sources/articles/anthropic-working-with-ai-2026-11.md)

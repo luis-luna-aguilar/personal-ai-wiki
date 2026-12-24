@@ -57,7 +57,7 @@ The paper sorts training methods into three plain jobs:
 
 - [Palantir AutoResearch](../../tools/palantir-autoresearch.md) — new tool page
 - [State of Agents](../../state-of/agents.md) — new line under Autonomous research agents
-- [Agent improvement loop](../../concepts/agent-improvement-loop.md) — autoresearch over model weights
+- [Autoresearch over models and AI research](../../concepts/autoresearch-over-models.md) — autoresearch over model weights (moved from Agent improvement loop)
 - [Proprietary data becomes model moat](../../trends/proprietary-data-becomes-model-moat.md) — productized example of the flywheel
 - [Knowledge term map](../../concepts/knowledge-term-map.md) — "Fine-Tuning Ontology" recorded as a vendor name outside the cluster
 

@@ -738,3 +738,23 @@ grep "^- \[" wiki/log.md | tail -20
 - [2026-11-24] **ingest** | Every — Why You Should Burn More Tokens; AINews — Databricks Astra sub-budget | 2 pages updated, 2 created
 - [2026-11-24] **ingest** | Vals AI — Router Index, ClaimBench, CUA-bench | 4 pages updated, 3 created
 - [2026-11-24] **ingest** | Sparks of Weight-Space Programming; Cmpnd dspy-wsp | 2 pages updated, 3 created
+- [2026-11-24] **lint** | refactor navigation layer | new map pages (`hub: true`): concepts/agent-design-map, concepts/evals-and-benchmarks-map, concepts/model-research-map, trends/trends-map, training/training-map; knowledge-architectures flagged hub; index gains "How to find things" routing table and Maps section, Tools/Models grouped by subcategory, Concepts/Trends/Training grouped by map theme, as_of 2026-09-05 → 2026-11-24; state-of pages gain a Maps line; Muse Glimmer, Qwen 3.8 27B, Ultramarine 1 Flash added to State of Models; scripts/nav_check.py and evals/retrieval/ added
+- [2026-11-29] **ingest** | Anthropic — Migrating our Messages API to Rust | 7 pages updated, 1 created
+- [2026-11-29] **ingest** | Anthropic — Working with AI (58-company customer interviews) | 7 pages updated, 1 created
+- [2026-11-29] **ingest** | Astra for Law leads in legal intelligence (OpenAI) | 3 pages updated, 1 created
+- [2026-11-29] **lint** | refactor benchmarks/harvey-lab | new benchmark page extracted (per the reviewer's Open-questions answer on the Astra for Law 6.2 proposal) from LAB / LAB-AA figures on Astra for Law, GPT-6.2 Astra, Muse Wonder, Claude Fable 5.2 and Harness evolution research; those pages now link it; evals-and-benchmarks map, index (benchmarks 14 → 15, total 322) and four source pages' Influenced lists updated
+- [2026-11-29] **ingest** | OpenAI — Introducing ChatGPT for Sales | 3 pages updated, 1 created
+- [2026-11-29] **ingest** | Claude Code docs — Run tool calls from code with Code Mode | 2 pages updated, 1 created
+- [2026-11-29] **ingest** | How the Claude Code team thinks about verification | 6 pages updated, 1 created
+- [2026-11-29] **ingest** | Devin docs — All Bots views for Devin Bots | 2 pages updated, 1 created
+- [2026-11-29] **ingest** | Harrison Chase — How to build a knowledge factory | 6 pages updated, 1 created
+- [2026-11-29] **ingest** | Nolla Health — Introducing the Visual Medicine Benchmark | 3 pages updated, 2 created
+- [2026-11-29] **ingest** | OpenAI — ChatGPT for Healthcare and computer-use agents for healthcare teams | 5 pages updated, 3 created
+- [2026-11-29] **ingest** | Zach Lloyd — Overcoming challenges in software factory adoption | 4 pages updated, 1 created
+- [2026-11-29] **ingest** | Anthropic — Zero Trust for AI agents (guide) | 5 pages updated, 2 created
+- [2026-11-29] **lint** | refactor trends/ai-labor-market-effects | flat "Current status" grouped under ### Adoption and spend / Hiring and displacement / Productivity and worker sentiment; wording tightened, no facts dropped (109% → 105%)
+- [2026-11-29] **lint** | refactor training/acceptance-contracts-and-test-oracles | flat "Oracles agents can't game" grouped under ### Behavioural tests / Reference comparisons / Lightweight guards / Formal and proof-based oracles
+- [2026-11-29] **lint** | refactor tools/claude-code | Dynamic workflows section → new tools/claude-code-dynamic-workflows.md; Claude Design sync bullet kept in Current status; pointer remains
+- [2026-11-29] **lint** | refactor concepts/agent-improvement-loop | Autoresearch over model weights (Palantir AutoResearch, weight-space programming, Recursive/Flint) and three Recent-changes entries → new concepts/autoresearch-over-models.md; pointer remains
+- [2026-11-29] **lint** | refactor training/cost-aware-routing-evidence | "Routing as infrastructure" evidence (10 bullets) and four Recent-changes entries → new training/routing-infrastructure-evidence.md; pointer remains
+- [2026-11-29] **lint** | refactor trends/compute-infrastructure | Lab and subscription economics (incl. Anthropic S-1/IPO) and Compute markets sections, with three Recent-changes entries → new trends/compute-economics.md; pointer remains

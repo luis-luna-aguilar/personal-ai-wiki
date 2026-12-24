@@ -4,7 +4,7 @@ type: training
 domains: [agents]
 tags: [agentic]
 as_of: 2026-11-12
-sources: [agents-evals-deep-research, mckinsey-agentic-org, ramp-ai-adoption-playbook, ai-for-boring-businesses, token-tightening-ai-finops-2026-06, every-ai-sandwich-april-2026, every-cheap-competence-after-automation-2026-05, every-33-questions-executives-2026-08-28, every-ai-adoption-levels, karpathy-capability-funnel-2026-10-11, satyanadella-models-as-insider-risks-2026-10-10, latent-space-crossing-the-threshold-2026-10-14, anthropic-human-agent-teams-2026-10, claude-for-manufacturing-2026-11-12, latent-space-aiuc-rune-kvist-2026-09-16, every-next-two-adoption-levels-2026-11-12]
+sources: [agents-evals-deep-research, mckinsey-agentic-org, ramp-ai-adoption-playbook, ai-for-boring-businesses, token-tightening-ai-finops-2026-06, every-ai-sandwich-april-2026, every-cheap-competence-after-automation-2026-05, every-33-questions-executives-2026-08-28, every-ai-adoption-levels, karpathy-capability-funnel-2026-10-11, satyanadella-models-as-insider-risks-2026-10-10, latent-space-crossing-the-threshold-2026-10-14, anthropic-human-agent-teams-2026-10, claude-for-manufacturing-2026-11-12, latent-space-aiuc-rune-kvist-2026-09-16, every-next-two-adoption-levels-2026-11-12, anthropic-zero-trust-for-ai-agents-guide]
 ---
 
 # Agent autonomy and governance
@@ -106,6 +106,8 @@ Satya Nadella (October 2026) argues agent governance should reuse the enterprise
 
 This complements the autonomy ladder above: the ladder decides how much authority an agent has earned; these controls make sure that authority is enforced and observable from outside the model. Nadella's summary: the most trustworthy system is the one that lets you trust the model least.
 
+**Zero Trust, reshaped for agents.** Anthropic's Zero Trust guide (May 2026) turns this assume-breach stance into concrete controls for security and platform teams: a cryptographic identity per agent, permissions scoped to each task, memory protected against poisoning, and AI-assisted security operations, arranged in three maturity tiers and an eight-phase rollout. Its test for any control is whether it makes an attack impossible or only tedious. Details on [Zero Trust for AI agents](zero-trust-for-ai-agents.md).
+
 ### Certify and insure agents externally
 
 Enterprise buyers increasingly ask who pays when an agent fails; the Air Canada ruling, which held the airline to a refund policy its chatbot invented, made that a legal question, not a hypothetical. [AIUC](../tools/aiuc.md) (cofounder Rune Kvist; $40M Series A, September 2026) sells the answer as one package of standard, testing and insurance. Its AIUC-1 standard for agent security, safety and reliability has six categories and about 51 requirements and 130 controls of three kinds: technical controls (for example, configure a groundedness filter), test controls (an independent party measures whether the control works), and policy controls (a named person accountable for failures, a plan for telling customers). Auditors such as KPMG and Schellman check that the evidence exists; AIUC runs the effectiveness tests itself, thousands of simulated jailbreak, hallucination and data-leak attempts every quarter. Certification takes 3–10 weeks and lasts a year. A consortium of Fortune 1000 risk leaders meets twice a quarter, so the standard is revised quarterly (recent additions: MCP and agent-to-agent risks). Certification pairs with liability cover: ElevenLabs bought an agent insurance policy underwritten with Lloyd's of London, which carries most of the financial risk. Lovable, ElevenLabs and Intercom are certified.
@@ -127,6 +129,7 @@ The practical lesson for builders: most teams already have guardrails, but few h
 - [2026-10-10] Added "Widen autonomy per task type, with verification built in" from Anthropic's lessons on human-agent teams (verifier agents, weekly lessons-and-missteps reports, human-attention budgets).
 - [2026-10-10] Added "Treat the model as an insider risk": Satya Nadella's external-control principles (model diversity, observe everything, verifiability, independent controls and audit, containment, incident disclosure).
 - [2026-09-16] Added "Certify and insure agents externally": AIUC's AIUC-1 standard (technical, test and policy controls; quarterly adversarial testing by AIUC and quarterly revisions with Fortune 1000 risk leaders) paired with Lloyd's-backed agent liability insurance.
+- [2026-05-27] Added a pointer to the new [Zero Trust for AI agents](zero-trust-for-ai-agents.md) page (Anthropic's guide: threats, three tiers, eight-phase rollout, defensive operations) at the end of the insider-risk section.
 
 ## Related
 
@@ -135,6 +138,7 @@ The practical lesson for builders: most teams already have guardrails, but few h
 - [AI work delegation modes](ai-work-delegation-modes.md) — task-level choice between autonomous delegation and close collaboration
 - [Evals for workflow and task agents](evals-for-agentic-work.md) — the eval suites that supply the promotion evidence
 - [Agentic infrastructure operations](agentic-infrastructure-operations.md) — staged autonomy (read-only, propose-only, mutate-with-approval) for production infrastructure
+- [Zero Trust for AI agents](zero-trust-for-ai-agents.md) — the security controls that enforce these governance decisions: identity, permissions, isolation, memory safeguards, AI-assisted defense
 
 ## Sources
 
@@ -154,3 +158,4 @@ The practical lesson for builders: most teams already have guardrails, but few h
 - [Claude for Manufacturing: AI plugin for plant teams](../sources/articles/claude-for-manufacturing-2026-11-12.md)
 - [Latent Space — Underwriting Superintelligence: Rune Kvist on AIUC-1 and agent insurance](../sources/newsletters/latent-space-aiuc-rune-kvist-2026-09-16.md)
 - [Every — The Next Two Levels of AI Adoption](../sources/newsletters/every-next-two-adoption-levels-2026-11-12.md)
+- [Anthropic — Zero Trust for AI agents (guide)](../sources/papers/anthropic-zero-trust-for-ai-agents-guide.md)

@@ -3,8 +3,8 @@ title: Company brain
 type: concept
 domains: [agents]
 tags: [knowledge-cluster]
-as_of: 2026-10-25
-sources: [lovable-future-of-saas-2026-08-26, cloudflare-os-launch-2026-09-07, femke-plantinga-company-brains-2026-08-27, cerebras-knowledge-base, dhravyashah-supermemory-company-brain-2026-07-28, latent-space-airbnb-inside-out-ai-2026-10-02, thorstenball-how-i-work-with-agents-2026-10-25]
+as_of: 2026-11-21
+sources: [lovable-future-of-saas-2026-08-26, cloudflare-os-launch-2026-09-07, femke-plantinga-company-brains-2026-08-27, cerebras-knowledge-base, dhravyashah-supermemory-company-brain-2026-07-28, latent-space-airbnb-inside-out-ai-2026-10-02, thorstenball-how-i-work-with-agents-2026-10-25, hwchase17-knowledge-factory-2026-11-21]
 ---
 
 # Company brain
@@ -13,9 +13,9 @@ A "company brain" is a per-organization system that gives an agent (or many agen
 
 ## Also called
 
-Org brain, GBrain (Garry Tan's implementation), "the agent's brain" (Every's phrasing for interconnected Notion databases), context graph (Airbnb's Everest), company memory (Amp's phrasing for shared agent threads), content brain and brand brain (function-scope instances limited to marketing).
+Org brain, GBrain (Garry Tan's implementation), "the agent's brain" (Every's phrasing for interconnected Notion databases), context graph (Airbnb's Everest), company memory (Amp's phrasing for shared agent threads), knowledge factory (LangChain's name for the agent-run system that keeps it current), content brain and brand brain (function-scope instances limited to marketing).
 
-## Current status (as of 2026-10-25)
+## Current status (as of 2026-11-21)
 
 ### The four functions
 
@@ -33,12 +33,17 @@ Five larger production examples show the pattern scaling into full platforms rat
 
 A lighter variant needs no separate store. In Amp, agent threads are shared across the team and linked to the git commits they produced, so "why did we do this?" is answered by finding the thread. Thorsten Ball (Oct 2026) calls threads "your company memory" and says the knowledge multiplies, and duplicate work drops, as more of the team works in Amp. It covers the signals and searching functions from raw transcripts, with no remembering or pruning step.
 
+### Maintaining it: agent flags and a curator agent
+
+LangChain's "knowledge factory" (Harrison Chase, November 2026) is a recipe for the refresh loop rather than the store. It keeps three kinds of knowledge current: skills (how the company does the work, often never written down), domain knowledge (slow-changing definitions, policies, and facts about products, customers, and competitors), and data-access guidance (which system holds what and how to query it, with no copy of data that is already complete at its source). Three parts run it: a tool that lets working agents flag missing or wrong knowledge and suggest a fix; a curator agent that runs in the background on a cadence with access to raw sources (Notion, Slack), agent traces, and the flags, so task agents never edit shared knowledge themselves; and storage, which Chase calls the least important part (skills in GitHub, a Notion page, LangSmith Context Hub, a Neo4j graph). In his example, an agent writing a revenue report flags a renamed BigQuery column, a finance lead corrects the report's header in conversation, and that night the curator updates both skills from the flag and the trace. LangChain runs one for its internal GTM and content agents, and [LangSmith Engine](../tools/langchain-langsmith.md) keeps one per agent. Chase advises starting with one recurring workflow rather than documenting everything first.
+
 ## Why it matters
 
 The four-function convergence (signals, memory, pruning, retrieval) suggests "company brain" is becoming a recognizable architecture pattern, not just a marketing label. It is worth tracking as its own concept because it is the *composition*: [MCP](mcp.md) is the tool-exposure protocol several of these systems use, [agent memory](agent-memory.md) is the lifecycle mechanics behind "remembering" and "dreaming & pruning", and the [knowledge layer](knowledge-layer.md) is the compiled content that "speaking & searching" serves. None of those three alone is a company brain.
 
 ## Recent changes
 
+- [2026-11-21] Added LangChain's knowledge factory (Harrison Chase): working agents flag gaps, and a background curator agent updates skills, domain knowledge, and data-access guidance from the flags, traces, and raw sources; "knowledge factory" added to Also called.
 - [2026-10-25] Added Amp's commit-linked shared threads ("threads are your company memory", Thorsten Ball) as a store-free variant covering signals and searching only; "company memory" added to Also called.
 - [2026-10-02] Added Airbnb's Everest context graph and AirChat agent as a production example (grocery-integration lessons reused to ship airport pickups in ~6 weeks); "context graph" added to Also called.
 - [2026-09-09] Added Cerebras Knowledge as a production example: one shared Postgres embeddings table across Slack/wiki/code/custom sources, six-way retrieval fusion via reciprocal rank fusion, and narrow LLM-free MCP tools that let the calling client (e.g. Claude Code) own orchestration instead of one black-box answer endpoint.
@@ -62,3 +67,4 @@ The four-function convergence (signals, memory, pruning, retrieval) suggests "co
 - [Dhravya Shah on X — How to Build Your Company Brain in 5 Minutes](../sources/tweets/dhravyashah-supermemory-company-brain-2026-07-28.md)
 - [Latent Space — Inside-Out AI: Rebuilding Airbnb](../sources/newsletters/latent-space-airbnb-inside-out-ai-2026-10-02.md)
 - [Thorsten Ball (@thorstenball) — How I work with Agents](../sources/tweets/thorstenball-how-i-work-with-agents-2026-10-25.md)
+- [Harrison Chase (@hwchase17) — How to build a knowledge factory](../sources/tweets/hwchase17-knowledge-factory-2026-11-21.md)

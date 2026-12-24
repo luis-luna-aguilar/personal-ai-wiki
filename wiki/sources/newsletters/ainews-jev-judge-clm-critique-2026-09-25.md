@@ -16,7 +16,7 @@ The decision-model story from the 2026-09-25 AINews issue. It covers TypeSafe's 
 ## Influenced pages
 - [Jev](../../models/jev.md) — judge results, Banking77 baseline
 - [Decision models](../../concepts/decision-models.md) — skeptic view
-- [Cost-aware routing: evidence from practice](../../training/cost-aware-routing-evidence.md) — escalation cascade result
+- [Routing as infrastructure: evidence from practice](../../training/routing-infrastructure-evidence.md) — escalation cascade result (moved from Cost-aware routing evidence)
 
 ## Key claims extracted
 - TypeSafe reportedly raising $1B+ at a $10B+ valuation, a week after a $200M round

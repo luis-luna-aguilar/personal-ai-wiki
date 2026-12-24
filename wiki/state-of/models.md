@@ -11,6 +11,8 @@ sources: [ainews-death-of-params-glm-53-2026-08-20, ainews-claude-opus-5-launch-
 
 Current state of foundation models — frontier and otherwise. Organized by subcategory. A subcategory can have multiple leaders.
 
+**Maps:** [Model research map](../concepts/model-research-map.md), [Evals and benchmarks map](../concepts/evals-and-benchmarks-map.md), [Training map](../training/training-map.md).
+
 ## Subcategories
 
 ### Frontier models
@@ -62,6 +64,8 @@ Broad foundation models whose main current-state question is open or open-ish we
 - [Muse Spark Open](../models/muse-spark.md) — Meta; 816B/42B-active multimodal MoE, custom license; AA Intelligence Index 39, top US open model but behind GLM-5.3 and Kimi K3, weak on agentic evals *(as of 2026-10-17)*
 - [Reflection Beam](../models/reflection-beam.md) — Reflection; 501B/23B-active text MoE trained from scratch in the US, Apache 2.0; AA Intelligence Index 30 *(as of 2026-10-17)*
 - [Mistral Large 4](../models/mistral-large-4.md) — Mistral; 1T/49B-active multimodal MoE trained in Europe; AA Intelligence Index 38, top outside the US and China, at over 4x similar models' cost per task; weights promised *(as of 2026-10-07)*
+- [Muse Glimmer](../models/muse-glimmer.md) — Meta; 30B dense, Apache 2.0 *(as of 2026-10-20)*
+- [Qwen 3.8 27B](../models/qwen-3-8-27b.md) — Alibaba's small Qwen 3.8 sibling; #1 in Cline *(as of 2026-10-19)*
 
 ### Architecture experiments
 
@@ -84,6 +88,10 @@ Specialized models for text-to-image synthesis, image editing, and visual design
 Narrow-purpose models built for a specific infrastructure or pipeline task, rather than general-purpose generation or reasoning.
 
 - [OpenAI Privacy Filter](../models/openai-privacy-filter.md) — OpenAI; 1.5B-total / 50M-active MoE for on-device PII detection and masking; 128k context; Apache 2.0; designed for cheap on-device preprocessing before cloud API calls *(as of 2026-04-23)*
+
+### Domain-specialized models
+
+- [Ultramarine 1 Flash](../models/ultramarine-1-flash.md) — GLM-5.3 Flash finance/legal post-train *(as of 2026-10-14)*
 
 ### Small / fast models
 
@@ -123,7 +131,7 @@ Frontier models deployed selectively for autonomous cybersecurity research rathe
 
 ## AI economics snapshot
 
-June 2026 lab and subscription economics (OpenAI's leaked FY2025 financials, SemiAnalysis's subscriber compute costs, Scale's "6% Report", Oracle) now live on [Compute infrastructure](../trends/compute-infrastructure.md); Anthropic's internal RSI numbers are on [Engineering AI adoption: evidence from practice](../training/engineering-ai-adoption-evidence.md).
+June 2026 lab and subscription economics (OpenAI's leaked FY2025 financials, SemiAnalysis's subscriber compute costs, Scale's "6% Report", Oracle) now live on [Compute economics](../trends/compute-economics.md); Anthropic's internal RSI numbers are on [Engineering AI adoption: evidence from practice](../training/engineering-ai-adoption-evidence.md).
 
 ## Recent changes
 

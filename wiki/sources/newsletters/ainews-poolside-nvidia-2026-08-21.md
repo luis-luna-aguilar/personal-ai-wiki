@@ -19,7 +19,7 @@ AINews's 2026-08-21 issue leads with NVIDIA's $12B "reverse execuhire" of Poolsi
 - [Agent execution runtimes](../../concepts/agent-execution-runtimes.md) — Claude Platform GA (moved from Harness (agent), then Agent runtime platforms)
 - [Harness evolution research](../../concepts/harness-evolution-research.md) — harness continual learning (moved from Automated harness optimization)
 - [Multi-agent coordination: evidence from practice](../../workflows/multi-agent-coordination-evidence.md) — 1,902-run multi-agent coordination study
-- [Cost-aware routing: evidence from practice](../../training/cost-aware-routing-evidence.md) — AT&T evidence bullet
+- [Routing as infrastructure: evidence from practice](../../training/routing-infrastructure-evidence.md) — AT&T evidence bullet (moved from Cost-aware routing evidence)
 - [Muse Spark](../../models/muse-spark.md) — additional benchmark bullet
 - [Claude Platform](../../tools/claude-platform.md) — Claude Platform GA tools
 

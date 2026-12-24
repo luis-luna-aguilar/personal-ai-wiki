@@ -13,6 +13,8 @@ Current state of AI voice products — text-to-speech, speech-to-speech conversa
 
 Healthcare voice tools (Dragon Copilot, Zo, Kora) are tracked in [State of Healthcare](healthcare.md) because their primary value is clinical workflow integration rather than the voice model layer itself.
 
+**Maps:** [Trends map](../trends/trends-map.md), [Training map](../training/training-map.md).
+
 ## Subcategories
 
 ### Real-time voice / interaction

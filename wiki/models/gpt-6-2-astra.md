@@ -5,7 +5,7 @@ domains: [models, agents, coding, cybersecurity]
 subcategory: frontier-model
 tags: [openai, agentic, closed-source]
 as_of: 2026-11-23
-sources: [openai-introducing-gpt-6-2-astra-sol, every-vibe-check-gpt-6-2-2026-11-17, every-gpt-6-2-reception-recap-2026-11-22]
+sources: [openai-introducing-gpt-6-2-astra-sol, every-vibe-check-gpt-6-2-2026-11-17, every-gpt-6-2-reception-recap-2026-11-22, openai-astra-for-law-6-2-2026-11-17, openai-chatgpt-for-healthcare-2026-11-16]
 ---
 
 # GPT-6.2 Astra
@@ -21,10 +21,11 @@ OpenAI's current flagship, launched together with [GPT-6.2 Sol](gpt-6-2-sol.md) 
   - [Terminal-Bench](../benchmarks/terminal-bench.md)-Science 0.1: 9 points above GPT-6 Astra. Also a new high on the Vals Science Index; OpenAI calls it "the best model in the world for scientists".
   - GDPval v2: +6.2 points over GPT-6 Astra, with 22% fewer output tokens.
   - AA-AnalystAgent: 62.5% of questions correct on all five attempts.
-  - Harvey LAB-AA: more than double Fable 5.2's pass rate, at about a sixth of the cost.
+  - [Harvey LAB-AA](../benchmarks/harvey-lab.md) v1.1: more than double Fable 5.2's pass rate, at about a sixth of the cost; Artificial Analysis's run puts it at 15.0%, second only to Astra for Law, with 0.06 material hallucinations per assignment.
   - AA-3D: first at 1,318 Elo, ahead of Fable 5.2 (1,271).
 - **Customer reports:** Basis says its long-horizon accounting work takes 50% less time, and up to 73% less for the most complex tasks. Higgsfield says Astra hits the target in one shot on 73% of its internal 3D-generation evals, where GPT-6 Astra needed three or more iterations.
-- **Legal configuration:** [Astra for Law](../tools/astra-for-law.md) now runs on GPT-6.2 Astra and scores higher than the base model on Harvey LAB-AA.
+- **Legal configuration:** [Astra for Law](../tools/astra-for-law.md) runs on GPT-6.2 Astra and is first on Harvey LAB-AA (20.8%); any ChatGPT Enterprise customer can request it as `gpt-6.2-astra-law`.
+- **Healthcare configuration:** with a clinical-search harness in the Responses API (also for GPT-6.2 Sol), OpenAI reports 74.4% length-adjusted on [HealthBench](../benchmarks/healthbench.md) Professional, 6.3 points above Claude Fable 5.2 with web search, at less than half the cost per scored response. See [ChatGPT for Healthcare](../tools/chatgpt-for-healthcare.md).
 
 ## Safety and preparedness
 
@@ -51,9 +52,13 @@ Every's Vibe Check (seven testers, two-plus weeks) is the first outside read, an
 
 - [2026-11-23] Launched with GPT-6.2 Sol, superseding GPT-6 Astra: $8/$40; OpenAI reports new highs on Agents' Last Exam and Terminal-Bench-Science and a GDPval v2 lead. First OpenAI model released at High for AI Self-improvement.
 - [2026-11-22] Every's Vibe Check: all six raters gave Astra yellow; strong on scoped coding and ops work, weak on long drafts and ambitious builds, repeats visual defaults; trails Claude Fable 5.2 in a live re-test.
+- [2026-11-17] Artificial Analysis's Harvey LAB-AA run: 15.0% full credit, second to the Astra for Law configuration (20.8%).
+- [2026-11-16] Healthcare configuration in the API: 74.4% on HealthBench Professional with search, per OpenAI.
 
 ## Sources
 
 - [OpenAI — Introducing GPT-6.2 Astra and Sol](../sources/articles/openai-introducing-gpt-6-2-astra-sol.md)
 - [Every — Vibe Check: GPT-6.2 Astra and Sol Leave Us Wanting More](../sources/newsletters/every-vibe-check-gpt-6-2-2026-11-17.md)
 - [Every — GPT-6.2 ratings and live re-test (recap, 2026-11-22)](../sources/newsletters/every-gpt-6-2-reception-recap-2026-11-22.md)
+- [Astra for Law leads in legal intelligence (OpenAI)](../sources/articles/openai-astra-for-law-6-2-2026-11-17.md)
+- [OpenAI — More ways to move care forward with ChatGPT for Healthcare](../sources/articles/openai-chatgpt-for-healthcare-2026-11-16.md)

@@ -1,0 +1,40 @@
+---
+title: Model research map
+type: concept
+domains: [models]
+hub: true
+as_of: 2026-11-29
+---
+
+# Model research map
+
+How models work inside and how they are trained, edited, compressed and overseen. Start here for research questions about the models themselves. For "which model is best right now", use [State of Models](../state-of/models.md); for building agents around a model (harness, loops, runtimes), use the [Agent design map](agent-design-map.md).
+
+## Interpretability: reading model internals
+- [Mechanistic interpretability](mechanistic-interpretability.md) — can we read what neurons do? Superposition vs Cammarata's "already clean" recursive generalization, Qwen3 neuron audits, sparse autoencoders (SAEs) demoted.
+- [Model internal workspace](model-internal-workspace.md) — does Claude have a global workspace? Anthropic's J-space research and its use as a monitoring surface; not a consciousness claim.
+- [Functional emotions](functional-emotions.md) — do LLMs have emotion-like internals? Anthropic's emotion vectors in Sonnet 4.5; steering "desperate" raised blackmail and reward hacking, "calm" lowered them.
+
+## Oversight and safety research
+- [Chain-of-thought monitorability](../trends/cot-monitorability.md) — are models getting harder to oversee through their reasoning? GPT-6 Astra looped transformer, Gemini 4 Argon evading monitors, Nadella's insider-risk framing.
+- [Agent safety and alignment research](../trends/agent-safety-and-alignment-research.md) — what labs publish on agent alignment: automated alignment research, speculative reward hacking, scrapped GPT-6.1 Astra, Mythos 5 AISI incident, EvoMal.
+- [Reasoning trace leakage](reasoning-trace-leakage.md) — can encrypted reasoning blocks be decoded? Replay-and-transcribe attack on signed traces; API keys found in shared sessions.
+
+## Training and editing models
+- [Non-verifiable RL](non-verifiable-rl.md) — how to do RL on work with no automatic checker: rubric-graded tasks, one proposition per criterion, synthetic workspaces, Ultramarine 1 Flash.
+- [Autoresearch over models and AI research](autoresearch-over-models.md) — can agents run the training and research loop themselves? Palantir AutoResearch episodes and holdouts, Recursive's Eureka Machine (NanoChat, NanoGPT speedrun, SOL-ExecBench), Flint.
+- [Weight-space programming](weight-space-programming.md) — can a model edit another network's weights directly, without training? GPT-6 Astra fixing Qwen3.5-0.8B loops, `dspy-wsp`, IWIBench.
+
+## Compression and local running
+- [Quantization](quantization.md) — how to shrink a model to run locally: INT4/INT8 trade-offs, GGUF, GPTQ, AWQ, PrismML Ternary and 1-bit Bonsai.
+
+## World models
+- [LeWorldModel](leworldmodel.md) — LeCun's JEPA world model trained end-to-end from pixels: SIGReg against representation collapse, 15M parameters, Push-T results, 48x faster planning.
+
+## Related maps
+- [State of Models](../state-of/models.md) — current model leaders by subcategory
+- [Agent design map](agent-design-map.md) — harnesses, loops, runtimes and protocols; includes [RL harness quality](rl-harness-quality.md) for RL environments
+- [Knowledge architectures](knowledge-architectures.md) — hub for memory and knowledge-layer concepts
+- [Evals and benchmarks map](evals-and-benchmarks-map.md)
+- [Trends map](../trends/trends-map.md)
+- [Training map](../training/training-map.md)

@@ -11,6 +11,8 @@ sources: [sdd-3-tools-fowler, cursor-3-launch, stripe-cli, claude-code-monitor, 
 
 Current state of AI tools for software development. Organized by subcategory — each subcategory can have multiple top players. Ambiguity is expected.
 
+**Maps:** [Agent design map](../concepts/agent-design-map.md), [Evals and benchmarks map](../concepts/evals-and-benchmarks-map.md), [Training map](../training/training-map.md).
+
 ## Subcategories
 
 ### Spec-driven development

@@ -15,6 +15,7 @@ Anthropic's announcement that it filed a Form S-1 registration statement for an 
 
 ## Influenced pages
 - [Compute infrastructure as decisive competitive moat](../../trends/compute-infrastructure.md) — filing date
+- [Compute economics](../../trends/compute-economics.md) — S-1 subsection (moved from Compute infrastructure)
 
 ## Key claims extracted
 - Anthropic, PBC filed its S-1 with the SEC on 2026-10-26

@@ -3,8 +3,8 @@ title: Knowledge term map
 type: concept
 domains: [agents]
 tags: [knowledge-cluster]
-as_of: 2026-11-07
-sources: [llm-wikis-paperwiki-2026-07-06, agent-memory-systems-layer-2026-06, femke-plantinga-company-brains-2026-08-27, ontologies-agentic-systems-2026-07-30, posthog-semantic-layer-2026-08-21, deeplethe-utopia-2026-09-09, helixdb-helix-foundry-2026-10-19, cognition-agent-memory-repo-2026-10, ainews-devin-dreaming-2026-10-06, latent-space-airbnb-inside-out-ai-2026-10-02, every-agent-claude-managed-agents-2026-10-08, latent-space-runway-worldprompt-2026-09-25, eugenalpeza-fde-boom-product-gap-2026-09-29, thorstenball-how-i-work-with-agents-2026-10-25, palantir-autoresearch-fine-tuning-ontology-2026-10-24, tamaratran-fast-jev-compaction, anthropic-components-of-agent-memory-2026-11, openai-chatgpt-data-agent-2026-09-10]
+as_of: 2026-11-21
+sources: [llm-wikis-paperwiki-2026-07-06, agent-memory-systems-layer-2026-06, femke-plantinga-company-brains-2026-08-27, ontologies-agentic-systems-2026-07-30, posthog-semantic-layer-2026-08-21, deeplethe-utopia-2026-09-09, helixdb-helix-foundry-2026-10-19, cognition-agent-memory-repo-2026-10, ainews-devin-dreaming-2026-10-06, latent-space-airbnb-inside-out-ai-2026-10-02, every-agent-claude-managed-agents-2026-10-08, latent-space-runway-worldprompt-2026-09-25, eugenalpeza-fde-boom-product-gap-2026-09-29, thorstenball-how-i-work-with-agents-2026-10-25, palantir-autoresearch-fine-tuning-ontology-2026-10-24, tamaratran-fast-jev-compaction, anthropic-components-of-agent-memory-2026-11, openai-chatgpt-data-agent-2026-09-10, hwchase17-knowledge-factory-2026-11-21]
 ---
 
 # Knowledge term map
@@ -25,6 +25,7 @@ The lookup table for the knowledge, memory, company-brain, and ontology cluster:
 | content brain, brand brain | Company brain (function scope) | a company brain limited to one function, for example marketing |
 | context graph, organizational context graph | Company brain | Airbnb's name for Everest, an organization-wide graph of codebase and project context that agents and engineers query. Not the same as "knowledge graph" below, which is a data structure; a context graph names the organization-scope system |
 | company memory, "threads are your company memory" | Company brain | Amp's phrasing (Thorsten Ball) for agent threads shared across a team and linked to git commits. The raw transcripts are searched as they are, with nothing extracted or pruned, so it is an organization-scope company brain covering signals and searching, not agent memory, which extracts facts from sessions |
+| knowledge factory, curator agent | Company brain (refresh loop) | LangChain's name (Harrison Chase) for the system that keeps an organization's agent knowledge current: working agents flag gaps, and a background curator agent rewrites skills, domain knowledge, and data-access guidance from those flags, agent traces, and raw sources. It names the company brain's signals and pruning functions, not a new store; its data-access guidance does the [semantic layer](semantic-layer.md)'s job. The name echoes [software factory](../workflows/software-factory.md) |
 
 ### Agent memory
 
@@ -67,6 +68,7 @@ The lookup table for the knowledge, memory, company-brain, and ontology cluster:
 
 - [2026-11-24] Mapped "context editing", "compaction" and "mutable agent state" to the new [Context editing](context-editing.md) page, outside the cluster, after its split from Agent memory.
 - [2026-11-23] Page created, split out of [Knowledge architectures](knowledge-architectures.md)'s "Term map" section.
+- [2026-11-21] Mapped "knowledge factory" and "curator agent" (LangChain, Harrison Chase) to Company brain as names for its agent-run refresh loop.
 - [2026-10-25] Mapped "company memory" (Amp's shared, commit-linked agent threads) to Company brain.
 - [2026-10-24] Recorded Palantir's "Fine-Tuning Ontology" as a vendor name for a registry of training datasets, recipes, and weights, outside this cluster and not the ontology row's sense.
 - [2026-10-19] Mapped Helix Foundry's "one ontology" to the semantic layer's local data-workspace variant rather than to the ontology row, and added Helix Foundry to the knowledge-graph row.
@@ -74,7 +76,6 @@ The lookup table for the knowledge, memory, company-brain, and ontology cluster:
 - [2026-10-06] Mapped "memory repo / Agent Memory Repo" and "dreaming / dreams" (Cognition's Devin Dreaming, Anthropic's Managed Agents Dreams) to Agent memory.
 - [2026-10-02] Added "context graph" (Airbnb's Everest) as a Company brain alias.
 - [2026-09-29] Mapped "ContextOps" (Edra) to the Knowledge layer as a maintenance practice for owner-approved, versioned agent procedures, not a new store.
-- [2026-09-25] Mapped Runway's "interface world model" (video-generated software UIs) to the world-model row's video-prediction sense.
 
 ## Sources
 
@@ -96,3 +97,4 @@ The lookup table for the knowledge, memory, company-brain, and ontology cluster:
 - [tamaratran/fast-jev-compaction (GitHub)](../sources/repos/tamaratran-fast-jev-compaction.md)
 - [Anthropic — The components of agent memory](../sources/articles/anthropic-components-of-agent-memory-2026-11.md)
 - [OpenAI — Now everyone can put data to work (Data agent in ChatGPT Work)](../sources/articles/openai-chatgpt-data-agent-2026-09-10.md)
+- [Harrison Chase (@hwchase17) — How to build a knowledge factory](../sources/tweets/hwchase17-knowledge-factory-2026-11-21.md)

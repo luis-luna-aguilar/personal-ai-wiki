@@ -30,6 +30,7 @@ The capture (rendered through a logged-in browser after a headless fetch hit a J
 - [Terminal-Bench](../../benchmarks/terminal-bench.md) — Terminal-Bench-Science 0.1 results and the harness footnote
 - [GPT-6 Luna](../../models/gpt-6-luna.md) — mid tier now GPT-6.2 Sol; no 6.2 Luna
 - [Claude Fable 5.2 / Mythos 5.2](../../models/claude-fable-5-2.md) — Anthropic's 74.6% Terminal-Bench-Science figure and OpenAI's ALE, LAB-AA and AA-3D comparisons
+- [Harvey LAB](../../benchmarks/harvey-lab.md) — LAB-AA v1.1 definition (hallucination-gated all-pass)
 
 ## Key claims extracted
 

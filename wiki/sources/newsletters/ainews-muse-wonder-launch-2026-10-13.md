@@ -21,6 +21,7 @@ AINews' lead story for 10–12 October 2026: Meta Superintelligence Labs shipped
 - [Muse Code](../../tools/muse-code.md) — Wonder Full access, Coding Agents Index, quota bug
 - [State of Coding](../../state-of/coding.md) — Muse Code line
 - [Meta Muse](../../tools/meta-muse.md) — Wonder powers Muse; retention; enterprise blocking
+- [Harvey LAB](../../benchmarks/harvey-lab.md) — Meta's Harvey LAB figure for Muse Wonder
 
 ## Key claims extracted
 

@@ -5,7 +5,7 @@ domains: [coding, agents]
 subcategory: agentic-orchestration-patterns
 tags: [agentic]
 as_of: 2026-11-23
-sources: [ai-code-review-eval-integrity-2026-06, agent-review-artifacts-2026-05-13, dashbench-code-review-understanding-2026-07, crabbox-remote-execution-2026-07, cognition-async-agents-testing-2026-05, lavaee-verification-pyramid-2026-10, agents-evals-deep-research, thorstenball-how-i-work-with-agents-2026-10-25, claude-ship-launch-2026-11-23]
+sources: [ai-code-review-eval-integrity-2026-06, agent-review-artifacts-2026-05-13, dashbench-code-review-understanding-2026-07, crabbox-remote-execution-2026-07, cognition-async-agents-testing-2026-05, lavaee-verification-pyramid-2026-10, agents-evals-deep-research, thorstenball-how-i-work-with-agents-2026-10-25, claude-ship-launch-2026-11-23, claudedev-claude-code-team-verification-2026-11-25]
 ---
 
 # AI PR and code review
@@ -25,6 +25,8 @@ This page covers both sides of the workflow: automated review execution and huma
 - Require a human-facing understanding artifact for meaningful agent-written diffs: what changed, why, what assumptions the agent made, what could break, and what the reviewer should verify.
 - Review from a session that never saw the implementer's transcript, since a reviewer reading the implementer's reasoning tends to continue it. The reviewer picks its checks from the acceptance criteria before reading the diff, tags findings P0–P2, and approval is decided in code (e.g. two independent approvals, discarded if the same review lists a blocker), with a cap on review rounds and a hand-off to a person when it runs out. Before merge, map every change to the criterion it satisfies; a change that maps to nothing is scope creep.
 - **Separate the fixer from the approver, and write the approval rule down.** Anthropic's Claude Ship (November 2026) splits the post-PR loop into a reviewer, a fixer that works failing checks, conflicts, and review comments but never approves or merges, and an approver that applies a policy file kept in the repository: routine changes can pass alone, named scenarios need a person, and the policy can weigh review findings and team-written plain-language classifiers. Run the approval policy in observe-only mode until its calls match the team's, then make it a required branch-protection check.
+- **Tune one reviewer instead of stacking more.** The Claude Code team finds adding a second, costlier reviewer often does worse than tuning the first through a REVIEW.md saying what to look for in this code. Each round gets earlier rounds' context and past failures instead of starting over. Review only a fixed commit, and read the rules from the base branch so a change can't edit its own check.
+- **Trigger checklist items from the diff.** The team keeps a 39-item reliability checklist; each item has a diff-readable trigger, a check, and the incidents behind it (e.g. when message types change, does a new field load from old transcripts?). Claude checks only the matching items, usually 3 to 10. Code owners write the checks for their code and make each say why it pulled in a reviewer.
 - **Review by blast radius, not by line.** Thorsten Ball (Amp, Oct 2026) reads only the few central files in his codebase (fewer than five) and database migrations, and no longer cares about closure versus class, a neater type, variable names, or even duplication. For everything else he asks four questions before deciding whether to read the code at all: does it work, does he understand it at the arrows-in-a-diagram level, did the agent test it end to end, and could he change it in a month. This keeps the goal of understanding-preserving review below (a mental model good enough to steer the next loop) while dropping line-level reading outside the risky core.
 
 ## Review execution stack
@@ -65,6 +67,12 @@ Good historical replay datasets include:
 - PR comments that led to meaningful code changes
 - Security fixes, migration mistakes, data-shape bugs, and flaky-test repairs
 - Human review decisions that distinguish accepted findings from noisy comments
+
+## Grading reviewers and turning misses into rules
+
+The Claude Code team reviews its reviewers. It tracks how many merged changes were reverted, how many a maintainer rejected before merge, and a size-matched set of changes that stayed clean as a control. Anthropic's Code Review eval replays past incidents and reverts on the repo as it was at review time; each case has a one-sentence answer key, only findings describing that bug score, stable merged changes guard against over-flagging, and tuning and test sets are kept apart. Recall is measured separately for raw findings, after verification, and in the final review, which shows whether the pipeline drops bugs it already found. Findings are tagged Important, Nit or Pre-existing, and recall is tuned only until further gains would overfit the eval.
+
+Misses become REVIEW.md rules in two ways. Patterns from human review comments and reverts qualify if they appear in at least two PRs and show in a diff; three agents try to disprove each, and a person approves it. Separately, three bug finders replay incident PRs: a bug at least two find is detectable, and a miss on a small diff becomes a rule. Suites and rule files are pruned on a schedule.
 
 ## Understanding-preserving review
 
@@ -125,10 +133,12 @@ Artifacts should make review faster and more accurate. They should not become de
 - [Agent evals](../concepts/agent-evals.md) - why historical replay and trajectory analysis matter
 - [Agentic orchestration patterns](agentic-orchestration-patterns.md) - where review artifacts fit in agent loops
 - [Claude Ship](../tools/claude-ship.md) - Anthropic's productized review, fix, and policy-based approval loop for pull requests
+- [Claude Code practices](claude-code-practices.md) - the Claude Code team's verify skill and commit gates before review
 
 ## Recent changes
 
 - [2026-11-23] Added fixer/approver separation with a repo-file approval policy run observe-only first, and the Claude Code team's merge and revert numbers, from Anthropic's Claude Ship launch.
+- [2026-11-16] Added the Claude Code team's review practice: tune one reviewer via REVIEW.md, base-branch rules, commit-pinned review, a diff-triggered reliability checklist, reviewer grading (reverts, answer-key eval, per-stage recall, severity tags), and turning misses into rules.
 - [2026-10-25] Added review-by-blast-radius guidance from Thorsten Ball (Amp): read only central files and migrations, and gate the rest on four questions (works, understood at diagram level, tested end to end, changeable in a month).
 - [2026-10-19] Added Judge calibration (calibrated rubrics, reference answers, 5–10% human audits with inter-rater agreement), moved from [Evals for agentic software development](../training/evals-for-agentic-software-development.md)'s "LLM-as-judge for code review" section.
 - [2026-10-14] Added fresh-session review guidance: criteria-first checks, P0–P2 findings, coded two-reviewer approval, capped review rounds, and change-to-criterion mapping.
@@ -146,3 +156,4 @@ Artifacts should make review faster and more accurate. They should not become de
 - [Comprehensive operational framework for agentic AI evaluation](../sources/deep-research/agents-evals-deep-research.md)
 - [Thorsten Ball (@thorstenball) — How I work with Agents](../sources/tweets/thorstenball-how-i-work-with-agents-2026-10-25.md)
 - [Introducing Claude Ship](../sources/articles/claude-ship-launch-2026-11-23.md)
+- [How the Claude Code team thinks about verification](../sources/articles/claudedev-claude-code-team-verification-2026-11-25.md)

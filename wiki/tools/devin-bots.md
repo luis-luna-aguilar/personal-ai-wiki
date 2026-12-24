@@ -4,17 +4,18 @@ type: tool
 domains: [agents, coding]
 subcategory: agent-orchestration
 tags: [cognition, agentic]
-as_of: 2026-11-23
-sources: [devinai-bots]
+as_of: 2026-11-25
+sources: [devinai-bots, devin-docs-all-bots]
 ---
 
 # Devin Bots
 
 Cognition's entry into the AI-teammate category, alongside [Grok Bot](grok-bot.md), [Claude Tag](claude-tag.md) and [ChatGPT dots](chatgpt-dots.md), but built around engineering work rather than general office tasks. A Bot is a persistent manager agent on top of [Devin](devin.md): given a goal ("move checkout to the new payments API"), it breaks the work down and runs parallel Devin sessions, each on its own cloud VM, until every pull request passes tests and review.
 
-## Current status (as of 2026-11-23)
+## Current status (as of 2026-11-25)
 
 - Reachable by text, Slack, phone call (spoken updates) or group chat; a "Needs you" queue surfaces only approvals, blockers and decisions (a production deploy, a missing API key, a keep-or-drop call).
+- An All Bots page supervises every Bot at once: a Canvas (org-chart cards per Bot with its latest sessions), a List of all sessions grouped by Bot or status, or a Gallery; each session is marked Needs you, Working or Done. Bots can be shared with teammates (a Team's Bots tab) and archived.
 - Runs on schedules and triggers, e.g. watching a support channel for customer bugs, checking CI health nightly, or watching Linear for blocked tickets.
 - Bots hand work to one another in Slack: in Cognition's demo a QA Bot finds a bug, a Developer Bot fixes it, the QA Bot retests and a PM Bot reports progress.
 - Built on Devin's existing stack (codebase understanding, a cloud computer per agent, Devin Review, automated browser testing); six launch templates: Software Factory, Android Engineer, Chief of Staff, Latency Optimizer, Product Engineer, QA Engineer.
@@ -32,8 +33,10 @@ Bilt's VP of Engineering says its Bots merged about 1,600 PRs in one week; Firew
 
 ## Recent changes
 
+- [2026-11-25] All Bots view documented: Canvas, List and Gallery layouts across every Bot's sessions, Needs you / Working / Done status, team-shared and archived Bots.
 - [2026-11-23] Launched: persistent AI teammates that split a goal across parallel Devin sessions on separate VMs, reachable by text, Slack or phone, with schedules, triggers and bot-to-bot handoff.
 
 ## Sources
 
 - [Cognition — Devin Bots product page](../sources/articles/devinai-bots.md)
+- [Devin docs — All Bots views for Devin Bots](../sources/articles/devin-docs-all-bots.md)

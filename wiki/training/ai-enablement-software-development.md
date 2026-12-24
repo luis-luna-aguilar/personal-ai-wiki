@@ -1,8 +1,8 @@
 ---
 title: AI enablement — software development
 type: training
-as_of: 2026-10-19
-sources: [ramp-ai-adoption-playbook, shopify-latent-space-april-2026, lennysan-simonw-interview, agentic-cognitive-overhead, the-code-2026-04-23, qa-tooling-for-software-agents-deep-research, agent-review-artifacts-2026-05-13, agentic-coding-trap-may-2026, ai-stack-fungibility-hashimoto-2026-05, shopify-claude-code-bessemer-2026-05, github-kyle-daigle-june-2026, software-factories-fde-2026-07, dashbench-code-review-understanding-2026-07, openais-new-model-for-cyber-attacks-2026-07-16, bun-rust-rewrite-2026-07-16, ubereng-software-factory-2026-08-28, anthropic-ci-test-impact-analysis-2026-09-14, anthropic-redesigning-source-control-2026-10-15, composio-anti-slop-software-factory-2026-10-12, developersopenaicom-blog-maintaining-software-gpt-6, claudedev-spending-your-effort-2026-09-25, latent-space-thariq-effort-implementation-notes-2026-09-29]
+as_of: 2026-11-16
+sources: [ramp-ai-adoption-playbook, shopify-latent-space-april-2026, lennysan-simonw-interview, agentic-cognitive-overhead, the-code-2026-04-23, qa-tooling-for-software-agents-deep-research, agent-review-artifacts-2026-05-13, agentic-coding-trap-may-2026, ai-stack-fungibility-hashimoto-2026-05, shopify-claude-code-bessemer-2026-05, github-kyle-daigle-june-2026, software-factories-fde-2026-07, dashbench-code-review-understanding-2026-07, openais-new-model-for-cyber-attacks-2026-07-16, bun-rust-rewrite-2026-07-16, ubereng-software-factory-2026-08-28, anthropic-ci-test-impact-analysis-2026-09-14, anthropic-redesigning-source-control-2026-10-15, composio-anti-slop-software-factory-2026-10-12, developersopenaicom-blog-maintaining-software-gpt-6, claudedev-spending-your-effort-2026-09-25, latent-space-thariq-effort-implementation-notes-2026-09-29, zachlloyd-software-factory-adoption-2026-11-16]
 ---
 
 # AI enablement — software development
@@ -36,6 +36,7 @@ AI adoption inside engineering teams has moved fastest, but the bottlenecks and 
 - **Shared workflow marketplace.** Internal skills or templates let one person's discovery become everyone else's shortcut; Ramp's `Dojo` skills marketplace is the clearest example at scale
 - **Micro-skills over mega-skills.** GitHub's internal rollout (Kyle Daigle, Build 2026): atomic single-purpose tools beat monolithic "do everything" agents for non-technical employee adoption. Distributed via CLI to 200M+ users spanning engineering and non-engineering roles. The pattern generalizes: narrow tools with clear purpose get adopted faster than broad agents that require workflow understanding.
 - **Forward-deployed workflow engineering.** Agent deployment is workflow engineering, not only tool rollout. The hard work is mapping enterprise systems, permissions, SOPs, tone, release gates, incident paths, and customer-specific context into the agent loop.
+- **Standardize agent setups at team level, and plan for the pushback.** Software factories move each developer's harness, model, skills and MCP servers into shared, team-owned infrastructure, which costs senior engineers some autonomy and, at first, some productivity. Warp's Zach Lloyd advises naming that friction openly, presenting the shared setup as an engineering problem the team solves together, and holding firm on the end state. Details on [Software factory](../workflows/software-factory.md#adoption).
 
 ### Fleet configuration
 
@@ -81,6 +82,7 @@ How AI changes engineering hiring (AI-assisted build interviews, judgment over s
 
 ## Recent changes
 
+- [2026-11-16] Added "Standardize agent setups at team level, and plan for the pushback" (Zach Lloyd, Warp: shared agent infrastructure over personal setups; acknowledge senior-engineer friction and hold firm).
 - [2026-10-19] Split "Evidence from practice" out to [Engineering AI adoption: evidence from practice](engineering-ai-adoption-evidence.md) and grouped Proven patterns under `###` subheads.
 - [2026-10-19] Split "Hiring AI-native engineers" and "The junior talent problem" out to [AI-native hiring and the junior talent pipeline](ai-native-hiring-and-junior-talent.md), a separate audience (hiring managers and talent leads).
 - [2026-10-19] Added the agent-driven maintenance pattern (start small, compare model/effort, feed review back into the prompt, then widen) from OpenAI Core Experimentation's GPT-6 cleanup work.
@@ -90,7 +92,6 @@ How AI changes engineering hiring (AI-assisted build interviews, judgment over s
 - [2026-09-14] Added Anthropic's test-impact-analysis CI-scaling case study: 25x CI job growth over six months, three successive patches (70/29/<1 days), a three-week stateless redesign (rebuilding now often cheaper than patching), and a dedicated Claude Tag monitoring session; new Proven-patterns bullet on planning CI/test infrastructure for exponential rather than linear growth.
 - [2026-08-28] Added Uber's Software Factory adoption numbers (70%+ PRs agent-attributed, 3,600+ agent skills, 30K executions/day, 7x WAU growth) and its core strategic argument: eliminating wasted token consumption, not just cheaper unit prices, is what let usage scale 7x while unit costs fell.
 - [2026-07-16] Corrected the Bun Zig→Rust rewrite figures in the Stack-fungibility bullet (535,496 lines, 11 days, ~$165K in tokens) and added a full case study of its one-implementer/two-adversarial-reviewer methodology, plus a new "Adversarial review" pattern generalizing the technique.
-- [2026-07-08] Added AI PR/code-review workflow as a first-class enablement concern: historical PR replay, local review standards, and understanding-preserving review artifacts.
 
 ## See also
 
@@ -125,3 +126,4 @@ How AI changes engineering hiring (AI-assisted build interviews, judgment over s
 - [OpenAI Developers — Maintaining software with the GPT-6 family](../sources/articles/developersopenaicom-blog-maintaining-software-gpt-6.md)
 - [Anthropic — Using Claude Code: Spending your effort](../sources/articles/claudedev-spending-your-effort-2026-09-25.md)
 - [Latent Space — Thariq Shihipar on effort and implementation notes](../sources/newsletters/latent-space-thariq-effort-implementation-notes-2026-09-29.md)
+- [Zach Lloyd (@zachlloydtweets) — Overcoming challenges in software factory adoption](../sources/tweets/zachlloyd-software-factory-adoption-2026-11-16.md)

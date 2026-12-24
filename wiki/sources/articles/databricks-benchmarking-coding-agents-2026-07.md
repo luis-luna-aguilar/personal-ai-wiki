@@ -15,7 +15,7 @@ Databricks' own primary post describing an internal benchmark built from real co
 
 ## Influenced pages
 
-- [Cost-aware routing: evidence from practice](../../training/cost-aware-routing-evidence.md) — confirms and sharpens the harness-choice finding already added from the newsletter recap
+- [Routing as infrastructure: evidence from practice](../../training/routing-infrastructure-evidence.md) — confirms and sharpens the harness-choice finding already added from the newsletter recap (moved from Cost-aware routing evidence)
 
 ## Key claims extracted
 

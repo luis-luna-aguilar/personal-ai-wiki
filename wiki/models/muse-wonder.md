@@ -19,7 +19,7 @@ Meta Superintelligence Labs' second model family, launched 2026-10-12 about 14 m
 - **Pitched features:** Active Memory (context across days and months), Active Focus (persisting through blockers), finance and legal expertise
 - **Artificial Analysis:** Intelligence Index 56 (Full) and 52 (Wonder), up from Spark 1.3's 48; Opus 5.5 leads at 58. Terminal-Bench 4.0 33% → 57%; Full is top three on 6 of 10 index evals. Coding Agents Index in Muse Code: 68 (Full), tying Claude Code + Sonnet 5.5 and above Opus 5.5 (66). Wonder costs $4.52 per index task, driven by input tokens
 - **Other evals:** Vals Index #5 (Full), ahead of every OpenAI model; Agent Arena #12 at $1.13 per task; Code Arena WebDev #6 (Full Max, 1726), making Meta the #3 lab there
-- **Meta's own table:** SWE-Marathon 57.5% (Opus 5.5 46.3%), DeepSWE 79.0% (Opus 74.2%), Harvey LAB 13.1 (Astra 8.6), MemoryBench 85.5 (Opus 81.5)
+- **Meta's own table:** SWE-Marathon 57.5% (Opus 5.5 46.3%), DeepSWE 79.0% (Opus 74.2%), [Harvey LAB](../benchmarks/harvey-lab.md) 13.1 (Astra 8.6), MemoryBench 85.5 (Opus 81.5)
 
 ## Reception
 

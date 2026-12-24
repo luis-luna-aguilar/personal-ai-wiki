@@ -5,7 +5,7 @@ domains: [agents]
 subcategory: agent-orchestration
 tags: [openai, agentic, closed-source]
 as_of: 2026-11-19
-sources: [ainews-openai-devday-2026-dots-2026-09-30, every-vibe-check-openai-devday-2026-09-29, every-sam-altman-dots-ultrafast-2026-09-30, latent-space-openai-api-agents-api-2026-09-30, every-chatgpt-operating-system-dots-2026-10-04, ainews-openai-capacity-squeeze-codex-pledge-2026-10-06, every-dots-guide-2026-10-23, every-put-your-dot-to-work-2026-10-25, every-dots-texting-2026-10-29, openai-chatgpt-wallet-2026-11-13, every-what-we-let-our-agents-buy-2026-11-19, every-vibe-check-claude-duet-2026-10-21]
+sources: [ainews-openai-devday-2026-dots-2026-09-30, every-vibe-check-openai-devday-2026-09-29, every-sam-altman-dots-ultrafast-2026-09-30, latent-space-openai-api-agents-api-2026-09-30, every-chatgpt-operating-system-dots-2026-10-04, ainews-openai-capacity-squeeze-codex-pledge-2026-10-06, every-dots-guide-2026-10-23, every-put-your-dot-to-work-2026-10-25, every-dots-texting-2026-10-29, openai-chatgpt-wallet-2026-11-13, every-what-we-let-our-agents-buy-2026-11-19, every-vibe-check-claude-duet-2026-10-21, openai-chatgpt-for-sales-2026-11-17]
 ---
 
 # ChatGPT dots
@@ -34,6 +34,7 @@ OpenAI's framing is ChatGPT as the operating system for work: agents, documents 
 
 ## Recent changes
 
+- [2026-11-17] ChatGPT for Sales: a dot can use the Sales and partner plugins to prepare meeting briefs, track deal updates and propose next steps; with Rox it checks a deal each morning and flags changes.
 - [2026-11-13] ChatGPT Wallet: dots pay with tokenized cards after per-purchase Face ID or fingerprint approval; US Pro first.
 - [2026-10-29] Dots can text (iMessage, RCS): tasks by text, photo or voice note, replies when attention is needed.
 - [2026-10-23] Every's dots guide: seven team workflows (commitments list, cross-app consistency checks, inbox rules with an approval boundary, Slack-started jobs); silent failures and dropped tasks reported.
@@ -56,3 +57,4 @@ OpenAI's framing is ChatGPT as the operating system for work: agents, documents 
 - [OpenAI — Introducing ChatGPT Wallet](../sources/articles/openai-chatgpt-wallet-2026-11-13.md)
 - [Every — What We Let Our Agents Buy](../sources/newsletters/every-what-we-let-our-agents-buy-2026-11-19.md)
 - [Every — Vibe Check: Duet, Anthropic's always-on agent](../sources/newsletters/every-vibe-check-claude-duet-2026-10-21.md)
+- [OpenAI — Introducing ChatGPT for Sales](../sources/articles/openai-chatgpt-for-sales-2026-11-17.md)
