@@ -1,7 +1,7 @@
 # Retrieval eval: searcher instructions
 
 You are testing how easy it is to find information in a markdown knowledge base at
-`/Users/luis/Obsidian/AI Wiki` (an AI-landscape wiki). Answer each question below
+the current repository (an AI-landscape wiki). Answer each question below
 from the wiki alone. You have no prior knowledge of this wiki; do not use your own
 knowledge of the AI field to fill gaps.
 

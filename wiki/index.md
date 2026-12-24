@@ -25,6 +25,7 @@ Read this file, then take one hop to a dashboard or map, then to the page. Maps 
 | How models work inside, interpretability, safety research, training methods | [concepts/model-research-map](concepts/model-research-map.md) |
 | What is changing: economy, policy, security incidents, science, compute; use cases; robotics | [trends/trends-map](trends/trends-map.md) |
 | Teaching teams, adoption, hiring, delegation, cost routing | [training/training-map](training/training-map.md) |
+| OpenAI/Anthropic API processing options, a named benchmark or a named workflow | [catalog/benchmarks-and-workflows](catalog/benchmarks-and-workflows.md) |
 | A specific product or model | [catalog/tools](catalog/tools.md) or [catalog/models](catalog/models.md), grouped by subcategory |
 | An older version by name | the current page's line says "supersedes X"; archived pages live in `wiki/history/` (read only when asked) |
 | A fact from one particular article, tweet or newsletter | grep `wiki/sources/` (source pages are not indexed here) |
@@ -62,12 +63,12 @@ Read-me-first dashboards per domain.
 
 One line per page, split by type. Open the one that matches the question.
 
-- [catalog/models](catalog/models.md) — foundation models by tier
-- [catalog/tools](catalog/tools.md) — tools and products by subcategory
-- [catalog/benchmarks-and-workflows](catalog/benchmarks-and-workflows.md) — benchmarks and reusable patterns
-- [catalog/concepts](catalog/concepts.md) — ideas and techniques
-- [catalog/trends](catalog/trends.md) — what is changing, concrete use cases, robotics
-- [catalog/training](catalog/training.md) — adoption and teaching guidance
+- [catalog/models](catalog/models.md) — every model: frontier, open-weight, coding, decision (typed yes/no and pick-one), image generation, small and utility models
+- [catalog/tools](catalog/tools.md) — every product: agent frameworks and orchestration, coding agents and workspaces, voice, DevOps, sandboxes, evals, computer use, knowledge platforms, video, design, legal, healthcare, enterprise-system change, security
+- [catalog/benchmarks-and-workflows](catalog/benchmarks-and-workflows.md) — benchmarks (SWE-bench, Terminal-Bench, OSWorld, HealthBench, Harvey LAB and others) and workflows: agent loops, multi-agent coordination, software factory, PR code review, advisor/executor, discounted async (Flex) API processing, Claude Code practices
+- [catalog/concepts](catalog/concepts.md) — ideas and techniques: agent design, knowledge and memory, evals, model research, security
+- [catalog/trends](catalog/trends.md) — what is changing: work and the economy, safety and governance, security incidents, compute and open models, science, media and voice, physical AI; also use cases and robotics
+- [catalog/training](catalog/training.md) — guidance for people: company rollout, engineering teams, everyday chat users, delegating to agents, evals and review, cost and routing, hiring
 
 ---
 

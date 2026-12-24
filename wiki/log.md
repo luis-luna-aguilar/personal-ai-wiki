@@ -767,3 +767,4 @@ grep "^- \[" wiki/log.md | tail -20
 - [2026-12-24] **lint** | refactor concepts/knowledge-term-map | semantic-layer and ontology rows → new concepts/knowledge-term-map-structured.md; pointer remains
 - [2026-12-24] **lint** | refactor index | per-page lines moved to wiki/catalog/; index.md is now the router
 - [2026-12-24] **lint** | deleted the raw HBR agentic enterprise paper at user request (proposal rejected); podcast checks removed from maintenance
+- [2026-12-24] **lint** | retrieval eval after catalog split; made the index's catalog descriptions say what each file holds
