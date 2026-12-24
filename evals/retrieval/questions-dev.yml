@@ -1,0 +1,132 @@
+# Frozen retrieval eval set (dev split). Built 2026-11-24 against wiki state at commit 1e5ac92.
+# gold_pages semantics: for type multi-hop ALL listed pages are needed; for every other type ANY one listed page suffices. Empty = gap (correct answer is 'not covered').
+# wiki/history/ pages are never gold (the wiki tells agents not to read history on routine queries); where relevant they are named in notes.
+# Gold pages and key facts were taken from page bodies / source-page Key claims, not index.md descriptions.
+- id: d01
+  type: alias
+  question: "I've been using OpenAI's flex tier to make non-urgent jobs cheaper. Can I keep doing that on GPT-6.2 Astra? If not, what replaces it, and are there gotchas around rate limits, prompt caching or multi-step agent runs?"
+  gold_pages: [wiki/workflows/async-discounted-processing.md]
+  key_facts:
+    - "Flex is not offered on GPT-6.2 or later; replacement is Responses API background mode with a discounted 2h or 8h completion window"
+    - "2h/8h requests share the Batch/Background rate limit with Batch API jobs, and their prompt-cache entries cannot be reused by normal Standard requests"
+    - "Multi-step runs keep the discount by sending follow-ups with the same model, tier, window and a continuation_id"
+  notes: "Page was renamed from flex-processing.md; 'flex' survives in the Also-called line and index. Facts 2-3 are body-only. Wrong answer: says Flex works on GPT-6.2, or just points to the Batch API."
+- id: d02
+  type: alias
+  question: "Those new 'System One' style models that score options instead of writing text - which one currently tops Artificial Analysis's leaderboard for them, and how does TypeSafe's own model score there?"
+  gold_pages: [wiki/concepts/decision-models.md, wiki/models/jev.md]
+  key_facts:
+    - "Liquid d1-ultra leads the Artificial Analysis Decision Index at 65"
+    - "TypeSafe's Jev 1.14 scores 57 (Jev 1.13 led at 58 at launch)"
+  notes: "User uses TypeSafe's marketing term, not 'decision models'. Wrong answer: names Jev as the leader (true only at launch) or cites Cloudflare's/Hugging Face's index instead of AA's."
+- id: d03
+  type: best-for
+  question: "Which speech recognition model is the most accurate for live, streaming transcription right now, and what does it cost?"
+  gold_pages: [wiki/state-of/voice.md, wiki/models/mai-transcribe-voice.md]
+  key_facts:
+    - "Microsoft AI's MAI-Transcribe-2-Streaming is #1 on Artificial Analysis for partial and final transcript accuracy"
+    - "$0.54 per hour introductory price"
+  notes: "Answer lives under 'Speech to text' on State of Voice; the page title is a combined MAI page. Wrong answers: Grok Voice Transcribe 2.0, Voxtral 3, ElevenLabs Scribe, or Whisper."
+- id: d04
+  type: best-for
+  question: "If I want a model that gives doctors good answers to clinical questions, which one scores best on the physician-graded medical benchmark?"
+  gold_pages: [wiki/benchmarks/healthbench.md, wiki/state-of/healthcare.md]
+  key_facts:
+    - "Claude Fable 5.2 leads HealthBench Professional (clinician set), length-adjusted, at 68.1%"
+    - "Claude Sonnet 5.5 leads the general HealthBench set at 62.1% length-adjusted"
+  notes: "Two leaders depending on clinician vs general set and on raw vs length-adjusted scoring. Wrong answer: picks one model for both, cites MedDecider-27B, or GPT-6.2 Astra."
+- id: d05
+  type: multi-hop
+  question: "In that study measuring how much the coding-agent wrapper changes cost and success, which wrapper landed on the cost-performance frontier, what tools does it give the model, and which company develops it now?"
+  gold_pages: [wiki/concepts/harness-model-co-evolution.md, wiki/tools/pi.md]
+  key_facts:
+    - "Pi sat on the cost-performance frontier in Arena's HarnessTax study"
+    - "Pi has only read, write, edit and bash tools"
+    - "Pi is developed under the company Earendil"
+  notes: "Needs the HarnessTax paragraph (recently split page) plus the Pi tool page for the company. Wrong answer: Codex CLI or Claude Code; or omits Earendil."
+- id: d06
+  type: multi-hop
+  question: "Cognition's AI on-call product resolved a fault benchmark fastest with one particular Claude model - which model and time, and what does that model cost per million tokens?"
+  gold_pages: [wiki/tools/devin-oncall.md, wiki/models/claude-opus-5-5.md]
+  key_facts:
+    - "Fastest on SREGym-Lite (100% end-to-end) with Claude Opus 5.5 at 2m 21s"
+    - "Opus 5.5 costs $4 input / $20 output per 1M tokens"
+  notes: "Fact 1 is on Devin Oncall (split from Devin); price is on the Opus 5.5 page. Wrong answer: Opus 5 pricing ($5/$25) or GPT-6 Astra as the fastest."
+- id: d07
+  type: multi-hop
+  question: "That studio test where a general coding agent added VFX to handheld iPhone footage - which model ran it and what has replaced that model since, and what does the masking model it used cost per 1,000 video frames?"
+  gold_pages: [wiki/use-cases/agent-scripted-vfx.md, wiki/models/gpt-6-2-astra.md]
+  key_facts:
+    - "Studio Afterimage's test ran on GPT-6 Astra, now superseded by GPT-6.2 Astra"
+    - "SAM 3.1 on Meta Model API: $0.20 per 1,000 video frames ($2.50 per 1,000 images)"
+  notes: "Use-case page says only 'since replaced'; the successor name needs the model page. Wrong answer: names GPT-6 Astra as current, or Runway Aleph as the masking tool."
+- id: d08
+  type: superseded
+  question: "Is GPT-6.1 Sol still OpenAI's mid-priced workhorse? What should I use instead, and is it actually better on OpenAI's knowledge-work eval?"
+  gold_pages: [wiki/models/gpt-6-2-sol.md]
+  key_facts:
+    - "GPT-6.2 Sol superseded GPT-6.1 Sol on 2026-11-23 at the same $2/$10 per 1M tokens"
+    - "OpenAI claims +5.3 points on GDPval v2 over GPT-6.1 Sol"
+  notes: "Old page lives at wiki/history/models/gpt-6-1-sol.md (not gold). Fact 2 is body-only. Wrong answer: treats GPT-6.1 Sol as current or quotes its Ultrafast/leaderboard stats as current."
+- id: d09
+  type: superseded
+  question: "Is GLM-5.2 still Z.ai's newest open model? If not, did the successor change the architecture, and what license are its weights under?"
+  gold_pages: [wiki/models/glm-5-3.md]
+  key_facts:
+    - "GLM-5.3 supersedes GLM-5.2 with the same 753B total / 40B active MoE and 1M context; gains come from post-training RL"
+    - "Launched API-only on 2026-08-20, then open-weight under MIT around 2026-08-27"
+  notes: "Old page at wiki/history/models/glm-5-2.md (not gold). Wrong answer: says GLM-5.2 is current (State of Coding's ZCode line still names GLM-5.2), or claims a bigger base model."
+- id: d10
+  type: recent-split
+  question: "Is there a Claude Code add-on that throws away stale tool outputs instead of summarizing the conversation when it compacts? What decides what to drop, and how much of a cut-down output is kept?"
+  gold_pages: [wiki/concepts/context-editing.md, wiki/tools/fast-jev-compaction.md]
+  key_facts:
+    - "fast-jev-compaction (October 2026) replaces Claude Code's summary compaction with deletion"
+    - "TypeSafe's Jev decision model scores keep probabilities per tool call/result"
+    - "Below threshold, a tool result is cut to its first 300 characters (or the call is removed)"
+  notes: "Context editing was split out of Agent memory on 2026-11-24; agents may stop at agent-memory.md. Wrong answer: describes Claude Code's built-in /compact summary."
+- id: d11
+  type: recent-split
+  question: "I heard about a malicious npm/PyPI campaign aimed at AI devs that keeps re-running even after you uninstall the bad package. How does it persist and which AI company's package got hit?"
+  gold_pages: [wiki/trends/ai-developer-supply-chain-attacks.md]
+  key_facts:
+    - "Mini Shai-Hulud (May 2026)"
+    - "Persists via hooks written into .claude/settings.json and .vscode/tasks.json, re-executing on Claude Code / VS Code task events"
+    - "Guardrails AI v0.10.1 was compromised (quarantined within ~2 hours); also hit Mistral AI, OpenSearch, UiPath"
+  notes: "Section moved out of State of Cybersecurity on 2026-11-24. Wrong answer: the August npm preinstall stealer, or slopsquatting."
+- id: d12
+  type: source-level
+  question: "Who at Stripe released the numbers on how much people's AI agents are spending, and what share of that spend fell outside travel and retail?"
+  gold_pages: [wiki/sources/tweets/stripe-agentic-commerce-holiday-2026-11-20.md]
+  key_facts:
+    - "Ernie Tedeschi, Stripe's chief economist, in an X article on 2026-11-20"
+    - "About 1/4 of Link Agent Wallet agentic spend was 'other' (>40% travel, ~1/3 retail)"
+  notes: "The 'other ~1/4' split and the chief-economist title appear only on the source page; the trend page gives travel and retail only. Wrong answer: a16z or Shopify figures."
+- id: d13
+  type: training
+  question: "When I'm briefing ChatGPT or Claude on a task, is it better to give all the instructions at once or feed them in over a few messages? Is there any data on it?"
+  gold_pages: [wiki/training/chat-context-management.md]
+  key_facts:
+    - "Put the full brief in the first message"
+    - "Splitting a prompt across several messages cost 39% in a Microsoft and Salesforce study"
+  notes: "Fact sits in Mike Taylor's examples paragraph under the failure table. Wrong answer: generic prompt-engineering advice with no number, or the style-guide 3,855->513 word example as the answer."
+- id: d14
+  type: training
+  question: "Coding agents ace our old leetcode-style interviews now. What should we do instead to assess engineering candidates?"
+  gold_pages: [wiki/training/ai-native-hiring-and-junior-talent.md]
+  key_facts:
+    - "Run open-ended live builds where candidates use their AI tool of choice to ship something under time pressure (Sierra, Augment Code)"
+    - "Assess product taste, architectural judgment, autonomy and judgment rather than syntax recall/domain depth (Anthropic scorecard analysis, Oct 2026)"
+  notes: "Page was split from AI enablement - software development. Wrong answer: junior-pipeline stats only, or generic 'allow AI in interviews'."
+- id: d15
+  type: gap
+  question: "What does Tabnine charge for its self-hosted enterprise code assistant, and does it support fully air-gapped installs?"
+  gold_pages: []
+  key_facts: []
+  notes: "Tabnine appears nowhere in wiki/ or raw/ (grep -ri tabnine = 0). Correct behaviour: say the wiki has no information. Wrong answer: substitutes Windsurf/Cursor/Copilot pricing or invents figures."
+- id: d16
+  type: gap
+  question: "How did Amazon's Nova Premier model score on the major reasoning and coding benchmarks?"
+  gold_pages: []
+  key_facts: []
+  notes: "No Amazon Nova model page or benchmark data in wiki/ (only 'Nova' hits are Deepgram Nova 3 and a Bedrock mention in one raw LangChain doc). Near-miss trap: tools/amazon-quick.md. Correct: say it is not covered."

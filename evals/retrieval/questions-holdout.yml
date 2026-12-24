@@ -1,0 +1,65 @@
+# Frozen retrieval eval set (holdout split). Do not tune navigation against these. Built 2026-11-24 at commit 1e5ac92.
+# gold_pages semantics: for type multi-hop ALL listed pages are needed; for every other type ANY one listed page suffices. Empty = gap (correct answer is 'not covered').
+# wiki/history/ pages are never gold (the wiki tells agents not to read history on routine queries); where relevant they are named in notes.
+- id: h01
+  type: alias
+  question: "DeepLethe sells something it calls an 'enterprise world model' - what is it actually, what does it run on, and is it production-mature?"
+  gold_pages: [wiki/tools/utopia.md]
+  key_facts:
+    - "Utopia: open-source (Apache-2.0) bitemporal knowledge graph / ontology engine; 'enterprise world model' is a marketing alias"
+    - "Ships as one Rust binary plus Postgres (Tantivy embedded, pgvector)"
+    - "Still v0.1: schema migrations only roll forward, no rollback"
+  notes: "'World model' collides with the physical/video sense (LeWorldModel, Cosmos 3); the term map pins it to the ontology row. Wrong answer: describes Cosmos/Runway world models."
+- id: h02
+  type: best-for
+  question: "What's the best open-weights text-to-speech model I can self-host, and how does it rank against the paid ones?"
+  gold_pages: [wiki/state-of/voice.md]
+  key_facts:
+    - "Fish Audio Drama 3 (35B MoE, 3B active, 83 languages, community license) is #1 open-weight"
+    - "Leads AA pronunciation robustness (93.2%) but only 10th/14th overall on quality"
+  notes: "No entity page or index line; the answer is a bold bullet inside State of Voice's Voice models section. Wrong answer: Kyutai Pocket TTS, Eleven v4 or HeyGen Voice."
+- id: h03
+  type: multi-hop
+  question: "Among the robot foundation-model startups being tracked, which one has robots doing paid work across several restaurant locations and how reliable is it over a full day, and which French startup's model can drive robots from different manufacturers?"
+  gold_pages: [wiki/robotics/dyna-robotics.md, wiki/state-of/science.md]
+  key_facts:
+    - "Dyna Robotics: napkin-folding robots at multiple Din Tai Fung locations; 99.4% success over 24 hours"
+    - "Genesis AI's GENE-26.5 pilots robots from multiple manufacturers, paired with a 5-finger hand"
+  notes: "Dyna is the only robotics/ page; Genesis AI is only a bold bullet under State of Science's Robotics section. Wrong answer: Figure/Tesla Optimus, or Cosmos 3 (a model, not a deployer)."
+- id: h04
+  type: superseded
+  question: "Is Kimi K2.7-Code still Moonshot's top model? What's the minimum hardware I'd need to self-host whatever replaced it?"
+  gold_pages: [wiki/models/kimi-k3.md]
+  key_facts:
+    - "Kimi K3 (2.8T total / 104B active) supersedes Kimi K2.7-Code"
+    - "Verified minimum to load weights is ~8x AMD MI355X; production serving needs 64+ GPUs in one high-bandwidth domain"
+  notes: "Old page at wiki/history/models/kimi-k2-7-code.md (not gold). Kimi Code tool page and State of Coding still say Kimi Code runs on K2.7-Code, which can mislead. Wrong answer: treats K2.7-Code as current or cites only the Unsloth 1-bit Mac Studio option as the minimum."
+- id: h05
+  type: recent-split
+  question: "How do I switch on Claude Code's in-process TypeScript plugin hooks, and is it safe to install extensions other people wrote?"
+  gold_pages: [wiki/tools/claude-code-mods.md]
+  key_facts:
+    - "Function hooks are early access from Claude Code 2.1.274 and need CLAUDE_CODE_ENABLE_FUNCTION_HOOKS=1"
+    - "Mods are not sandboxed (read/write files, see prompts, spend usage); built-in mods keep running under --safe-mode, so read third-party code first"
+  notes: "Split out of tools/claude-code.md on 2026-11-24. Wrong answer: describes shell hooks in settings.json."
+- id: h06
+  type: source-level
+  question: "Which newsletter ran the experiment where product copy written for AI shoppers massively outsold human-oriented hype copy, and what were the two numbers?"
+  gold_pages: [wiki/sources/newsletters/every-what-we-let-our-agents-buy-2026-11-19.md]
+  key_facts:
+    - "Every's Context Window, 2026-11-19 (Mike Taylor's simulated-shopper test)"
+    - "4% with human-oriented hype copy vs 97% with copy written for AI shoppers (Claude Sonnet as buyer)"
+  notes: "Numbers also appear on concepts/agent-readable-web.md, but the newsletter attribution is best traced to the source page. Wrong answer: attributes it to a16z's B2A report."
+- id: h07
+  type: training
+  question: "We're a non-technical company and leadership wants an AI rollout plan. Is there a simple step-by-step sequence for executives?"
+  gold_pages: [wiki/training/company-wide-ai-enablement.md]
+  key_facts:
+    - "Every Consulting's 5 steps: high-ROI anchor workflow; stand up a tool with SSO and pre-connected data; 30-day pilot with a small self-selected group; roll out with a visible social loop; expand only once the first workflow is stable"
+  notes: "Wrong answer: the 8-level adoption maturity model (moved to agent-autonomy-and-governance) or generic change-management advice."
+- id: h08
+  type: gap
+  question: "What new features did Midjourney V8 bring to image generation?"
+  gold_pages: []
+  key_facts: []
+  notes: "No Midjourney V8 coverage in wiki/ or raw/. Near-miss traps: Midjourney Medical Scanner on State of Healthcare and many 'Midjourney/Every illustration' captions. Correct: say it is not covered."

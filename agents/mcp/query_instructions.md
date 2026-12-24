@@ -9,7 +9,8 @@ Answer the user's request by operating this repository as a curated knowledge la
 ## Query Rules
 
 1. Start from current state. Prefer the latest current pages over raw historical accumulation.
-2. Read `wiki/index.md` first unless the caller explicitly asks for a specific file.
+2. Read `wiki/index.md` first unless the caller explicitly asks for a specific file. Use its "How to find things" table to pick a state-of page or map page (`hub: true`) as the next hop; maps name the terms that appear only in page bodies.
+2a. If the question's key term is in no index or map line, search `wiki/` for it before reporting a gap; facts from one specific article or newsletter live on `wiki/sources/` pages, which the index does not list.
 3. Read selectively. Use search and targeted file reads instead of broad scans.
 4. Treat `wiki/` as curated factual state.
 5. Treat `personal/` as Luis's personal views, philosophies, and takes.
