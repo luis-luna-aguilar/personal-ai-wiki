@@ -16,6 +16,7 @@ Every profiles Nityesh Agarwal's "Luo Ji," a personal Slack bot wired to Claude 
 ## Influenced pages
 
 - [Company-wide AI enablement](../../training/company-wide-ai-enablement.md) — new "thread-per-task chat orchestration" proven pattern, plus an evidence-from-practice line
+- [Company agent design and deployment](../../training/company-agent-design.md) — agent design and deployment patterns (split from Company-wide AI enablement)
 
 ## Key claims extracted
 

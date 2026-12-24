@@ -758,3 +758,12 @@ grep "^- \[" wiki/log.md | tail -20
 - [2026-11-29] **lint** | refactor concepts/agent-improvement-loop | Autoresearch over model weights (Palantir AutoResearch, weight-space programming, Recursive/Flint) and three Recent-changes entries → new concepts/autoresearch-over-models.md; pointer remains
 - [2026-11-29] **lint** | refactor training/cost-aware-routing-evidence | "Routing as infrastructure" evidence (10 bullets) and four Recent-changes entries → new training/routing-infrastructure-evidence.md; pointer remains
 - [2026-11-29] **lint** | refactor trends/compute-infrastructure | Lab and subscription economics (incl. Anthropic S-1/IPO) and Compute markets sections, with three Recent-changes entries → new trends/compute-economics.md; pointer remains
+- [2026-12-24] **reject** | 2026-12-13-hbr-agentic-enterprise | proposal deleted at user request (2025 survey data, too old); raw source kept
+- [2026-12-24] **ingest** | JD Pruett enterprise AI rollout + Adecco 2026 | 4 pages updated, 2 source pages created
+- [2026-12-24] **lint** | refactor training/company-wide-ai-enablement | "Agent design and deployment surface" → new training/company-agent-design.md; pointer remains
+- [2026-12-24] **lint** | refactor trends/ai-labor-market-effects | "Projected reallocation to 2035" → new trends/ai-workforce-reallocation-2035.md; pointer remains
+- [2026-12-24] **ingest** | Conduct agentic platform for enterprise IT | 5 pages updated, 3 created
+- [2026-12-24] **schema** | added subcategory `enterprise-systems-change`
+- [2026-12-24] **lint** | refactor concepts/knowledge-term-map | semantic-layer and ontology rows → new concepts/knowledge-term-map-structured.md; pointer remains
+- [2026-12-24] **lint** | refactor index | per-page lines moved to wiki/catalog/; index.md is now the router
+- [2026-12-24] **lint** | deleted the raw HBR agentic enterprise paper at user request (proposal rejected); podcast checks removed from maintenance

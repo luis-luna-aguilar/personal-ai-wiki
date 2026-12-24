@@ -1,8 +1,8 @@
 ---
 title: "AI adoption: evidence from practice"
 type: training
-as_of: 2026-11-25
-sources: [every-four-agents, ai-for-boring-businesses, ai-native-organizations-operating-model-2026-05-13, lennysan-netflix-cpto-2026-07-20, ramp-ai-adoption-playbook, vasuman-applied-ai-doesnt-work-2026-09-04, every-ai-sandwich-april-2026, superhuman-autonomous-growth-agent-2026-05-21, latent-space-airbnb-inside-out-ai-2026-10-02, openai-chatgpt-data-agent-2026-09-10, anthropic-working-with-ai-2026-11]
+as_of: 2026-11-26
+sources: [every-four-agents, ai-for-boring-businesses, ai-native-organizations-operating-model-2026-05-13, lennysan-netflix-cpto-2026-07-20, ramp-ai-adoption-playbook, vasuman-applied-ai-doesnt-work-2026-09-04, every-ai-sandwich-april-2026, superhuman-autonomous-growth-agent-2026-05-21, latent-space-airbnb-inside-out-ai-2026-10-02, openai-chatgpt-data-agent-2026-09-10, anthropic-working-with-ai-2026-11, jdpruett-enterprise-ai-rollout-2026-11-26]
 ---
 
 # AI adoption: evidence from practice
@@ -30,6 +30,7 @@ Practice-level case studies behind [Company-wide AI enablement](company-wide-ai-
 
 - **Boulton and Watt** argues operationally complex "boring businesses" such as funeral homes and aesthetic-clinic platforms may be stronger AI targets than software-native demos because software is becoming easier to build while real-world workflow complexity stays scarce. Their examples suggest AI compresses market research and iteration cycles materially, but reliability and integration into live systems remain the hard part. Their receptionist pilot found that customers churned more under AI even when error rates matched humans, reinforcing that perceived tolerance and trust shape adoption.
 - **Netflix CPTO Elizabeth Stone on systems thinking (via Lenny Rachitsky, July 2026).** Systems thinking — seeing across business domains and building shared scaffolding, not just optimizing your own task — is the most important AI-era skill in her framing, and it's learnable: habitually zoom out one level from the specific problem in front of you. Current role confusion ("what is my job anymore?") is a predictable "storming before forming" phase, not a sign of failure. Stone argues today's top AI labs converged on cultural traits (high agency, high talent density, bottom-up thinking) already present in Netflix's early culture; the "keeper's test" (would I fight to keep this person?) is used mainly as an entry point for positive performance conversations, not a firing mechanism. Netflix's AI-competence approach: one cross-level "AI fluency" aspiration rather than a rewritten career ladder per level.
+- **The Fortune 100 accountant (JD Pruett, November 2026).** Working on an AI rollout at a Fortune 100 company, Pruett paired with a sharp, open-minded accountant who knew much of his work was repetitive and wanted to spend time on more valuable things. Asked how AI could make his life easier, he answered: "I lack the time and imagination to redesign my own work. I will tell you what I do but after that I need you to come up with the path forward. Just don't fuck it up." Pruett's reading: even an ideal partner supplies process knowledge, not the redesign, so someone with AI imagination and technical skill has to carry it while keeping his trust. The guidance this supports is on [Company-wide AI enablement](company-wide-ai-enablement.md#large-enterprise-rollout-politics-risk-and-runway).
 
 ### Reorganizing around AI
 
@@ -52,6 +53,7 @@ Concrete mechanisms companies use to grant agents autonomy and to place humans a
 
 ## Recent changes
 
+- [2026-11-26] Added JD Pruett's Fortune 100 accountant case: a willing expert hands over process knowledge but not the redesign of his own work.
 - [2026-11-25] Added "Reorganizing around AI" cases from Anthropic's 58-company customer interviews: three law firms, expert resistance to top-down agents, broadened roles, shared data warehouses, new review and context tasks.
 - [2026-10-19] Added an "Autonomy and org-architecture cases" section moved from [Agents reshape organizations](../trends/agents-reshape-organizations.md): Every's Claudie trust battery, the AI sandwich, Dan Shipper's two-org-models prediction, and Tempo's "AI head of growth" agent.
 - [2026-10-02] Added Airbnb's company-level case: AI resolves about half of support tickets after synthetic-data testing, the Everest context graph cut a new service from 8–9 months to ~6 weeks, and teams organized by outcomes rather than features.
@@ -81,3 +83,4 @@ Concrete mechanisms companies use to grant agents autonomy and to place humans a
 - [Latent Space — Inside-Out AI: Rebuilding Airbnb](../sources/newsletters/latent-space-airbnb-inside-out-ai-2026-10-02.md)
 - [OpenAI — Now everyone can put data to work (Data agent in ChatGPT Work)](../sources/articles/openai-chatgpt-data-agent-2026-09-10.md)
 - [Anthropic — Working with AI (58-company customer interviews)](../sources/articles/anthropic-working-with-ai-2026-11.md)
+- [JD Pruett — thread on the complexity of rolling out AI at scale](../sources/tweets/jdpruett-enterprise-ai-rollout-2026-11-26.md)

@@ -58,3 +58,7 @@
 
 - [2026-06-30] Cursor iOS beta adds mobile launch/control for always-on cloud agents and desktop agents.
 - [2026-07-02] Z.ai launched ZCode for GLM-5.2, a signal that open coding models are building product ecosystems around long-context workflows rather than competing only as checkpoints.
+
+## Archived from current page on 2026-12-24
+
+- [2026-07-02] Fable 5 returned to coding-tool surfaces; Sonnet 5 testing reinforced cost-per-completed-task as a better routing metric than token list price.

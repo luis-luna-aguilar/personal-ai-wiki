@@ -73,14 +73,16 @@ for m in sorted(missing):
     print("   ", m)
 fail |= bool(missing)
 
-idx = (WIKI / "index.md").read_text()
-listed = [WIKI / m for m in LINK.findall(idx)]
+listings = [WIKI / "index.md", *sorted((WIKI / "catalog").glob("*.md"))]
+listed = [f.parent / m for f in listings for m in LINK.findall(f.read_text())]
 newest = max((meta.get(p.resolve(), {}).get("as_of", "") for p in listed), default="")
-idx_asof = fm(idx).get("as_of", "")
+idx_asof = fm((WIKI / "index.md").read_text()).get("as_of", "")
 print(f"3. index as_of {idx_asof}, newest listed page {newest}" + ("  STALE" if idx_asof < newest else ""))
 fail |= idx_asof < newest
 
-size = len(idx.encode())
-note = "  (over ~45 KB: one default agent read stops partway)" if size > 45_000 else ""
-print(f"4. index: {len(idx.splitlines())} lines, {size // 1024} KB, ~{size // 3500}k tokens; hubs: {len(hubs)}{note}")
+over = [f for f in listings if len(f.read_bytes()) > 45_000]
+largest = max(listings, key=lambda f: len(f.read_bytes()))
+print(f"4. index + catalog: {len(listings)} files, largest {rel(largest)} {len(largest.read_bytes()) // 1024} KB; hubs: {len(hubs)}")
+for f in over:
+    print(f"    {rel(f)} is over ~45 KB: one default agent read stops partway")
 sys.exit(1 if fail else 0)

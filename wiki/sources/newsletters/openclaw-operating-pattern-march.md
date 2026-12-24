@@ -16,6 +16,7 @@ This March source cluster is less about one product launch than about a new orga
 
 - [Agents reshape organizations (leverage moves from individual to org)](../../trends/agents-reshape-organizations.md) — early evidence for agent coworkers inside live organizational channels
 - [Company-wide AI enablement](../../training/company-wide-ai-enablement.md) — practical patterns and failure modes for messaging-native agent adoption
+- [Company agent design and deployment](../../training/company-agent-design.md) — agent design and deployment patterns (split from Company-wide AI enablement)
 
 ## Key claims extracted
 

@@ -14,7 +14,7 @@ domains: [training]
 McKinsey Global Institute report by María Jesús Ramírez, Kweilin Ellingrud, Tanguy Catlin, Diego Castresana and Anna Kortis, published 29 September 2026. A ten-year US forecast (to 2035) of how AI, automation and structural trends reallocate work, built on BLS employment projections, Lightcast job postings and MGI's automation and transition-pathway models. Thesis: the US will likely have more jobs than automation removes, so the challenge is mobility, not scarcity; what matters is the quality of the pathway from a declining occupation to a growing one, which skills and barriers (above all credentials) determine. Distinct from the earlier McKinsey podcast ingested as `mckinsey-agentic-org`. Ingested from the web text; the 82-page PDF and technical appendix were not read.
 
 ## Influenced pages
-- [AI labor-market effects](../../trends/ai-labor-market-effects.md) — new "Projected reallocation to 2035" section
+- [AI workforce reallocation to 2035](../../trends/ai-workforce-reallocation-2035.md) — the forecast (split from AI labor-market effects)
 - [AI-native hiring and the junior talent pipeline](../../training/ai-native-hiring-and-junior-talent.md) — skills-based screening bullet; senior-weighted developer demand
 
 ## Key claims extracted

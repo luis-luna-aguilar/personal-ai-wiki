@@ -1,8 +1,8 @@
 ---
 title: Company-wide AI enablement
 type: training
-as_of: 2026-10-14
-sources: [ramp-ai-adoption-playbook, mckinsey-agentic-org, every-ai-autopilot, ai-adoption-is-management, agent-native-organizations-early-april, agent-coworkers-operating-pattern, ai-native-product-building-lessons-late-march, ai-for-boring-businesses, openclaw-operating-pattern-march, ai-work-intensification-march, openclaw-operating-pattern-february, every-ai-sandwich-april-2026, every-four-agents, ainews-2026-04-23, superhuman-2026-04-23, agentic-devops-deep-research, claude-code-product-management-2026-05-01, ai-native-organizations-operating-model-2026-05-13, every-ai-adoption-levels, enterprise-spend-metered-june-2026, ai-strategy-explicit-bets-2026-06, codex-general-work-agents-2026-07, token-tightening-ai-finops-2026-06, efficiencymaxxing-model-routing-2026-07, every-cheap-competence-after-automation-2026-05, slack-agent-native-os-2026-07-29, codex-interview-onboarding-2026-08-06, agents-for-hire-2026-08-11, every-33-questions-executives-2026-08-28, vasuman-applied-ai-doesnt-work-2026-09-04, every-agent-launch-2026-10-06, every-agent-claude-managed-agents-2026-10-08, every-feanixbio-field-report-2026-10-14]
+as_of: 2026-11-26
+sources: [ramp-ai-adoption-playbook, mckinsey-agentic-org, every-ai-autopilot, ai-adoption-is-management, agent-native-organizations-early-april, agent-coworkers-operating-pattern, ai-native-product-building-lessons-late-march, ai-for-boring-businesses, openclaw-operating-pattern-march, ai-work-intensification-march, openclaw-operating-pattern-february, every-ai-sandwich-april-2026, every-four-agents, ainews-2026-04-23, superhuman-2026-04-23, agentic-devops-deep-research, claude-code-product-management-2026-05-01, ai-native-organizations-operating-model-2026-05-13, every-ai-adoption-levels, enterprise-spend-metered-june-2026, ai-strategy-explicit-bets-2026-06, codex-general-work-agents-2026-07, token-tightening-ai-finops-2026-06, efficiencymaxxing-model-routing-2026-07, every-cheap-competence-after-automation-2026-05, slack-agent-native-os-2026-07-29, codex-interview-onboarding-2026-08-06, agents-for-hire-2026-08-11, every-33-questions-executives-2026-08-28, vasuman-applied-ai-doesnt-work-2026-09-04, every-agent-launch-2026-10-06, every-agent-claude-managed-agents-2026-10-08, every-feanixbio-field-report-2026-10-14, jdpruett-enterprise-ai-rollout-2026-11-26, adecco-global-workforce-of-the-future-2026]
 ---
 
 # Company-wide AI enablement
@@ -54,17 +54,7 @@ Source: "AI Is Ready. Organizations Aren't." (Every, June 2026), based on interv
 
 ### Agent design and deployment surface
 
-- **Role-first agent design.** Define the job, required tools, success criteria, and escalation path before expecting the agent to perform like a coworker
-- **Ground on raw artifacts.** When long-running agents lose fidelity through summarization chains, dump source material into shared files and let downstream workers operate from the raw record
-- **Required-reading handbooks.** Agents often need a living role handbook and must explicitly read it at startup; letting them "figure it out" degrades consistency
-- **Messaging-native personal agents.** OpenClaw-style assistants living in WhatsApp, Telegram, Discord, SMS, or Slack reduce activation energy because the agent shows up where people already work and communicate
-- **Thread-per-task chat orchestration.** A concrete implementation pattern for messaging-native agents: map the chat app's own structure onto agent session lifecycle — each top-level channel message starts a new agent session, and each thread reply resumes that same session, so chat history stays attached to the task instead of scattering across tabs or getting buried in a long transcript. Per-channel model routing lets teams send routine work to a cheaper default model and reserve an expensive frontier model for a dedicated channel, with standing instructions (e.g. in CLAUDE.md) for that model to delegate execution to cheaper subagents. Two independent implementations converged on the same shape within the same week in July 2026: Every's open-sourced "Claude Home Base" starter kit (Slack + Claude Code) and Block's Buzz, a general-purpose shared workspace for humans and agents that one early tester called "a Slack clone with a different color."
-- **Terminal and workspace agents for non-engineering roles.** Claude Code and Codex are being used for roadmap drafting, PRD writing, ticket management, GitHub Projects tracking, strategy documentation, inbox cleanup, CRM enrichment, healthcare coordination, and personal knowledge workflows. The category label matters less than whether the work can be represented as durable files, tools, and reviewable artifacts.
-- **Let AI write the agent instructions.** Every found that telling Notion AI what the agent should accomplish and letting it generate the instructions works better than writing detailed step-by-step instructions manually. Over-prescribing ("create a database, then add a relation, then filter by...") tends to confuse the model. State the outcome; let the agent figure out implementation.
-- **Interconnected databases are the agent's brain.** Every's agents work because strategy, calendar, tasks, people, and meeting notes all live in Notion and reference each other. An agent querying isolated tables has no coordination leverage; agents querying an interconnected knowledge graph become genuinely powerful coordinators. This is the [company brain](../concepts/company-brain.md) pattern at a small-company scale.
-- **Start with one durable personal agent role.** Early OpenClaw onboarding guidance reinforces that adoption is easier when each person starts with one persistent, messaging-native agent with a bounded job before expanding into a larger swarm of helpers
-- **Agent-to-agent collaboration in shared channels.** Every's March OpenClaw reporting showed personal agents explaining failures to each other, broadcasting to groups, and operating as named participants in team communication
-- **Proof-based status rules.** A practical reliability pattern from the OpenClaw cluster: agents should not say "done" or "working on it" without concrete evidence such as a process ID, file path, URL, or command output
+How to design and deploy the internal agent itself (role-first design, handbooks, messaging-native and thread-per-task patterns, terminal agents for non-engineers) is on [Company agent design and deployment](company-agent-design.md).
 
 ### Onboarding and culture
 
@@ -74,6 +64,16 @@ Source: "AI Is Ready. Organizations Aren't." (Every, June 2026), based on interv
 - **Concrete example promotion.** A single visible example of someone using AI to rethink the work itself can unlock broader adoption better than generic encouragement to "use AI more"
 - **Interview-driven agent-workspace onboarding.** Rather than copying someone else's agent setup, have the agent interview the new user first — about their work, their needs, and which decisions they want to keep making themselves — then let it propose a workspace structure (pinned threads, file/desktop organization) from those answers. Every's Katie Parrott used this pattern with Codex, then handed the same approach to a colleague to run for herself. The reason it matters: two Every staffers who compared their own hand-built Codex setups found them almost nothing alike — one built on minimal process and reminders, the other on detailed planning and supervision — because a workable setup mirrors how the individual actually works, not a template borrowed from someone else.
 - **Prompt in public with one shared agent.** Every's case for a single Slack agent over one per employee: most AI use is invisible, so colleagues never see the request or the corrections behind a good result. In a public thread they do, and a workflow saved as a skill becomes runnable by anyone (Every's editor's 30,000 copyedits became a "Kate Pass" the whole team uses). At FeanixBio, a 28-person agritech customer, the agent runs daily operations sweeps and condenses agent-bloated threads, but adoption stayed uneven: the CEO stopped delegating his tickets to it over beta-era token cost.
+
+### Large-enterprise rollout: politics, risk and runway
+
+JD Pruett, who has led AI rollouts at organizations of more than 30,000 people, argues that at that scale the obstacle to changing work is never technical; it is always political (thread, November 2026).
+
+- **Involvement is necessary, not sufficient.** The Adecco Group's 2026 survey of 40,500 workers found 96% of those involved in redesigning their work around AI willing to adapt, against 29% of those not involved. Pruett accepts the direction but not the naive reading that involvement buys support: the people put in charge of reorganizing work are also the likeliest to adopt AI anyway (through ability, motivation, pay, or a role with more tedious work), so the gap is partly selection. Vendors underestimate the politics because they mostly talk to those involved people.
+- **Ground game plus top-down cover.** Talking to people directly and building trust with process owners matters, but the only organizations he has seen achieve any degree of AI transformation had strong top-down initiatives (he excludes Bay Area tech startups, where "everyone is under 35 and fiddles with agents in their free time anyway"). "Top-down" here means sponsorship that absorbs risk, not the top-down automation that Anthropic's customer interviews found meeting expert resistance ([Agents reshape organizations](../trends/agents-reshape-organizations.md)).
+- **The real variable is risk, not reluctance.** AI implementations are not software rollouts. They are internal R&D run by departments that have never done R&D: some attempts will fail, and it takes time and a few failures to reach speed and resilience. That needs a dedicated team with a runway of patience and corporate capital, and nobody takes that risk while their normal work is on the line unless leadership has expressly given them cover.
+- **Pair imagination with function depth, and fill gaps from outside.** Leaders fail when they hold either dogma: that outsiders understand nothing about the company, or that insiders cannot think outside the box. Both are partly true in different parts of the same company. Find the people who are imaginative about AI, pair them with people who understand a function deeply, and bring in outside help for what is missing. Even willing experts may not redesign their own work; see the Fortune 100 accountant case on [AI adoption: evidence from practice](ai-adoption-evidence.md#framing-from-practitioners).
+- **Four requirements, varying by person.** Real change needs risk runway, deep process understanding, AI imaginativeness, and trust in the technical implementation. Each person varies on all four, multiplied across a department, which is why ground game alone falls short and why leaving people out of their own work's redesign is also unwise. Balancing the two takes interpersonal tact and technical competence together.
 
 ### Governance and cost routing
 
@@ -96,6 +96,8 @@ Governance patterns (promotion after reliability, trust batteries, the AI-fluenc
 - **AI spend shock on per-token billing.** GitHub Copilot's move from flat $39/month to per-token billing caught teams unprepared — some individual bills hit $3,000+/month. Uber's response: hard cap at $1,500/month per engineer. Cloudflare AI Gateway added model-level and user-level budget enforcement with automatic fallbacks to cheaper models. The pattern: enterprises need spend controls as a first-class operational concern, not an afterthought. (June 2026)
 - **Overcorrecting from tokenmaxxing to blanket token restriction.** The goal is not less AI use; it is better-routed AI use with visible ROI.
 - **Automation without reframing.** Teams speed up existing tasks but never redesign the workflow or ask what new work becomes possible once competent execution is cheap.
+- **Reading worker involvement as buy-in.** Survey gaps such as Adecco's 96% vs 29% are partly selection: the people chosen to redesign work were already the likeliest adopters. Involvement without top-down cover leaves the political obstacle in place.
+- **Running AI as a software rollout.** Treating implementation as deployment rather than R&D, with no dedicated team, failure budget or runway, means nobody will risk their day job on it.
 
 ## Autonomy and humans above the loop
 
@@ -111,6 +113,8 @@ Embedding provider engineers inside customer organizations (the FDE model, inclu
 
 ## Recent changes
 
+- [2026-12-24] Split "Agent design and deployment surface" out to [Company agent design and deployment](company-agent-design.md).
+- [2026-11-26] Added "Large-enterprise rollout: politics, risk and runway" from JD Pruett's thread: the obstacle is political, involvement stats are confounded by selection, top-down cover for an R&D-style team is what works, and four requirements (risk runway, process understanding, AI imaginativeness, trust in the implementation); two matching failure modes.
 - [2026-10-19] Merged Every's 8-level adoption maturity model with the duplicate AI-fluency ladder on [Agent autonomy and governance](agent-autonomy-and-governance.md); the 5-step executive rollout stays here.
 - [2026-10-19] Split the FDE model out to [Forward-deployed engineering](forward-deployed-engineering.md); the autonomy ladder, humans-in/above-the-loop, and governance patterns out to [Agent autonomy and governance](agent-autonomy-and-governance.md); and the cost/model-routing patterns into [Cost-aware AI task routing](cost-aware-ai-task-routing.md).
 - [2026-10-14] Every Agent launched: the buy/build/rent example is no longer "in-progress", and a prompt-in-public shared-agent pattern is added with FeanixBio's uneven-adoption and cost caveat.
@@ -119,11 +123,10 @@ Embedding provider engineers inside customer organizations (the FDE model, inclu
 - [2026-08-28] Added Every's 33-Questions guidance: an explicit 8-level AI-fluency ladder, "pick one platform" as the tool-switching default, route-by-task-novelty token economics, an explicit governance ownership split, and workflow-level (not single-metric) measurement.
 - [2026-08-11] Added buy/build/rent framing for company-wide agents: build in-house, rent the machinery, or buy an agent already living in an existing tool (River, Kai, Every Agent as named examples).
 - [2026-08-06] Added interview-driven agent-workspace onboarding pattern: have the agent interview the new user before proposing a workspace structure, rather than copying someone else's setup.
-- [2026-07-29] Added thread-per-task chat orchestration pattern: chat channels/threads mapped directly onto agent session lifecycle; two independent implementations (Every's Claude Home Base, Block's Buzz) converged on the same shape in the same week.
-- [2026-07-01] Codex/Claude Code coverage expands terminal/workspace agents beyond engineering into inbox, CRM, healthcare coordination, writing, and knowledge-work workflows.
 
 ## See also
 
+- [Company agent design and deployment](company-agent-design.md) — how to design and deploy the company agent itself
 - [Agents reshape organizations](../trends/agents-reshape-organizations.md) — the trend-level organizational evidence (GitHub commit growth, background agents, org redesign) that this page's guidance responds to
 - [AI labor-market effects](../trends/ai-labor-market-effects.md) — macro adoption and labor evidence (Stanford labor data, Ramp's headline numbers, the Anthropic 81K-person survey and internal employment report)
 - [AI adoption: evidence from practice](ai-adoption-evidence.md) — the practice-level case studies behind this page's proven patterns
@@ -167,3 +170,5 @@ Embedding provider engineers inside customer organizations (the FDE model, inclu
 - [Every — Introducing the Every Agent](../sources/newsletters/every-agent-launch-2026-10-06.md)
 - [Every — Why We Handed Our Agent's Infrastructure to Anthropic](../sources/newsletters/every-agent-claude-managed-agents-2026-10-08.md)
 - [Every — How an AI-native agritech startup works with agents in Slack](../sources/newsletters/every-feanixbio-field-report-2026-10-14.md)
+- [JD Pruett — thread on the complexity of rolling out AI at scale](../sources/tweets/jdpruett-enterprise-ai-rollout-2026-11-26.md)
+- [The Adecco Group — Global Workforce of the Future 2026](../sources/articles/adecco-global-workforce-of-the-future-2026.md)

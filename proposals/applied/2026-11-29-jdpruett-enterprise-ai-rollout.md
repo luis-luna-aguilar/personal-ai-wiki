@@ -16,7 +16,7 @@ Rolling out AI in a big company is a political and risk problem, not a technical
 
 [[#Open questions|Open questions: 2 to answer.]]
 
-- [ ] **Approve all** — checking this box approves every item in `## Intended changes` and `## Schema / vocabulary additions` below; the individual boxes may stay empty.
+- [x] **Approve all** — checking this box approves every item in `## Intended changes` and `## Schema / vocabulary additions` below; the individual boxes may stay empty.
 
 ### The source
 JD Pruett, who says he has led AI rollouts at organizations of more than 30,000 people, posted an eight-part thread on X on 26 November 2026 aimed at the many San Francisco startups selling AI into large businesses. He starts from a headline number in the Adecco Group's annual "Global Workforce of the Future" survey: workers involved in redesigning their work around AI are far more willing to adapt (96% in the study; Pruett quotes 95%) than those who are not (29%). He agrees the finding points the right way, then warns against the naive reading that involving people buys their support. The people put in charge of reorganizing work are also the people most likely to adopt AI anyway, so the gap is partly selection. And because startups mostly talk to those involved people, they underestimate what he calls the real obstacle, which is always political, never technical.
@@ -246,4 +246,6 @@ None.
 ## Open questions
 
 - After this change **Company-wide AI enablement** sits at about 124% of the 2,500-word training ceiling (from 104%). Split now? The natural cut is "Agent design and deployment surface" (about 900 words on agent roles, handbooks, messaging-native and thread-per-task patterns), which reads as guidance for whoever builds the internal agent rather than for executives.
+	- Split
 - **AI labor-market effects** goes from 105% to about 113% of its 1,200-word trend ceiling. Split the "Projected reallocation to 2035" section (McKinsey forecast) into its own trend page?
+	- Split

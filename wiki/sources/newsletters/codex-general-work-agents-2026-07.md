@@ -16,7 +16,7 @@ Every describes Codex as an adaptive workspace for nontechnical builders, with e
 - [Codex](../../tools/codex.md) — nontechnical work examples
 - [Claude Code](../../tools/claude-code.md) — general harness positioning
 - [State of Computer Use](../../state-of/computer-use.md) — developer-facing agents used for broader work
-- [Company-wide AI enablement](../../training/company-wide-ai-enablement.md) — category-boundary guidance
+- [Company agent design and deployment](../../training/company-agent-design.md) — agent design and deployment patterns (split from Company-wide AI enablement): category-boundary guidance
 
 ## Key claims extracted
 - Codex is being used for inbox, CRM, healthcare coordination, writing, meeting, and personal knowledge workflows.

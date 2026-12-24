@@ -3,8 +3,8 @@ title: Knowledge layer
 type: concept
 domains: [agents]
 tags: [agentic, knowledge-cluster]
-as_of: 2026-11-07
-sources: [knowledge-layer-architecture, llm-wikis-paperwiki-2026-07-06, ainews-not-much-happened-2026-07-02, agent-memory-systems-layer-2026-06, karpathy-llm-wiki-gist, rvaniaaaa-second-brain-compiler-2026-08-20, eugenalpeza-fde-boom-product-gap-2026-09-29, anthropic-components-of-agent-memory-2026-11]
+as_of: 2026-12-10
+sources: [knowledge-layer-architecture, llm-wikis-paperwiki-2026-07-06, ainews-not-much-happened-2026-07-02, agent-memory-systems-layer-2026-06, karpathy-llm-wiki-gist, rvaniaaaa-second-brain-compiler-2026-08-20, eugenalpeza-fde-boom-product-gap-2026-09-29, anthropic-components-of-agent-memory-2026-11, conduct-company-site-2026-12]
 ---
 
 # Knowledge layer
@@ -13,7 +13,7 @@ A knowledge layer is a compiled, maintained context surface that sits between ra
 
 ## Also called
 
-LLM wiki (Karpathy's name for the pattern), second brain (personal scope), PaperWiki (a research instance), wiki memory, maintained context surface. Not the same as a product's "knowledge base" feature, which is a document store rather than a compiled layer.
+LLM wiki (Karpathy's name for the pattern), second brain (personal scope), PaperWiki (a research instance), wiki memory, maintained context surface, living map (Conduct's marketing name, enterprise-system scope). Not the same as a product's "knowledge base" feature, which is a document store rather than a compiled layer.
 
 ## Current status (as of 2026-11-07)
 

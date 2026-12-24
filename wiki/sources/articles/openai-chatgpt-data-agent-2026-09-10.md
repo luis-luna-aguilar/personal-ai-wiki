@@ -17,7 +17,7 @@ OpenAI's launch post for the Data agent in ChatGPT Work, a plugin that turns pla
 - [Semantic layer](../../concepts/semantic-layer.md) — first mainstream consumer of semantic layers, with permission enforcement
 - [Codex](../../tools/codex.md) — Data agent bullet in the ChatGPT Work section
 - [AI adoption: evidence from practice](../../training/ai-adoption-evidence.md) — OpenAI's internal self-serve analytics case
-- [Knowledge term map](../../concepts/knowledge-term-map.md) — "Genie Ontology" mapped to the semantic layer as a vendor term
+- [Knowledge term map](../../concepts/knowledge-term-map-structured.md) — "Genie Ontology" mapped to the semantic layer as a vendor term
 
 ## Key claims extracted
 - Listed as "Data" in the ChatGPT Work Plugins directory; invoked with `@Data`; admins enable it and the data-source plugins under Workspace settings > Plugins

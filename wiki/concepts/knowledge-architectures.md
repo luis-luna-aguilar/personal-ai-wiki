@@ -4,8 +4,8 @@ type: concept
 domains: [agents]
 tags: [knowledge-cluster]
 hub: true
-as_of: 2026-11-24
-sources: [knowledge-layer-architecture, llm-wikis-paperwiki-2026-07-06, agent-memory-systems-layer-2026-06, femke-plantinga-company-brains-2026-08-27, ontologies-agentic-systems-2026-07-30, dhravyashah-supermemory-company-brain-2026-07-28, posthog-semantic-layer-2026-08-21, deeplethe-utopia-2026-09-09, helixdb-helix-foundry-2026-10-19, cognition-agent-memory-repo-2026-10, latent-space-airbnb-inside-out-ai-2026-10-02, fabio-rovai-open-ontologies-2026-10-28, thorstenball-how-i-work-with-agents-2026-10-25, asymptote-labs-agent-beacon, hwchase17-knowledge-factory-2026-11-21]
+as_of: 2026-12-10
+sources: [knowledge-layer-architecture, llm-wikis-paperwiki-2026-07-06, agent-memory-systems-layer-2026-06, femke-plantinga-company-brains-2026-08-27, ontologies-agentic-systems-2026-07-30, dhravyashah-supermemory-company-brain-2026-07-28, posthog-semantic-layer-2026-08-21, deeplethe-utopia-2026-09-09, helixdb-helix-foundry-2026-10-19, cognition-agent-memory-repo-2026-10, latent-space-airbnb-inside-out-ai-2026-10-02, fabio-rovai-open-ontologies-2026-10-28, thorstenball-how-i-work-with-agents-2026-10-25, asymptote-labs-agent-beacon, hwchase17-knowledge-factory-2026-11-21, conduct-company-site-2026-12]
 ---
 
 # Knowledge architectures
@@ -24,7 +24,7 @@ Every system in this cluster can be placed by asking three questions:
 
 | Canonical page | Scope | What it holds | Who writes it | Examples tracked |
 |---|---|---|---|---|
-| [Knowledge layer](knowledge-layer.md) | one person or one team | compiled documents: summaries, entity and concept pages, an index, a log | an agent compiles; a human curates the schema and reviews | LLM Wiki, PaperWiki, [OpenWiki](../tools/openwiki.md) |
+| [Knowledge layer](knowledge-layer.md) | one person or one team | compiled documents: summaries, entity and concept pages, an index, a log | an agent compiles; a human curates the schema and reviews | LLM Wiki, PaperWiki, [OpenWiki](../tools/openwiki.md), [Conduct](../tools/conduct.md) (enterprise systems) |
 | [Agent memory](agent-memory.md) | one agent, or one user's agents | episodic facts, preferences, and outcomes extracted from past sessions, managed as a lifecycle (extract, dedupe, reconcile, scope, expire) | the agent, under governed write rules | [Beacon](../tools/beacon.md), Supermemory, Engram, mem0, Letta, Cognition's Agent Memory Repo |
 | [Company brain](company-brain.md) | the organization | a *system*, not one store: a knowledge layer plus agent memory plus tool access plus a refresh loop that pulls signals, prunes, and answers | hybrid; agents draft, humans gate rule changes | GBrain, Slite Agent, Gorgias Cortex, Lovable capabilities, Cloudflare OS, Supermemory Company Brain, Airbnb Everest, Amp's shared threads, LangChain's knowledge factory |
 | [Semantic layer](semantic-layer.md) | the organization's data | definitions only: what each metric means, which tables to trust, how sources join, on top of an existing warehouse with no data copied | agents propose, humans approve; edits reset approval | PostHog semantic layer |
@@ -35,7 +35,7 @@ The data-workspace row is a variant of the semantic layer: both give agents one 
 
 ## Term map
 
-The table that maps every term seen in sources (second brain, LLM wiki, context graph, memory repo, dreaming, ContextOps, world model, and the rest) to its canonical page lives on its own page, [Knowledge term map](knowledge-term-map.md). Look a term up there before proposing a page, tag, or subcategory: an alias updates the canonical page's `## Also called` line and adds a term-map row, and only a new row in the matrix above justifies a new page.
+The table that maps every term seen in sources (second brain, LLM wiki, context graph, memory repo, dreaming, ContextOps, world model, and the rest) to its canonical page lives on its own pages, [Knowledge term map](knowledge-term-map.md) and its [semantic layer and ontology rows](knowledge-term-map-structured.md). Look a term up there before proposing a page, tag, or subcategory: an alias updates the canonical page's `## Also called` line and adds a term-map row, and only a new row in the matrix above justifies a new page.
 
 ## How to use this page
 

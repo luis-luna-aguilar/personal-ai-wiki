@@ -6,7 +6,7 @@ Subcategories group tools, models, and workflows into cohorts of comparable thin
 
 ## Current subcategories
 
-Declared slugs: `spec-driven-development`, `agentic-coding-workspace`, `agent-orchestration`, `coding-model`, `frontier-model`, `open-weight-model`, `legal-ai`, `agentic-devops`, `computer-use`, `ai-assistant`, `terminal-coding-agent`, `agent-toolkits`, `agentic-orchestration-patterns`, `agent-native-documents`, `autonomous-research-agent`, `image-generation-model`, `agent-framework`, `science-agent-platform`, `formal-verification`, `speech-to-text`, `voice-models`, `ai-video-generation`, `ai-avatar-video`, `ui-generation`, `document-intelligence`, `healthcare-ai`, `finance-ai`, `deep-research-tool`, `utility-model`, `visual-design-prototyping`, `agent-eval-tooling`, `ai-music-generation`, `agent-sandbox-infra`, `coding-discipline-skill`, `knowledge-platform`, `web-data-extraction`, `domain-specialized-model`, `small-model`, `ai-e2e-testing`, `decision-model`, `vector-graphics-model`, `ai-code-review`, `runtime-security`
+Declared slugs: `spec-driven-development`, `agentic-coding-workspace`, `agent-orchestration`, `coding-model`, `frontier-model`, `open-weight-model`, `legal-ai`, `agentic-devops`, `computer-use`, `ai-assistant`, `terminal-coding-agent`, `agent-toolkits`, `agentic-orchestration-patterns`, `agent-native-documents`, `autonomous-research-agent`, `image-generation-model`, `agent-framework`, `science-agent-platform`, `formal-verification`, `speech-to-text`, `voice-models`, `ai-video-generation`, `ai-avatar-video`, `ui-generation`, `document-intelligence`, `healthcare-ai`, `finance-ai`, `deep-research-tool`, `utility-model`, `visual-design-prototyping`, `agent-eval-tooling`, `ai-music-generation`, `agent-sandbox-infra`, `coding-discipline-skill`, `knowledge-platform`, `web-data-extraction`, `domain-specialized-model`, `small-model`, `ai-e2e-testing`, `decision-model`, `vector-graphics-model`, `ai-code-review`, `runtime-security`, `enterprise-systems-change`
 
 ### spec-driven-development
 - **Parent domain(s):** coding
@@ -265,6 +265,12 @@ Declared slugs: `spec-driven-development`, `agentic-coding-workspace`, `agent-or
 - **Applies to types:** tool
 - **Definition:** Tools that protect running production systems in place — blocking exploit behavior, enforcing least-privilege policy, or attesting what protections are loaded — as distinct from scanners that find vulnerabilities and sandboxes that isolate agents.
 - **Examples:** [Shirudo](../tools/shirudo.md)
+
+### enterprise-systems-change
+- **Parent domain(s):** coding, agents
+- **Applies to types:** tool
+- **Definition:** Agents and platforms that change the custom code and configuration inside a company's systems of record (ERP, CRM, and the systems around them), grounded in a map of what existing customizations do, with approval-gated writes to development systems. Distinct from `agentic-devops` (infrastructure provisioning, deployment and post-deploy verification), `spec-driven-development` (spec-first tools for general coding agents), and `knowledge-platform` (products whose core job is the knowledge store itself).
+- **Examples:** [Conduct](../tools/conduct.md)
 
 ### Format
 
