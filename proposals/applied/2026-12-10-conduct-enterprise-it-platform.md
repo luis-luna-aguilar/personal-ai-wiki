@@ -21,7 +21,7 @@ Conduct's bet is that AI made writing enterprise code cheap but not the slow par
 
 [[#Open questions|Open questions: 2 to answer.]]
 
-- [ ] **Approve all** — checking this box approves every item in `## Intended changes` and `## Schema / vocabulary additions` below; the individual boxes may stay empty.
+- [x] **Approve all** — checking this box approves every item in `## Intended changes` and `## Schema / vocabulary additions` below; the individual boxes may stay empty.
 
 ### The source
 Conduct is a London company founded in 2024 by JP Haas, Philipp Höfer and Henry Thompson, who met at Palantir. On 10 December 2026 it announced a $100M Series B at a $1.35B post-money valuation, led by ICONIQ, with Index Ventures and Creandum investing again. That came less than six months after a $60M Series A in June 2026, which Index and ICONIQ co-led and in which SAP was a strategic investor. Conduct says revenue grew 25x since January. Several Fortune 500 companies have signed multi-year contracts worth more than $1M a year, and the team has quadrupled. Named customers include Rio Tinto, Continental, DHL, Daimler Truck and Heidelberg Materials. SAP, PwC, BCG and NTT DATA Business Solutions are partners.
@@ -257,4 +257,6 @@ State of Coding line: `*(as_of: 2026-12-10)*`. Page count +3 (one tool page, two
 ## Open questions
 
 1. A new subcategory and State of Coding section with one member: approve it (my recommendation, since the category is distinct and well funded), or file Conduct under `agentic-devops` with no new section?
+	1. Approved
 2. Should Conduct also appear on **State of Agents** (its `domains` include `agents`), or is the State of Coding line enough? I assumed State of Coding only.
+	1. Assumed

@@ -3,8 +3,8 @@ title: Knowledge term map
 type: concept
 domains: [agents]
 tags: [knowledge-cluster]
-as_of: 2026-11-21
-sources: [llm-wikis-paperwiki-2026-07-06, agent-memory-systems-layer-2026-06, femke-plantinga-company-brains-2026-08-27, ontologies-agentic-systems-2026-07-30, posthog-semantic-layer-2026-08-21, deeplethe-utopia-2026-09-09, helixdb-helix-foundry-2026-10-19, cognition-agent-memory-repo-2026-10, ainews-devin-dreaming-2026-10-06, latent-space-airbnb-inside-out-ai-2026-10-02, every-agent-claude-managed-agents-2026-10-08, latent-space-runway-worldprompt-2026-09-25, eugenalpeza-fde-boom-product-gap-2026-09-29, thorstenball-how-i-work-with-agents-2026-10-25, palantir-autoresearch-fine-tuning-ontology-2026-10-24, tamaratran-fast-jev-compaction, anthropic-components-of-agent-memory-2026-11, openai-chatgpt-data-agent-2026-09-10, hwchase17-knowledge-factory-2026-11-21]
+as_of: 2026-12-10
+sources: [llm-wikis-paperwiki-2026-07-06, agent-memory-systems-layer-2026-06, femke-plantinga-company-brains-2026-08-27, ontologies-agentic-systems-2026-07-30, posthog-semantic-layer-2026-08-21, deeplethe-utopia-2026-09-09, helixdb-helix-foundry-2026-10-19, cognition-agent-memory-repo-2026-10, ainews-devin-dreaming-2026-10-06, latent-space-airbnb-inside-out-ai-2026-10-02, every-agent-claude-managed-agents-2026-10-08, latent-space-runway-worldprompt-2026-09-25, eugenalpeza-fde-boom-product-gap-2026-09-29, thorstenball-how-i-work-with-agents-2026-10-25, palantir-autoresearch-fine-tuning-ontology-2026-10-24, tamaratran-fast-jev-compaction, anthropic-components-of-agent-memory-2026-11, openai-chatgpt-data-agent-2026-09-10, hwchase17-knowledge-factory-2026-11-21, conduct-company-site-2026-12]
 ---
 
 # Knowledge term map
@@ -21,6 +21,7 @@ The lookup table for the knowledge, memory, company-brain, and ontology cluster:
 | LLM wiki, PaperWiki | Knowledge layer | Karpathy's name for the pattern and a research instance of it |
 | knowledge base | depends on use | as a product feature (a Notion workspace, a support KB) it is a document store, not a concept; as a pattern it is a knowledge layer. Concept pages say which |
 | wiki memory, maintained context surface | Knowledge layer | descriptive phrasings from newsletter coverage |
+| living map (Conduct), system context | Knowledge layer (enterprise-system scope) | Conduct's marketing name for a compiled map of a company's ERP custom code, configuration and processes that its change agents read; a knowledge layer over code, like OpenWiki, not a company brain |
 | company brain, org brain, GBrain, "the agent's brain" | Company brain | the organization-scope system |
 | content brain, brand brain | Company brain (function scope) | a company brain limited to one function, for example marketing |
 | context graph, organizational context graph | Company brain | Airbnb's name for Everest, an organization-wide graph of codebase and project context that agents and engineers query. Not the same as "knowledge graph" below, which is a data structure; a context graph names the organization-scope system |
@@ -38,16 +39,7 @@ The lookup table for the knowledge, memory, company-brain, and ontology cluster:
 
 ### Semantic layer and ontology
 
-| Term seen in sources | Maps to | Note |
-|---|---|---|
-| context warehouse | Semantic layer | PostHog's product name for the store its semantic layer sits on; a vendor term, not a concept |
-| metrics layer, governed metric catalog | Semantic layer | aliases |
-| Genie Ontology (Databricks) | Semantic layer (vendor term) | Databricks' name for the self-maintained business-semantics context layer under Genie One ([Databricks](../tools/databricks.md)). OpenAI's Data agent reads it alongside dbt and Snowflake Horizon as a source of metric and business definitions, which is the semantic layer's job; nothing recorded gives it machine-checked rules, so it is not the ontology row's sense |
-| ontology, neurosymbolic AI, OWL/RDF guardrails | Ontologies as agent guardrails | the formal rule layer |
-| Neo4j's "semantic layer" | Ontologies as agent guardrails | Emil Eifrem uses "semantic layer" for a shared ontology substrate that agents consume. It is not the metric-definition [semantic layer](semantic-layer.md) above; the collision is noted on both pages |
-| knowledge graph | a data structure, not a concept | used by company brains (Zep/Graphiti), by ontology engines ([Utopia](../tools/utopia.md)), by personal assistants ([Amazon Quick](../tools/amazon-quick.md)), and by local data workspaces ([Helix Foundry](../tools/helix-foundry.md)). Link to the page whose system uses it |
-| "one ontology" over company data, local-first data workspace | Semantic layer, local data-workspace variant | Helix Foundry's marketing term for the model it suggests by matching the same customers and records across connected sources. It has no axioms or machine-checked rules, so it is not the ontology row's sense; it is the matrix's data-workspace variant of the semantic layer. See [Helix Foundry](../tools/helix-foundry.md) |
-| Fine-Tuning Ontology | not a knowledge architecture | Palantir's name for a versioned registry of training datasets, training recipes, and model weights with lineage and access controls, produced by [Palantir AutoResearch](../tools/palantir-autoresearch.md). It stores training assets, not knowledge for agents to read, and has no machine-checked rules, so it is not the ontology row's sense; a vendor name only. It is built on the Palantir Foundry Ontology (object types and links over ERP, MES and CRM records), which is the sense of the "one ontology" row above at organization scope |
+Terms for metric definitions, ontologies, knowledge graphs and the like are on [Knowledge term map: semantic layer and ontology](knowledge-term-map-structured.md).
 
 ### Practices, mechanisms, and outside senses
 
@@ -66,16 +58,15 @@ The lookup table for the knowledge, memory, company-brain, and ontology cluster:
 
 ## Recent changes
 
+- [2026-12-24] Split the semantic-layer and ontology rows out to [Knowledge term map: semantic layer and ontology](knowledge-term-map-structured.md).
+- [2026-12-10] Mapped Conduct's "living map" to Knowledge layer (enterprise-system scope).
 - [2026-11-24] Mapped "context editing", "compaction" and "mutable agent state" to the new [Context editing](context-editing.md) page, outside the cluster, after its split from Agent memory.
 - [2026-11-23] Page created, split out of [Knowledge architectures](knowledge-architectures.md)'s "Term map" section.
 - [2026-11-21] Mapped "knowledge factory" and "curator agent" (LangChain, Harrison Chase) to Company brain as names for its agent-run refresh loop.
 - [2026-10-25] Mapped "company memory" (Amp's shared, commit-linked agent threads) to Company brain.
-- [2026-10-24] Recorded Palantir's "Fine-Tuning Ontology" as a vendor name for a registry of training datasets, recipes, and weights, outside this cluster and not the ontology row's sense.
-- [2026-10-19] Mapped Helix Foundry's "one ontology" to the semantic layer's local data-workspace variant rather than to the ontology row, and added Helix Foundry to the knowledge-graph row.
 - [2026-10-08] Mapped "company agent" (Every Agent) to Multiplayer AI, outside the cluster, with its memory part pointed at Agent memory.
 - [2026-10-06] Mapped "memory repo / Agent Memory Repo" and "dreaming / dreams" (Cognition's Devin Dreaming, Anthropic's Managed Agents Dreams) to Agent memory.
 - [2026-10-02] Added "context graph" (Airbnb's Everest) as a Company brain alias.
-- [2026-09-29] Mapped "ContextOps" (Edra) to the Knowledge layer as a maintenance practice for owner-approved, versioned agent procedures, not a new store.
 
 ## Sources
 

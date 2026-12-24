@@ -17,6 +17,7 @@ Every's Brandon Gell (COO) and Austin Tedesco (head of growth) walkthrough of fo
 
 - [AI adoption: evidence from practice](../../training/ai-adoption-evidence.md) — four-agent case study
 - [Company-wide AI enablement](../../training/company-wide-ai-enablement.md) — two proven patterns added
+- [Company agent design and deployment](../../training/company-agent-design.md) — agent design and deployment patterns (split from Company-wide AI enablement)
 
 ## Key claims extracted
 

@@ -13,7 +13,7 @@ This source summary groups a late-March cluster on building products with AI. Th
 
 ## Influenced pages
 
-- [Company-wide AI enablement](../../training/company-wide-ai-enablement.md) — adds practical guidance on persistence, architecture, and the gap between prototypes and reliable products
+- [Company agent design and deployment](../../training/company-agent-design.md) — agent design and deployment patterns (split from Company-wide AI enablement): adds practical guidance on persistence, architecture, and the gap between prototypes and reliable products
 
 ## Key claims extracted
 

@@ -59,7 +59,7 @@ The paper sorts training methods into three plain jobs:
 - [State of Agents](../../state-of/agents.md) — new line under Autonomous research agents
 - [Autoresearch over models and AI research](../../concepts/autoresearch-over-models.md) — autoresearch over model weights (moved from Agent improvement loop)
 - [Proprietary data becomes model moat](../../trends/proprietary-data-becomes-model-moat.md) — productized example of the flywheel
-- [Knowledge term map](../../concepts/knowledge-term-map.md) — "Fine-Tuning Ontology" recorded as a vendor name outside the cluster
+- [Knowledge term map](../../concepts/knowledge-term-map-structured.md) — "Fine-Tuning Ontology" recorded as a vendor name outside the cluster
 
 ## Key claims extracted
 

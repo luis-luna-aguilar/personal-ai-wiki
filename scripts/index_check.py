@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-index_check.py — verify wiki/index.md lists every page under wiki/
+index_check.py — verify wiki/index.md plus wiki/catalog/ list every page under wiki/
 
 Reports:
   - Pages on disk that are NOT in index.md (missing from index)
@@ -17,7 +17,7 @@ from pathlib import Path
 WIKI_ROOT = Path(__file__).parent.parent / "wiki"
 INDEX_FILE = WIKI_ROOT / "index.md"
 
-IGNORED_DIRS = {"history", "_schema", "sources"}
+IGNORED_DIRS = {"history", "_schema", "sources", "catalog"}
 IGNORED_FILES = {"index.md", "log.md"}
 
 
@@ -35,14 +35,16 @@ def collect_disk_pages():
 
 
 def collect_index_pages():
-    """Extract all relative .md links from index.md."""
+    """Extract all relative .md links from index.md and the catalog files."""
     pages = set()
-    text = INDEX_FILE.read_text(encoding="utf-8")
-    for match in re.finditer(r"\[.*?\]\(([^)]+\.md)\)", text):
-        href = match.group(1)
-        # Normalise: strip leading ./ if present
-        href = href.lstrip("./")
-        pages.add(href)
+    root = WIKI_ROOT.resolve()
+    for listing in [INDEX_FILE, *sorted((WIKI_ROOT / "catalog").glob("*.md"))]:
+        text = listing.read_text(encoding="utf-8")
+        for match in re.finditer(r"\[.*?\]\(([^)]+\.md)\)", text):
+            target = (listing.parent / match.group(1)).resolve()
+            rel = target.relative_to(root).as_posix()
+            if rel != "index.md" and not rel.startswith("catalog/"):
+                pages.add(rel)
     return pages
 
 
@@ -50,7 +52,11 @@ def main():
     disk = collect_disk_pages()
     indexed = collect_index_pages()
 
-    missing_from_index = sorted(disk - indexed)
+    router = INDEX_FILE.read_text(encoding="utf-8")
+    catalog = {f"catalog/{f.name}" for f in (WIKI_ROOT / "catalog").glob("*.md")}
+    unlinked = {c for c in catalog if f"({c})" not in router}
+
+    missing_from_index = sorted((disk - indexed) | unlinked)
     stale_in_index = sorted(indexed - disk)
 
     ok = True

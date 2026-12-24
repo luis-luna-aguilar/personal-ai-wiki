@@ -35,7 +35,7 @@ import sys
 
 from _lib import WIKI_ROOT, iter_pages, load_config, require_config  # type: ignore
 
-IGNORED_DIRS = {"history", "_schema", "sources"}
+IGNORED_DIRS = {"history", "_schema", "sources", "catalog"}
 IGNORED_FILES = {"index.md", "log.md"}
 
 H2_RE = re.compile(r"^## (.+?)\s*$", re.MULTILINE)

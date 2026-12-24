@@ -15,7 +15,7 @@ This is a personal knowledge base that tracks the fast-moving AI landscape: tool
 5. **Reuse over fragmentation.** Prefer updating existing pages to creating new ones. Most sources update 3–8 existing pages and create 0–1 new ones.
 6. **Ambiguity is valid.** Subcategories can have multiple top players. Do not force a single winner unless the sources clearly support one.
 7. **Dry-run by default.** Never write to `wiki/` directly in response to a new source. Always write a proposal to `proposals/` first and wait for user approval.
-8. **Token efficiency.** Do not read `wiki/history/` unless asked. Do not walk the whole wiki — use `wiki/index.md` to find the right pages.
+8. **Token efficiency.** Do not read `wiki/history/` unless asked. Do not walk the whole wiki — use `wiki/index.md` and the catalog file it points to.
 9. **Use Claude Code's or Codex's native search tools** (Grep, Glob, Read). Do not build or use a custom search CLI.
 10. **Prefer the substantive source.** If a tweet mainly points to a linked article, paper, repo, or similar fuller source, ingest the fuller source and ignore the tweet unless the tweet adds unique information.
 11. **State-of claims are replaceable.** When a source changes who leads a subcategory, update the current state-of page to reflect the new leader set rather than accumulating stale "best" claims. Preserve the change in `## Recent changes` (and `wiki/history/` if needed), and keep multiple leaders only when the source-backed current state is genuinely ambiguous.
@@ -29,7 +29,8 @@ raw/                       # Immutable sources. You READ but never modify.
   assets/                  # Images from Obsidian Web Clipper / fetch_url.py
 
 wiki/                      # You own this. Current state.
-  index.md                 # Catalog of all wiki pages. Read this first on every query.
+  index.md                 # Router: maps, state-of, links to the catalogs. Read this first on every query.
+  catalog/                 # One line per page, split by type. index.md links each file.
   log.md                   # Chronological append-only record.
   state-of/                # Dashboards per domain. Read-me-first pages.
   models/                  # One page per foundation model.
@@ -80,7 +81,7 @@ Four files in `wiki/_schema/` define the valid terms:
 
 Sources coin terms faster than the field settles them, and several different things get the same name ("second brain", "company brain", "knowledge base", "world model"). The wiki does not record every coinage as a concept. Rules:
 
-- **Hub pages own the vocabulary of a cluster.** Where several concept pages describe overlapping ideas, one hub page holds the disambiguation: a matrix of the axes that separate the ideas, one canonical page per cell, and a table mapping every term seen in sources to its canonical page. The first hub is [`concepts/knowledge-architectures.md`](wiki/concepts/knowledge-architectures.md) for the knowledge, memory, brain, ontology, and semantic-layer cluster; its term table lives on the companion page [`concepts/knowledge-term-map.md`](wiki/concepts/knowledge-term-map.md), split out when the hub outgrew its length ceiling. A hub's term table may live on such a companion page; it still counts as the hub's mapping table. Create a hub only when three or more concept pages overlap; propose it like any new page.
+- **Hub pages own the vocabulary of a cluster.** Where several concept pages describe overlapping ideas, one hub page holds the disambiguation: a matrix of the axes that separate the ideas, one canonical page per cell, and a table mapping every term seen in sources to its canonical page. The first hub is [`concepts/knowledge-architectures.md`](wiki/concepts/knowledge-architectures.md) for the knowledge, memory, brain, ontology, and semantic-layer cluster; its term table lives on the companion page [`concepts/knowledge-term-map.md`](wiki/concepts/knowledge-term-map.md), split out when the hub outgrew its length ceiling, with the semantic-layer and ontology rows on [`concepts/knowledge-term-map-structured.md`](wiki/concepts/knowledge-term-map-structured.md). A hub's term table may live on such a companion page; it still counts as the hub's mapping table. Create a hub only when three or more concept pages overlap; propose it like any new page.
 - **Map before you create.** When a source uses a term in a cluster that has a hub, find the term in the hub's mapping table before proposing a page, tag, or subcategory. If the term is an alias, update the canonical page and add the alias to its `## Also called` line. If the term is a new cell in the matrix, the proposal must add the row to the hub in the same change. Never leave a term unmapped.
 - **`## Also called` is the alias list.** Canonical pages in a cluster carry a one-line `## Also called` section directly under the definition paragraph, listing the aliases sources use and, where an alias narrows scope, the scope in parentheses ("second brain (personal scope)"). Aliases never get their own page.
 - **Pairwise "this vs that" sentences are not a substitute for the hub.** A `## Related` line may say how two pages differ, but it must agree with the hub. When a Related line and the hub disagree, the hub wins and the Related line is fixed.
@@ -125,7 +126,7 @@ sources: [claude-opus-46-launch, swe-bench-april]   # IDs matching files in wiki
 
 ### Internal links
 
-- `wiki/index.md` uses relative Markdown links, for example `[tools/claude-code](tools/claude-code.md)`.
+- `wiki/index.md` and `wiki/catalog/*.md` use relative Markdown links, for example `[tools/claude-code](../tools/claude-code.md)` from a catalog file.
 - Page bodies should use relative Markdown links that resolve from the current file's directory, for example `[Claude Code](../tools/claude-code.md)` from a state-of page.
 - Do not add editor-specific wiki link syntax in page bodies. `scripts/link_check.py` reports that syntax as invalid.
 
@@ -249,6 +250,8 @@ The word targets above (150–300 words for routine pages) are writing targets. 
 5. **The body ceiling for the page's type** (`body_word_ceiling`): concept/trend 1,200; tool/model/benchmark 1,500; workflow and state-of 2,000; training 2,500. Body words exclude frontmatter, Recent changes, Sources, Related, and See also. Up to `warn_tolerance` (110%) of the ceiling is only a warning and needs no split. Above it, the page is a split candidate. Past `split_required_ratio` (150%), the split is required (see below).
 6. **A training page that covers more than one function or audience.** Cut along the "function-specific training guidance" page shape: one page per function or audience. This rule comes before the word ceiling. A training page over its ceiling is split by audience first. A proposal must not add a second function's or audience's guidance to a training page; it creates or updates that audience's page instead.
 
+**Length never blocks ingestion.** Page length decides how content is organized, never whether it gets in. It is not a reason to reject, skip, defer or hesitate over a source, to recommend `skip` or `lightweight ingest` in a triage, or to leave out, compress or cut content that would otherwise be worth adding. Decide what to ingest on its value alone, then place it: if a page gets too long, split or restructure it under the rules in this section. Dividing pages is routine upkeep, not a cost of the proposal.
+
 **Required splits.** When a proposal would leave a page above 150% of its body ceiling (whether it pushes the page past that point or the page is already past it), the split is not an open question. It is its own checkbox in `## Intended changes`, `- [ ] **Split** wiki/<origin>.md → wiki/<new>.md`, with full drafts of the new page and the origin page's pointer under `## Page drafts`, following the procedure below. Approve-all includes it; the reviewer can still decline it by approving items individually. Pages above 110% but at or under 150% keep the old behaviour: the proposal offers the split in Open questions. The same applies to a training page that covers more than one audience: its audience split is a required Split item.
 
 **How to split (the procedure the two precedents settled on — `concepts/mcp` → `concepts/company-brain`, `trends/ai-in-science` → `trends/ai-in-mathematics`):**
@@ -257,7 +260,7 @@ The word targets above (150–300 words for routine pages) are writing targets. 
 - The new page gets its own frontmatter, with `as_of` set to the newest source-backed claim that moved, and `sources:` limited to the sources that back the moved content.
 - The origin page keeps a one-paragraph pointer where the content used to be, recomputes its `as_of` from the content that remains, and gets a Recent-changes entry naming the split. Recent-changes entries about the moved content move with it (spill the origin page's cap from the live list afterwards, as usual).
 - Every source page whose Influenced-pages list named the origin page for the moved content is re-pointed to the new page.
-- `wiki/index.md` gains the new page and its count moves; state-of pages and maps that listed the origin page are checked for lines that should now point at the new page, and the new page gets its own map line.
+- The matching `wiki/catalog/` file gains the new page and the count in `wiki/index.md` moves; state-of pages and maps that listed the origin page are checked for lines that should now point at the new page, and the new page gets its own map line.
 - Run `scripts/link_check.py` and `scripts/page_length.py` on both pages before reporting done.
 
 `"check page length"` / `"split candidates"` runs the lint. The script reports; it never splits. Findings are marked `[warn]` (within 110%), plain (split candidate), or `split required` (above 150%). Only non-warning findings make the script exit 1. Splitting below 150% is a judgment call the user makes from the report or from a proposal's Open questions. Above 150%, the next proposal that touches the page must include the split as a checkbox item.
@@ -269,6 +272,7 @@ Between `wiki/index.md` and the pages sits a middle layer: the state-of dashboar
 - Current maps: [`concepts/agent-design-map.md`](wiki/concepts/agent-design-map.md), [`concepts/evals-and-benchmarks-map.md`](wiki/concepts/evals-and-benchmarks-map.md), [`concepts/model-research-map.md`](wiki/concepts/model-research-map.md), [`concepts/knowledge-architectures.md`](wiki/concepts/knowledge-architectures.md) (also the vocabulary hub), [`trends/trends-map.md`](wiki/trends/trends-map.md), [`training/training-map.md`](wiki/training/training-map.md).
 - **Every content page is linked from at least one state-of page or map.** A proposal that creates a page adds its line to the right map (or state-of subcategory) in the same change; an update that adds a distinctive new term to a page refreshes that page's map line when the term is something a reader would search for.
 - Maps carry no claims of their own and no dates in lines; their `as_of` moves when their lines change.
+- `wiki/index.md` stays a short router (under ~45 KB). It lists maps, state-of pages and the catalog files; every other page has one line in `wiki/catalog/<type>.md`. A catalog file that passes ~45 KB is split.
 - `wiki/index.md` opens with a "How to find things" routing table that points each kind of question at a state-of page, a map, or a grep; keep it in sync when a map is added.
 - `scripts/nav_check.py` enforces reachability and index freshness; `evals/retrieval/` holds the end-to-end retrieval test (see its README).
 
@@ -319,7 +323,7 @@ Triggered when the user drops a file into `raw/<type>/` and says **"ingest this"
 
 **Steps:**
 1. Read the source file.
-2. Read `wiki/index.md` to find existing pages this source might touch.
+2. Read `wiki/index.md` and the relevant `wiki/catalog/` files to find existing pages this source might touch.
 3. Read the relevant existing pages (only the ones that look relevant; don't load the whole wiki).
 4. Draft a proposal file at `proposals/YYYY-MM-DD-<slug>.md` using the format below.
 5. Do **not** modify `wiki/`. Tell the user the proposal is ready for review.
@@ -530,7 +534,7 @@ created: 2026-04-09
 ## Summary
 
 ### In short
-One paragraph (70–110 words) that lets the reviewer reject quickly or decide to read on. Open with the source's critical takeaway(s), the "so what" a reader should remember, stated as a claim, not as a topic ("rebuilding infrastructure is now cheaper than patching it", not "a post about CI scaling"). Then give the one or two facts that back it, which pages it touches, and the strongest reason to hesitate (overlap with what the wiki already says, a page pushed past its length limit, a schema addition, a partial or paywalled source), or "no red flags" if there is none.
+One paragraph (70–110 words) that lets the reviewer reject quickly or decide to read on. Open with the source's critical takeaway(s), the "so what" a reader should remember, stated as a claim, not as a topic ("rebuilding infrastructure is now cheaper than patching it", not "a post about CI scaling"). Then give the one or two facts that back it, which pages it touches, and the strongest reason to hesitate (overlap with what the wiki already says, a schema addition, a partial or paywalled source; never page length), or "no red flags" if there is none.
 
 End with one separate line, linked to the section, saying only whether there are open questions: `[[#Open questions|Open questions: 2 to answer.]]` or `[[#Open questions|Open questions: none.]]`. Do not restate the questions.
 
@@ -550,7 +554,7 @@ One or two sentences on what the wiki said before on this topic (the only place 
 - One new source page for the launch post.
 
 ### What to weigh
-One paragraph, honest, listing only the judgment calls the reviewer must make (inferred dates, scope choices, schema approvals, length splits, partial sources). If nothing: "Nothing to weigh."
+One paragraph, honest, listing only the judgment calls the reviewer must make (inferred dates, scope choices, schema approvals, partial sources). If nothing: "Nothing to weigh."
 
 ## Intended changes
 
@@ -603,7 +607,8 @@ One paragraph, honest, listing only the judgment calls the reviewer must make (i
 - The other three subsections target 350–450 words together; up to ~550 when the proposal touches five or more pages or the source needs the room; ~250–350 for a single-page proposal. `The source` takes most of any extra length.
 - `The source` is narrative prose. No bullet dumps of facts. Define jargon inline. If several raw files feed the proposal, weave them into one story.
 - `What changes` leads with the incoming changes. Prior wiki state gets one or two sentences of context at the top and nowhere else. One bullet per page or natural group of pages; bold page names in natural language (**State of Models**, **Cursor**), code paths only for pages being created. Every leader-line swap, deletion, history spill and schema addition is named explicitly but briefly. Say "page date moves to 8 July", not "`as_of` bumped".
-- `What to weigh` is one paragraph of genuine judgment items only — inferred publication dates, scope choices, schema approvals, length splits, sources read only in part (paywall, unread appendix), or a claim taken from a secondary summary when the primary wasn't read. Mechanical defects (ordering, caps, missing links, date mismatches) are fixed in the drafts, never listed here. **Never mention other pending proposals**: overlap between proposals is resolved by sequential rebase at apply time (Workflow 5), not by the reviewer.
+- `What to weigh` is one paragraph of genuine judgment items only — inferred publication dates, scope choices, schema approvals, sources read only in part (paywall, unread appendix), or a claim taken from a secondary summary when the primary wasn't read. Mechanical defects (ordering, caps, missing links, date mismatches) are fixed in the drafts, never listed here. **Never mention other pending proposals**: overlap between proposals is resolved by sequential rebase at apply time (Workflow 5), not by the reviewer.
+- **Page length is never a reason to hesitate.** See "Length never blocks ingestion" under "Page length and splitting". Do not mention page length, ceilings or percentages in `In short` or `What to weigh`.
 - **Self-reporting is not a reason to hesitate.** This wiki tracks a field where almost every claim is self-reported: vendor benchmarks, company data about itself, single-author essays, preprints. That is the normal state of the evidence, not a red flag (see operating principle 4). Never cite self-reported, vendor-reported, first-party, single-source, unreplicated, or preprint status as a reason to hesitate in `In short` or as an item in `What to weigh`. Where it helps, `The source` can say who ran a measurement, as plain fact.
 - Never repeat a fact across `The source`, `What changes`, and `What to weigh`. Numbers appear only where they change the decision.
 - Every statement in the summary must be traceable to the drafts under `## Page drafts` or the source summary — the summary describes the proposal as written, not the source in general.
@@ -644,7 +649,7 @@ Triggered by **"apply this proposal"** / **"apply proposals/xxx.md"**.
 **Steps:**
 1. Re-read the proposal file **from disk, as it is now, immediately before applying** (the user may have edited it externally).
 2. Determine the approved set: if the `**Approve all**` box (at the end of `In short`) is checked, every item under `## Intended changes` and `## Schema / vocabulary additions` is approved; otherwise only the individually checked items are. For each approved item, read the **live** target page from `wiki/` now, then apply the draft **as it now appears in the file** using the rebase rules below.
-3. Update `wiki/index.md` with any new pages, and give each new page a line on its map or state-of page (see "Navigation layer").
+3. Add any new pages to their `wiki/catalog/` file, update the page count and `as_of` in `wiki/index.md`, and give each new page a line on its map or state-of page (see "Navigation layer").
 4. Update `wiki/_schema/` files for any approved vocabulary additions.
 5. Append a log entry: `- [YYYY-MM-DD] **ingest** | <source title> | <N> pages updated, <M> created`.
 6. Move the proposal file to `proposals/applied/`.
@@ -674,8 +679,8 @@ Triggered by **"reject this proposal"**. Move the file to `proposals/rejected/` 
 Triggered by **"ask:"**, **"based on the wiki..."**, or similar question-shaped prompts.
 
 **Steps:**
-1. Read `wiki/index.md` first, all of it (page through it if a read is truncated), starting with its "How to find things" routing table.
-2. Identify relevant pages (usually a state-of page or map + 2–5 specific pages, and training pages when the question is about adoption or enablement). If the question's key term is in no index line, grep `wiki/` for it before concluding it is missing; facts from a specific article or newsletter live on `wiki/sources/` pages, which the index does not list.
+1. Read `wiki/index.md` first, all of it (page through it if a read is truncated), starting with its "How to find things" routing table, then the catalog file it points to.
+2. Identify relevant pages (usually a state-of page or map + 2–5 specific pages, and training pages when the question is about adoption or enablement). If the question's key term is in no index or catalog line, grep `wiki/` for it before concluding it is missing; facts from a specific article or newsletter live on `wiki/sources/` pages, which the index does not list.
 3. Read only those pages. Do not walk the tree.
 4. Synthesize an answer with links to sources.
 5. **Always include a confidence header** based on the freshness of the underlying pages:
@@ -783,7 +788,7 @@ Once out of bootstrap:
 5. **Vocabulary is controlled.** Pick from `wiki/_schema/`. New tags/domains/subcategories require explicit approval in a proposal.
 6. **Subcategories can have multiple top players.** Do not force single winners.
 7. **Terms map to hubs before they become pages.** If the source's term belongs to a cluster with a hub page, look it up in the hub's mapping table first (see "Terminology discipline" above). Aliases update the canonical page; only a new cell in the hub's matrix justifies a new page.
-8. **Length is a split trigger, not a reason to summarize harder.** When an update would push a page past a trigger in "Page length and splitting", the proposal offers the split rather than compressing the new content to fit. Below 150% of the ceiling, the offer goes in Open questions. Above 150%, or for a training page that covers more than one audience, the split is a required `**Split**` checkbox item with full drafts.
+8. **Length is a split trigger, never a reason to summarize harder or to ingest less.** When an update would push a page past a trigger in "Page length and splitting", the proposal offers the split rather than compressing the new content to fit. Below 150% of the ceiling, the offer goes in Open questions. Above 150%, or for a training page that covers more than one audience, the split is a required `**Split**` checkbox item with full drafts.
 
 ## Things you must NOT do
 

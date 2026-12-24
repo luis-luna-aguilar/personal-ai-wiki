@@ -13,7 +13,7 @@ This source summary groups a late-March Every cluster on internal agent coworker
 
 ## Influenced pages
 
-- [Company-wide AI enablement](../../training/company-wide-ai-enablement.md) — adds practical patterns for making internal agents reliable
+- [Company agent design and deployment](../../training/company-agent-design.md) — agent design and deployment patterns (split from Company-wide AI enablement): adds practical patterns for making internal agents reliable
 - [Agents reshape organizations (leverage moves from individual to org)](../../trends/agents-reshape-organizations.md) — strengthens the signal that agents are being treated as named coworkers, not just utilities
 
 ## Key claims extracted

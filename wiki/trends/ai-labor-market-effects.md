@@ -4,7 +4,7 @@ type: trend
 domains: [agents, coding]
 tags: [agentic]
 as_of: 2026-11-25
-sources: [ai-adoption-is-management, ramp-ai-adoption-playbook, mckinsey-agentic-org, stanford-labor-june-2026, anthropic-81k-economics, ainews-fable5-june-2026, anthropic-employment-report-2026-10, karpathy-capability-funnel-2026-10-11, mckinsey-workforce-in-motion-2026-09, every-fde-openings-trueup-2026-11-13, anthropic-working-with-ai-2026-11]
+sources: [ai-adoption-is-management, ramp-ai-adoption-playbook, mckinsey-agentic-org, stanford-labor-june-2026, anthropic-81k-economics, ainews-fable5-june-2026, anthropic-employment-report-2026-10, karpathy-capability-funnel-2026-10-11, every-fde-openings-trueup-2026-11-13, anthropic-working-with-ai-2026-11, adecco-global-workforce-of-the-future-2026]
 ---
 
 # AI labor-market effects
@@ -37,32 +37,29 @@ What adoption, productivity, and hiring data say about AI's effect on work: how 
   - Benefits flow to workers more than employers: most respondents who named a beneficiary cited themselves; only 10% said employers were extracting more work.
   - Early-career workers are worse positioned: 60% personally benefited vs 80% of senior professionals, with significantly higher displacement concern.
   - Wage vs productivity is U-shaped: the highest-paid (software developers, management) report the largest gains, but some lowest-wage workers also report large gains, often for side projects or new capabilities; mid-tier scientific and legal professionals are least enthusiastic.
+- **Adecco Group "Global Workforce of the Future" (November 2026).** A survey of 40,500 workers in 36 countries and 21 industries (June–July 2026): 74% use AI agents at work, up from 64% in 2025. Workers with well-integrated AI save 20% more time per day than low-integration users and are seven times less likely to feel overwhelmed by AI tools. 96% of workers involved in redesigning their work are willing to adapt, against 29% of those not involved (selection likely explains part of that gap, see [Company-wide AI enablement](../training/company-wide-ai-enablement.md#large-enterprise-rollout-politics-risk-and-runway)); 92% are comfortable with change when leaders explain how roles will shift, against 15% when they do not. Two-thirds say AI has changed the skills their job needs, yet AI training participation fell from 77% to 67%; 93% of trained users report higher productivity against 47% of untrained ones. Only 19% find leaders empathetic to the effects of change, 21% feel concerns are taken seriously, and 39% feel supported by their manager. Work-life balance overtook salary (now fourth) as the leading reason to consider leaving.
 - **[Agents' Last Exam](../benchmarks/agents-last-exam.md) (ALE, 2026):** a labor-market-aligned benchmark of 1,500+ tasks across 55 occupations; top agents score 2.6% on the hardest tier. A grounded counterpoint to displacement narratives: agents can do some professional tasks autonomously, but the hardest tier of real occupation-scoped work remains largely out of reach.
 
 ## Projected reallocation to 2035
 
-McKinsey Global Institute's "Workforce in motion" report (September 2026) is a ten-year US forecast rather than observed data. Its headline: the coming problem is mobility, not job scarcity.
-
-- **More jobs than automation removes, but different jobs.** Base case: automation absorbs or augments about 54% of current US work hours by 2035. Overwork relief, productivity-driven demand (the Jevons effect), new review and oversight tasks, and barriers to displacement offset about 60% of that, leaving a net 21% cut in labor demand, about 36 million jobs. Demographics, rising living standards, construction, energy, and the tech economy add about 41 million, including 0.5–2 million in occupations that do not exist yet.
-- **About 11 million workers (range 6–16 million) must change occupation.** That is roughly 770,000 moves a year across occupational groups, 3.6× the historical rate, sustained for a decade. Over three-quarters come from office and administrative support, retail and sales, and transportation and logistics. Lower-wage workers are 7.6× as likely to need to move as higher-wage workers; younger workers 1.6× as likely as prime-age workers.
-- **Exposure is not transition risk.** Risk is highest where demand falls and routes to growing work are weak, not where automation is highest. More than 70% of workers face some reinvention (over 15% of task time reallocated) whether their occupation grows, shrinks, or holds.
-- **Pathway quality is the constraint.** 14% of transitions are direct (strong skill overlap, no wage loss, under six months of training), 41% winding (under two years), 45% unpaved. Credentials are the largest barrier: 85% of growing jobs call for one, 38% by law, and 47% only because employers prefer it.
-- **Empowering skills are surging.** From 2022 to 2026, job-posting demand for AI fluency rose about 11×, adaptability about 5×, and willingness to learn, resilience, and curiosity about 3×. MGI sorts skills into essential (widely required, widen options), enabling (decision-making, critical thinking; unlock higher pay), and empowering (keep adapting).
+McKinsey Global Institute's ten-year US forecast (about 11 million workers changing occupation) is on [AI workforce reallocation to 2035](ai-workforce-reallocation-2035.md).
 
 ## Related
 
+- [AI workforce reallocation to 2035](ai-workforce-reallocation-2035.md) — the ten-year US forecast
 - [Agents reshape organizations](agents-reshape-organizations.md) — the organizational consequences of the same shift
 - [AI-native hiring and the junior talent pipeline](../training/ai-native-hiring-and-junior-talent.md) — what hiring managers and talent leads should do about it
 - [Company-wide AI enablement](../training/company-wide-ai-enablement.md) — operating guidance that responds to this evidence
 
 ## Recent changes
 
+- [2026-12-24] Split the McKinsey 2035 forecast out to [AI workforce reallocation to 2035](ai-workforce-reallocation-2035.md).
 - [2026-11-25] Added Anthropic's 58-company customer interviews: two-thirds hiring less, two positions eliminated by automation, nine companies cutting (largely offshore) contractors.
+- [2026-11-19] Added the Adecco Group's 40,500-worker survey: 74% use AI agents at work, AI training participation down to 67%, 96% vs 29% willingness to adapt with and without involvement in work redesign.
 - [2026-11-13] Added TrueUp role data: front-end −51%, iOS −46%, forward-deployed engineer openings 4.6x over a year.
 - [2026-10-19] Page created, split out of [Agents reshape organizations](agents-reshape-organizations.md)'s "Adoption, labor, and economic evidence" subsection, which had grown into its own topic.
 - [2026-10-19] Added Anthropic's internal employment report: junior technical hiring share 27% → 9%, within-person productivity gains from coding-agent adoption with no measured quality drop.
 - [2026-10-11] Added Karpathy's capability funnel: ~75% barely touched LLMs, ~20% casual free-tier, ~0.2% professional frontier-agent users, ~5,000 with internal access.
-- [2026-09-29] Added McKinsey Global Institute's 2035 US reallocation forecast: ~11M occupation changes, 14% direct pathways, credentials on 85% of growing jobs, AI-fluency demand up ~11× since 2022.
 - [2026-06-16] Stanford 25,000-firm study: AI-exposed early-career workers (22-25) declining 3.8%/yr since 2022; junior software devs and customer service hardest hit; hollow pipeline concern is now data-backed
 - [2026-06-10] Added ALE benchmark: 1,500+ tasks, 55 occupations, 300+ domain experts; top agents 2.6% on hardest tier — measurement of the gap between benchmark coding performance and real occupational task performance
 
@@ -76,6 +73,6 @@ McKinsey Global Institute's "Workforce in motion" report (September 2026) is a t
 - [AINews — Fable 5 / Mythos 5 launch (June 10)](../sources/newsletters/ainews-fable5-june-2026.md)
 - [How employment is changing at Anthropic (Anthropic Institute)](../sources/articles/anthropic-employment-report-2026-10.md)
 - [Andrej Karpathy on X — the LLM capability funnel](../sources/tweets/karpathy-capability-funnel-2026-10-11.md)
-- [McKinsey Global Institute — "Workforce in motion: Skills and pathways to future jobs in the United States"](../sources/articles/mckinsey-workforce-in-motion-2026-09.md)
 - [Every — The engineering job that's up 4.6x](../sources/newsletters/every-fde-openings-trueup-2026-11-13.md)
 - [Anthropic — Working with AI (58-company customer interviews)](../sources/articles/anthropic-working-with-ai-2026-11.md)
+- [The Adecco Group — Global Workforce of the Future 2026](../sources/articles/adecco-global-workforce-of-the-future-2026.md)
