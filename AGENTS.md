@@ -318,7 +318,11 @@ When a source provides a publication date, record it on the source summary page 
 
 ### 1. Daily digest
 
-Runs every morning as a Claude cloud scheduled task, or when the user says **"make the digest"**. It turns new email into one short episode. It never writes to `wiki/` or `raw/`.
+Runs every morning as a Claude cloud scheduled task, or when the user says **"make the digest"**. It turns new email into one short episode. Making a digest never writes to `wiki/` or `raw/`; only applying a reply does (Workflow 2).
+
+**The digest page.** Episodes reach the user on one private artifact that they bookmark, never through notifications or a list of sessions. Its address is in the scheduled task's prompt, never in this repo. The page is `scripts/digest_page.html`; beside it sit `episode.json` + `episode.mp3` (daily) and `vibe.json` + `vibe.mp3` (weekly). It saves the user's reply in its database, at `replies/<episode id>`. Always update that same artifact, keep it private, and never change what it declares.
+
+**Order of a daily run:** first read the reply to the last episode and apply it (Workflow 2), then make the new digest.
 
 **Steps:**
 1. **Collect.** List every message in the AI feed inbox that does not carry the `AI-Wiki-Processed` label, across all inbox tabs, not only Primary. A forwarded post often keeps its real link only in the HTML `href`, so read the HTML part when the text part shows no link. Start `digests/<date>/sources.json` now, with one entry per email (format at the top of `scripts/check_sources.py`), so nothing can be dropped later.
@@ -336,7 +340,7 @@ Runs every morning as a Claude cloud scheduled task, or when the user says **"ma
 4. **Compare with the wiki.** Read `wiki/index.md`, the relevant catalog file and the pages each item touches. Decide what would change, and whether the item **replaces** anything already in the wiki (Workflow 5).
 5. **Write the script** to `digests/<date>/digest.md` (rules below).
 6. **Make the audio:** `python3 scripts/make_audio.py digests/<date>/digest.md`. It refuses scripts over 10 minutes, and any digest where `check_sources.py` finds an email or link that was not handled. Fix the cause; never edit `sources.json` just to pass.
-7. **Deliver** the text and the MP3 in the session, then stop and wait for the reply.
+7. **Deliver** by updating the digest page with `episode.mp3` and `episode.json`: `id` (`daily-<date>`), `kind` ("Daily news"), `title`, `date`, `minutes`, `audio` ("episode.mp3"), `reply` (true), `text` (the script), and `items`: for each spoken number, the email ids, the links, the pages that would change and what would be done. The next run starts on a fresh machine, so `items` is all it will know. Read the page back to check it. In a local session, also show the text in chat.
 
 **Script rules:**
 - 10 minutes at most, about 1,500 words; aim for 6. On a heavy day, shorten the small items, never the important ones.
@@ -352,7 +356,7 @@ Runs every morning as a Claude cloud scheduled task, or when the user says **"ma
 
 ### 2. Apply the reply
 
-The user replies once, usually dictated, in the same session. Expect transcription errors in names; match on item numbers and meaning.
+The user replies once, usually dictated, on the digest page or in the session. A reply on the page has `approved` (true when they pressed "Approve all") and `text` (their notes); match it to the episode by `id`, and fetch the sources again from `items`. Expect transcription errors in names; match on item numbers and meaning.
 
 - **"Approve"** approves every item as the digest described it, including suggested skips, new vocabulary and archiving. Notes on single items override that for those items.
 - **Notes with no general approval** approve only the items they accept. If it is unclear whether the rest is approved, ask one short question.
@@ -448,7 +452,7 @@ Runs once a week as a Claude cloud scheduled task, or when the user says **"make
 2. **Their week.** `python3 scripts/fetch_opinions.py --out digests/vibe-<date>/people.md`. It leaves out reposts and replies to other people. If it reports something missing, say so in the episode.
 3. **The emails** labelled `AI-Wiki-Vibe` and not `AI-Wiki-Vibe-Done`. Open their links and fill `sources.json` as in Workflow 1 (`{"found": 0, "emails": []}` if there are none).
 4. **Nothing else.** Do not read public replies, comments or trending posts.
-5. **Write the script** to `digests/vibe-<date>/vibe.md`, make the audio with `scripts/make_audio.py`, and deliver both in the session.
+5. **Write the script** to `digests/vibe-<date>/vibe.md`, make the audio with `scripts/make_audio.py`, and put `vibe.json` (`id` `vibe-<date>`, `kind` "Vibe check", `reply` false) and `vibe.mp3` on the digest page, leaving the daily files alone.
 6. After delivery, label those emails `AI-Wiki-Vibe-Done`.
 
 **Script rules** (the writing-for-the-ear rules of Workflow 1 apply; 10 minutes at most, and shorter in a quiet week):
