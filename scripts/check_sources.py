@@ -12,7 +12,7 @@ The run writes sources.json next to the digest script:
   {"id": "18d...", "subject": "...", "links": [], "body_file": "email-18d.md"},
   {"id": "18e...", "subject": "...", "links": [], "skipped": "event invitation"}]}
 
-result is read, partial (say what is missing in note), failed (two different attempts and a note)
+result is read, partial (say what is missing in note; it stays out of the episode), failed (two different attempts and a note)
 or ignored (say why in note: unsubscribe page, sign-in page, home page...).
 
 Usage: python3 scripts/check_sources.py digests/2026-12-27      Exit code 1 lists what is wrong.

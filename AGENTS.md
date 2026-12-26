@@ -330,8 +330,9 @@ Runs every morning as a Claude cloud scheduled task, or when the user says **"ma
    - **X/Twitter:** `python3 scripts/fetch_x.py <url> --out-dir digests/<date>/`. It returns the author's whole thread from any part of it and lists every outside link. Posts are often a series of replies with the article linked in the last one, so open the links from **all** parts.
    - **Everything else:** fetch the page. A plain request is enough for most sites; use `scripts/fetch_url.py` when a page needs a browser.
    - **Record every link** in `sources.json` as you go: read, partial, failed or ignored. A title is never enough: an email counts as unread only after its link was tried in two different ways.
-   - **Paywalled:** read the public part and use what it really says. Never subscribe, sign in or look for a copy elsewhere. A few words in the episode are enough: "preview only".
-   - **Unreadable:** say so in the episode and say what is missing. Never fill the gap from the headline or from memory.
+   - **Only sources read in full become items.** A preview, a headline or a cut-off page is never an item and never reaches the wiki. Before giving up, try to get the whole text: the other link attempts, and the original the piece is based on. Never subscribe, sign in or look for a pirated copy. Never fill a gap from the headline or from memory.
+   - **A full thread with one closed link** is still an item if it makes sense without that page. Use only what the thread says.
+   - **What was left out** gets one sentence at the end of the episode, all together: the names and the reason ("behind a paywall"). No number, no summary.
 3. **Group by topic.** One item per topic, not per email. A thread and the article it links to are one item, with the article as the main source. Drop ads, event invitations and account notices without comment.
    - **Then separate news from opinion.** This wiki holds news and information only. The test: *would this be true no matter who says it?* Releases, prices, measurements, papers, how-tos, and first-hand results with a method or numbers are **news**. Predictions, judgements, reactions and arguments are **opinion**, even from a famous author or a company blog.
    - **Opinion only:** label the email `AI-Wiki-Vibe` and take it out of the inbox now. It waits for the weekly vibe check (Workflow 8).
@@ -348,7 +349,7 @@ Runs every morning as a Claude cloud scheduled task, or when the user says **"ma
 - Every item has a **spoken number**, so the user can answer "number three, skip it".
 - Order: what changes the wiki's current picture first, then small updates, then suggested skips, then pages that look replaced.
 - A main item says what happened, why it matters, and what would change in the wiki. Lead with the takeaway, not the topic. A small item is one to three sentences.
-- Say when a source was read only in part, and when a number comes from the vendor selling the thing. That is information, not a reason to skip.
+- Say when a number comes from the vendor selling the thing. That is information, not a reason to skip.
 - Page length is never mentioned and never a reason to skip an item.
 - End by saying how to answer: "approve", or the number and what to change.
 
@@ -450,7 +451,7 @@ Runs once a week as a Claude cloud scheduled task, or when the user says **"make
 **Steps:**
 1. **The people.** Each user keeps their own list outside the repo: the `OPINION_PEOPLE` environment variable holds the address of an online table (Name, X Profile, Area) that opens without a login, or, on a computer, `opinion-people.csv` holds the table itself (gitignored). The script finds either one. If there is no list, say so and use only the emails.
 2. **Their week.** `python3 scripts/fetch_opinions.py --out digests/vibe-<date>/people.md`. It leaves out reposts and replies to other people. If it reports something missing, say so in the episode.
-3. **The emails** labelled `AI-Wiki-Vibe` and not `AI-Wiki-Vibe-Done`. Open their links and fill `sources.json` as in Workflow 1 (`{"found": 0, "emails": []}` if there are none).
+3. **The emails** labelled `AI-Wiki-Vibe` and not `AI-Wiki-Vibe-Done`. Open their links and fill `sources.json` as in Workflow 1, using only what was read in full (`{"found": 0, "emails": []}` if there are none).
 4. **Nothing else.** Do not read public replies, comments or trending posts.
 5. **Write the script** to `digests/vibe-<date>/vibe.md`, make the audio with `scripts/make_audio.py`, and put `vibe.json` (`id` `vibe-<date>`, `kind` "Vibe check", `reply` false) and `vibe.mp3` on the digest page, leaving the daily files alone.
 6. After delivery, label those emails `AI-Wiki-Vibe-Done`.
