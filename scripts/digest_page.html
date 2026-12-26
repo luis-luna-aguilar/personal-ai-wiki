@@ -2,7 +2,7 @@
 <html lang="en"><head><meta charset="utf-8">
 <title>AI wiki digest</title>
 <meta name="claude:search" content="A private audio page with the latest AI news digest and the weekly vibe check, like a one-episode podcast player. Play the episode, change the speed, read the text, and leave one reply: approve everything or dictate notes by item number. Green player block on top, pink reply block, white transcript.">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;600;800&display=swap">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#fff,#04140d);--ink:light-dark(#0b0b0b,#eafff5);--top:light-dark(#00a86b,#006b45);--topink:light-dark(#000,#fff);--reply:light-dark(#ffd6e0,#4a1f2c);--line:light-dark(#0003,#fff3)}
@@ -26,6 +26,13 @@ button:disabled{opacity:.45;cursor:default}
 #reply{background:var(--reply)}
 textarea{width:100%;min-height:130px;font:16px/1.5 inherit;font-family:inherit;padding:12px;border:2px solid var(--ink);border-radius:4px;background:var(--bg);color:var(--ink);margin:0 0 10px;resize:vertical}
 #state{margin:12px 0 0;font-weight:600}
+#bar{position:fixed;left:0;right:0;bottom:0;z-index:2;background:var(--top);color:var(--topink);border-top:2px solid var(--topink);padding:8px max(12px,calc(50vw - 340px)) calc(8px + env(safe-area-inset-bottom,0px))}
+#pos{margin:0 0 6px;text-align:center;font-weight:600;font-variant-numeric:tabular-nums}
+#bar .row{flex-wrap:nowrap}
+#bar button{min-height:84px;touch-action:manipulation;-webkit-user-select:none;user-select:none}
+#back,#fwd{flex:0 0 74px;padding:0}
+#toggle{flex:1;font-size:26px;font-weight:800;background:var(--topink);color:var(--top);border-color:var(--topink)}
+body.playing-bar{padding-bottom:calc(132px + env(safe-area-inset-bottom,0px))}
 [hidden]{display:none!important}
 </style></head><body>
 <header>
@@ -44,6 +51,10 @@ textarea{width:100%;min-height:130px;font:16px/1.5 inherit;font-family:inherit;p
   <p id="state" role="status"></p>
 </section>
 <main id="text"></main>
+<div id="bar" hidden>
+  <p id="pos"></p>
+  <div class="row"><button id="back" aria-label="Back 10 seconds">−10s</button><button id="toggle">▶ Play</button><button id="fwd" aria-label="Forward 10 seconds">+10s</button></div>
+</div>
 <script>
 {
 const $=i=>document.getElementById(i), audio=$('audio'), notes=$('notes'), state=$('state');
@@ -61,11 +72,36 @@ function play(i,t,go){
   const c=cur(),txt=c===ep?ep.text:c.text+(ep.text?'\n\n'+ep.text:'');
   for(const s of String(txt||'').split(/\n{2,}/)){if(!s.trim())continue;const p=document.createElement('p');p.textContent=s.trim();$('text').append(p)}
   if(chapters())mark();
-  audio.hidden=$('speeds').hidden=!c.audio;
+  audio.hidden=$('speeds').hidden=$('bar').hidden=!c.audio;
+  document.body.classList.toggle('playing-bar',!!c.audio);
+  paused=false;
   if(!c.audio)return;
   resume=t||0;audio.src=c.audio;audio.preload=resume?'metadata':'none';setSpeed(savedSpeed());
+  label();
   if(go)audio.play().catch(()=>{});
 }
+// Built for note-taking: one big button or the space bar pauses, and resuming repeats the last two seconds.
+let paused=false;
+const clock=s=>Math.floor(s/60)+':'+String(Math.floor(s%60)).padStart(2,'0');
+const label=()=>{
+  $('toggle').textContent=audio.paused?'▶ Play':'❚❚ Pause';
+  const t=resume||audio.currentTime||0;
+  $('pos').textContent=(chapters()?'Chapter '+(ch+1)+' · ':'')+clock(t)+(audio.duration?' of '+clock(audio.duration):'');
+};
+const toggle=()=>{
+  if(!ep||!cur().audio)return;
+  if(!audio.paused)return audio.pause();
+  if(paused&&!audio.ended)audio.currentTime=Math.max(0,audio.currentTime-2);
+  paused=false;audio.play().catch(()=>{});
+};
+const skip=s=>{if(audio.readyState){paused=false;audio.currentTime=Math.max(0,audio.currentTime+s);where();label()}};
+$('toggle').onclick=toggle;$('back').onclick=()=>skip(-10);$('fwd').onclick=()=>skip(10);
+for(const n of ['play','pause','timeupdate','loadedmetadata','emptied'])audio.addEventListener(n,label);
+audio.addEventListener('pause',()=>{paused=true});
+audio.addEventListener('play',()=>{paused=false});
+const spaceKey=e=>e.code==='Space'&&!e.ctrlKey&&!e.metaKey&&!e.altKey&&!e.target.closest('textarea,input,[contenteditable]')&&!$('bar').hidden;
+addEventListener('keydown',e=>{if(!spaceKey(e))return;e.preventDefault();e.stopPropagation();if(!e.repeat)toggle()},true);
+addEventListener('keyup',e=>{if(spaceKey(e)){e.preventDefault();e.stopPropagation()}},true);
 audio.addEventListener('loadedmetadata',()=>{if(resume){audio.currentTime=resume;resume=0}});
 audio.addEventListener('timeupdate',()=>{if(Date.now()-ticked>3000){ticked=Date.now();where()}});
 audio.addEventListener('pause',where);
@@ -87,7 +123,7 @@ notes.oninput=()=>ep&&keep('draft-'+ep.id,notes.value);
 const load=async f=>{try{const r=await fetch(f,{cache:'no-store'});return r.ok?await r.json():null}catch{return null}};
 async function open(e){
   if(ep&&busy)return;
-  audio.pause();audio.removeAttribute('src');ep=e;done=[];state.textContent='';
+  audio.pause();audio.removeAttribute('src');$('bar').hidden=true;ep=e;done=[];state.textContent='';
   for(const b of $('tabs').children)b.setAttribute('aria-pressed',b.dataset.id===e.id);
   $('title').textContent=e.title;
   $('when').textContent=e.date+(e.minutes?' · '+e.minutes+' minutes':'')+(e.audio||e.status||(e.chapters||[]).some(c=>c.audio)?'':' · no audio yet');
