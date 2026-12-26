@@ -67,8 +67,8 @@ page_length:
     default:   1500
   # Body words up to ceiling × warn_tolerance are a warning only (no split).
   warn_tolerance: 1.10
-  # Above ceiling × split_required_ratio, the next proposal touching the page
-  # must include the split as a checkbox item (AGENTS.md → Required splits).
+  # Above ceiling × split_required_ratio, the next update touching the page
+  # must include the split (AGENTS.md → Required splits).
   split_required_ratio: 1.5
   # A single `##` section above this many words with no `###` subheads is a
   # flat section: the page's length is hiding in one undifferentiated list.
@@ -146,8 +146,8 @@ source_types:
     notes: "Read README carefully. Capture: what it does, stack, activity, comparisons to alternatives. Fits under tools/."
   newsletter:
     raw_dir: raw/newsletters
-    ingest_style: triage
-    notes: "Do NOT ingest directly. Always write a triage file first."
+    ingest_style: digest
+    notes: "Several unrelated stories per issue. Each story becomes its own digest item."
   meeting:
     raw_dir: raw/meetings
     ingest_style: personal

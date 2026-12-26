@@ -21,7 +21,7 @@ Scripts in `scripts/` cover mechanical hygiene. They are cheap — run them when
 | `source_orphans.py` | Report source files not referenced by any wiki page frontmatter, and broken source refs | "check source orphans", "source orphans" |
 | `recent_changes_cap.py` | Report pages whose `## Recent changes` section exceeds the cap in `config.yml → history.recent_changes_cap` (currently 10); shows which entries need to be spilled | "check cap", "recent changes cap" |
 
-> **Note on `stale.py`:** Staleness is a query-time confidence signal, not a maintenance action. The script exists but is not part of the maintenance pass and not run automatically. Stale pages are never deleted or modified due to age alone — the wiki does not remove old data.
+> **Note on `stale.py`:** Staleness is a query-time confidence signal, not a maintenance action. The script is not part of the maintenance pass and not run automatically. Pages are never archived, deleted or modified because of their age. Archiving happens only when something newer has replaced a page's subject: see `AGENTS.md`, Workflow 5.
 
 Run via `python scripts/<name>.py`. These are cheap — run them whenever asked.
 
@@ -91,7 +91,7 @@ Steps, in order:
 2. Run `python scripts/index_check.py` — index completeness
 3. Run `python scripts/source_orphans.py` — unreferenced source files and broken source refs
 4. Run `python scripts/recent_changes_cap.py` — list pages over the Recent-changes cap and which entries need spilling
-5. Run `python3 scripts/page_length.py` — list pages over their body ceiling and pages showing split triggers (flat sections, month-named headings, over-long state-of bullets); propose splits per AGENTS.md → "Page length and splitting", do not split unprompted
+5. Run `python3 scripts/page_length.py` — list pages over their body ceiling and pages showing split triggers (flat sections, month-named headings, over-long state-of bullets); suggest splits per AGENTS.md → "Page length and splitting", do not split unprompted
 6. Report all findings to the user
 7. Wait for user direction before making any changes
 

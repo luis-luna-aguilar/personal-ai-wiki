@@ -4,7 +4,7 @@ A personal knowledge base that tracks the fast-moving AI landscape: models, tool
 
 ## How it works
 
-Sources are dropped into `raw/` and ingested via an LLM agent (Claude Code or Codex). The agent never writes to `wiki/` directly — it first proposes changes to `proposals/`, which the human reviews and approves. Once approved, the wiki is updated.
+Every morning an LLM agent reads the new items in a dedicated inbox, opens the links, and turns them into one short audio digest that says what would change in the wiki and why. The human listens and replies once. Only then does the agent save the approved sources to `raw/` and update `wiki/`. A page is archived only when something newer has replaced its subject, never because of its age.
 
 ## Folder structure
 
@@ -37,10 +37,7 @@ wiki/                  # Current state of the knowledge base
 │  history/            # Archived older versions (mirrors wiki/ structure)
 │  _schema/            # Controlled vocabulary files
 
-proposals/             # Pending wiki changes, awaiting human approval
-│  triage/             # Newsletter triage drafts
-│  applied/            # Already-approved proposals (moved here after merge)
-│  rejected/           # Proposals that were reviewed and declined
+proposals/             # Archive of the earlier approval process (no longer used)
 
 personal/              # Personal notes — local only, not in the repo
 │  philosophies/       # Long-form thinking and principles
@@ -48,7 +45,9 @@ personal/              # Personal notes — local only, not in the repo
 
 scripts/               # Python maintenance utilities
 │  fetch_url.py        # Fetch and clip a URL into raw/
-│  gmail_fetch.py      # Pull newsletters from Gmail
+│  fetch_x.py          # Save an X/Twitter thread and list the links in it
+│  make_audio.py       # Turn a digest script into an MP3
+│  gmail_fetch.py      # Pull newsletters from Gmail (earlier process)
 │  lint_all.py         # Schema and frontmatter linting
 │  stale.py            # Flag pages with old as_of dates
 │  orphans.py          # Find wiki pages not referenced in index.md
@@ -107,7 +106,7 @@ The `personal/` directory is not part of the repository and is gitignored. Creat
 
 ## LLM agent rules (summary)
 
-- **Dry-run by default.** All wiki changes go to `proposals/` first.
+- **Digest first.** New source content reaches the wiki only after the human has replied to the digest.
 - **Dates are load-bearing.** Every wiki claim carries an `as_of` date.
 - **Source date beats ingest date.** Use the publication date from the source, not the date it was added.
 - **Reuse over fragmentation.** Most sources update existing pages; new pages are rare.
