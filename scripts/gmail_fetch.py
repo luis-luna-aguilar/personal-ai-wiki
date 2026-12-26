@@ -240,8 +240,9 @@ def load_email_me_config() -> dict:
 
 
 def load_whitelist() -> list[str]:
-    senders = require_config(load_config(), "gmail.whitelist.senders")
-    return [s.lower() for s in senders]
+    newsletters = require_config(load_config(), "newsletters")
+    senders = [s for n in newsletters.values() for s in n["senders"]]
+    return [s.lower() for s in senders + load_email_me_config()["senders"]]
 
 
 def is_whitelisted(sender: str, whitelist: list[str]) -> bool:
@@ -575,6 +576,7 @@ def main() -> None:
 
     saved: list[tuple[Path, str, str]] = []   # (path, type, subject)
     skipped_videos: list[tuple[str, str]] = []  # (url, subject)
+    unknown = 0
 
     for item in message_ids:
         msg_id = item["id"]
@@ -587,8 +589,9 @@ def main() -> None:
         date_received = internal_date_to_date(raw_msg.get("internalDate", 0)) or today
 
         if not is_whitelisted(sender, whitelist):
-            print(f"  [ignored] {sender[:50]} — {subject[:50]}", file=sys.stderr)
-            process_message(service, msg_id, processed_label_id)
+            # Never archive it: a newsletter that changes its address looks exactly like this.
+            print(f"  [UNKNOWN SENDER, left in the inbox] {sender[:80]} — {subject[:50]}", file=sys.stderr)
+            unknown += 1
             continue
 
         body = get_email_body(msg)
@@ -614,7 +617,8 @@ def main() -> None:
 
         process_message(service, msg_id, processed_label_id)
 
-    print(f"\nSaved {len(saved)} files, skipped {len(skipped_videos)} videos.", file=sys.stderr)
+    print(f"\nSaved {len(saved)} files, skipped {len(skipped_videos)} videos, "
+          f"left {unknown} from unknown senders in the inbox (add newsletters to config.yml).", file=sys.stderr)
 
     if not args.no_triage and (saved or skipped_videos):
         manifest_path = generate_digest_manifest(

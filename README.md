@@ -92,7 +92,8 @@ All tunable behavior lives in [`config.yml`](./config.yml). Edit values there â€
 | `source_types` | Per-source-type ingest playbooks (raw dir, ingest style, notes). |
 | `fetch_url` | URL fetching via `scripts/fetch_url.py` â€” see below. |
 | `log_file` | Location of the append-only change log. |
-| `gmail` | Account list, scopes, sender whitelist, and Email Me forward detection for `scripts/gmail_fetch.py`. |
+| `newsletters` | The newsletters the feed inbox should receive: sender addresses, and the site that lists their issues (`scripts/newsletters.py`). |
+| `gmail` | Account list, scopes, and Email Me forward detection for `scripts/gmail_fetch.py`. |
 
 ### `fetch_url`
 
