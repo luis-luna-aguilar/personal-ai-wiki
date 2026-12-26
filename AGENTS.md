@@ -448,13 +448,15 @@ Triggered by **"ask-verify:"**, **"check the web"**, **"verify against web"**.
 
 Runs once a week as a Claude cloud scheduled task, or when the user says **"make the vibe check"**. One episode on how people feel about the week's AI news. **It never writes to `wiki/` or `raw/`, and nothing from it is committed.** There is nothing to approve.
 
+**Nothing is stored between runs.** During the week, forwarded opinion collects in the feed mailbox under the label `AI-Wiki-Vibe` (Workflow 1 adds it). People's posts are not collected daily: the script searches the past 7 days when the vibe check runs, which is as far back as X's search goes, so the run must not be more than 7 days after the last one.
+
 **Steps:**
 1. **The people.** Each user keeps their own list outside the repo: the `OPINION_PEOPLE` environment variable holds the address of an online table (Name, X Profile, Area) that opens without a login, or, on a computer, `opinion-people.csv` holds the table itself (gitignored). The script finds either one. If there is no list, say so and use only the emails.
 2. **Their week.** `python3 scripts/fetch_opinions.py --out digests/vibe-<date>/people.md`. It leaves out reposts and replies to other people. If it reports something missing, say so in the episode.
-3. **The emails** labelled `AI-Wiki-Vibe` and not `AI-Wiki-Vibe-Done`. Open their links and fill `sources.json` as in Workflow 1, using only what was read in full (`{"found": 0, "emails": []}` if there are none).
+3. **The emails** labelled `AI-Wiki-Vibe` and not `AI-Wiki-Vibe-Done`, received since the last vibe check (its date is in `vibe.json`; the past 7 days if there is none). Older ones come from the backlog: leave them out and leave them alone. Open their links and fill `sources.json` as in Workflow 1, using only what was read in full (`{"found": 0, "emails": []}` if there are none).
 4. **Nothing else.** Do not read public replies, comments or trending posts.
 5. **Write the script** to `digests/vibe-<date>/vibe.md`, make the audio with `scripts/make_audio.py`, and put `vibe.json` (`id` `vibe-<date>`, `kind` "Vibe check", `reply` false) and `vibe.mp3` on the digest page, leaving the daily files alone.
-6. After delivery, label those emails `AI-Wiki-Vibe-Done`.
+6. After delivery, label the emails you used `AI-Wiki-Vibe-Done`.
 
 **Script rules** (the writing-for-the-ear rules of Workflow 1 apply; 10 minutes at most, and shorter in a quiet week):
 - Open with the mood in one sentence, then the three to five subjects people really cared about.
