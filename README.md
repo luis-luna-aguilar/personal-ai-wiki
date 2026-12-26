@@ -50,6 +50,7 @@ scripts/               # Python maintenance utilities
 │  fetch_x.py          # Save an X/Twitter thread and list the links in it
 │  fetch_opinions.py   # Collect a week of posts from the people in opinion-people.csv
 │  check_sources.py    # Stop a digest that missed an email or a link
+│  digest_page.html    # The private page that plays the episodes and takes the reply
 │  make_audio.py       # Turn a digest script into an MP3
 │  gmail_fetch.py      # Pull newsletters from Gmail (earlier process)
 │  lint_all.py         # Schema and frontmatter linting

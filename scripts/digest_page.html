@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>AI wiki digest</title>
+<meta name="claude:search" content="A private audio page with the latest AI news digest and the weekly vibe check, like a one-episode podcast player. Play the episode, change the speed, read the text, and leave one reply: approve everything or dictate notes by item number. Green player block on top, pink reply block, white transcript.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;600;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#04140d);--ink:light-dark(#0b0b0b,#eafff5);--top:light-dark(#00a86b,#006b45);--topink:light-dark(#000,#fff);--reply:light-dark(#ffd6e0,#4a1f2c);--line:light-dark(#0003,#fff3)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Schibsted Grotesk",system-ui,sans-serif;overflow-x:clip}
+header,#reply,main{padding:28px max(18px,calc(50vw - 340px))}
+header{background:var(--top);color:var(--topink)}
+h1{font-weight:800;font-size:clamp(34px,9vw,52px);line-height:1.05;margin:0 0 6px}
+h2{font-weight:800;font-size:24px;line-height:1.1;margin:0 0 8px}
+p{margin:0 0 14px}
+#tabs{margin:0 0 18px}
+audio{width:100%;margin:14px 0 10px;display:block}
+.row{display:flex;flex-wrap:wrap;gap:8px}
+button{font:600 16px/1 inherit;font-family:inherit;min-height:44px;padding:0 16px;border:2px solid currentColor;background:transparent;color:inherit;border-radius:4px;cursor:pointer}
+button[aria-pressed=true],#send,#approve{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+header button[aria-pressed=true]{background:var(--topink);color:var(--top);border-color:var(--topink)}
+button:disabled{opacity:.45;cursor:default}
+:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+#reply{background:var(--reply)}
+textarea{width:100%;min-height:130px;font:16px/1.5 inherit;font-family:inherit;padding:12px;border:2px solid var(--ink);border-radius:4px;background:var(--bg);color:var(--ink);margin:0 0 10px;resize:vertical}
+#state{margin:12px 0 0;font-weight:600}
+[hidden]{display:none!important}
+</style></head><body>
+<header>
+  <div class="row" id="tabs" role="group" aria-label="Episode" hidden></div>
+  <h1 id="title">AI wiki digest</h1>
+  <p id="when">Loading the latest episode…</p>
+  <audio id="audio" controls preload="none" hidden></audio>
+  <div class="row" id="speeds" role="group" aria-label="Playback speed" hidden></div>
+</header>
+<section id="reply" hidden>
+  <h2>Your reply</h2>
+  <p>Approve everything, or tap the box and dictate notes by item number. Items you don't mention count as approved only if you say so.</p>
+  <textarea id="notes" aria-label="Notes by item number" placeholder="Approve, but skip number four"></textarea>
+  <div class="row"><button id="approve">Approve all</button><button id="send">Send notes</button></div>
+  <p id="state" role="status"></p>
+</section>
+<main id="text"></main>
+<script>
+{
+const $=i=>document.getElementById(i), audio=$('audio'), notes=$('notes'), state=$('state');
+let ep=null, db=null, busy=false, blob=false;
+const keep=(k,v)=>{try{if(v===undefined)return localStorage.getItem(k);v===null?localStorage.removeItem(k):localStorage.setItem(k,v)}catch{return null}};
+const setSpeed=s=>{audio.playbackRate=audio.defaultPlaybackRate=s;keep('speed',String(s));for(const b of $('speeds').children)b.setAttribute('aria-pressed',b.dataset.s===String(s))};
+for(const s of [1,1.25,1.5,1.75]){const b=document.createElement('button');b.textContent=s+'×';b.dataset.s=s;b.onclick=()=>setSpeed(s);$('speeds').append(b)}
+const show=r=>{state.textContent=r?(r.approved&&!r.text?'Approved.':'Saved: “'+r.text+'”')+' It will be applied in the next run. You can still change it.':''};
+async function save(approved){
+  if(busy||!ep)return;
+  const text=notes.value.trim();
+  if(!approved&&!text){state.textContent='Write or dictate your notes first.';notes.focus();return}
+  if(!db){state.textContent='Replies are not available in this view. Open the page on claude.ai while signed in.';return}
+  busy=true;$('approve').disabled=$('send').disabled=true;state.textContent='Saving…';
+  const r={episode:ep.id,approved,text,at:new Date().toISOString()};
+  try{await db.doc('replies/'+ep.id).set(r);keep('draft-'+ep.id,null);show(r)}
+  catch(e){state.textContent='Not saved: '+(e&&e.message||'unknown error')+'. Your text is still in the box.'}
+  busy=false;$('approve').disabled=$('send').disabled=false;
+}
+$('approve').onclick=()=>save(true);$('send').onclick=()=>save(false);
+notes.oninput=()=>ep&&keep('draft-'+ep.id,notes.value);
+const load=async f=>{try{const r=await fetch(f,{cache:'no-store'});return r.ok?await r.json():null}catch{return null}};
+async function open(e){
+  if(ep&&busy)return;
+  ep=e;blob=false;audio.pause();audio.removeAttribute('src');$('text').replaceChildren();state.textContent='';
+  for(const b of $('tabs').children)b.setAttribute('aria-pressed',b.dataset.id===e.id);
+  $('title').textContent=e.title;
+  $('when').textContent=e.date+(e.minutes?' · '+e.minutes+' minutes':'')+(e.audio?'':' · no audio yet');
+  for(const s of String(e.text||'').split(/\n{2,}/)){if(!s.trim())continue;const p=document.createElement('p');p.textContent=s.trim();$('text').append(p)}
+  audio.hidden=$('speeds').hidden=!e.audio;
+  if(e.audio){audio.src=e.audio;setSpeed(Number(keep('speed'))||1)}
+  $('reply').hidden=!e.reply;
+  if(!e.reply)return;
+  notes.value=keep('draft-'+e.id)||'';
+  db=db||(window.claude?await claude.use('db'):null);
+  if(!db||ep!==e)return;
+  try{const s=await db.doc('replies/'+e.id).get();if(s.exists&&ep===e){const r=s.data();show(r);if(!notes.value)notes.value=r.text||''}}catch{}
+}
+audio.addEventListener('error',async()=>{ // some phones need the whole file first
+  if(!ep||!ep.audio||blob||!audio.getAttribute('src'))return;
+  const e=ep;blob=true;
+  try{const b=await(await fetch(e.audio)).blob();if(ep!==e)return;audio.src=URL.createObjectURL(new Blob([b],{type:'audio/mpeg'}));setSpeed(Number(keep('speed'))||1)}
+  catch{$('when').textContent+=' · the audio could not be loaded'}
+});
+(async()=>{
+  const all=(await Promise.all(['episode.json','vibe.json'].map(load))).filter(Boolean);
+  if(!all.length){$('when').textContent='No episode could be loaded. Reload the page to try again.';return}
+  if(all.length>1){$('tabs').hidden=false;for(const e of all){const b=document.createElement('button');b.textContent=e.kind||e.title;b.dataset.id=e.id;b.onclick=()=>open(e);$('tabs').append(b)}}
+  open(all[0]);
+})();
+}
+</script></body></html>
