@@ -26,6 +26,9 @@ podcast/out/
 # Daily digest: script, audio and the user's notes — never committed
 digests/
 
+# The people whose opinions you follow: yours, never committed (see scripts/fetch_opinions.py)
+opinion-people.csv
+
 # Private personal notes — local only, never committed
 personal/
 

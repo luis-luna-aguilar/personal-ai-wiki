@@ -51,7 +51,8 @@ personal/                  # User's opinions. Separate from the factual wiki.
   philosophies/
   takes/
 
-digests/                   # Working folder for the daily digest. Gitignored, never committed.
+digests/                   # Working folder for the daily digest and the weekly vibe check. Gitignored, never committed.
+opinion-people.csv         # Whose opinions the vibe check follows, if not kept online. Gitignored.
 proposals/                 # Old approval files, kept as an archive. Add nothing new here.
 
 scripts/                   # Python maintenance utilities.
@@ -320,15 +321,21 @@ When a source provides a publication date, record it on the source summary page 
 Runs every morning as a Claude cloud scheduled task, or when the user says **"make the digest"**. It turns new email into one short episode. It never writes to `wiki/` or `raw/`.
 
 **Steps:**
-1. **Collect.** List every message in the AI feed inbox that does not carry the `AI-Wiki-Processed` label, across all inbox tabs, not only Primary. A forwarded post often keeps its real link only in the HTML `href`, so read the HTML part when the text part shows no link.
+1. **Collect.** List every message in the AI feed inbox that does not carry the `AI-Wiki-Processed` label, across all inbox tabs, not only Primary. A forwarded post often keeps its real link only in the HTML `href`, so read the HTML part when the text part shows no link. Start `digests/<date>/sources.json` now, with one entry per email (format at the top of `scripts/check_sources.py`), so nothing can be dropped later.
 2. **Open every link.**
    - **X/Twitter:** `python3 scripts/fetch_x.py <url> --out-dir digests/<date>/`. It returns the author's whole thread from any part of it and lists every outside link. Posts are often a series of replies with the article linked in the last one, so open the links from **all** parts.
    - **Everything else:** fetch the page. A plain request is enough for most sites; use `scripts/fetch_url.py` when a page needs a browser.
+   - **Record every link** in `sources.json` as you go: read, partial, failed or ignored. A title is never enough: an email counts as unread only after its link was tried in two different ways.
+   - **Paywalled:** read the public part and use what it really says. Never subscribe, sign in or look for a copy elsewhere. A few words in the episode are enough: "preview only".
    - **Unreadable:** say so in the episode and say what is missing. Never fill the gap from the headline or from memory.
 3. **Group by topic.** One item per topic, not per email. A thread and the article it links to are one item, with the article as the main source. Drop ads, event invitations and account notices without comment.
+   - **Then separate news from opinion.** This wiki holds news and information only. The test: *would this be true no matter who says it?* Releases, prices, measurements, papers, how-tos, and first-hand results with a method or numbers are **news**. Predictions, judgements, reactions and arguments are **opinion**, even from a famous author or a company blog.
+   - **Opinion only:** label the email `AI-Wiki-Vibe` and take it out of the inbox now. It waits for the weekly vibe check (Workflow 8).
+   - **Both:** the facts stay in this digest, without the opinion. Label the email `AI-Wiki-Vibe` too, but leave it in the inbox until the reply is applied.
+   - Decide this yourself. Do not mention held opinion in the episode or ask the user to check the sorting.
 4. **Compare with the wiki.** Read `wiki/index.md`, the relevant catalog file and the pages each item touches. Decide what would change, and whether the item **replaces** anything already in the wiki (Workflow 5).
 5. **Write the script** to `digests/<date>/digest.md` (rules below).
-6. **Make the audio:** `python3 scripts/make_audio.py digests/<date>/digest.md`. It refuses scripts over 10 minutes.
+6. **Make the audio:** `python3 scripts/make_audio.py digests/<date>/digest.md`. It refuses scripts over 10 minutes, and any digest where `check_sources.py` finds an email or link that was not handled. Fix the cause; never edit `sources.json` just to pass.
 7. **Deliver** the text and the MP3 in the session, then stop and wait for the reply.
 
 **Script rules:**
@@ -432,6 +439,28 @@ Triggered by **"ask-verify:"**, **"check the web"**, **"verify against web"**.
 
 **Do not** use `WebFetch` as a fallback: it returns a summary, not the source text.
 
+### 8. Weekly vibe check
+
+Runs once a week as a Claude cloud scheduled task, or when the user says **"make the vibe check"**. One episode on how people feel about the week's AI news. **It never writes to `wiki/` or `raw/`, and nothing from it is committed.** There is nothing to approve.
+
+**Steps:**
+1. **The people.** Each user keeps their own list outside the repo: the `OPINION_PEOPLE` environment variable holds the address of an online table (Name, X Profile, Area) that opens without a login, or, on a computer, `opinion-people.csv` holds the table itself (gitignored). The script finds either one. If there is no list, say so and use only the emails.
+2. **Their week.** `python3 scripts/fetch_opinions.py --out digests/vibe-<date>/people.md`. It leaves out reposts and replies to other people. If it reports something missing, say so in the episode.
+3. **The emails** labelled `AI-Wiki-Vibe` and not `AI-Wiki-Vibe-Done`. Open their links and fill `sources.json` as in Workflow 1 (`{"found": 0, "emails": []}` if there are none).
+4. **Nothing else.** Do not read public replies, comments or trending posts.
+5. **Write the script** to `digests/vibe-<date>/vibe.md`, make the audio with `scripts/make_audio.py`, and deliver both in the session.
+6. After delivery, label those emails `AI-Wiki-Vibe-Done`.
+
+**Script rules** (the writing-for-the-ear rules of Workflow 1 apply; 10 minutes at most, and shorter in a quiet week):
+- Open with the mood in one sentence, then the three to five subjects people really cared about.
+- For each: who thinks what, in their own terms, and where they disagree. Name people; this audio is private.
+- Weigh a person more on the area listed for them, and first-hand experience more than a guess. Say when someone is talking about their own product or investment.
+- Count honestly: "three of the ten", never "everyone". Several posts by one person are one voice. Likes are not agreement. Silence is not a view.
+- Include the strongest view against the majority, and where the mood and the evidence in the wiki disagree.
+- Ignore posts that have nothing to do with AI, technology or the area listed for that person, and plain promotion of their own courses or newsletters.
+- Never invent a debate. If the week had no clear mood, say so.
+- If a post reveals a real news item the wiki lacks, name it at the end. It reaches the wiki only if the user asks for it (Workflow 3).
+
 ## History handling
 
 **Default:** never read `wiki/history/`. Main pages are the only thing you load on queries and ingests.
@@ -518,6 +547,7 @@ Once out of bootstrap:
 - Do not modify `wiki/` in response to new sources before the user has approved the digest item.
 - Do not commit the user's notes, the digest text or the audio, and do not quote them in any committed file or commit message.
 - Do not archive a page because it is old.
+- Do not put opinion, community mood or anything from the vibe check in `wiki/` or `raw/`, and never commit `opinion-people.csv` or name the people on it in a committed file as people the user follows.
 - Do not create a custom search CLI in `scripts/`. Use Claude Code's or Codex's Grep/Glob/Read.
 - Do not use `WebFetch` for source ingestion: it returns a summary, not the source text. Use `scripts/fetch_x.py` for X/Twitter and a direct request or `scripts/fetch_url.py` for the rest.
 - Do not add `confidence:` fields to source or wiki frontmatter. Confidence is query-time only.

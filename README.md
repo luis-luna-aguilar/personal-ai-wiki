@@ -6,6 +6,8 @@ A personal knowledge base that tracks the fast-moving AI landscape: models, tool
 
 Every morning an LLM agent reads the new items in a dedicated inbox, opens the links, and turns them into one short audio digest that says what would change in the wiki and why. The human listens and replies once. Only then does the agent save the approved sources to `raw/` and update `wiki/`. A page is archived only when something newer has replaced its subject, never because of its age.
 
+Opinion is kept out of the wiki. Once a week it goes into a separate, private "vibe check" episode, built from forwarded opinion pieces and the posts of a few people you choose. To use your own, make a table with the columns in `opinion-people.example.csv`, either online (a Google Sheets tab shared by link, or any CSV) with its address in the `OPINION_PEOPLE` environment variable, or as `opinion-people.csv` in this folder (gitignored).
+
 ## Folder structure
 
 ```
@@ -46,6 +48,8 @@ personal/              # Personal notes — local only, not in the repo
 scripts/               # Python maintenance utilities
 │  fetch_url.py        # Fetch and clip a URL into raw/
 │  fetch_x.py          # Save an X/Twitter thread and list the links in it
+│  fetch_opinions.py   # Collect a week of posts from the people in opinion-people.csv
+│  check_sources.py    # Stop a digest that missed an email or a link
 │  make_audio.py       # Turn a digest script into an MP3
 │  gmail_fetch.py      # Pull newsletters from Gmail (earlier process)
 │  lint_all.py         # Schema and frontmatter linting
