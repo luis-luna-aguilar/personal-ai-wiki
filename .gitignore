@@ -23,6 +23,9 @@ __pycache__/
 # Podcast build output (generated from wiki content)
 podcast/out/
 
+# Daily digest: script, audio and the user's notes — never committed
+digests/
+
 # Private personal notes — local only, never committed
 personal/
 
