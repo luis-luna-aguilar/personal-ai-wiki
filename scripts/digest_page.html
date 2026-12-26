@@ -70,7 +70,7 @@ async function open(e){
   ep=e;blob=false;audio.pause();audio.removeAttribute('src');$('text').replaceChildren();state.textContent='';
   for(const b of $('tabs').children)b.setAttribute('aria-pressed',b.dataset.id===e.id);
   $('title').textContent=e.title;
-  $('when').textContent=e.date+(e.minutes?' · '+e.minutes+' minutes':'')+(e.audio?'':' · no audio yet');
+  $('when').textContent=e.date+(e.minutes?' · '+e.minutes+' minutes':'')+(e.audio||e.status?'':' · no audio yet');
   for(const s of String(e.text||'').split(/\n{2,}/)){if(!s.trim())continue;const p=document.createElement('p');p.textContent=s.trim();$('text').append(p)}
   audio.hidden=$('speeds').hidden=!e.audio;
   if(e.audio){audio.src=e.audio;setSpeed(savedSpeed())}
@@ -88,7 +88,7 @@ audio.addEventListener('error',async()=>{ // some phones need the whole file fir
   catch{$('when').textContent+=' · the audio could not be loaded'}
 });
 (async()=>{
-  const all=(await Promise.all(['episode.json','vibe.json'].map(load))).filter(Boolean);
+  const all=(await Promise.all(['episode.json','vibe.json','newsletters.json'].map(load))).filter(Boolean);
   if(!all.length){$('when').textContent='No episode could be loaded. Reload the page to try again.';return}
   if(all.length>1){$('tabs').hidden=false;for(const e of all){const b=document.createElement('button');b.textContent=e.kind||e.title;b.dataset.id=e.id;b.onclick=()=>open(e);$('tabs').append(b)}}
   open(all[0]);

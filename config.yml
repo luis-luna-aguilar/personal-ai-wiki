@@ -183,6 +183,45 @@ fetch_url:
 log_file: wiki/log.md
 
 # ---------------------------------------------------------------------------
+# Newsletters the feed inbox should receive (used by scripts/newsletters.py and gmail_fetch.py).
+# senders: part of the From address. Keep old addresses; add the new one when it changes.
+# site + reader: where the published issues are listed, to notice what never arrived.
+# An email from an address that is not here is reported and left in the inbox, never archived.
+# ---------------------------------------------------------------------------
+newsletters:
+  latent:
+    name: Latent Space and AINews
+    senders: [lspace@mail.beehiiv.com, lspace@mail.latent.space, swyx+ainews@substack.com, swyx@substack.com]
+    site: https://latent.space/api/v1/archive
+    reader: latent
+  superhuman:
+    name: Superhuman
+    senders: [superhuman@mail.joinsuperhuman.ai]
+    site: https://www.superhuman.ai/sitemap.xml
+    reader: sitemap
+  thecode:
+    name: The Code
+    senders: [thecode@mail.joinsuperhuman.ai, superhumancode@news.codenewsletter.ai]
+    site: https://codenewsletter.ai/sitemap.xml
+    reader: sitemap
+  thebatch:
+    name: The Batch
+    senders: [thebatch@deeplearning.ai]
+    site: https://www.deeplearning.ai/the-batch/
+    reader: listing
+  vectorlab:
+    name: Vector Lab
+    senders: [news@velab.dev, "@vectorlab.dev"]
+    site: https://vectorlab.dev/news/
+    reader: listing
+  every:
+    name: Every
+    senders: [hello@every.to]
+    site: https://every.to/newsletter
+    reader: every
+    check_only: true          # the site limits free reading, so only titles are compared
+
+# ---------------------------------------------------------------------------
 # Gmail fetch settings (used by scripts/gmail_fetch.py).
 # ---------------------------------------------------------------------------
 gmail:
@@ -199,22 +238,6 @@ gmail:
   # Both accounts use gmail.modify scope. The script only calls read and
   # messages.modify methods — it never composes or sends.
   processed_label: AI-Wiki-Processed
-
-  # Sender whitelist: only emails from these addresses are saved and triaged.
-  # Everything else is labelled AI-Wiki-Processed and removed from inbox silently.
-  # Matching is substring-based on the full From: header, so "substack.com" matches
-  # any Substack sender without listing each one individually.
-  whitelist:
-    senders:
-      - info@emailmeapp.net   # Email Me app (always required)
-      - superhuman@mail.joinsuperhuman.ai
-      - swyx+ainews@substack.com
-      - swyx@substack.com
-      - news@velab.dev
-      - hello@every.to
-      - thecode@mail.joinsuperhuman.ai
-      - superhumancode@news.codenewsletter.ai
-      - thebatch@deeplearning.ai
 
   # Patterns for detecting Email Me app forwards.
   # Only sender matching is used — Email Me has no distinguishing subject prefix.
