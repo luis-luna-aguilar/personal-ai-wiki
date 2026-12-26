@@ -47,8 +47,9 @@ textarea{width:100%;min-height:130px;font:16px/1.5 inherit;font-family:inherit;p
 const $=i=>document.getElementById(i), audio=$('audio'), notes=$('notes'), state=$('state');
 let ep=null, db=null, busy=false, blob=false;
 const keep=(k,v)=>{try{if(v===undefined)return localStorage.getItem(k);v===null?localStorage.removeItem(k):localStorage.setItem(k,v)}catch{return null}};
+const SPEEDS=[1,1.15,1.3,1.5],savedSpeed=()=>{const s=Number(keep('speed'))||1;return SPEEDS.includes(s)?s:s>1.5?1.5:s>1?1.3:1};
 const setSpeed=s=>{audio.playbackRate=audio.defaultPlaybackRate=s;keep('speed',String(s));for(const b of $('speeds').children)b.setAttribute('aria-pressed',b.dataset.s===String(s))};
-for(const s of [1,1.25,1.5,1.75]){const b=document.createElement('button');b.textContent=s+'×';b.dataset.s=s;b.onclick=()=>setSpeed(s);$('speeds').append(b)}
+for(const s of SPEEDS){const b=document.createElement('button');b.textContent=s+'×';b.dataset.s=s;b.onclick=()=>setSpeed(s);$('speeds').append(b)}
 const show=r=>{state.textContent=r?(r.approved&&!r.text?'Approved.':'Saved: “'+r.text+'”')+' It will be applied in the next run. You can still change it.':''};
 async function save(approved){
   if(busy||!ep)return;
@@ -72,7 +73,7 @@ async function open(e){
   $('when').textContent=e.date+(e.minutes?' · '+e.minutes+' minutes':'')+(e.audio?'':' · no audio yet');
   for(const s of String(e.text||'').split(/\n{2,}/)){if(!s.trim())continue;const p=document.createElement('p');p.textContent=s.trim();$('text').append(p)}
   audio.hidden=$('speeds').hidden=!e.audio;
-  if(e.audio){audio.src=e.audio;setSpeed(Number(keep('speed'))||1)}
+  if(e.audio){audio.src=e.audio;setSpeed(savedSpeed())}
   $('reply').hidden=!e.reply;
   if(!e.reply)return;
   notes.value=keep('draft-'+e.id)||'';
@@ -83,7 +84,7 @@ async function open(e){
 audio.addEventListener('error',async()=>{ // some phones need the whole file first
   if(!ep||!ep.audio||blob||!audio.getAttribute('src'))return;
   const e=ep;blob=true;
-  try{const b=await(await fetch(e.audio)).blob();if(ep!==e)return;audio.src=URL.createObjectURL(new Blob([b],{type:'audio/mpeg'}));setSpeed(Number(keep('speed'))||1)}
+  try{const b=await(await fetch(e.audio)).blob();if(ep!==e)return;audio.src=URL.createObjectURL(new Blob([b],{type:'audio/mpeg'}));setSpeed(savedSpeed())}
   catch{$('when').textContent+=' · the audio could not be loaded'}
 });
 (async()=>{
