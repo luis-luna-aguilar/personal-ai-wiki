@@ -15,6 +15,7 @@ h1{font-weight:800;font-size:clamp(34px,9vw,52px);line-height:1.05;margin:0 0 6p
 h2{font-weight:800;font-size:24px;line-height:1.1;margin:0 0 8px}
 p{margin:0 0 14px}
 #tabs{margin:0 0 18px}
+#chapters{margin:18px 0 0}
 audio{width:100%;margin:14px 0 10px;display:block}
 .row{display:flex;flex-wrap:wrap;gap:8px}
 button{font:600 16px/1 inherit;font-family:inherit;min-height:44px;padding:0 16px;border:2px solid currentColor;background:transparent;color:inherit;border-radius:4px;cursor:pointer}
@@ -31,6 +32,7 @@ textarea{width:100%;min-height:130px;font:16px/1.5 inherit;font-family:inherit;p
   <div class="row" id="tabs" role="group" aria-label="Episode" hidden></div>
   <h1 id="title">AI wiki digest</h1>
   <p id="when">Loading the latest episode…</p>
+  <div class="row" id="chapters" role="group" aria-label="Chapter" hidden></div>
   <audio id="audio" controls preload="none" hidden></audio>
   <div class="row" id="speeds" role="group" aria-label="Playback speed" hidden></div>
 </header>
@@ -38,42 +40,61 @@ textarea{width:100%;min-height:130px;font:16px/1.5 inherit;font-family:inherit;p
   <h2>Your reply</h2>
   <p>Approve everything, or tap the box and dictate notes by item number. Items you don't mention count as approved only if you say so.</p>
   <textarea id="notes" aria-label="Notes by item number" placeholder="Approve, but skip number four"></textarea>
-  <div class="row"><button id="approve">Approve all</button><button id="send">Send notes</button></div>
+  <div class="row"><button id="approve">Approve all</button><button id="one" hidden>Approve this chapter</button><button id="send">Send notes</button></div>
   <p id="state" role="status"></p>
 </section>
 <main id="text"></main>
 <script>
 {
 const $=i=>document.getElementById(i), audio=$('audio'), notes=$('notes'), state=$('state');
-let ep=null, db=null, busy=false, blob=false;
+let ep=null, db=null, busy=false, blob=false, ch=0, done=[], resume=0, ticked=0;
 const keep=(k,v)=>{try{if(v===undefined)return localStorage.getItem(k);v===null?localStorage.removeItem(k):localStorage.setItem(k,v)}catch{return null}};
 const SPEEDS=[1,1.15,1.3,1.5],savedSpeed=()=>{const s=Number(keep('speed'))||1;return SPEEDS.includes(s)?s:s>1.5?1.5:s>1?1.3:1};
 const setSpeed=s=>{audio.playbackRate=audio.defaultPlaybackRate=s;keep('speed',String(s));for(const b of $('speeds').children)b.setAttribute('aria-pressed',b.dataset.s===String(s))};
 for(const s of SPEEDS){const b=document.createElement('button');b.textContent=s+'×';b.dataset.s=s;b.onclick=()=>setSpeed(s);$('speeds').append(b)}
-const show=r=>{state.textContent=r?(r.approved&&!r.text?'Approved.':'Saved: “'+r.text+'”')+' It will be applied in the next run. You can still change it.':''};
-async function save(approved){
+const chapters=()=>ep&&ep.chapters||null, cur=()=>chapters()?chapters()[ch]:ep;
+const mark=()=>[...$('chapters').children].forEach((b,i)=>{b.textContent=(done.includes(i+1)?'✓ ':'')+(i+1)+'. '+ep.chapters[i].name+(ep.chapters[i].minutes?' · '+ep.chapters[i].minutes+' min':'');b.setAttribute('aria-pressed',i===ch)});
+const show=r=>{done=r&&r.chapters||done;if(chapters())mark();state.textContent=r?(r.approved&&!r.text?'Approved.':(done.length?'Approved chapters: '+done.join(', ')+'. ':'')+(r.text?'Saved: “'+r.text+'”':''))+' It will be applied in the next run. You can still change it.':''};
+const where=()=>{if(ep&&ep.audio!==false&&audio.currentTime>0)keep('pos-'+ep.id,JSON.stringify({c:ch,t:Math.floor(audio.currentTime)}))};
+function play(i,t,go){
+  ch=i;blob=false;audio.pause();audio.removeAttribute('src');$('text').replaceChildren();
+  const c=cur(),txt=c===ep?ep.text:c.text+(ep.text?'\n\n'+ep.text:'');
+  for(const s of String(txt||'').split(/\n{2,}/)){if(!s.trim())continue;const p=document.createElement('p');p.textContent=s.trim();$('text').append(p)}
+  if(chapters())mark();
+  audio.hidden=$('speeds').hidden=!c.audio;
+  if(!c.audio)return;
+  resume=t||0;audio.src=c.audio;audio.preload=resume?'metadata':'none';setSpeed(savedSpeed());
+  if(go)audio.play().catch(()=>{});
+}
+audio.addEventListener('loadedmetadata',()=>{if(resume){audio.currentTime=resume;resume=0}});
+audio.addEventListener('timeupdate',()=>{if(Date.now()-ticked>3000){ticked=Date.now();where()}});
+audio.addEventListener('pause',where);
+audio.addEventListener('ended',()=>{if(chapters()&&ch+1<ep.chapters.length)play(ch+1,0,true)});
+async function save(approved,one){
   if(busy||!ep)return;
   const text=notes.value.trim();
-  if(!approved&&!text){state.textContent='Write or dictate your notes first.';notes.focus();return}
+  if(!approved&&!one&&!text){state.textContent='Write or dictate your notes first.';notes.focus();return}
   if(!db){state.textContent='Replies are not available in this view. Open the page on claude.ai while signed in.';return}
-  busy=true;$('approve').disabled=$('send').disabled=true;state.textContent='Saving…';
-  const r={episode:ep.id,approved,text,at:new Date().toISOString()};
+  busy=true;$('approve').disabled=$('send').disabled=$('one').disabled=true;state.textContent='Saving…';
+  const list=one&&!done.includes(ch+1)?[...done,ch+1].sort((a,b)=>a-b):done;
+  const r={episode:ep.id,approved,text,chapters:list,at:new Date().toISOString()};
   try{await db.doc('replies/'+ep.id).set(r);keep('draft-'+ep.id,null);show(r)}
   catch(e){state.textContent='Not saved: '+(e&&e.message||'unknown error')+'. Your text is still in the box.'}
-  busy=false;$('approve').disabled=$('send').disabled=false;
+  busy=false;$('approve').disabled=$('send').disabled=$('one').disabled=false;
 }
-$('approve').onclick=()=>save(true);$('send').onclick=()=>save(false);
+$('approve').onclick=()=>save(true);$('send').onclick=()=>save(false);$('one').onclick=()=>save(false,true);
 notes.oninput=()=>ep&&keep('draft-'+ep.id,notes.value);
 const load=async f=>{try{const r=await fetch(f,{cache:'no-store'});return r.ok?await r.json():null}catch{return null}};
 async function open(e){
   if(ep&&busy)return;
-  ep=e;blob=false;audio.pause();audio.removeAttribute('src');$('text').replaceChildren();state.textContent='';
+  audio.pause();audio.removeAttribute('src');ep=e;done=[];state.textContent='';
   for(const b of $('tabs').children)b.setAttribute('aria-pressed',b.dataset.id===e.id);
   $('title').textContent=e.title;
-  $('when').textContent=e.date+(e.minutes?' · '+e.minutes+' minutes':'')+(e.audio||e.status?'':' · no audio yet');
-  for(const s of String(e.text||'').split(/\n{2,}/)){if(!s.trim())continue;const p=document.createElement('p');p.textContent=s.trim();$('text').append(p)}
-  audio.hidden=$('speeds').hidden=!e.audio;
-  if(e.audio){audio.src=e.audio;setSpeed(savedSpeed())}
+  $('when').textContent=e.date+(e.minutes?' · '+e.minutes+' minutes':'')+(e.audio||e.status||(e.chapters||[]).some(c=>c.audio)?'':' · no audio yet');
+  $('chapters').replaceChildren();$('chapters').hidden=$('one').hidden=!e.chapters;
+  (e.chapters||[]).forEach((c,i)=>{const b=document.createElement('button');b.onclick=()=>play(i,0,true);$('chapters').append(b)});
+  let at={};try{at=JSON.parse(keep('pos-'+e.id))||{}}catch{}
+  play(e.chapters&&e.chapters[at.c]?at.c:0,at.t||0);
   $('reply').hidden=!e.reply;
   if(!e.reply)return;
   notes.value=keep('draft-'+e.id)||'';
@@ -82,13 +103,13 @@ async function open(e){
   try{const s=await db.doc('replies/'+e.id).get();if(s.exists&&ep===e){const r=s.data();show(r);if(!notes.value)notes.value=r.text||''}}catch{}
 }
 audio.addEventListener('error',async()=>{ // some phones need the whole file first
-  if(!ep||!ep.audio||blob||!audio.getAttribute('src'))return;
-  const e=ep;blob=true;
-  try{const b=await(await fetch(e.audio)).blob();if(ep!==e)return;audio.src=URL.createObjectURL(new Blob([b],{type:'audio/mpeg'}));setSpeed(savedSpeed())}
+  if(!ep||!cur().audio||blob||!audio.getAttribute('src'))return;
+  const e=ep,i=ch;blob=true;
+  try{const b=await(await fetch(cur().audio)).blob();if(ep!==e||ch!==i)return;audio.src=URL.createObjectURL(new Blob([b],{type:'audio/mpeg'}));setSpeed(savedSpeed())}
   catch{$('when').textContent+=' · the audio could not be loaded'}
 });
 (async()=>{
-  const all=(await Promise.all(['episode.json','vibe.json','newsletters.json'].map(load))).filter(Boolean);
+  const all=(await Promise.all(['episode.json','vibe.json','backlog.json','newsletters.json'].map(load))).filter(Boolean);
   if(!all.length){$('when').textContent='No episode could be loaded. Reload the page to try again.';return}
   if(all.length>1){$('tabs').hidden=false;for(const e of all){const b=document.createElement('button');b.textContent=e.kind||e.title;b.dataset.id=e.id;b.onclick=()=>open(e);$('tabs').append(b)}}
   open(all[0]);

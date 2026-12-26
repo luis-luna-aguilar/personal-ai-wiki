@@ -95,6 +95,9 @@ def main() -> int:
     ap.add_argument("--chunk-chars", type=int, default=1500,
                     help="Kokoro starts to rush in long passages, so keep the pieces short")
     ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--max-minutes", type=float, default=MAX_MINUTES, help="only for a backlog chapter the user asked to be long")
+    ap.add_argument("--sources-checked", action="store_true",
+                    help="only for a backlog chapter: check_sources.py already passed where the sources are")
     args = ap.parse_args()
 
     text = to_speech(args.script.read_text(encoding="utf-8"))
@@ -102,12 +105,12 @@ def main() -> int:
     minutes = words / WORDS_PER_MINUTE
     print(f"{words} words, about {minutes:.1f} min, {len(text)} characters, "
           f"{len(parts)} request(s), about ${len(text) * USD_PER_CHAR:.3f}")
-    if minutes > MAX_MINUTES:
-        print(f"Too long: the episode limit is {MAX_MINUTES} minutes. Shorten the script.", file=sys.stderr)
+    if minutes > args.max_minutes:
+        print(f"Too long: the episode limit is {args.max_minutes:g} minutes. Shorten the script.", file=sys.stderr)
         return 2
     if args.dry_run:
         return 0
-    problems = check_sources.check(args.script.parent)
+    problems = [] if args.sources_checked else check_sources.check(args.script.parent)
     if problems:
         print("No audio yet. Fix these first:\n- " + "\n- ".join(problems), file=sys.stderr)
         return 2
