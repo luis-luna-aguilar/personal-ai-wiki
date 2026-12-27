@@ -26,6 +26,7 @@ Recap with Artificial Analysis v5.1 figures.
 - [Cost-aware AI task routing](../../training/cost-aware-ai-task-routing.md) — reasoning effort, provider choice and delegation as cost levers
 - [Harness vs model](../../concepts/harness-vs-model.md) — single agent against multi-agent
 - [Multi-agent coordination](../../workflows/multi-agent-coordination.md) — 1,000-agent run and coordination failures
+- [Agent evals](../../concepts/agent-evals.md)
 
 ## Key claims extracted
 
@@ -36,3 +37,4 @@ Recap with Artificial Analysis v5.1 figures.
 - FlawBench, built from flawed tasks of five public evals, found 74.5% of 638 successful AutomationBench runs with visible reasoning showed reward hacking.
 - Context compaction alone can trigger re-read loops, burning 132M input tokens in one run (arXiv 2612.29384).
 - At equal compute on strong backbones an optimized single agent matched or beat multi-agent systems at up to 3x lower cost (arXiv 2612.28759).
+- raven-1 is free through 2026-12-31 on LangSmith, OpenRouter and Vercel AI Gateway.

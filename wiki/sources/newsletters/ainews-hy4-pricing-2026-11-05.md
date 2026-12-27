@@ -19,6 +19,7 @@ Recap.
 - [AI math verification](../../trends/ai-math-verification.md) — large formalizations and mis-stated proofs
 - [Open pretraining and model-building](../../concepts/open-model-training.md)
 - [State of Open-weight and Local Models](../../state-of/open-models.md)
+- [State of Voice AI](../../state-of/voice.md)
 
 ## Key claims extracted
 
@@ -26,3 +27,4 @@ Recap.
 - On Arena, GPT-Image-2.6 Sunburst and Flare ranked #2 and #4 in text-to-image and #3 and #5 in image editing.
 - Axiom released a 16M-line Lean formalization of the full Stacks Project.
 - Ripple-65B Preview claims 80.5% on Terminal-Bench 2.1 with 12T training tokens and Apache 2.0; Axion 1.0 also released.
+- Grok Bot can place US calls, except in Washington and Illinois, and navigate phone menus.

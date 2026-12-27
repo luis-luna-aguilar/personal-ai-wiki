@@ -3,15 +3,15 @@ title: Zero Trust for AI agents
 type: training
 domains: [cybersecurity, agents]
 tags: [agentic]
-as_of: 2026-12-09
-sources: [anthropic-zero-trust-for-ai-agents-guide, 2026-12-08-workload-authorization-grant, 2026-12-08-claudedevs-2130359349377986909, 2026-11-03-jackhcable-2117731409246978489]
+as_of: 2026-12-18
+sources: [anthropic-zero-trust-for-ai-agents-guide, 2026-12-08-workload-authorization-grant, 2026-12-08-claudedevs-2130359349377986909, 2026-11-03-jackhcable-2117731409246978489, 2026-10-23-vercel-how-vercel-agent-accesses-production-safely, 2026-11-01-dl_weekly-2116983961586896903, ainews-koa-mistral-5-2026-12-18]
 ---
 
 # Zero Trust for AI agents
 
 How security architects and platform engineers secure the agents their organization deploys, following Anthropic's Zero Trust guide for agents (May 2026). Zero Trust is the security stance of trusting nothing, verifying every request wherever it comes from, and designing as if a breach has already happened, so that damage stays contained. The guide reshapes it for agents, which pick their own tools and act over many steps, and for attackers who now use AI too. Who decides how much autonomy an agent gets is a separate question, covered on [Agent autonomy and governance](agent-autonomy-and-governance.md).
 
-## Current guidance (as of 2026-05-27)
+## Current guidance (as of 2026-12-18)
 
 - **The floor has moved up.** Frontier models shrink the gap between a published patch and a working exploit from months to hours, at a cost of a few dollars. Controls that only add friction no longer count as a baseline. Short-lived tokens, cryptographically rooted agent identity, identity-based isolation and automated first-pass alert triage are now entry requirements.
 - **Ask "impossible or just tedious?" of every control.** Extra network hops, rate limits, non-standard ports and SMS codes only slow an attacker down, and an AI attacker has unlimited patience and near-zero cost per attempt. Prefer controls that remove a capability: hardware-bound credentials, expiring tokens, cryptographic identity, network paths that do not exist.
@@ -19,6 +19,8 @@ How security architects and platform engineers secure the agents their organizat
 - **Least agency, not only least privilege.** OWASP's term: restrict what each tool may do, how often and where. A database tool gets read-only queries, an email summarizer cannot send or delete.
 - **Size security to the blast radius**, the damage done if the agent is compromised. An agent with read access to one database has a small one; one with cloud admin rights has an enormous one.
 - **Give each agent its own short-lived credential.** The Workload Authorization Grant (WAG, proposed 2026-12-08) is an OAuth-based draft for the IETF by Anthropic, Defakto, Okta, OpenAI and Ping Identity: each agent gets a traceable credential instead of a shared API key, so one can be identified or cut off. Public beta in Claude Tag, private beta in Claude Managed Agents; Defakto supports it and Okta is building support.
+- **Scope credentials to an approved plan.** Vercel Agent runs read-only investigation automatically; anything beyond that waits for approval of a written plan, and the approval grants only the scopes the plan names (2026-10-23).
+- **Let the identity provider authorize agent connectors.** OpenAI's beta Managed Authorization covers more than 20 enterprise plugins through Okta Cross App Access (2026-12-17).
 
 ## Threats and their mitigations
 
@@ -104,6 +106,7 @@ A November 2026 guide by Jack Cable, written after a run of incidents, treats th
 
 ## Recent changes
 
+- [2026-12-17] Added plan-scoped agent credentials (Vercel) and Okta-based connector authorization (OpenAI).
 - [2026-12-08] Added the Workload Authorization Grant: per-agent short-lived credentials instead of shared API keys.
 - [2026-11-03] Added developer-machine steps from a November 2026 security guide.
 - [2026-05-27] Page created from Anthropic's Zero Trust for AI agents guide: threat table, three tiers (Foundation, Enterprise, Advanced), eight-phase workflow and defensive operations.
@@ -121,3 +124,6 @@ A November 2026 guide by Jack Cable, written after a run of incidents, treats th
 - [Workload authorization grant](../sources/articles/2026-12-08-workload-authorization-grant.md)
 - [ClaudeDevs (@ClaudeDevs) on X](../sources/tweets/2026-12-08-claudedevs-2130359349377986909.md)
 - [Jack Cable: A Practical Guide to Security in November 2026](../sources/tweets/2026-11-03-jackhcable-2117731409246978489.md)
+- [How Vercel Agent accesses production safely](../sources/articles/2026-10-23-vercel-how-vercel-agent-accesses-production-safely.md)
+- [Deep Learning Weekly on plan-scoped credentials](../sources/tweets/2026-11-01-dl_weekly-2116983961586896903.md)
+- [AINews — Koa Decisions, Mistral 5 previews](../sources/newsletters/ainews-koa-mistral-5-2026-12-18.md)

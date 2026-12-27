@@ -4,7 +4,7 @@ type: concept
 domains: [agents, coding]
 tags: [agentic, cli]
 as_of: 2026-12-09
-sources: [arena-harnesstax-2026-09, harnesstax-2026-12-04, artificialanlys-2125069725977968935-2026-11-24, baseten-2122768212177592359-2026-11-17, nathanhabib1011-2115440923404607622-2026-10-28, omarsar0-2128860130443981000-2026-12-04, arena-2130471768548897149-2026-12-09, 2026-07-24-scaffold-effect-coding-agents, 2026-11-27-0xlogicrw-2126264363635953768, 2026-11-19-googledevs-2123493028732207296, 2026-11-20-_philschmid-2123806623114440911, 2026-11-19-openaidevs-2123566018866151579, 2026-11-19-openai-keep-prefix-unchanged]
+sources: [arena-harnesstax-2026-09, harnesstax-2026-12-04, artificialanlys-2125069725977968935-2026-11-24, baseten-2122768212177592359-2026-11-17, nathanhabib1011-2115440923404607622-2026-10-28, omarsar0-2128860130443981000-2026-12-04, arena-2130471768548897149-2026-12-09, 2026-07-24-scaffold-effect-coding-agents, 2026-11-27-0xlogicrw-2126264363635953768, 2026-11-19-googledevs-2123493028732207296, 2026-11-20-_philschmid-2123806623114440911, 2026-11-19-openaidevs-2123566018866151579, 2026-11-19-openai-keep-prefix-unchanged, 2026-10-23-arxiv-2610-32813, 2026-10-26-omarsar0-2114732037827662278]
 ---
 
 # Harness cost
@@ -17,6 +17,7 @@ What the choice of coding harness does to the bill, as distinct from what it doe
 - Artificial Analysis finds no harness best for every model (13 harnesses, two models): Luna did best in Codex, GLM-5.3-Flash in Claude Code.
 - Baseten measured up to a 4.4x spread in cost per passing task across 22 harnesses and five open models.
 - Harness system prompts range from 235 to 11,974 tokens across 30 harnesses.
+- **Do not re-ask what is already decided.** HarnessMM stores settled next actions with guards and replays them without a model call: on the DeepSeek harness, tokens per task fell from 96K to 12K while success rose from 71% to 86%; with Codex on HumanEval, tokens fell 30% at unchanged success (Microsoft paper, 2026-10-23).
 
 ## The Arena study
 
@@ -43,6 +44,7 @@ Changing what sits earlier in a conversation throws away cached tokens and, on n
 
 - [2026-12-09] Page created with the HarnessTax paper and Artificial Analysis, Baseten and system-prompt figures; Arena’s HarnessTax study moved from [Harness-model co-evolution](harness-model-co-evolution.md).
 - [2026-11-27] Added cache-safe tool loading and history handling, and the Scaffold Effect token gap.
+- [2026-10-23] Added HarnessMM, which skips model calls for already-settled actions.
 
 ## Sources
 - [Arena — HarnessTax: How much does the harness matter for coding agents?](../sources/articles/arena-harnesstax-2026-09.md)
@@ -58,3 +60,5 @@ Changing what sits earlier in a conversation throws away cached tokens and, on n
 - [Philipp Schmid: Dynamic Tool Retrieval in the Gemini API](../sources/tweets/2026-11-20-_philschmid-2123806623114440911.md)
 - [OpenAI Developers: keep conversation history unchanged](../sources/tweets/2026-11-19-openaidevs-2123566018866151579.md)
 - [Keep the prefix unchanged | OpenAI API](../sources/articles/2026-11-19-openai-keep-prefix-unchanged.md)
+- [HarnessMinusMinus: efficient agent harnesses (Microsoft)](../sources/papers/2026-10-23-arxiv-2610-32813.md)
+- [Summary of HarnessMM](../sources/tweets/2026-10-26-omarsar0-2114732037827662278.md)

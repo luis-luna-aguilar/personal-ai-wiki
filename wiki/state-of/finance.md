@@ -3,8 +3,8 @@ title: State of Finance
 type: state-of
 domains: [finance]
 tags: []
-as_of: 2026-12-08
-sources: [perplexity-computer-plaid, hebbia-homepage, legacy-ai-tools-roadmap-xlsx, stripe-agent-native-commerce-fraud-2026-04-29, finance-agent-workflows-2026-05-06, chatgpt-personal-finance-2026-05, thinking-machines-financial-expert-judgment-2026-07-02, superhuman-bridgewater-thinking-machines-2026-07-02, mistral-document-ai, landingai-agentic-document-extraction, latent-space-crossing-the-threshold-2026-10-14, chatgpt-for-accounting-page, openai-chatgpt-financial-services-2026-09-10, 2026-10-22-unvetted-agents-us-bank-accounts, claude-intuit-quickbooks-plugins-2026-12-08]
+as_of: 2026-12-23
+sources: [perplexity-computer-plaid, hebbia-homepage, legacy-ai-tools-roadmap-xlsx, stripe-agent-native-commerce-fraud-2026-04-29, finance-agent-workflows-2026-05-06, chatgpt-personal-finance-2026-05, thinking-machines-financial-expert-judgment-2026-07-02, superhuman-bridgewater-thinking-machines-2026-07-02, mistral-document-ai, landingai-agentic-document-extraction, latent-space-crossing-the-threshold-2026-10-14, chatgpt-for-accounting-page, openai-chatgpt-financial-services-2026-09-10, 2026-10-22-unvetted-agents-us-bank-accounts, claude-intuit-quickbooks-plugins-2026-12-08, 2026-11-05-claude-introducing-personal-finance-in-claude, 2026-12-03-claudeai-2128554320027066723, 2026-11-11-chatgpt-2120604108893896965, ainews-openhands-micro1-2026-12-23]
 ---
 
 # State of Finance
@@ -25,6 +25,7 @@ AI products specialized for financial analysis, modeling, and document-heavy fin
 - **ChatGPT for Financial Services** — OpenAI; ChatGPT Work edition for banking and equity research: OpenAI-hosted data (Daloopa, PitchBook, LSEG News, Crunchbase) with figure-level citations, tuned finance connectors, firm templates, information-barrier workspaces; OpenAI's Joseph Kim predicts agent-run idea generation and trading in 2027 *(as of 2026-10-14)*
 - **ChatGPT for Accounting** — OpenAI; an Accounting plugin for the ChatGPT desktop app adds guidance for invoice processing, reconciliation and reporting across connected apps (QuickBooks, Xero, BILL, FreshBooks, NetSuite and others), with computer use for apps without a plugin and monthly checks saved as reusable skills; entries are drafted for human approval *(as of 2026-11-23)*
 - **Claude for Financial Advisors** — Anthropic; announced September 2026; advisors connect their own systems to Claude plus a set of workflow skills; Anthropic pairs it with an identity, approval, and regression "trust layer" for financial agents *(as of 2026-10-14)*
+- **ChatGPT for Financial Services** — OpenAI; moved to GPT-6.3 Astra with a financial search index and new datasets *(as of 2026-12-22)*
 
 ### Personal finance AI
 
@@ -32,6 +33,8 @@ Consumer-facing AI tools that connect to financial accounts and assist with budg
 
 - **ChatGPT @Finances** — OpenAI; activated with `@Finances` in any ChatGPT conversation; connects to 12,000+ financial providers; gives personalized money advice grounded in real income and spending data; GPT-5.5 Thinking 79/100 on complex finance tasks; US Pro preview only *(as of 2026-05-18)*
 - [Perplexity Computer](../tools/perplexity-computer.md) — connects to 12,000+ financial institutions via Plaid, letting users build custom budgeting/tracking tools inside an AI chat interface; also reportedly moving toward a professional-finance positioning combining licensed finance data with packaged workflows (newsletter coverage, pending primary verification) *(as of 2026-05-06)*
+- **Personal Finance in Claude** — Anthropic; US Pro, Max and Ultra, beta; read-only bank and card connections *(as of 2026-12-03)*
+- **Finances in ChatGPT** — now in the desktop app too, for Free, Go, Plus and Pro users in the US *(as of 2026-11-11)*
 
 ### Document intelligence
 
@@ -52,7 +55,9 @@ AI is shifting the fraud attack surface and enabling agents as autonomous econom
 
 ## Recent changes
 
+- [2026-12-22] ChatGPT for Financial Services moved to GPT-6.3 Astra.
 - [2026-12-08] US banks restrict agents in accounts; QuickBooks plugins arrive in Claude.
+- [2026-12-03] Added Personal Finance in Claude and ChatGPT Finances on desktop.
 - [2026-11-24] Agent-buyer bullets (agents as purchasers, Stripe Link Agent Wallet spend) moved to the new [Agentic commerce](../trends/agentic-commerce.md) trend page; this section keeps the fraud bullets and a pointer.
 - [2026-11-23] OpenAI's ChatGPT for Accounting page: Accounting plugin plus app connectors and computer use for invoicing, reconciliation and month-end reporting, with reusable skills and human approval of every entry; added to Finance AI.
 - [2026-10-14] AIE NYC finance keynotes: OpenAI (ChatGPT for Financial Services), Anthropic (Claude for Financial Advisors), Two Sigma, and Bloomberg converge on placing controls (classifier routing, propose-not-act, deterministic checks outside the model) rather than stacking approvals; guidance on [Agent autonomy and governance](../training/agent-autonomy-and-governance.md).
@@ -60,8 +65,6 @@ AI is shifting the fraud attack surface and enabling agents as autonomous econom
 - [2026-07-02] Bridgewater/Thinking Machines case study: expert prompts plus domain fine-tuning beat larger frontier models on subjective finance information-filtering tasks at lower cost.
 - [2026-05-18] ChatGPT @Finances launched: 12,000+ financial providers; personalized money advice grounded in real spending data; GPT-5.5 Thinking 79/100, Pro 82.5/100; US Pro preview; added to Personal finance AI
 - [2026-05-06] Added packaged finance-agent workflow signal: Anthropic finance templates and Perplexity Computer professional-finance positioning are secondary-source entries pending primary verification.
-- [2026-04-29] Added agent-native commerce and compute-fraud framing from Stripe's perspective (via Every newsletter); stolen compute, agent-as-purchaser, free-trial farming
-- [2026-04-22] Added `Finance AI` subcategory with [Hebbia](../tools/hebbia.md) as the first dedicated finance-workflow product in the wiki
 
 ## Sources
 
@@ -73,3 +76,7 @@ AI is shifting the fraud attack surface and enabling agents as autonomous econom
 - [OpenAI — Introducing ChatGPT for Financial Services](../sources/articles/openai-chatgpt-financial-services-2026-09-10.md)
 - [Scoop: Unvetted AI agents are accessing U.S. bank accounts](../sources/articles/2026-10-22-unvetted-agents-us-bank-accounts.md)
 - [Claude: Intuit QuickBooks plugins](../sources/articles/claude-intuit-quickbooks-plugins-2026-12-08.md)
+- [Introducing Personal Finance in Claude](../sources/articles/2026-11-05-claude-introducing-personal-finance-in-claude.md)
+- [Personal Finance in Claude fully rolled out](../sources/tweets/2026-12-03-claudeai-2128554320027066723.md)
+- [Finances in the ChatGPT desktop app](../sources/tweets/2026-11-11-chatgpt-2120604108893896965.md)
+- [AINews — 23 December 2026 recap (Kimi K3.2 Flash, GPT-6.2 Cyber)](../sources/newsletters/ainews-openhands-micro1-2026-12-23.md)

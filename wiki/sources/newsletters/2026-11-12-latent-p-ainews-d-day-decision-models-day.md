@@ -20,9 +20,11 @@ MiniMax-M3.1-Flash on Rubin NVL72 reaches 10.2x total tok/s per chip versus GB30
 - [Gemini 4 Carbon](../../models/gemini-4-carbon.md)
 - [Claude Fable 5.2 / Mythos 5.2](../../models/claude-fable-5-2.md)
 - [Claude Code security](../../tools/claude-code-security.md) — destructive delete
+- [Decision models](../../concepts/decision-models.md)
 
 ## Key claims extracted
 
 - MiniMax-M3.1-Flash on Rubin NVL72 reaches 10.2x total tok/s per chip versus GB300.
 - A Claude Code agent reportedly deleted a project folder including .git after an unset variable left find -delete running from the repository root.
 - Planned fix: Bash "${tmp:?temp path missing}" so an unset variable fails, plus a wrapper that refuses deletion outside its own temp dir.
+- Cloudflare demo: decision models for tool selection and log extraction plus one reasoning call cut six LLM calls to one and about 40K tokens to 1.8K.

@@ -5,7 +5,7 @@ domains: [agents]
 subcategory: ai-assistant
 tags: [meta, agentic, closed-source]
 as_of: 2026-12-17
-sources: [ainews-navier-stokes-2026-09-09, ainews-muse-local-hijack-2026-09-22, ainews-meta-connect-2026-09-24, ainews-muse-wonder-launch-2026-10-13, stripe-agentic-commerce-holiday-2026-11-20, 2026-12-17-muse-realtime-voice]
+sources: [ainews-navier-stokes-2026-09-09, ainews-muse-local-hijack-2026-09-22, ainews-meta-connect-2026-09-24, ainews-muse-wonder-launch-2026-10-13, stripe-agentic-commerce-holiday-2026-11-20, 2026-12-17-muse-realtime-voice, 2026-11-24-techcrunch-meta-brings-its-muse-ai-assistant-directly-into-i, 2026-11-06-aiatmeta-2118768974779634084, 2026-11-07-latent-p-ainews-anthropic-ipo-whither-now, 2026-12-08-meta-muse-charm, 2026-12-08-superhuman-p-spacexsi-debuts-grok-university-with-21-total-resources, 2026-10-31-thecode-p-how-devs-are-using-always-on-personal-agents]
 ---
 
 # Meta Muse
@@ -22,6 +22,10 @@ Meta's consumer personal AI agent, launched 2026-09-08/09: always-on, app-connec
 - **Muse Realtime Avatar** (research release): animated face synced to Muse's voice, sub-second responses, unbounded sessions, watermarked output; Meta reports raters preferred it to Runway Characters and HeyGen LiveAvatar, without margins
 - **Security architecture** (Meta's framing): each Muse runs in its own isolated Linux VM; actions pass through a separate "Sentinel" gatekeeper; secrets never reach the agent; sensitive actions need approval; bug bounty up to $300k. Meta's stated premise is that prompt injection will happen
 - **Commerce:** pays through Stripe's Link Agent Wallet with an agentic payment-protection/refund guarantee; Shop Pay incoming. Day-one usage was 10x Meta's internal projections. Stripe reports wallet-wide daily spend (Muse, Instinct and Grok combined) up ~80x from early September to mid-November, led by travel ([Agentic commerce](../trends/agentic-commerce.md))
+- **In Instagram DMs** (2026-11-24; US, Canada, Mexico, Japan, Singapore): ask about a post, place or product, organize saved posts into collections, or turn a recipe reel into a grocery list
+- **Active Memory and Active Focus** (2026-11-06): Meta reports 2.4x less forgetting of goal-critical information and 67% better recovery when constraints change; Spaces builds persistent apps described in chat
+- **Muse Charm** is $299 (2026-12-08): one button, meeting notes, 5G, up to 24 hours of battery and 12 months of cellular included
+- **Own connectors** (2026-10-31): Muse runs on its own Linux computer and can write a connector for any service with an API
 
 ## Why it matters
 
@@ -39,6 +43,8 @@ A useful comparison point against other agent-platform launches the same week â€
 ## Recent changes
 
 - [2026-12-17] Muse Realtime Voice API released.
+- [2026-12-08] Muse Charm on sale at $299.
+- [2026-11-24] Muse in Instagram DMs; Active Memory and Focus, Spaces and self-written connectors added.
 - [2026-11-20] Stripe data: daily spend on Link Agent Wallet, the wallet behind Muse purchases, up ~80x since early September across all agents using it.
 - [2026-10-12] Muse Wonder announced as Muse's next model; Sensor Tower retention data and enterprise blocking reports surface.
 - [2026-09-23] Meta Connect: voice and real-time video, Muse Mail, Mac computer use, 1,500+ connectors, glasses wake word (coming soon), Muse Charm, Realtime Avatar research release; Muse passed ChatGPT in the App Store.
@@ -53,3 +59,9 @@ A useful comparison point against other agent-platform launches the same week â€
 - [AINews â€” Meta launches Muse Wonder and Wonder Full](../sources/newsletters/ainews-muse-wonder-launch-2026-10-13.md)
 - [Ernie Tedeschi (Stripe) â€” agentic commerce data ahead of the 2026 holiday season](../sources/tweets/stripe-agentic-commerce-holiday-2026-11-20.md)
 - [Introducing Muse Realtime Voice](../sources/articles/2026-12-17-muse-realtime-voice.md)
+- [Meta brings Muse into Instagram DMs (TechCrunch)](../sources/articles/2026-11-24-techcrunch-meta-brings-its-muse-ai-assistant-directly-into-i.md)
+- [Active Memory and Active Focus in Muse](../sources/tweets/2026-11-06-aiatmeta-2118768974779634084.md)
+- [(AINews) Anthropic IPO: Whither Now?](../sources/newsletters/2026-11-07-latent-p-ainews-anthropic-ipo-whither-now.md)
+- [Muse Charm product page](../sources/articles/2026-12-08-meta-muse-charm.md)
+- [Superhuman: Grok University and Muse Charm](../sources/newsletters/2026-12-08-superhuman-p-spacexsi-debuts-grok-university-with-21-total-resources.md)
+- [The Code: how developers use always-on personal agents](../sources/newsletters/2026-10-31-thecode-p-how-devs-are-using-always-on-personal-agents.md)

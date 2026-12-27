@@ -85,6 +85,10 @@ Document surfaces built for humans and agents to collaborate inside the same wor
 - [ChatGPT Space](../tools/chatgpt-space.md) — OpenAI; ChatGPT-native docs, slides and spreadsheets shared by humans and agents, with dots tagged in comments; framed as OpenAI's answer to Notion and the office suite *(as of 2026-10-04)*
 - [ChatGPT Pages](../tools/chatgpt-pages.md) — OpenAI; companion shared human/agent surface launched with Space and dots; sources do not yet describe it apart from Space *(as of 2026-09-30)*
 
+### General assistants
+
+- [ChatGPT](../tools/chatgpt.md) — OpenAI; plugins for iCloud Mail and Calendar, Finances, Health and Live Dictation *(as of 2026-12-22)*
+
 ### Knowledge platforms
 
 - [OpenWiki](../tools/openwiki.md) — LangChain; maintained codebase documentation layer for agents, a team-scope knowledge layer *(as of 2026-07-02)*

@@ -36,3 +36,4 @@ Older recent-change entries spilled from [Devin](../../tools/devin.md).
 
 ## Archived from current page on 2026-12-27
 - [2026-09-21] Devin Cloud in the terminal: `devin --cloud`, two-way `/handoff` between the local CLI and a cloud VM, `/open web|desktop`, `--resume`, and `devin ssh` into the agent's VM.
+- [2026-10-06] Devin Dreaming (overnight memory prune-and-link) launched; storage format open-sourced as Agent Memory Repo.

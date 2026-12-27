@@ -42,8 +42,11 @@ Day-to-day use of coding agents, code review, merge approval, repository setup a
 - [Context editing](context-editing.md) — managing the context window mid-task: compaction by summary vs deletion, WikiSkill / SKILL.state, ContextPilot, protocol-preserving trimming.
 - [fast-jev-compaction](../tools/fast-jev-compaction.md) — Claude Code plugin that compacts by deleting stale tool calls, chosen by the Jev decision model.
 - [Agent memory](agent-memory.md) — how agents recall past sessions: memory lifecycle, ghost memory, Cognition Agent Memory Repo, Beacon, Anthropic's dreaming, MINTEval.
+- [Writing and checking agent memory](agent-memory-writing.md) — how agents write notes, dreaming, WikiTrace, the memory trap.
+- [Company brain implementations](company-brain-implementations.md) — Supermemory, Lovable, Cloudflare OS, Cerebras Knowledge, Airbnb Everest, Amp threads.
 - [Agent-local search](agent-local-search.md) — local code search for agents beyond grep: sgrep, XERJ, ColGrep-Agent-2B; when exact search still wins.
 - [Deep research](deep-research.md) — what long-horizon research agents do (plan, browse, synthesize, cite); OpenAI and Gemini Deep Research.
+- [Web search for agents](agent-web-search.md) — search APIs, search-only models (SID), Search for Agents, Kitesurf, searching the web as of a past date, people lookup.
 
 ## Runtimes, platforms and frameworks
 - [Agent execution runtimes](agent-execution-runtimes.md) — where agents run: isolates vs containers (`@cloudflare/computer`), Claude Managed Agents, OpenAI Agents API, DigitalOcean, TrueForge, DeepSeek Harness, Pi Durable.

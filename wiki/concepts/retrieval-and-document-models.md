@@ -4,7 +4,7 @@ type: concept
 domains: [models]
 tags: [open-weights]
 as_of: 2026-12-23
-sources: [2026-11-30-mistral-mistral-multimodal-embed, 2026-11-30-mistralai-2127405079850271079, latent-ainews-situational-awareness-2-years-in-to-the-decade-ahead-2026-11-30, ainews-claude-opus-sonnet-5-6-2026-12-22, 2026-12-18-linkup-introducing-racine-by-linkup, 2026-12-22-tomaarsen-2135360925309780140, ainews-openhands-micro1-2026-12-23, 2026-10-22-llamaindex-parse-ocria-1, 2026-11-24-huggingface-llamaindex-ocria-1, 2026-10-22-jerryjliu0-2113291928292790725, 2026-11-24-jerryjliu0-2125266115874144473, 2026-10-23-latent-p-ainews-black-october, 2026-11-25-latent-news-gemini-4-neon-marks-gdm-s-full-return-as-a-frontier-lab, 2026-10-27-huggingface-openbmb-minicpm-ocr-1-0, 2026-10-27-arankomatsuzaki-2115169795251614152, latent-ainews-anthropic-ends-coding-interviews-hunger-beats-2026-10-28, 2026-10-28-datalab-chandra-2-6, 2026-10-28-vikparuchuri-2115253893059735597, 2026-11-24-datalab-indra-ocr-1-2, 2026-11-24-vikparuchuri-2125297129468096925, 2026-10-28-arxiv-2610-37364, 2026-10-28-dair_ai-2115439702572716129, ainews-aa-v5-gap-2026-10-29]
+sources: [2026-11-30-mistral-mistral-multimodal-embed, 2026-11-30-mistralai-2127405079850271079, latent-ainews-situational-awareness-2-years-in-to-the-decade-ahead-2026-11-30, ainews-claude-opus-sonnet-5-6-2026-12-22, 2026-12-18-linkup-introducing-racine-by-linkup, 2026-12-22-tomaarsen-2135360925309780140, ainews-openhands-micro1-2026-12-23, 2026-10-22-llamaindex-parse-ocria-1, 2026-11-24-huggingface-llamaindex-ocria-1, 2026-10-22-jerryjliu0-2113291928292790725, 2026-11-24-jerryjliu0-2125266115874144473, 2026-10-23-latent-p-ainews-black-october, 2026-11-25-latent-news-gemini-4-neon-marks-gdm-s-full-return-as-a-frontier-lab, 2026-10-27-huggingface-openbmb-minicpm-ocr-1-0, 2026-10-27-arankomatsuzaki-2115169795251614152, latent-ainews-anthropic-ends-coding-interviews-hunger-beats-2026-10-28, 2026-10-28-datalab-chandra-2-6, 2026-10-28-vikparuchuri-2115253893059735597, 2026-11-24-datalab-indra-ocr-1-2, 2026-11-24-vikparuchuri-2125297129468096925, 2026-10-28-arxiv-2610-37364, 2026-10-28-dair_ai-2115439702572716129, ainews-aa-v5-gap-2026-10-29, 2026-10-26-arxiv-2610-35868, 2026-10-29-omarsar0-2115810394614960516]
 ---
 
 # Retrieval and document-parsing models
@@ -17,6 +17,7 @@ Small specialised models that turn documents, images and audio into searchable t
 - **Jina Embeddings v5.1-omni**: 0.95B and 1.6B models for text, image, audio and video (December).
 - **Racine** (Linkup, 2026-12-18): open dense, sparse and multi-vector encoders (17M and 150M) that normalize text the way BM25 does.
 - **EmbeddingGemma 2** (Google, 2026-10-28): 744M parameters for text, image, video and audio, or 271M text-only; 61.36 on MTEB Multilingual v2.
+- **A decision model as the retriever.** DecisionRAG (2026-10-26 paper) has a decision model walk the corpus from topics to passages, with no vector retriever: it beat dense retrieval plus an 8B reranker by 13.8 R@1 points on MultiDoc2Dial and 17.4 Hit@1 points on Natural Questions, at 0.7–1.8 seconds per query.
 
 ## Document parsing
 
@@ -28,6 +29,7 @@ Small specialised models that turn documents, images and audio into searchable t
 ## Recent changes
 
 - [2026-12-23] Page created.
+- [2026-10-26] Added DecisionRAG.
 
 ## Related
 
@@ -58,3 +60,5 @@ Small specialised models that turn documents, images and audio into searchable t
 - [arXiv 2610.37364](../sources/papers/2026-10-28-arxiv-2610-37364.md)
 - [DAIR.AI (@dair_ai) on X](../sources/tweets/2026-10-28-dair_ai-2115439702572716129.md)
 - [(AINews) Gemini 4 Carbon tops leaderboards, launches for cyber defenders](../sources/newsletters/ainews-aa-v5-gap-2026-10-29.md)
+- [DecisionRAG: retriever-free retrieval](../sources/papers/2026-10-26-arxiv-2610-35868.md)
+- [Summary of DecisionRAG](../sources/tweets/2026-10-29-omarsar0-2115810394614960516.md)

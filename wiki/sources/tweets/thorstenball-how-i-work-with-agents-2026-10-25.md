@@ -20,7 +20,7 @@ An X Article by Thorsten Ball, an engineer at Amp (Sourcegraph's coding agent), 
 - [Software factory](../../workflows/software-factory.md) — "Lifecycle legibility" subsection; dissent on the slop failure mode
 - [AI PR and code review](../../workflows/ai-pr-code-review.md) — review by blast radius and four gating questions
 - [Agent skill methodology](../../training/agent-skill-methodology.md) — blind control/treatment check on agent use of AGENTS.md, skills, and docs
-- [Company brain](../../concepts/company-brain.md) — Amp's commit-linked shared threads as company memory
+- [Company brain implementations](../../concepts/company-brain-implementations.md) — Amp's commit-linked shared threads as company memory
 - [Knowledge architectures](../../concepts/knowledge-architectures.md) — Amp's shared threads added to the Company brain row's examples
 - [Knowledge term map](../../concepts/knowledge-term-map.md) — "company memory" mapped to Company brain
 

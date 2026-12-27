@@ -19,9 +19,11 @@ Storm-0940 used the open ARTEX framework via ConnectWise against 2,250+ Microsof
 - [AI developer supply chain attacks](../../trends/ai-developer-supply-chain-attacks.md)
 - [Retrieval and document-parsing models](../../concepts/retrieval-and-document-models.md)
 - [MiniMax M3](../../models/minimax-m3.md)
+- [Web search for agents](../../concepts/agent-web-search.md)
 
 ## Key claims extracted
 
 - Storm-0940 used the open ARTEX framework via ConnectWise against 2,250+ Microsoft 365 tenants.
 - Perplexity reported a two-week autonomous credential hunt; Epoch had GLM-5.3 build Firefox exploits from unshipped fixes; PHP2Shell was exploited in the wild.
 - M3.1 Flash weights (428B, 23B active, 1M context, vision) released; Flint and OCR news.
+- DeepSeek Search API costs $0.75 per 1,000 searches.

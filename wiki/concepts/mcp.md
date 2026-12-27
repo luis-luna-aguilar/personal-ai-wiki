@@ -4,7 +4,7 @@ type: concept
 domains: [agents]
 tags: [anthropic]
 as_of: 2026-12-08
-sources: [anthropic-mcp, legacy-ai-tools-roadmap-xlsx, anthropic-mcp-deployment-surfaces, openai-chatgpt-mcp-surfaces, anthropic-mcp-production-systems, agent-ready-saas-mcp-2026-06, mcp-2026-07-28-stateless-rc, anthropic-acquires-stainless, google-io-agents-agents-agents, ainews-all-model-labs-are-now-agent-labs, amd-acquires-taalas-2026-08-07, ainews-andrew-ng-ai-engineering-2026-08-25, lovable-future-of-saas-2026-08-26, cloudflare-os-launch-2026-09-07, femke-plantinga-company-brains-2026-08-27, cerebras-knowledge-base, 2026-12-08-workload-authorization-grant, 2026-12-08-claudedevs-2130359349377986909, 2026-12-07-interoperable-context-letter, 2026-10-22-donating-agent-skills, 2026-11-24-claudedevs-2125289794871963935, 2026-10-22-claudedevs-2113328526413996100, 2026-10-22-ben_burtenshaw-2113298265857007801, 2026-10-23-claudedevs-2113698001889927608, 2026-11-25-latent-news-gemini-4-neon-marks-gdm-s-full-return-as-a-frontier-lab, 2026-11-23-canva-mcp-update, google-workspace-developer-release-notes-2026-11-24, google-pricing-and-limit-changes-for-workspace-api-usage-2026-11-24]
+sources: [anthropic-mcp, legacy-ai-tools-roadmap-xlsx, anthropic-mcp-deployment-surfaces, openai-chatgpt-mcp-surfaces, anthropic-mcp-production-systems, agent-ready-saas-mcp-2026-06, mcp-2026-07-28-stateless-rc, anthropic-acquires-stainless, google-io-agents-agents-agents, ainews-all-model-labs-are-now-agent-labs, amd-acquires-taalas-2026-08-07, ainews-andrew-ng-ai-engineering-2026-08-25, lovable-future-of-saas-2026-08-26, cloudflare-os-launch-2026-09-07, femke-plantinga-company-brains-2026-08-27, cerebras-knowledge-base, 2026-12-08-workload-authorization-grant, 2026-12-08-claudedevs-2130359349377986909, 2026-12-07-interoperable-context-letter, 2026-10-22-donating-agent-skills, 2026-11-24-claudedevs-2125289794871963935, 2026-10-22-claudedevs-2113328526413996100, 2026-10-22-ben_burtenshaw-2113298265857007801, 2026-10-23-claudedevs-2113698001889927608, 2026-11-25-latent-news-gemini-4-neon-marks-gdm-s-full-return-as-a-frontier-lab, 2026-11-23-canva-mcp-update, google-workspace-developer-release-notes-2026-11-24, google-pricing-and-limit-changes-for-workspace-api-usage-2026-11-24, 2026-10-23-arxiv-2610-32555, 2026-10-26-dair_ai-2114735562716545201]
 ---
 
 # Model Context Protocol
@@ -31,6 +31,7 @@ Model Context Protocol, usually shortened to MCP, is an open protocol for exposi
 - **Second birthday (2026-11-24):** MCP Tasks (long-running server operations) is generally available, Skills over MCP shipped, and File Uploads is next; Claude has 10,000+ connectors. Claude Code added Tasks and Elicitations first on 2026-10-23.
 - **Canva (2026-11-23):** Canva made its MCP server generally available, so agents can generate and edit designs, images and video in Canva.
 - **Interoperable context (2026-12-07):** Notion, Nvidia, Microsoft and OpenAI announced an effort for instructions, plugins and skills that work across AI tools.
+- **Test with failing tools.** With faults injected into MCP calls in a permanent-heavy stress profile, task scores fell 60% (8.08 to 3.23 of 10). The 120B model was no more robust than the 20B, and the agent stack mattered more than model size (paper, 1,350 runs, 2026-10-23).
 
 ## Why it matters
 
@@ -55,13 +56,13 @@ From 2027-02-01, external AI agents must use Google's Workspace MCP servers or t
 - [2026-12-08] Per-agent credentials (Workload Authorization Grant) supported by some MCP servers.
 - [2026-11-24] Google Workspace will require MCP or gwscli for external agents from February 2027.
 - [2026-11-24] MCP Tasks generally available and Skills over MCP shipped.
+- [2026-10-23] Added MCP fault-injection results.
 - [2026-09-09] Cerebras's internal knowledge base confirms the narrow-tool MCP design pattern (small, LLM-free, composable tools; client owns orchestration) with a second production example alongside Stainless's guidance.
 - [2026-09-07] Split the "company brain" pattern (Lovable's capabilities pivot, plus Cloudflare OS and a 9-implementation survey) out into its own page, [Company brain](company-brain.md), now that three independent examples share the same architecture.
 - [2026-08-26] Lovable pivots toward a "company brain" model: published apps expose discrete functions as MCP-callable capabilities, with credentials held server-side by a connector gateway rather than exposed to generated app code — a large, funded production example of MCP compressing a SaaS surface for agents.
 - [2026-08-25] Anthropic rolled out enterprise-managed auth for MCP connectors (Asana, Atlassian, Canva, Datadog, Figma, Notion, Slack, Supabase), centralized via the org's identity provider instead of per-user OAuth click-through.
 - [2026-08-07] OpenAI launched Agent Plugins, an open cross-client standard for packaging Agent Skills and MCP server configs, with day-one support across Codex, ChatGPT, Cursor, GitHub Copilot, Kiro, and VS Code.
 - [2026-05-22] MCP 2026-07-28 release candidate makes the protocol stateless (no handshake, no session ID, any request can hit any server instance); adds MCP Apps and Tasks as first-class extensions, auth hardening, and a formal deprecation policy.
-- [2026-05-18] Anthropic acquired Stainless, an SDK/MCP-server generation platform used by hundreds of companies including former customers OpenAI and Google, to strengthen Claude's agent-facing developer tooling stack. Price undisclosed by Anthropic; reported by The Information at "north of $300M" via secondary coverage (unverified against a primary figure).
 
 ## Sources
 
@@ -93,3 +94,5 @@ From 2027-02-01, external AI agents must use Google's Workspace MCP servers or t
 - [Building the design layer of the internet: opening Canva to every agent and developer](../sources/articles/2026-11-23-canva-mcp-update.md)
 - [Google Workspace developer release notes](../sources/articles/google-workspace-developer-release-notes-2026-11-24.md)
 - [Google: pricing and limit changes for Workspace API usage](../sources/newsletters/google-pricing-and-limit-changes-for-workspace-api-usage-2026-11-24.md)
+- [Tool-calling agents under realistic MCP faults](../sources/papers/2026-10-23-arxiv-2610-32555.md)
+- [DAIR.AI on MCP fault injection](../sources/tweets/2026-10-26-dair_ai-2114735562716545201.md)

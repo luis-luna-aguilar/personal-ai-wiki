@@ -5,7 +5,7 @@ domains: [models, agents]
 subcategory: decision-model
 tags: []
 as_of: 2026-12-17
-sources: [latent-space-jev-diogo-almeida-2026-09-21, every-how-to-get-most-out-of-jev-2026-09-23, jackyk02-clm-contrastive-language-model-2026-09-23, ainews-jev-judge-clm-critique-2026-09-25, latent-space-openai-decisions-api-2026-09-30, cloudflare-clef-decision-models-2026-10-02, ainews-decisions-api-beta-vals-jev-2026-10-07, ainews-decision-models-product-category-2026-10-10, ainews-aa-decision-index-2026-10-14, ainews-liquid-d1-ultra-pplx-decider-2026-10-17, hume-audio-decision-model-api-2026-11-08, trycua-cua-repo-2026-11, ainews-cua-s1-forms-2026-09-19, vals-claimbench-2026-11-20, cmpnd-dspy-wsp-2026-11-13, gemini-decisions-api-launch, gemini-decision-2-launch, nemotron-3-5-decision, aa-decision-index-v2-1, ainews-koa-mistral-5-2026-12-18, ainews-deepseek-1214-aa-2026-12-16, 2026-12-27-decision-models-tool-gating-review, 2026-12-27-openai-decisions-api, 2026-12-27-decision-models-review-hard-tier-summary, 2026-11-13-rasbt-2121320349837263230, 2026-11-13-aravsrinivas-2121294189388616070, 2026-11-14-latent-p-ainews-the-no-ai-slop-manifesto, hamel-decision-model-evals-2026-10-20, thecode-p-how-devs-are-using-decision-models-2026-11-22, strands-amazon-replaces-sonnet-with-strands-decider-2026-11-09, the-code-doordash-cuts-llm-search-costs-2026-12-02, 2026-11-12-aravsrinivas-2121020114321703210, 2026-11-13-latent-p-ainews-jensen-huang-resigns-after-33-years-leading-nvidia, 2026-12-16-perplexity_ai-2133285745096085539, 2026-12-17-latent-ainews-gemini-titanium-frontier-blue-red-team-cybersecurity, 2026-10-07-vercel-i-triage-github-pull-requests-openai-decisions-api, 2026-11-22-github-strands-labs-strands-decider]
+sources: [latent-space-jev-diogo-almeida-2026-09-21, every-how-to-get-most-out-of-jev-2026-09-23, jackyk02-clm-contrastive-language-model-2026-09-23, ainews-jev-judge-clm-critique-2026-09-25, latent-space-openai-decisions-api-2026-09-30, cloudflare-clef-decision-models-2026-10-02, ainews-decisions-api-beta-vals-jev-2026-10-07, ainews-decision-models-product-category-2026-10-10, ainews-aa-decision-index-2026-10-14, ainews-liquid-d1-ultra-pplx-decider-2026-10-17, hume-audio-decision-model-api-2026-11-08, trycua-cua-repo-2026-11, ainews-cua-s1-forms-2026-09-19, vals-claimbench-2026-11-20, cmpnd-dspy-wsp-2026-11-13, gemini-decisions-api-launch, gemini-decision-2-launch, nemotron-3-5-decision, aa-decision-index-v2-1, ainews-koa-mistral-5-2026-12-18, ainews-deepseek-1214-aa-2026-12-16, 2026-12-27-decision-models-tool-gating-review, 2026-12-27-openai-decisions-api, 2026-12-27-decision-models-review-hard-tier-summary, 2026-11-13-rasbt-2121320349837263230, 2026-11-13-aravsrinivas-2121294189388616070, 2026-11-14-latent-p-ainews-the-no-ai-slop-manifesto, hamel-decision-model-evals-2026-10-20, thecode-p-how-devs-are-using-decision-models-2026-11-22, strands-amazon-replaces-sonnet-with-strands-decider-2026-11-09, the-code-doordash-cuts-llm-search-costs-2026-12-02, 2026-11-12-aravsrinivas-2121020114321703210, 2026-11-13-latent-p-ainews-jensen-huang-resigns-after-33-years-leading-nvidia, 2026-12-16-perplexity_ai-2133285745096085539, 2026-12-17-latent-ainews-gemini-titanium-frontier-blue-red-team-cybersecurity, 2026-10-07-vercel-i-triage-github-pull-requests-openai-decisions-api, 2026-11-22-github-strands-labs-strands-decider, 2026-11-12-latent-p-ainews-d-day-decision-models-day, 2026-11-12-latent-p-jev-revolution, 2026-11-11-latent-p-ainews-mercor-750m-series-d-at-20b-valuation-3b-run-rate, 2026-10-25-parallel-decisions-api, 2026-11-10-dbreunig-2120190969987604675]
 ---
 
 # Decision models
@@ -37,10 +37,15 @@ System One models (TypeSafe's term; Cua says "System 1"), Constrained Decoding M
 
 Every's rule: if a person could make the call in under 10 seconds, send it to a decision model; slower calls go to an LLM. Break a fuzzy question ("is this urgent?") into separate yes/no checks ("did a person write it?", "is someone waiting on me?", "does ignoring it cost me?"), weight them in code, and test them on a sample you have already judged before running the full set. Almeida gives the same advice for production systems: ask many small independent questions rather than one compound instruction.
 
+**Hybrid agents.** In a Cloudflare demo, decision models picked tools and extracted log lines and a reasoning model only diagnosed: six LLM calls became one and about 40K tokens became 1.8K. At AI Engineer Code, Glean, UiPath (sub-second tournament reranking) and Workday described further uses. Transformers added a shared `model.decide()` interface.
+
+**Grounded decisions.** Parallel's Decisions API (2026-10-25) answers typed questions from live web evidence at $1 per 1,000 calls (vendor).
+
 ## Cost evidence (as of 2026-12-02)
 
 - Amazon replaced Sonnet 4.6 with the Strands Decider for sorting tickets into 20 categories, with equal performance at 98% lower cost (vendor's own account, 2026-11-09).
 - DoorDash cut the cost of LLM search grounding by 98%, from $7.90 to 11 cents per 1,000 queries, with accuracy of 93.9% against 93.4% (newsletter report).
+- Amazon also reports its ticket labeling move is 4.5x faster and 44x cheaper than Sonnet at the same accuracy (as quoted on 2026-11-10).
 
 ## Related
 
@@ -61,9 +66,9 @@ Every's rule: if a person could make the call in under 10 seconds, send it to a 
 - [2026-11-22] Added a six-model test as agent judges: three reliable enough
 - [2026-11-20] Added Vals AI's ClaimBench: a Decider V1.3 → Haiku 5.5 cascade checks 10-K claims at 99.85% accuracy for $0.10 per 1,000, against $1.19 for Haiku alone.
 - [2026-11-13] Cmpnd's `dspy-wsp` added: direct weight edits improved all five open decision models it tested by 1.9–16.1 points for about $5–10 each.
+- [2026-11-12] Added hybrid-agent and company use cases, Transformers support and web-grounded decision APIs.
 - [2026-11-08] Hume AI's Audio Decision Model added to the rival list as the first audio-native decision model.
 - [2026-10-17] Page created: the category from Jev's launch (2026-09-15) to Artificial Analysis's Decision Index and Liquid d1-ultra taking its top spot.
-- [2026-09-19] Cua's CUA-S1-FORMS added as the first computer-use decision model.
 
 ## Sources
 
@@ -104,3 +109,8 @@ Every's rule: if a person could make the call in under 10 seconds, send it to a 
 - [(AINews) Gemini Titanium: frontier blue/red team cybersecurity](../sources/newsletters/2026-12-17-latent-ainews-gemini-titanium-frontier-blue-red-team-cybersecurity.md)
 - [Triage GitHub pull requests with OpenAI's Decisions API](../sources/articles/2026-10-07-vercel-i-triage-github-pull-requests-openai-decisions-api.md)
 - [strands-labs/strands-decider](../sources/repos/2026-11-22-github-strands-labs-strands-decider.md)
+- [(AINews) D-Day (Decision Models Day)](../sources/newsletters/2026-11-12-latent-p-ainews-d-day-decision-models-day.md)
+- [Latent Space: what engineers build with System One models](../sources/newsletters/2026-11-12-latent-p-jev-revolution.md)
+- [(AINews) Mercor $750m Series D at $20B valuation, $3B run rate](../sources/newsletters/2026-11-11-latent-p-ainews-mercor-750m-series-d-at-20b-valuation-3b-run-rate.md)
+- [Parallel Decisions API](../sources/articles/2026-10-25-parallel-decisions-api.md)
+- [Amazon ticket labeling moves to a decision model](../sources/tweets/2026-11-10-dbreunig-2120190969987604675.md)

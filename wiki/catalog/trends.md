@@ -70,6 +70,7 @@ Things being watched that haven't solidified yet.
 - [trends/ai-music-commercialization](../trends/ai-music-commercialization.md) — AI music moving from novelty to commercial category; ElevenMusic, Suno, Udio as early anchors; rightsholder economics emerging *(as_of: 2026-12-15)*
 - [trends/video-agents-next-frontier](../trends/video-agents-next-frontier.md) — video quality driven by LLM prompt rewriters, not diffusion models; Grok Imagine Agent beta as first public video agent *(as_of: 2026-06-01)*
 - [trends/voice-becomes-agent-interface](../trends/voice-becomes-agent-interface.md) — voice, texting, and real-time audio are becoming agent surfaces rather than side features; OpenAI's Realtime protocol becoming a cross-vendor plug; speech-only training (Dessa) as a second route; co-designed harness-and-model systems (Cartesia Managed Agents) lead voice-agent benchmarks; self-hostable stacks (Voxtral 3) *(as_of: 2026-12-18)*
+- [trends/ai-first-devices](../trends/ai-first-devices.md) — agent-first hardware: Blue, Cyclon and Jarvis phones, Aina and Interface rings, earbuds, Muse Charm, Truffle-1 *(as_of: 2026-12-23)*
 
 ### Physical AI
 

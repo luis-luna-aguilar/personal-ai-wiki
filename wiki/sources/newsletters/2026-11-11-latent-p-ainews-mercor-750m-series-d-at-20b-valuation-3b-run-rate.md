@@ -18,7 +18,9 @@ Apple/Claris is reportedly developing Harbor for local model serving.
 - [Local and server inference](../../concepts/local-and-server-inference.md)
 - [Gemini 4 Carbon](../../models/gemini-4-carbon.md)
 - [Claude Fable 5.2 / Mythos 5.2](../../models/claude-fable-5-2.md)
+- [Decision models](../../concepts/decision-models.md)
 
 ## Key claims extracted
 
 - Apple/Claris is reportedly developing Harbor for local model serving.
+- Transformers added a shared model.decide() interface for decision models.

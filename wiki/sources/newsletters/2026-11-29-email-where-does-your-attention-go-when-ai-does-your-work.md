@@ -15,7 +15,9 @@ The issue links Every's piece on Gemini 4 Neon, "Google’s Neon Is Great… on 
 ## Influenced pages
 
 - [Gemini 4 Neon](../../models/gemini-4-neon.md)
+- [Claude Code practices](../../workflows/claude-code-practices.md)
 
 ## Key claims extracted
 
 - The issue links Every's piece on Gemini 4 Neon, "Google’s Neon Is Great… on a Short Leash".
+- Every staff keep a log of tasks in flight, run test-verifiable tasks in parallel, keep judgment work in one thread and ask for a decision list on return.

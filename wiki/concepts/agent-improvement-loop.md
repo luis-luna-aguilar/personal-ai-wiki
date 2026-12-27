@@ -4,14 +4,14 @@ type: concept
 domains: [agents]
 tags: [agentic]
 as_of: 2026-12-18
-sources: [trace-agent-improvement-loop, langchain-better-harness, cursor-bugbot-learning, self-improving-skills, agents-evals-deep-research, langchain-interrupt-may-2026, autoresearch-agent-recipes-2026-07, agent-memory-systems-layer-2026-06, ainews-eating-finance-aie-nyc-2026-07-29, palantir-autoresearch-fine-tuning-ontology-2026-10-24, latent-space-socher-recursive-2026-09-14, ainews-recursive-flint-2026-10-22, weight-space-programming-takehi-2026-11, cmpnd-dspy-wsp-2026-11-13, mlexpert-2026-10-15, google-model-specializer-2026-12-18]
+sources: [trace-agent-improvement-loop, langchain-better-harness, cursor-bugbot-learning, self-improving-skills, agents-evals-deep-research, langchain-interrupt-may-2026, autoresearch-agent-recipes-2026-07, agent-memory-systems-layer-2026-06, ainews-eating-finance-aie-nyc-2026-07-29, palantir-autoresearch-fine-tuning-ontology-2026-10-24, latent-space-socher-recursive-2026-09-14, ainews-recursive-flint-2026-10-22, weight-space-programming-takehi-2026-11, cmpnd-dspy-wsp-2026-11-13, mlexpert-2026-10-15, google-model-specializer-2026-12-18, 2026-11-09-langchain-what-is-eval-driven-development]
 ---
 
 # Agent improvement loop
 
 A workflow for improving AI agents by studying **execution traces** and feedback signals: records of what the agent actually did during a run, eval results, human review, cost data, and recurring failure patterns. Autoresearch extends this into an outer loop where agents study and maintain the primary agent system itself. The loop is: collect traces, score or review them, identify recurring failure patterns, make targeted changes, validate those changes offline, then redeploy and repeat.
 
-## Current status (as of 2026-11-13)
+## Current status (as of 2026-12-18)
 
 - LangChain frames tracing as the foundation for systematic agent improvement, not just debugging; the loop spans staging and production, with online evals, offline evals, and human review as complementary layers — see the sections below for Cursor's Bugbot and LangSmith Engine as concrete implementations, and [Automated harness optimization](automated-harness-optimization.md) for Better-Harness and Harness²
 - Autoresearch treats the agent system itself as the research subject: agents inspect traces, failures, eval results, human feedback, and cost signals to propose improvements under governance controls
@@ -26,6 +26,8 @@ A workflow for improving AI agents by studying **execution traces** and feedback
 4. **Make targeted changes** to prompts, routing, tools, or orchestration.
 5. **Validate offline** with repeatable test cases built from real failures.
 6. **Deploy** and use the new production traces as the starting point for the next cycle.
+
+**Eval-driven development** (LangChain, 2026-11-09) is the test-first version: write a short spec of good behaviour including what must not happen, write the eval before the change, compare experiments rather than single runs, then keep the evals running in CI and production and turn failures into new examples.
 
 ## Why traces matter
 
@@ -101,6 +103,7 @@ An eval suite that is not actively maintained will betray you. If you run the sa
 
 - [2026-12-18] Added Model Specializer and MLExpert
 - [2026-11-29] Split: the autoresearch-over-weights section (Palantir AutoResearch loop, weight-space programming, Recursive and Flint) moved to [Autoresearch over models and AI research](autoresearch-over-models.md), with its three Recent-changes entries; a pointer remains.
+- [2026-11-09] Added eval-driven development.
 - [2026-10-19] Split the harness-optimization sections (Better-Harness, self-improving skills) out to [Automated harness optimization](automated-harness-optimization.md), which also takes the new Harness² material.
 - [2026-07-29] Added a cross-product autoresearch example: Kimi K3 recursively improved Cline's own harness over 17 hours, Terminal-Bench 77.5%→88.8%, cost $79→$49.8
 - [2026-07-07] Added trace-to-memory feedback: offline trace analysis can write back maintained memories, but needs dedupe, scope, and conflict checks.
@@ -139,3 +142,4 @@ An eval suite that is not actively maintained will betray you. If you run the sa
 - [Cmpnd — Weight-Space Programming with DSPy](../sources/articles/cmpnd-dspy-wsp-2026-11-13.md)
 - [MLExpert: autonomous machine learning engineering (paper)](../sources/papers/mlexpert-2026-10-15.md)
 - [Google Research — Model Specializer](../sources/articles/google-model-specializer-2026-12-18.md)
+- [What is eval-driven development (LangChain)](../sources/articles/2026-11-09-langchain-what-is-eval-driven-development.md)

@@ -4,15 +4,15 @@ type: tool
 domains: [coding, agents, cybersecurity]
 subcategory: terminal-coding-agent
 tags: [cognition]
-as_of: 2026-12-17
-sources: [devin-auto-triage-2026-05, the-code-devin-security-2026-07-02, ainews-not-much-happened-2026-07-02, devinai-blog-agentic-map-reduce, cognitioncom-blog-devin-fusion, cognitioncom-blog-ai-productivity, the-code-spacexai-drops-grok-45-2026-07-09, ainews-devin-fusion-router-moat-2026-07-14, cognition-devin-outposts-2026-07-21, devinai-blog-introducing-devin-oncall, cognition-agent-memory-repo-2026-10, ainews-devin-dreaming-2026-10-06, devin-cloud-in-your-terminal-2026-09-21, ainews-cma-flows-agent-teams-2026-10-10, devin-dynamic-workflows-docs-2026-10, devinai-bots, cognitioncom-blog-factoring-rsa-260, cognition-swe-2-2026-09-10, cognition-local-fusion-2026-09-11, cognition-aws-sca-2026-09-15, cognition-code-scans-2026-09-16, cognition-swe-2-1, devin-neon-vs-opus-2026-12-17, 2026-12-27-factory-workstreams-docs, 2026-12-14-devin-outcomes-and-budgets, 2026-12-27-devin-outcomes-docs, 2026-12-27-factory-workstreams-product, 2026-12-14-cognition-2132539722706956389, 2026-12-15-factory-2132899014794490058, 2026-12-16-thecode-p-factory-drops-always-on-agent-teams, cognition-raises-at-78b-2026-12-03, corridor-is-joining-cognition-2026-10-28, 2026-12-08-devin-opensysml, 2026-11-04-cognition-2118069614521241739, 2026-11-04-cognition-swe-2-flash, 2026-11-24-cognition-2125305349414523061, 2026-11-12-devin-new-teams-plan, 2026-11-12-cognition-2121005637371146355]
+as_of: 2026-12-23
+sources: [devin-auto-triage-2026-05, the-code-devin-security-2026-07-02, ainews-not-much-happened-2026-07-02, devinai-blog-agentic-map-reduce, cognitioncom-blog-devin-fusion, cognitioncom-blog-ai-productivity, the-code-spacexai-drops-grok-45-2026-07-09, ainews-devin-fusion-router-moat-2026-07-14, cognition-devin-outposts-2026-07-21, devinai-blog-introducing-devin-oncall, cognition-agent-memory-repo-2026-10, ainews-devin-dreaming-2026-10-06, devin-cloud-in-your-terminal-2026-09-21, ainews-cma-flows-agent-teams-2026-10-10, devin-dynamic-workflows-docs-2026-10, devinai-bots, cognitioncom-blog-factoring-rsa-260, cognition-swe-2-2026-09-10, cognition-local-fusion-2026-09-11, cognition-aws-sca-2026-09-15, cognition-code-scans-2026-09-16, cognition-swe-2-1, devin-neon-vs-opus-2026-12-17, 2026-12-27-factory-workstreams-docs, 2026-12-14-devin-outcomes-and-budgets, 2026-12-27-devin-outcomes-docs, 2026-12-27-factory-workstreams-product, 2026-12-14-cognition-2132539722706956389, 2026-12-15-factory-2132899014794490058, 2026-12-16-thecode-p-factory-drops-always-on-agent-teams, cognition-raises-at-78b-2026-12-03, corridor-is-joining-cognition-2026-10-28, 2026-12-08-devin-opensysml, 2026-11-04-cognition-2118069614521241739, 2026-11-04-cognition-swe-2-flash, 2026-11-24-cognition-2125305349414523061, 2026-11-12-devin-new-teams-plan, 2026-11-12-cognition-2121005637371146355, ainews-openhands-micro1-2026-12-23]
 ---
 
 # Devin
 
 Cognition's autonomous coding agent, initially positioned as one of the first "fully autonomous software engineer" agents. Now expanding into persistent operational roles: [Devin Oncall](devin-oncall.md) (generally available October 2026) investigates and mitigates production alerts and incidents, succeeding Auto-Triage (May 2026), Cognition's first always-on deployment; [Devin Bots](devin-bots.md) (November 2026) run teams of Devins as persistent AI teammates. Cognition valued at $25B (May 2026).
 
-## Current status (as of 2026-12-14)
+## Current status (as of 2026-12-23)
 
 ### Devin Bots
 
@@ -68,6 +68,7 @@ Since December 2026 much of Devin's work runs on [Gemini 4 Neon](../models/gemin
 ### Research swarms
 
 - **RSA-260 factorization (2026-09-09):** up to 18 parallel Devin Cloud sessions (233 in all, 14,450 ACUs) rebuilt the CADO-NFS factoring pipeline for GPUs over three weeks and factored RSA-260; Cognition credits sessions that persist, run sandboxed and can work autonomously for weeks. Results on [AI in mathematics](../trends/ai-in-mathematics.md); the human's share on [Multi-agent coordination: evidence](../workflows/multi-agent-coordination-evidence.md).
+- Devin launched on iOS with voice calls (2026-12-22)
 
 ## Why it matters
 
@@ -79,6 +80,7 @@ Cognition raised more than $3B at a $78B valuation led by Founders Fund; its run
 
 ## Recent changes
 
+- [2026-12-22] iOS app.
 - [2026-12-17] Much of Devin’s work moved from Opus to Gemini 4 Neon after a live test.
 - [2026-12-14] Devin Outcomes added (metric, baseline, budget).
 - [2026-12-08] Added the OpenSysML case, SWE-2 Flash, SWE-2.1 figures and the Teams plan.
@@ -88,7 +90,6 @@ Cognition raised more than $3B at a $78B valuation led by Founders Fund; its run
 - [2026-11-24] SWE-2.1: ExploitBench 80.
 - [2026-11-23] [Devin Bots](devin-bots.md) launched: persistent AI teammates that split a goal across parallel Devin sessions on separate VMs, reachable by text, Slack or phone; own page.
 - [2026-10-13] Devin Dynamic Workflows: deterministic Python orchestration of Devin sessions with record-and-replay resume; Devins can also spawn trees of managed Devins.
-- [2026-10-06] Devin Dreaming (overnight memory prune-and-link) launched; storage format open-sourced as Agent Memory Repo.
 
 ## Sources
 
@@ -130,3 +131,4 @@ Cognition raised more than $3B at a $78B valuation led by Founders Fund; its run
 - [Cognition: introducing SWE-2.1](../sources/tweets/2026-11-24-cognition-2125305349414523061.md)
 - [Devin's new Teams plan | Devin](../sources/articles/2026-11-12-devin-new-teams-plan.md)
 - [Cognition: Devin Teams upgrade](../sources/tweets/2026-11-12-cognition-2121005637371146355.md)
+- [AINews — 23 December 2026 recap (Kimi K3.2 Flash, GPT-6.2 Cyber)](../sources/newsletters/ainews-openhands-micro1-2026-12-23.md)

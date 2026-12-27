@@ -5,7 +5,7 @@ domains: [models, computer-use, agents]
 subcategory: ai-assistant
 tags: [google, closed-source]
 as_of: 2026-12-21
-sources: [gemini-browser-utility-updates, gemini-deep-research-max, ainews-2026-04-22, gemini-downloadable-files-2026-04-30, gemini-computer-use-aside-2026-06, google-io-2026-search-blog, ainews-google-io-2026, gemini-personal-agent-superhuman-2026-05, ainews-death-of-params-glm-53-2026-08-20, sundarpichai-gemini-35-transcribe-2026-08-26, ainews-argon-ga-aie-nyc-2026-10-14, google-introducing-gemini-4-carbon, google-introducing-gemini-4-hydrogen, google-introducing-gemini-4-neon, gemini-helium-launch, gemini-api-deprecations-2026-12, thecode-gemini-cloud-agents-2026-12-22, thecode-muse-glimmer-1-5-2026-12-21, gemini-live-duplex-1-launch, gemini-transcribe-1-launch, ainews-argon-removed-agy-2026-12-02, google-ai-ultra-coding-agents-2026-12-09, officiallogank-2130793015321215148-2026-12-09, _philschmid-2130793413155131898-2026-12-09, ainews-minimax-m4-vals-2026-12-10, julesagent-2115883717705261283-2026-10-29, 2026-11-17-gemini-tasks, 2026-11-19-gemini-use-your-mac, 2026-12-09-gemini-agent-expansion, 2026-12-09-gemini-agent-and-minis-workspace, 2026-12-09-whats-new-gemini-agent-cloud, 2026-12-14-new-gemini-agent-consumer, 2026-11-17-sundarpichai-2122741728247738688, 2026-12-16-geminiapp-2133238511910396355, 2026-11-05-gemini-omni-1-2-flash, 2026-11-12-deepmind-model-cards-gemini-4-hydrogen, 2026-11-12-googledeepmind-2120940338869055788, 2026-11-13-latent-p-ainews-jensen-huang-resigns-after-33-years-leading-nvidia, 2026-10-26-_philschmid-2114773524787187804, 2026-11-23-googledevs-2124936137739542604, 2026-11-23-gemini-api-file-slicing, 2026-11-23-_philschmid-2124929125974450503, 2026-11-24-_philschmid-2125296446459056156, 2026-11-30-googleaistudio-2127481942493037009, 2026-11-30-gemini-api-docs-for-agents, 2026-11-27-_philschmid-2126312943520243885, 2026-11-27-google-gemini-demolab, 2026-11-16-_mohansolo-2122119826575646918, 2026-11-13-gemini-hydrogen-github-copilot, ainews-minimax-m4-aa-2026-12-08, 2026-12-14-coding-harness-ssd-wear-audit]
+sources: [gemini-browser-utility-updates, gemini-deep-research-max, ainews-2026-04-22, gemini-downloadable-files-2026-04-30, gemini-computer-use-aside-2026-06, google-io-2026-search-blog, ainews-google-io-2026, gemini-personal-agent-superhuman-2026-05, ainews-death-of-params-glm-53-2026-08-20, sundarpichai-gemini-35-transcribe-2026-08-26, ainews-argon-ga-aie-nyc-2026-10-14, google-introducing-gemini-4-carbon, google-introducing-gemini-4-hydrogen, google-introducing-gemini-4-neon, gemini-helium-launch, gemini-api-deprecations-2026-12, thecode-gemini-cloud-agents-2026-12-22, thecode-muse-glimmer-1-5-2026-12-21, gemini-live-duplex-1-launch, gemini-transcribe-1-launch, ainews-argon-removed-agy-2026-12-02, google-ai-ultra-coding-agents-2026-12-09, officiallogank-2130793015321215148-2026-12-09, _philschmid-2130793413155131898-2026-12-09, ainews-minimax-m4-vals-2026-12-10, julesagent-2115883717705261283-2026-10-29, 2026-11-17-gemini-tasks, 2026-11-19-gemini-use-your-mac, 2026-12-09-gemini-agent-expansion, 2026-12-09-gemini-agent-and-minis-workspace, 2026-12-09-whats-new-gemini-agent-cloud, 2026-12-14-new-gemini-agent-consumer, 2026-11-17-sundarpichai-2122741728247738688, 2026-12-16-geminiapp-2133238511910396355, 2026-11-05-gemini-omni-1-2-flash, 2026-11-12-deepmind-model-cards-gemini-4-hydrogen, 2026-11-12-googledeepmind-2120940338869055788, 2026-11-13-latent-p-ainews-jensen-huang-resigns-after-33-years-leading-nvidia, 2026-10-26-_philschmid-2114773524787187804, 2026-11-23-googledevs-2124936137739542604, 2026-11-23-gemini-api-file-slicing, 2026-11-23-_philschmid-2124929125974450503, 2026-11-24-_philschmid-2125296446459056156, 2026-11-30-googleaistudio-2127481942493037009, 2026-11-30-gemini-api-docs-for-agents, 2026-11-27-_philschmid-2126312943520243885, 2026-11-27-google-gemini-demolab, 2026-11-16-_mohansolo-2122119826575646918, 2026-11-13-gemini-hydrogen-github-copilot, ainews-minimax-m4-aa-2026-12-08, 2026-12-14-coding-harness-ssd-wear-audit, 2026-12-17-googleaistudio-2133673008145498177, 2026-11-11-googleaistudio-2120610219235660183, 2026-10-29-geminiapp-2115845164824711247, 2026-12-21-geminiapp-2134855153945903390, 2026-12-10-blog-gemini-chrome-skills-update, 2026-11-16-blog-ask-maps-holiday-travel-features-2026, 2026-12-01-_mohansolo-2127598572006744189, 2026-12-20-_mohansolo-2134686491343569189, 2026-12-21-antigravity-2135071849931559109]
 ---
 
 # Gemini
@@ -75,6 +75,12 @@ The significance is productization: Google is putting computer-use primitives in
 - **Antigravity context and cost:** the context window for Argon, Carbon and Hydrogen doubled (2026-11-16), and SemiAnalysis measured cache misses falling from about 80% to about 40% of Neon's running cost there.
 - **Antigravity disk writes (2026-12-14):** one user measured 471 GiB written by an idle CLI session over 46 hours, and cites a GitHub report of 287 GB in 3.5 hours; restarting on 1.5.31 stopped the rewrites in that report.
 - **Hydrogen in GitHub Copilot:** generally available since 2026-11-13.
+- **Managed Agents in AI Studio** (2026-12-17): hosted Linux sandboxes with triggers and schedules can be managed and observed there; self-hosted sandbox environments were added on 2026-11-11
+- **Documents in chat** (2026-10-29): the Gemini app generates and edits documents, PDFs, slides and spreadsheets
+- **Import from other assistants** (2026-12-21): memory by pasting a summary, and chat history as a .zip up to 5 GB
+- **Gemini in Chrome skills** (2026-12-10): skills can carry reference files, be built by chatting, and apply themselves
+- **Ask Maps** (2026-11-16): the Gemini assistant in Maps plans trip itineraries, books local appointments and searches saved lists
+- **Antigravity** (December 2026): updated terms allow calling its harness from other harnesses, with violations affecting only Antigravity access; remote agents reached free, Plus and Pro-trial users; native Android and iOS apps launched 2026-12-21
 
 ## Strengths
 
@@ -89,6 +95,7 @@ The significance is productization: Google is putting computer-use primitives in
 
 ## Recent changes
 
+- [2026-12-21] Antigravity mobile apps and wider remote agents, memory and chat import, Chrome skills update, Ask Maps, documents in chat and Managed Agents in AI Studio.
 - [2026-12-18] Gemini Helium replaces Hydrogen; Antigravity adds /swarm.
 - [2026-12-16] Gemini Live 1 and Live Duplex 1 launched.
 - [2026-12-15] Argon deprecated: requests route to Gemini 4 Carbon.
@@ -98,7 +105,6 @@ The significance is productization: Google is putting computer-use primitives in
 - [2026-12-09] Gemini agent and minis for Workspace and business, able to run on Claude or OpenAI models.
 - [2026-11-18] Gemini 4 Neon launched as the midweight model at $3/$15; AA Intelligence Index v5.0 61 at xhigh, #2 Vals Index.
 - [2026-11-17] Gemini Tasks launched free in six countries.
-- [2026-11-12] Added Hydrogen launch details (since replaced by Helium).
 
 ## Sources
 
@@ -153,3 +159,12 @@ The significance is productization: Google is putting computer-use primitives in
 - [Gemini 4 Hydrogen in GitHub Copilot - GitHub Changelog](../sources/articles/2026-11-13-gemini-hydrogen-github-copilot.md)
 - [(AINews) Top 100 Papers of 2026 and  NeurIPS 2026 field report](../sources/newsletters/ainews-minimax-m4-aa-2026-12-08.md)
 - [carteakey: auditing coding harnesses for SSD wear](../sources/articles/2026-12-14-coding-harness-ssd-wear-audit.md)
+- [Managed Agents in Google AI Studio](../sources/tweets/2026-12-17-googleaistudio-2133673008145498177.md)
+- [Self-hosted environments for Gemini Managed Agents](../sources/tweets/2026-11-11-googleaistudio-2120610219235660183.md)
+- [Gemini app creates and edits documents](../sources/tweets/2026-10-29-geminiapp-2115845164824711247.md)
+- [Gemini imports memory and chats from other AI apps](../sources/tweets/2026-12-21-geminiapp-2134855153945903390.md)
+- [Updates to skills in Gemini in Chrome](../sources/articles/2026-12-10-blog-gemini-chrome-skills-update.md)
+- [New Ask Maps features](../sources/articles/2026-11-16-blog-ask-maps-holiday-travel-features-2026.md)
+- [Antigravity terms update](../sources/tweets/2026-12-01-_mohansolo-2127598572006744189.md)
+- [Antigravity remote agents for more tiers](../sources/tweets/2026-12-20-_mohansolo-2134686491343569189.md)
+- [Antigravity mobile app](../sources/tweets/2026-12-21-antigravity-2135071849931559109.md)

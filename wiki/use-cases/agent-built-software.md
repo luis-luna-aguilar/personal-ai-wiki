@@ -4,7 +4,7 @@ type: use-case
 domains: [coding, agents]
 tags: [agentic]
 as_of: 2026-12-12
-sources: [2026-12-10-email-what-happens-when-power-users-build-their-own-software, 2026-11-13-artcraft-open-source-apps, 2026-11-13-photocraft-target-app-parity, 2026-11-13-latent-p-artcraft, 2026-11-06-danluu-ambitious-software, 2026-11-01-karpathy-2116957135661945283, 2026-11-26-karpathy-2125779541952246039, thecode-p-karpathy-turns-us-public-data-into-a-civ-game-2026-11-26, 2026-10-31-tabstationtoo-ps2-browser, latent-space-ainews-october-31-2026-10-31, 2026-11-10-rea-reverse-engineering-tool, latent-space-ainews-november-10-2026-11-10]
+sources: [2026-12-10-email-what-happens-when-power-users-build-their-own-software, 2026-11-13-artcraft-open-source-apps, 2026-11-13-photocraft-target-app-parity, 2026-11-13-latent-p-artcraft, 2026-11-06-danluu-ambitious-software, 2026-11-01-karpathy-2116957135661945283, 2026-11-26-karpathy-2125779541952246039, thecode-p-karpathy-turns-us-public-data-into-a-civ-game-2026-11-26, 2026-10-31-tabstationtoo-ps2-browser, latent-space-ainews-october-31-2026-10-31, 2026-11-10-rea-reverse-engineering-tool, latent-space-ainews-november-10-2026-11-10, 2026-10-27-github-deibler-openskycam, latent-ainews-anthropic-ends-coding-interviews-hunger-beats-2026-10-28]
 ---
 
 # Software built by coding agents
@@ -16,6 +16,7 @@ Concrete projects that show what one person or a small team now builds with codi
 - **HackerTube** (Andrej Karpathy, 2026-11-01): Claude Code with Opus 5.5 filtered 43 million Hacker News comments to 6,454 recommended videos and built, hardened and deployed the site in about two hours.
 - **US data map** (Karpathy, 2026-11-26): a Civilization-style game map from 31 public data sources; Opus 5.5 took 7 hours and 45,000 lines of code, using half his weekly quota.
 - **Ambient Town** (Kieran Klaassen, Every, 2026-12-10): an ambient-music production app built with Fable 5.2 in five days. He estimates his tokens through 19 October would have cost $38,000 to $47,000 at API prices; Anthropic gave him free access.
+- **openskycam** (2026-10-27): an open-source sky camera that Claude Code runs end to end. A detector retrained by Claude cut star false positives from about 50% to 7% while finding about 90% of meteors (author's own figures).
 
 ## Ports, emulators and reverse engineering
 
@@ -30,6 +31,7 @@ Concrete projects that show what one person or a small team now builds with codi
 ## Recent changes
 
 - [2026-12-12] Page created.
+- [2026-10-27] Added openskycam.
 
 ## Related
 
@@ -51,3 +53,5 @@ Concrete projects that show what one person or a small team now builds with codi
 - [(AINews) Google admits AI Mode hurts Search revenue; -15% $500B drop worst since 2004 IPO. AI Bear Market coming?](../sources/newsletters/latent-space-ainews-october-31-2026-10-31.md)
 - [morluto/rea (GitHub)](../sources/repos/2026-11-10-rea-reverse-engineering-tool.md)
 - [(AINews) Fable 5.2 retakes World #1 LLM spot as $ANT IPO roadshow begins](../sources/newsletters/latent-space-ainews-november-10-2026-11-10.md)
+- [openskycam repository](../sources/articles/2026-10-27-github-deibler-openskycam.md)
+- [Latent Space AINews — CFSG formalization and FrontierCode 2.0](../sources/newsletters/latent-ainews-anthropic-ends-coding-interviews-hunger-beats-2026-10-28.md)

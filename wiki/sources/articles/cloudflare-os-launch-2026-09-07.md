@@ -14,7 +14,7 @@ Cloudflare open-sources a rebuilt version of Cloudflare OS: a per-person agent w
 
 ## Influenced pages
 
-- [Company brain](../../concepts/company-brain.md) — full architecture description
+- [Company brain implementations](../../concepts/company-brain-implementations.md) — full architecture description
 
 ## Key claims extracted
 

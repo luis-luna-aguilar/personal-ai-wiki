@@ -19,7 +19,9 @@ Amazon, Microsoft and Perplexity added shared surfaces for people and agents.
 - [Microsoft Copilot](../../tools/microsoft-copilot.md)
 - [Perplexity Computer](../../tools/perplexity-computer.md)
 - [State of Agents](../../state-of/agents.md)
+- [AI-first devices](../../trends/ai-first-devices.md)
 
 ## Key claims extracted
 
 - Amazon, Microsoft and Perplexity added shared surfaces for people and agents.
+- Truffle's first batch ships on 31 January and is sold out.

@@ -132,6 +132,7 @@ Tools and products built on top of models. One page per tool.
 - [tools/meta-muse](../tools/meta-muse.md) — Meta's consumer personal AI agent, launched 2026-09-08; Connect added voice/video, Muse Mail, Mac computer use and 1,500+ connectors; moving to Muse Wonder; isolated-VM/Sentinel security; pays via Stripe Link Agent Wallet *(as_of: 2026-12-17)*
 - [tools/microsoft-copilot](../tools/microsoft-copilot.md) — Microsoft's assistant surface across Microsoft 365; one Copilot app (Home, Code, Autopilot) since September 2026, with named, persistent Autopilot agents in the org chart; full Office apps inside Copilot and Copilot Workspaces since Ignite (November 2026) *(as_of: 2026-12-04)*
 - [tools/siri-ai](../tools/siri-ai.md) — Apple's Siri acting inside apps through App Intents (developer preview) *(as_of: 2026-11-08)*
+- [tools/chatgpt](../tools/chatgpt.md) — OpenAI's general assistant: iCloud Mail and Calendar plugins, Finances, Health, Live Dictation, dot meeting notes *(as_of: 2026-12-22)*
 
 ### Computer use
 

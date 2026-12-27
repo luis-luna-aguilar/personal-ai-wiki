@@ -920,3 +920,65 @@ grep "^- \[" wiki/log.md | tail -20
 - [2026-12-27] **lint** | refactor workflows/software-factory | repository prerequisites moved to workflows/agent-ready-repository
 - [2026-12-27] **lint** | refactor concepts/agent-design-map | coding-agent practice section moved to concepts/coding-agent-practice-map; subheads added on agent-execution-runtimes
 - [2026-12-27] **lint** | refactor concepts/agent-execution-runtimes | durable and cloud-native harnesses moved to concepts/durable-agent-harnesses
+- [2026-12-27] **ingest** | ai-pr-code-review: Added Obvious Seal: agent PR approval with up to $1M of insurance cover | 1 pages updated, 0 created
+- [2026-12-27] **ingest** | cybersecurity: Added safeagents, Hugging Face's pre-execution tool-call proxy | 1 pages updated, 0 created
+- [2026-12-27] **ingest** | cybersecurity: Added the Brotli remote code execution flaw and the eMudhra weak certificate keys | 1 pages updated, 0 created
+- [2026-12-27] **ingest** | ai-vulnerability-discovery: Added the car head unit firmware audit and DeepSeek V4.1 Flash's CVE rediscovery cost | 1 pages updated, 0 created
+- [2026-12-27] **ingest** | deepseek-v4-1-flash: Added CVE rediscovery results and cost | 1 pages updated, 0 created
+- [2026-12-27] **ingest** | kimi-k3-1-pro: Added Artificial Analysis Cyber Index result and the cyber-data removal | 1 pages updated, 0 created
+- [2026-12-27] **ingest** | cybersecurity: Kimi K3.1 Pro cyber results | 1 pages updated, 0 created
+- [2026-12-27] **ingest** | reasoning-trace-leakage: Added compaction smuggling against OpenAI (fixed) and Anthropic's preserved-thinking change | 1 pages updated, 0 created
+- [2026-12-27] **ingest** | prompt-injection: Added Heads of Security, learned attention gates against prompt injection | 1 pages updated, 0 created
+- [2026-12-27] **ingest** | text-watermarking: Added watermark-based distillation detection (WM-Basin) | 1 pages updated, 0 created
+- [2026-12-27] **ingest** | zero-trust-for-ai-agents: Added plan-scoped agent credentials (Vercel) and Okta-based connector authorization (OpenAI) | 1 pages updated, 0 created
+- [2026-12-27] **ingest** | coding: Added Cohere North Code | 1 pages updated, 0 created
+- [2026-12-27] **ingest** | claude-code: Desktop app replies to messages mid-task | 1 pages updated, 0 created
+- [2026-12-27] **ingest** | grok-build: Grok Build for Android | 1 pages updated, 0 created
+- [2026-12-27] **ingest** | gemini: Antigravity mobile apps and wider remote agents, memory and chat import, Chrome skills update, Ask Maps, documents in chat and Managed Agents in AI Studio | 1 pages updated, 0 created
+- [2026-12-27] **ingest** | agent-execution-runtimes: Added the external-sandbox pattern and the OpenWorker harness SDK | 1 pages updated, 0 created
+- [2026-12-27] **ingest** | agent-execution-runtimes: gVisor moving to the CNCF | 1 pages updated, 0 created
+- [2026-12-27] **ingest** | agent-tool-surface: Added SlackBench (files over MCP), argument-naming effects, skill-routing interference (Skill++) and small tool-selection models | 1 pages updated, 0 created
+- [2026-12-27] **ingest** | harness-cost: Added HarnessMM, which skips model calls for already-settled actions | 1 pages updated, 0 created
+- [2026-12-27] **ingest** | mcp: Added MCP fault-injection results | 1 pages updated, 0 created
+- [2026-12-27] **ingest** | context-editing: Added agent-managed KV cache, compaction-point and per-action compaction results | 1 pages updated, 0 created
+- [2026-12-27] **ingest** | agent-memory: agent memory control and coverage results | 1 pages updated, 0 created
+- [2026-12-27] **ingest** | agent-memory-writing: Added WikiTrace, evidence-linked memory the agent can check | 1 pages updated, 0 created
+- [2026-12-27] **ingest** | agent-memory-writing: Added the Managed Agents dreaming cookbook | 1 pages updated, 0 created
+- [2026-12-27] **ingest** | multi-agent-coordination-evidence: Added agent echo, latent messaging (StateBridge) and Perplexity and Replit team-size results | 1 pages updated, 0 created
+- [2026-12-27] **ingest** | multi-agent-coordination-evidence: Added the PyBot message dataset and where the 1,000-agent run bottlenecked | 1 pages updated, 0 created
+- [2026-12-27] **ingest** | multi-agent-coordination-evidence: Added Mollick's first-hand swarm test | 1 pages updated, 0 created
+- [2026-12-27] **ingest** | multi-agent-coordination-evidence: Added Google Cloud's five orchestration patterns, DeepSeek's router-and-workers prototype and Agent Relay | 1 pages updated, 0 created
+- [2026-12-27] **ingest** | devin-bots: Added launch-thread results and a studio owner's self-reported numbers | 1 pages updated, 0 created
+- [2026-12-27] **ingest** | claude-code-practices: Added habits for running several agents at once | 1 pages updated, 0 created
+- [2026-12-27] **ingest** | company-brain: Added shared-context and document-structure advice (Notion, Ben Balter) | 1 pages updated, 0 created
+- [2026-12-27] **ingest** | harness-design-principles: Added a field result: a tool-using agent beat hand-built pipelines on evals | 1 pages updated, 0 created
+- [2026-12-27] **ingest** | agent-improvement-loop: Added eval-driven development | 1 pages updated, 0 created
+- [2026-12-27] **ingest** | agent-evals: Added raven-1, a cheap trace-grading model | 1 pages updated, 0 created
+- [2026-12-27] **ingest** | open-model-training: Added the agent post-training curriculum, Samaya's finance model and Baseten Loops | 1 pages updated, 0 created
+- [2026-12-27] **ingest** | local-and-server-inference: Added ServerBench, agents designing serving systems | 1 pages updated, 0 created
+- [2026-12-27] **ingest** | local-and-server-inference: Added MAFDET and ClusterChat | 1 pages updated, 0 created
+- [2026-12-27] **ingest** | weight-space-programming: Added Qwenputer | 1 pages updated, 0 created
+- [2026-12-27] **ingest** | software-factory: Added KalFactory | 1 pages updated, 0 created
+- [2026-12-27] **ingest** | langchain-langsmith: Added raven-1 and Managed Deep Agents 0.10 | 1 pages updated, 0 created
+- [2026-12-27] **ingest** | factory: Acquired AutoComputer | 1 pages updated, 0 created
+- [2026-12-27] **ingest** | decision-models: Added hybrid-agent and company use cases, Transformers support and web-grounded decision APIs | 1 pages updated, 0 created
+- [2026-12-27] **ingest** | decision-models: ticket-labeling speed and cost figures | 1 pages updated, 0 created
+- [2026-12-27] **ingest** | retrieval-and-document-models: Added DecisionRAG | 1 pages updated, 0 created
+- [2026-12-27] **ingest** | agent-readable-web: Added Resend's Markdown pricing and the many-tools versus two-tools MCP contrast | 1 pages updated, 0 created
+- [2026-12-27] **ingest** | gpt-live: Outbound SIP calling became generally available | 1 pages updated, 0 created
+- [2026-12-27] **ingest** | voice: Added agents that place phone calls (GPT-Live, Smitline, Grok Bot) | 1 pages updated, 0 created
+- [2026-12-27] **ingest** | computer-use: Added Mage-VL-Cowork and Heyclicky | 1 pages updated, 0 created
+- [2026-12-27] **ingest** | meta-muse: Muse Charm on sale at $299 | 1 pages updated, 0 created
+- [2026-12-27] **ingest** | claude-app: Saved logins, widgets, quick write, Explore, Apple Watch and CarPlay voice, and Personal Finance added | 1 pages updated, 0 created
+- [2026-12-27] **ingest** | finance: Added Personal Finance in Claude and ChatGPT Finances on desktop | 1 pages updated, 0 created
+- [2026-12-27] **ingest** | finance: ChatGPT for Financial Services moved to GPT-6.3 Astra | 1 pages updated, 0 created
+- [2026-12-27] **ingest** | chatgpt-dots: Added meeting transcription and notes | 1 pages updated, 0 created
+- [2026-12-27] **ingest** | devin: iOS app | 1 pages updated, 0 created
+- [2026-12-27] **ingest** | perplexity-computer: Added on-demand cloud GPUs in preview | 1 pages updated, 0 created
+- [2026-12-27] **ingest** | grok-bot: Added Grok University | 1 pages updated, 0 created
+- [2026-12-27] **ingest** | agent-built-software: Added openskycam | 1 pages updated, 0 created
+- [2026-12-27] **ingest** | Web search for agents, search models, dated web search and people lookup | 0 pages updated, 1 created
+- [2026-12-27] **ingest** | ChatGPT iCloud, Finances, Health, dictation and meeting notes | 0 pages updated, 1 created
+- [2026-12-27] **ingest** | AI-first phones, rings, earbuds and desk computers | 0 pages updated, 1 created
+- [2026-12-27] **lint** | refactor concepts/agent-memory | writing, dreaming and harmful-memory material moved to concepts/agent-memory-writing
+- [2026-12-27] **lint** | refactor concepts/company-brain | production examples moved to concepts/company-brain-implementations

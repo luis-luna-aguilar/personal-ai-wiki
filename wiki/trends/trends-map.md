@@ -64,6 +64,7 @@ Navigation map for everything the wiki tracks as a moving trend, plus the applie
 
 ## Physical AI and use cases
 - [Physical AI and use cases map](physical-ai-and-use-cases-map.md) — robots, self-driving, robotics companies and applied use cases.
+- [AI-first devices](ai-first-devices.md) — which phones, rings, earbuds and desk computers are built around an agent? Blue, Cyclon, Jarvis, Aina, Ear (note), Voicebuds, Truffle-1.
 
 ## Related maps
 - [Knowledge architectures](../concepts/knowledge-architectures.md) — hub for the knowledge, memory and "brain" terminology cluster

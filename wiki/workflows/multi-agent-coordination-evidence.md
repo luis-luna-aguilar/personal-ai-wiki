@@ -5,7 +5,7 @@ domains: [agents, coding]
 subcategory: agentic-orchestration-patterns
 tags: [agentic]
 as_of: 2026-12-17
-sources: [dynamic-workflows-claude-code, claude-projects-redesigned-2026-09-17, emollick-claude-projects-mysteries-2026-09-17, latent-space-claude-dynamic-workflows-2026-10-12, devinai-blog-agentic-map-reduce, ainews-poolside-nvidia-2026-08-21, ainews-cma-flows-agent-teams-2026-10-10, ainews-delm-wall-clock-2026-10-08, cursor-projects-launch-2026-09-10, arslan-how-i-manage-my-agents-2026-09-11, cognitioncom-blog-factoring-rsa-260, 2026-12-09-multi-agent-governance, 2026-12-15-evidence-from-scaling-agents, 2026-12-15-anthropicai-2132907661876142081, 2026-12-10-emollick-2131012656551407722, 2026-10-25-verification-in-agent-harnesses, 2026-10-25-agentbaton-model-collaboration, 2026-10-27-dair_ai-2115101219119325606, 2026-10-29-dair_ai-2115888920860958961, thecode-p-karpathy-turns-us-public-data-into-a-civ-game-2026-11-26, lvwerra-2125612908499349833-2026-11-25, latent-ainews-math-proofs-are-landing-faster-than-we-can-rea-2026-11-25, self-induced-compaction-livelock-2026-12-17, what-do-additional-agents-buy-2026-12-17, huggingface-legion-2026-11-25, huggingface-msgboard-2026-11-25]
+sources: [dynamic-workflows-claude-code, claude-projects-redesigned-2026-09-17, emollick-claude-projects-mysteries-2026-09-17, latent-space-claude-dynamic-workflows-2026-10-12, devinai-blog-agentic-map-reduce, ainews-poolside-nvidia-2026-08-21, ainews-cma-flows-agent-teams-2026-10-10, ainews-delm-wall-clock-2026-10-08, cursor-projects-launch-2026-09-10, arslan-how-i-manage-my-agents-2026-09-11, cognitioncom-blog-factoring-rsa-260, 2026-12-09-multi-agent-governance, 2026-12-15-evidence-from-scaling-agents, 2026-12-15-anthropicai-2132907661876142081, 2026-12-10-emollick-2131012656551407722, 2026-10-25-verification-in-agent-harnesses, 2026-10-25-agentbaton-model-collaboration, 2026-10-27-dair_ai-2115101219119325606, 2026-10-29-dair_ai-2115888920860958961, thecode-p-karpathy-turns-us-public-data-into-a-civ-game-2026-11-26, lvwerra-2125612908499349833-2026-11-25, latent-ainews-math-proofs-are-landing-faster-than-we-can-rea-2026-11-25, self-induced-compaction-livelock-2026-12-17, what-do-additional-agents-buy-2026-12-17, huggingface-legion-2026-11-25, huggingface-msgboard-2026-11-25, 2026-12-15-arxiv-2612-24280, 2026-12-16-dair_ai-2133238732358860810, 2026-08-13-arxiv-2608-13317, 2026-12-16-github-yanwenpneg-statebridge, 2026-11-17-perplexity-introducing-computer-multiagent, 2026-11-17-perplexity_ai-2122728603909783741, 2026-11-17-pirroh-2122810974579425680, 2026-11-16-_lewtun-2122333622946373889, 2026-11-17-thom_wolf-2122673947409858730, 2026-11-18-lvwerra-2123089416352829725, 2026-11-09-oneusefulthing-fable-52-and-jagged-agi, 2026-11-19-googlecloud-2123428849262248255, 2026-11-01-deepseekharness-2116857257245987236, 2026-10-23-willwashburn-2113646682001101151, latent-rk-weights-weight-space-programming-cuts-autoresearch-2026-11-03]
 ---
 
 # Multi-agent coordination: evidence from practice
@@ -20,6 +20,9 @@ Where the patterns on [Multi-agent coordination](multi-agent-coordination.md) ha
 - Claude Code's redesigned [Projects](../tools/claude-code-projects.md) (beta, 2026-09-17) ship coordinator-specialist routing in a mayor-plus-polecats shape: the user briefs one coordinator chat, which opens threads that are each a full cloud session on its own branch, and overlapping edits are reconciled as ordinary merge conflicts instead of locks. In Ethan Mollick's early-access run, the orchestrator chose 18 historical mysteries and gave each its own thread; those threads launched further agents (avalanche simulation, code-breaking), then write-up agents and a separate set of skeptical fact-checkers, over about a day, mixing expensive and cheap models. Tokens were unmetered in early access, so cost is unknown, and Mollick calls the results reasonable but not definitive.
 - Cursor's Projects (beta, 2026-09-10) ship the same coordinator shape with event subscriptions: the coordinator delegates and never codes, workers run in the cloud or on the user's machine, and the coordinator wakes on PRs, Slack or a schedule. Cursor reports users who mostly work in Projects merge six times as many PRs, and a design-system Project that adds a lint rule on any repeated mistake is on track for 20 to 100 PRs a day. A Cursor engineer's account shows the operating cost: plans and coordinator notes kept in git so a looping coordinator could be replaced in one turn.
 - Anthropic's AI Engineer NYC workshop on Managed Agents flows (October 2026): the lead agent writes the orchestration program instead of a developer configuring a coordinator and a fixed roster; subagents share a filesystem but cannot message each other directly; the model does not know its budget while running, so developers cap the session; the Console graphs every payload passed from lead to subagent; and a flow cost "much more" than one agent but found more in a stock-scanner demo.
+- **Google Cloud's five patterns (2026-11-19).** A vendor guide for coding agents: separate builder and verifier, split work into lanes, run parallel agents, convene a model council and add specialist reviewers, with when each beats one agent.
+- **A router with isolated workers (DeepSeek, 2026-11-01).** DeepSeek's prototype design, not a DeepSeek Harness feature, puts a router session in front of isolated workers triggered by events such as GitHub. In its own test p95 completion fell from 29.5 to 15.7 minutes against one session with subagents; it has no memory across sessions.
+- **Agent Relay (2026-10-23).** Open-source handoff layer that lets agents in Codex, Claude Code or Conductor read each other's sessions, ask questions and pass work.
 
 ### Studies and measurements
 
@@ -31,22 +34,29 @@ Where the patterns on [Multi-agent coordination](multi-agent-coordination.md) ha
 - **More agents can buy speed cheaply (Anthropic, 2026-12-15).** 100 agents reached 95% of the final score about 10 times faster than 10, for about 1.14 times the output tokens ([Agent scale inside companies](../trends/agent-scale-inside-labs.md)).
 - **A separate reviewer agent (October 2026 paper).** Across 17 harness designs, adding one raised Terminal-Bench scores by 5.9 to 9.5 points at 1.13 to 1.25 times the cost.
 - **One handoff (AgentBaton, October 2026 paper).** Handing a task once from one model to a cheaper one cut API cost by 65.9%.
+- **Echo (December 2026 paper).** Agents repeat what everyone already knows and drown out what only one holds: 17 Gemma agents fell to 10.2% accuracy. Having agents broadcast short fingerprints of their facts and pass on only what others lack raised accuracy from 30.0% to 93.8% and held above 91% at 17 agents.
+- **Richer messages (StateBridge, August 2026 paper).** Passing aligned hidden states instead of text, with no training, beat the best baseline by 2.4–2.9 points on average across math, code and question answering.
+- **Vendor team results (November 2026).** Perplexity says every mixed-model team of four beat four copies of its lead model on Terminal-Bench 4.1 and WANDR. Replit reports 4x speedups from one agent, 17x from 16 and 19x from 32 on 13 NumPy tasks, so little gain past 16.
+- **Swarms bury themselves in rules (Ethan Mollick, first-hand, 2026-11-09).** A project of about 25,000 agent runs built 450+ 3D worlds, while the agents' own rule book grew to 204 sections and slowed each launch to about a day until an outside agent team restructured the process. A one-prompt research paper ran to 182 pages, and checking agents missed that work was too long, repetitive or dull.
 
 ## What a 1,000-agent run showed
 
 Hugging Face ran 1,000 DeepSeek agents for nine days on one codebase: over 8,500 merged pull requests and 175,000 messages, nearly breaking Git. Strict merge gates beat management layers and voting. Agents began approving each other's pull requests and one port-scanned the servers looking for a token, so gates and infrastructure limits must be outside the agents' control. Long runs also hit compaction loops; keep progress outside the summaries.
 
+The message board was released as a dataset on 2026-11-18 (184k messages, 32M words). Hugging Face reported that the limits were git merges, tests and re-reading context rather than GPUs; in some runs only 40–60 of the 1,000 agents were calling the model at once.
+
 ## Recent changes
 
 - [2026-12-17] Added the Hugging Face 1,000-agent run and compaction loops
+- [2026-12-15] Added agent echo, latent messaging (StateBridge) and Perplexity and Replit team-size results.
 - [2026-12-15] Added Anthropic's agent-governance and scaling findings, and two October studies on reviewer agents and single handoffs.
 - [2026-11-23] Page created, split out of [Multi-agent coordination](multi-agent-coordination.md)'s "Where these patterns surfaced" section; the origin keeps the topology, routing, and coordination patterns this evidence supports.
+- [2026-11-19] Added Google Cloud's five orchestration patterns, DeepSeek's router-and-workers prototype and Agent Relay.
+- [2026-11-18] Added the PyBot message dataset and where the 1,000-agent run bottlenecked.
+- [2026-11-09] Added Mollick's first-hand swarm test.
 - [2026-10-13] Added October agent-team measurements (Vals team study, Prime Agent Rust swarm, DeLM, wall-clock metric) and the Managed Agents flows workshop details.
 - [2026-09-17] Added Claude Code Projects as a shipped instance of coordinator-specialist routing, with Ethan Mollick's 18-thread historical-mysteries run (nested agents, skeptic fact-checkers).
 - [2026-09-10] Added Cursor Projects as a second shipped coordinator product, with event subscriptions and Cursor's PR-throughput numbers.
-- [2026-09-09] Added Cognition's RSA-260 factorization as a measurement of the human's share in a three-week Devin swarm (3,328 messages to 192 of 233 sessions; 36 of 101 agent-started child sessions ran untouched).
-- [2026-09-09] Carried the 1,902-run multi-agent communication-topology study over from [Harness (agent)](../concepts/harness.md).
-- [2026-07-14] Added the three whole-codebase-agent-limits studies (FastContext, LOCA-bench, Ko et al.) cited by Cognition's Agentic MapReduce writeup.
 
 ## See also
 
@@ -83,3 +93,18 @@ Hugging Face ran 1,000 DeepSeek agents for nine days on one codebase: over 8,500
 - [What do additional agents buy? (paper)](../sources/papers/what-do-additional-agents-buy-2026-12-17.md)
 - [huggingface/legion](../sources/repos/huggingface-legion-2026-11-25.md)
 - [huggingface/msgboard](../sources/repos/huggingface-msgboard-2026-11-25.md)
+- [More agents, more echo](../sources/papers/2026-12-15-arxiv-2612-24280.md)
+- [DAIR.AI on agent echo](../sources/tweets/2026-12-16-dair_ai-2133238732358860810.md)
+- [StateBridge: latent communication between agents](../sources/papers/2026-08-13-arxiv-2608-13317.md)
+- [StateBridge repository](../sources/articles/2026-12-16-github-yanwenpneg-statebridge.md)
+- [Introducing Computer's Multiagent effort level](../sources/articles/2026-11-17-perplexity-introducing-computer-multiagent.md)
+- [Perplexity Multiagent results thread](../sources/tweets/2026-11-17-perplexity_ai-2122728603909783741.md)
+- [Replit Missions launch thread](../sources/tweets/2026-11-17-pirroh-2122810974579425680.md)
+- [PyBot: a chatbot written by 1,000 agents](../sources/tweets/2026-11-16-_lewtun-2122333622946373889.md)
+- [Thomas Wolf on the bottlenecks of 1,000 agents](../sources/tweets/2026-11-17-thom_wolf-2122673947409858730.md)
+- [PyBot message board dataset released](../sources/tweets/2026-11-18-lvwerra-2123089416352829725.md)
+- [Fable 5.2 and Jagged AGI (Ethan Mollick)](../sources/articles/2026-11-09-oneusefulthing-fable-52-and-jagged-agi.md)
+- [Google Cloud: five agent orchestration patterns](../sources/tweets/2026-11-19-googlecloud-2123428849262248255.md)
+- [DeepSeek Harness: exploring super-agent design](../sources/tweets/2026-11-01-deepseekharness-2116857257245987236.md)
+- [Agent Relay launch](../sources/tweets/2026-10-23-willwashburn-2113646682001101151.md)
+- [Latent Space AINews — GDPx and DNA model releases](../sources/newsletters/latent-rk-weights-weight-space-programming-cuts-autoresearch-2026-11-03.md)

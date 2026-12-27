@@ -17,7 +17,7 @@ Latent Space interview with Airbnb CTO Ahmad Al-Dahle (formerly head of generati
 
 - [Engineering AI adoption: evidence from practice](../../training/engineering-ai-adoption-evidence.md) — Airbnb engineering case (code share, throughput, on-call agents, explain-your-PR rule)
 - [AI adoption: evidence from practice](../../training/ai-adoption-evidence.md) — Airbnb company-level case (support automation, Everest reuse, outcome-based teams)
-- [Company brain](../../concepts/company-brain.md) — Everest and AirChat as a production example
+- [Company brain implementations](../../concepts/company-brain-implementations.md) — Everest and AirChat as a production example
 - [Knowledge architectures](../../concepts/knowledge-architectures.md) — Everest added to the Company brain row's examples
 - [Knowledge term map](../../concepts/knowledge-term-map.md) — "context graph" term-map row
 - [AI-native hiring and the junior talent pipeline](../../training/ai-native-hiring-and-junior-talent.md) — explain-your-PR rule as a junior-craft safeguard

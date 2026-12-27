@@ -4,14 +4,14 @@ type: concept
 domains: [agents]
 tags: [agentic]
 as_of: 2026-11-24
-sources: [cloudflare-computer-launch-2026-09-07, gemini-managed-agents-2026-07, claude-managed-agents-updates-2026-05, ainews-poolside-nvidia-2026-08-21, digitalocean-managed-agents-public-preview-2026-09-22, latent-space-openai-api-agents-api-2026-09-30, ainews-openai-devday-2026-dots-2026-09-30, ainews-death-of-params-glm-53-2026-08-20, ainews-openai-agi-bar-2026-08-28, openai-agents-sdk-evolution, openai-background-mode-docs-2026-11, cua-spaces-connect-your-agent-docs, trycua-cua-repo-2026-11, ainews-deepseek-deepinfer-2026-10-21, openai-introducing-agents-api-2026-09-10, 2026-11-02-deepseekharness-2117256196227019194, 2026-11-02-deepseek-harness-creator-mode-prompts, 2026-11-12-hanghuang_-2120909505290756137, 2026-11-12-expo-simulators-for-agents, 2026-11-12-self-hosted-managed-agents]
+sources: [cloudflare-computer-launch-2026-09-07, gemini-managed-agents-2026-07, claude-managed-agents-updates-2026-05, ainews-poolside-nvidia-2026-08-21, digitalocean-managed-agents-public-preview-2026-09-22, latent-space-openai-api-agents-api-2026-09-30, ainews-openai-devday-2026-dots-2026-09-30, ainews-death-of-params-glm-53-2026-08-20, ainews-openai-agi-bar-2026-08-28, openai-agents-sdk-evolution, openai-background-mode-docs-2026-11, cua-spaces-connect-your-agent-docs, trycua-cua-repo-2026-11, ainews-deepseek-deepinfer-2026-10-21, openai-introducing-agents-api-2026-09-10, 2026-11-02-deepseekharness-2117256196227019194, 2026-11-02-deepseek-harness-creator-mode-prompts, 2026-11-12-hanghuang_-2120909505290756137, 2026-11-12-expo-simulators-for-agents, 2026-11-12-self-hosted-managed-agents, 2026-11-17-primeradiant-external-sandboxes-for-coding-agents, 2026-11-17-simonw-2122500307557265651, 2026-11-13-github-andrewyng-openworker, 2026-11-11-modal-modal-gvisor-maintainer]
 ---
 
 # Agent execution runtimes
 
 Where an agent actually runs: the sandboxes, isolates, microVMs, hosted platforms, and durable workflow engines underneath an agent [harness](harness.md). This is the execution slice of the [agent runtime platforms](agent-runtime-platforms.md) layer; fleet governance, distribution, and cloud-resident agents stay on that page. The trend is that work custom harnesses used to do by hand (sandboxing, background execution, credential refresh, crash recovery) is becoming product infrastructure, either hosted by a vendor or rebuilt as open server software.
 
-## Current status (as of 2026-11-23)
+## Current status (as of 2026-11-24)
 
 - Hosted managed-agent platforms ([Claude Managed Agents](../tools/claude-managed-agents.md), [Gemini](../tools/gemini.md)) now ship MCP tool connectivity, background execution, custom function calling, credential refresh, stateful interaction APIs, and sandboxed execution as product primitives.
 - Open harnesses are matching managed platforms on quality at lower cost, so the managed/self-hosted choice is becoming an economics question.
@@ -27,11 +27,14 @@ Where an agent actually runs: the sandboxes, isolates, microVMs, hosted platform
 - **Managed-agent platform primitives.** Hosted agent platforms are absorbing work that custom harnesses used to implement manually: tool connectivity through MCP, background execution, custom function calling, credential refresh, stateful interaction APIs, and sandboxed execution — a sign that "harness" is becoming product infrastructure, not only application code. Claude Managed Agents added self-hosted sandboxes and MCP tunnels in May 2026, and in August 2026 Claude Platform reached GA for computer use, the browser tool, the Skills API, and the Files API, plus an AG-UI adapter for Managed Agents.
 - **Bring-your-own-harness managed runtimes.** [DigitalOcean Managed Agents](../tools/digitalocean-managed-agents.md) (public preview, September 2026) sells the runtime without a harness of its own: Claude Code, Codex CLI, OpenCode, or a custom container runs in a pausable, forkable microVM session, and tools go through a separate MCP gateway that brokers credentials at call time, so they never enter the sandbox.
 - **Model-lab agent APIs.** OpenAI's Agents API (public beta 2026-09-10) packages the Codex harness, including the same computer-use implementation the models are trained on, and runs OpenAI's own Codex Security and meeting-notes features. The harness is open source and maintained by OpenAI, but the compute is the developer's choice: an OpenAI-hosted sandbox (the infrastructure behind Codex and ChatGPT, preloadable with files, packages, skills and plugins), the developer's own infrastructure, or one of nine partners (Blaxel, Cloudflare, Daytona, DigitalOcean, E2B, Modal, Oracle, Runloop, Vercel). Built in are subagents with a concurrency cap (`max_concurrent_subagents`), tool search, programmatic tool calling, credential vaults passed by ID, MCP and web search, with no fee beyond tokens and tools. The lower-level Responses API gained async tool calls (the model keeps reasoning while a tool runs), mid-turn steering over WebSockets, guaranteed 30-minute cache hits with a 12-hour retention tier for long-lived agent threads (previewed at DevDay, announced for the API around 2026-10-20, with mixed retention durations allowed within one request; DeepSeek's DeepInfer keeps agent prefixes for three days), cache pre-warming, and server-side compaction at a token threshold, with a manual `/compact` that big coding agents prefer. API lead Nikunj Handa calls the right level of abstraction (memory, storage) an open question. By November 2026 background mode covers multi-step agent runs: the application sends each turn as an asynchronous request, learns of completion by webhook or polling, and links follow-ups with a `continuation_id`; choosing a `2h` or `8h` completion window cuts token prices 30% or 40%, and these windows replace Flex processing on new models ([OpenAI discounted async processing](../workflows/async-discounted-processing.md)).
+- **gVisor moves to the CNCF (2026-11-11).** Google is donating the sandbox runtime to the Cloud Native Computing Foundation under maintainer-led governance; Modal is one of the committed maintainers.
 
 ### Open and plugin-native harnesses
 
 - **Open harnesses matching managed-agent quality at lower cost.** TrueFoundry's MIT-licensed, self-hostable TrueForge harness reportedly matched Claude Managed Agents on Opus 4.8 using ~30% fewer tokens on a 14-task enterprise benchmark, and cut cost ~75% on GLM-5.2 versus a frontier model — harness quality compensating for model cost.
 - **Plugin-native harness runtimes.** DeepSeek Harness (DSH) is an intentionally thin shell over a plugin system called Cordis, where even the agent loop itself is a plugin — beta users reportedly shipped 100+ community plugins and filed 400+ issues in under a week, illustrating how far extensibility can push down into a runtime's own control loop. DeepSeek's harness later took on breaking plugin-contract changes, and added Creator Mode (2026-11-02), which builds plugins from a prompt; some published demos took several rounds.
+- **External sandboxes (2026-11-17).** The agent stays on the developer's machine and only its commands run in a WebAssembly, QEMU or Apple Container Linux sandbox that sees allowed folders and hosts; an allow-list proxy and credential replacement keep secrets away from the agent (Prime Radiant and Simon Willison prototypes for Claude Code, Codex and Pi).
+- **OpenWorker SDK (2026-11-13).** Andrew Ng's open-source Rust harness engine for building agent apps with any model: agent loop, approvals and durable sessions, plus a skill that has a coding agent build on it. Under active development.
 
 ### Browsers, devices and compute
 
@@ -50,12 +53,12 @@ Checkpointed and server-run harnesses, where the loop is separated from state an
 - [2026-11-24] Added nested agent runs on the user's own machines: Cua Spaces starts Claude Code or Codex inside local VMs with per-harness key injection and access-token-only subscription reuse.
 - [2026-11-23] Page created, split out of [Agent runtime platforms](agent-runtime-platforms.md): its "Execution runtimes" and "Durable and cloud-native harnesses" sections and the matching Current-status bullets.
 - [2026-11-23] Added Responses API background mode for multi-step agent runs (continuation IDs, webhook or polling) with discounted `2h`/`8h` completion windows replacing Flex on new models.
+- [2026-11-17] Added the external-sandbox pattern and the OpenWorker harness SDK.
 - [2026-11-12] Added InstaBox, Expo Simulators and self-hosted Managed Agents.
 - [2026-10-20] OpenAI's 12-hour prompt-cache retention announced for the API (30-minute default), aimed at long agent sessions; DeepSeek's open DeepInfer keeps agent KV prefixes for three days.
 - [2026-10-19] Added the OpenAI Agents SDK harness/compute separation, moved from [Harness (agent)](harness.md).
 - [2026-09-30] Added model-lab agent APIs: OpenAI's Agents API (Codex harness with computer use and built-in compaction) and the Responses API's async tools, mid-turn steering, cache guarantees and pre-warming.
 - [2026-09-22] Added bring-your-own-harness managed runtimes: DigitalOcean Managed Agents runs customer harnesses in microVM sessions behind a credential-brokering MCP gateway.
-- [2026-09-10] OpenAI's Agents API launch post: hosted, self-hosted or partner sandboxes (nine partners), built-in subagents, tool search and programmatic tool calling, credential vaults, no fee beyond tokens and tools.
 
 ## Related
 
@@ -86,3 +89,7 @@ Checkpointed and server-run harnesses, where the loop is separated from state an
 - [Hang Huang: introducing InstaBox](../sources/tweets/2026-11-12-hanghuang_-2120909505290756137.md)
 - [Introducing Expo Simulators: cloud simulators built for agents](../sources/articles/2026-11-12-expo-simulators-for-agents.md)
 - [Operate Claude Managed Agents inside your security perimeter](../sources/articles/2026-11-12-self-hosted-managed-agents.md)
+- [External sandboxes for coding agents (Prime Radiant)](../sources/articles/2026-11-17-primeradiant-external-sandboxes-for-coding-agents.md)
+- [Simon Willison on external sandboxes](../sources/tweets/2026-11-17-simonw-2122500307557265651.md)
+- [OpenWorker agent harness SDK](../sources/articles/2026-11-13-github-andrewyng-openworker.md)
+- [Modal becomes a gVisor maintainer](../sources/articles/2026-11-11-modal-modal-gvisor-maintainer.md)

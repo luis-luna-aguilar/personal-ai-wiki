@@ -13,7 +13,7 @@ domains: [agents]
 Anthropic research post on how Claude writes, corrects and organizes memory, with "dreaming" (an offline pass that reviews memory against session transcripts) as the consolidation step. It reports evals on CL-Bench 1.0, Pokémon Red, a Stainless internal-document corpus, a merger Q&A set and Harvey's LAB legal benchmark, and closes with open design questions. The page carries no date; it was forwarded on 2026-11-07, which the wiki uses as its date.
 
 ## Influenced pages
-- [Agent memory](../../concepts/agent-memory.md) — new "How agents write memory, and dreaming" section
+- [Writing and checking agent memory](../../concepts/agent-memory-writing.md) — new "How agents write memory, and dreaming" section
 - [Knowledge layer](../../concepts/knowledge-layer.md) — dreamed-wiki bullet
 - [Knowledge term map](../../concepts/knowledge-term-map.md) — the agent-memory definition's exclusion of compaction, cited in the context-editing row
 

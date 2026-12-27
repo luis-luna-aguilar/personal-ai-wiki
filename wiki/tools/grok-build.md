@@ -5,7 +5,7 @@ domains: [coding, agents]
 subcategory: agentic-coding-workspace
 tags: [xai, agentic, cli]
 as_of: 2026-12-17
-sources: [grok-build-may-2026, spacex-cursor-june-2026, ainews-spacexai-grok-45-2026-07-09, openais-new-model-for-cyber-attacks-2026-07-16, cursor-3-launch, cursor-pr-demos, cursor-bugbot-learning, coding-agent-control-planes, cursor-3-orchestration-bet, late-march-small-coding-models, cursor-cloud-agents-march, cursor-cloud-agents-february, cursor-third-era, ai-security-scanners-2026-05-01, cursor-sdk-agent-runtime-2026-04-30, agent-first-ide-convergence-may-2026, cursor-composer-2-5-launch, spacex-cursor-june-2026, cursor-ios-mobile-app-2026-06, cursor-blog-grok-4-5-launch-2026-07, ainews-spacexai-grok-45-2026-07-09, the-code-eval-data-moat-2026-07-13, ainews-openai-shuts-off-cursor-2026-08-29, cursor-self-driving-codebases-2026-09-09, cursor-projects-launch-2026-09-10, arslan-how-i-manage-my-agents-2026-09-11, cursor-is-now-grok-build-2026-11-30, grok-build-mac-vms-2026-12-17, build-2127470300136964424-2026-11-30, spacexsi-2127548009206669335-2026-11-30, openai-2128275305320399293-2026-12-02, theo-2128310795385840058-2026-12-03, 2026-10-26-build-2114793714531102901, 2026-10-27-cursor-agent-sdk-docs, 2026-11-10-cursor-projects-multiplayer]
+sources: [grok-build-may-2026, spacex-cursor-june-2026, ainews-spacexai-grok-45-2026-07-09, openais-new-model-for-cyber-attacks-2026-07-16, cursor-3-launch, cursor-pr-demos, cursor-bugbot-learning, coding-agent-control-planes, cursor-3-orchestration-bet, late-march-small-coding-models, cursor-cloud-agents-march, cursor-cloud-agents-february, cursor-third-era, ai-security-scanners-2026-05-01, cursor-sdk-agent-runtime-2026-04-30, agent-first-ide-convergence-may-2026, cursor-composer-2-5-launch, spacex-cursor-june-2026, cursor-ios-mobile-app-2026-06, cursor-blog-grok-4-5-launch-2026-07, ainews-spacexai-grok-45-2026-07-09, the-code-eval-data-moat-2026-07-13, ainews-openai-shuts-off-cursor-2026-08-29, cursor-self-driving-codebases-2026-09-09, cursor-projects-launch-2026-09-10, arslan-how-i-manage-my-agents-2026-09-11, cursor-is-now-grok-build-2026-11-30, grok-build-mac-vms-2026-12-17, build-2127470300136964424-2026-11-30, spacexsi-2127548009206669335-2026-11-30, openai-2128275305320399293-2026-12-02, theo-2128310795385840058-2026-12-03, 2026-10-26-build-2114793714531102901, 2026-10-27-cursor-agent-sdk-docs, 2026-11-10-cursor-projects-multiplayer, 2026-12-17-build-2133598724538744852]
 ---
 
 # Grok Build
@@ -25,6 +25,7 @@ Cursor's earlier history (Cursor 3, the third-era thesis, the SDK, the SpaceX ac
 
 - **Agent SDK (2026-10-26):** define agents as folders of Markdown and TypeScript, run them hosted or self-run, with built-in evals. It uses the harness behind Bugbot, Security Review and Approval Bot.
 - **Multiplayer Projects (2026-11-10):** teammates share a Project's coordinators, agents, context, documents and task board.
+- **Android app** (2026-12-17): launch always-on cloud agents or continue active tasks from the phone
 
 ## Weaknesses / caveats
 
@@ -34,6 +35,7 @@ Cursor's earlier history (Cursor 3, the third-era thesis, the SDK, the SpaceX ac
 
 ## Recent changes
 
+- [2026-12-17] Grok Build for Android.
 - [2026-12-17] Cloud Agents added macOS VMs (beta) and Android emulators.
 - [2026-12-02] OpenAI models, including Astra, return under a new agreement.
 - [2026-11-30] Cursor relaunched as Grok Build with a rewritten Agents Window and a new terminal interface; the Cursor page was merged into this one.
@@ -76,3 +78,4 @@ Cursor's earlier history (Cursor 3, the third-era thesis, the SDK, the SpaceX ac
 - [Grok Build: Agent SDK is available](../sources/tweets/2026-10-26-build-2114793714531102901.md)
 - [Agent SDK | SpaceXSI Docs](../sources/articles/2026-10-27-cursor-agent-sdk-docs.md)
 - [Cursor Projects is now multiplayer · Cursor](../sources/articles/2026-11-10-cursor-projects-multiplayer.md)
+- [Grok Build for Android](../sources/tweets/2026-12-17-build-2133598724538744852.md)

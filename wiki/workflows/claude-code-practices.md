@@ -5,7 +5,7 @@ domains: [coding, agents]
 subcategory: agentic-orchestration-patterns
 tags: [anthropic, agentic]
 as_of: 2026-12-18
-sources: [anthropic-claude-code-best-practices-2026-05, claude-code-ultrareview, claudedev-claude-code-team-verification-2026-11-25, claude-auto-mode-default-2026-08-07, rethinking-claude-code-best-practices-2026-12-16, which-claude-model-to-build-with-2026-11-09, claude-code-costs-docs-2026-12-27, claude-code-eval-builder-docs-2026-12-27, latent-p-cs146s-2026-11-08, 2026-12-08-agents-break-owner-rules, 2026-12-08-dair_ai-2130313457052655873]
+sources: [anthropic-claude-code-best-practices-2026-05, claude-code-ultrareview, claudedev-claude-code-team-verification-2026-11-25, claude-auto-mode-default-2026-08-07, rethinking-claude-code-best-practices-2026-12-16, which-claude-model-to-build-with-2026-11-09, claude-code-costs-docs-2026-12-27, claude-code-eval-builder-docs-2026-12-27, latent-p-cs146s-2026-11-08, 2026-12-08-agents-break-owner-rules, 2026-12-08-dair_ai-2130313457052655873, 2026-11-29-email-where-does-your-attention-go-when-ai-does-your-work]
 ---
 
 # Claude Code practices
@@ -88,10 +88,13 @@ Use `/review` for fast feedback while iterating. Use `/ultrareview` before mergi
 
 Repeat a rule that matters in the task itself. In a December 2026 study on an open model (gpt-oss-120b, not Claude), a rule kept only in `AGENTS.md` was broken 38% of the time against under 2% when restated before the task, and far more after compaction ([Context editing](../concepts/context-editing.md)).
 
+- **Running several agents at once (Every staff, 2026-11-29):** keep a log of tasks in flight and where each runs; run only test-verifiable work in parallel threads and keep judgment work in one; on return, ask each agent what happened and which decisions you owe it.
+
 ## Recent changes
 
 - [2026-12-18] Added auto-mode, deny-rule and hook exit-code advice, the model/effort default, subagent effort and `/eval-builder`.
 - [2026-12-08] Added: restate important rules just before the task.
+- [2026-11-29] Added habits for running several agents at once.
 - [2026-11-16] Added how the Claude Code team verifies changes: a `verify` skill that runs the app, cheap checks before a PR, a three-round hand-off to a person, and a commit gate rolled out in observe mode with per-commit verification stamps.
 - [2026-10-21] Page created, split out of [Claude Code](../tools/claude-code.md): the "Best practices (Anthropic engineering)" and "/ultrareview" sections.
 
@@ -115,3 +118,4 @@ Repeat a rule that matters in the task itself. In a December 2026 study on an op
 - [Latent Space — How Stanford teaches AI-native engineering](../sources/newsletters/latent-p-cs146s-2026-11-08.md)
 - [I Told You Not To:Coding Agents Break Owner Rules They Can Still See](../sources/papers/2026-12-08-agents-break-owner-rules.md)
 - [DAIR.AI (@dair_ai) on X](../sources/tweets/2026-12-08-dair_ai-2130313457052655873.md)
+- [Where Does Your Attention Go When AI Does Your Work?](../sources/newsletters/2026-11-29-email-where-does-your-attention-go-when-ai-does-your-work.md)

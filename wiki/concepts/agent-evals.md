@@ -3,8 +3,8 @@ title: Agent evals
 type: concept
 domains: [agents]
 tags: [agentic]
-as_of: 2026-12-04
-sources: [agents-evals-deep-research, cost-aware-agent-evaluation-2026-04-28, ainews-not-much-happened-2026-07-02, autoresearch-agent-recipes-2026-07, ai-code-review-eval-integrity-2026-06, dashbench-code-review-understanding-2026-07, effective-feedback-compute-harness-2026-05, every-after-automation-2026-05, ainews-fal-h3-max-live-2026-09-01, ainews-openai-shuts-off-cursor-2026-08-29, epoch-review-agents-last-exam-2026-10-18, ainews-mai-transcribe-medgemma-2026-12-04, latent-p-ainews-anthropic-s1-2026-10-27, yacinelearning-2114711779511022038-2026-10-26]
+as_of: 2026-12-19
+sources: [agents-evals-deep-research, cost-aware-agent-evaluation-2026-04-28, ainews-not-much-happened-2026-07-02, autoresearch-agent-recipes-2026-07, ai-code-review-eval-integrity-2026-06, dashbench-code-review-understanding-2026-07, effective-feedback-compute-harness-2026-05, every-after-automation-2026-05, ainews-fal-h3-max-live-2026-09-01, ainews-openai-shuts-off-cursor-2026-08-29, epoch-review-agents-last-exam-2026-10-18, ainews-mai-transcribe-medgemma-2026-12-04, latent-p-ainews-anthropic-s1-2026-10-27, yacinelearning-2114711779511022038-2026-10-26, 2026-12-16-langchain-raven-1-evaluating-agent-trajectories, 2026-12-16-langchain-how-we-built-raven-1-million-token-trajectories, 2026-12-16-langchain-2133256911893983259, ainews-gemini-helium-gpt-live-1-2-2026-12-19]
 ---
 
 # Agent evals
@@ -52,6 +52,8 @@ Because the harness, tools, and environment are part of what you are evaluating:
 - Effective Feedback Compute is a useful direction because it evaluates the information value of feedback inside the loop. Long traces and many tool calls can still be low-value if they do not change the agent's trajectory toward success.
 - **Task-completion benchmarks as a harness-evaluation surface.** Alibaba Accio's open-sourced CommerceAgentBench (107 tasks spanning procurement, listings, operations, fulfillment, after-sales) checks what an agent actually changed, saved, or submitted rather than what it claims; the best observed run passed only 61.7% of tasks.
 
+**Grading every run.** LangChain's raven-1 (2026-12-16) reads traces of up to 5M tokens and points to the messages and tool calls behind each verdict. On LangChain's own benchmark it scored 77.3 against 85.3 for Opus 5.5, at $1.14 against $497 per 1,000 traces; it was free through 2026-12-31. These are vendor figures.
+
 ## Infrastructure layer (as of 2026-07-08)
 
 Agent evaluation is splitting into several infrastructure problems:
@@ -92,6 +94,7 @@ On ARC-AGI-3's public set, Prime Intellect's agent harness reportedly reached 95
 
 ## Recent changes
 
+- [2026-12-16] Added raven-1, a cheap trace-grading model.
 - [2026-12-04] Pointed to the new benchmark integrity page and METR time horizons
 - [2026-10-27] Noted Prime agent 95.5% on ARC-AGI-3 public set
 - [2026-10-19] Added CommerceAgentBench as an outcome-checking task benchmark, moved from [Harness (agent)](harness.md).
@@ -101,7 +104,6 @@ On ARC-AGI-3's public set, Prime Intellect's agent harness reportedly reached 95
 - [2026-07-08] DashBench adds a historical-PR replay pattern for AI code review evals: measure whether the reviewer catches real past issues, not whether it sounds useful.
 - [2026-07-02] Added eval infrastructure layer: Agent Arena, AA-AgentPerf, WorldModelGym, and FLARE-AI show agent evaluation expanding into benchmarking, systems efficiency, world-model quality, and incident reporting.
 - [2026-06-26] Cursor/ProgramBench coverage adds public coding-benchmark leakage as an eval-harness failure mode.
-- [2026-05-30] Added feedback-quality framing from Effective Feedback Compute: agent evals should measure whether the harness improves the next step, not only how much activity occurred.
 
 ## Sources
 
@@ -119,3 +121,7 @@ On ARC-AGI-3's public set, Prime Intellect's agent harness reportedly reached 95
 - [Latent Space AINews — BenchGate and reward hacking on a science benchmark](../sources/newsletters/ainews-mai-transcribe-medgemma-2026-12-04.md)
 - [Latent Space AINews — Anthropic S-1 and agent research](../sources/newsletters/latent-p-ainews-anthropic-s1-2026-10-27.md)
 - [yacinelearning on the Prime agent harness](../sources/tweets/yacinelearning-2114711779511022038-2026-10-26.md)
+- [raven-1: a model for evaluating agent trajectories](../sources/articles/2026-12-16-langchain-raven-1-evaluating-agent-trajectories.md)
+- [How raven-1 was built](../sources/articles/2026-12-16-langchain-how-we-built-raven-1-million-token-trajectories.md)
+- [raven-1 launch thread](../sources/tweets/2026-12-16-langchain-2133256911893983259.md)
+- [AINews — Gemini Helium, GPT-Live-1.2, Muse Glimmer 1.5](../sources/newsletters/ainews-gemini-helium-gpt-live-1-2-2026-12-19.md)

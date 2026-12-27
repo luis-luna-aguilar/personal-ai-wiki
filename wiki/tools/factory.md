@@ -4,21 +4,23 @@ type: tool
 domains: [coding, agents]
 subcategory: terminal-coding-agent
 tags: [agentic, cli]
-as_of: 2026-12-09
-sources: [2026-12-09-factory-2130710180958765405, 2026-12-09-factory-pricing]
+as_of: 2026-12-21
+sources: [2026-12-09-factory-2130710180958765405, 2026-12-09-factory-pricing, 2026-12-21-matansf-2135062286981312537]
 ---
 
 # Factory
 
 A coding-agent company whose agent runs as a desktop app, CLI and SDK.
 
-## Current status (as of 2026-12-09)
+## Current status (as of 2026-12-21)
 
 - **Free for individuals who bring their own inference** (2026-12-09): sign in with ChatGPT, GitHub Copilot, OpenRouter or Vercel AI Gateway, or connect your own API keys or endpoint.
 - **Paid plans** start at $20 a month with full model access; a $100 tier gives about 5x the usage.
+- Acquired AutoComputer (2026-12-21), a post-training infrastructure company, to help enterprises run and improve their own models
 
 ## Recent changes
 
+- [2026-12-21] Acquired AutoComputer.
 - [2026-12-09] Free individual plan for bring-your-own subscriptions and keys.
 
 ## Related
@@ -29,3 +31,4 @@ A coding-agent company whose agent runs as a desktop app, CLI and SDK.
 
 - [Factory: free for individual developers](../sources/tweets/2026-12-09-factory-2130710180958765405.md)
 - [Factory Pricing](../sources/articles/2026-12-09-factory-pricing.md)
+- [Factory acquires AutoComputer](../sources/tweets/2026-12-21-matansf-2135062286981312537.md)

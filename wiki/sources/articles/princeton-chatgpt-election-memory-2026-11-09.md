@@ -15,7 +15,7 @@ Princeton — What does ChatGPT say about the election? Depends on who's asking 
 
 ## Influenced pages
 
-- [Agent memory](../../concepts/agent-memory.md) — memory driving unsafe or slanted behaviour
+- [Writing and checking agent memory](../../concepts/agent-memory-writing.md) — memory driving unsafe or slanted behaviour
 
 ## Key claims extracted
 

@@ -4,7 +4,7 @@ type: state-of
 domains: [computer-use]
 tags: []
 as_of: 2026-12-18
-sources: [perplexity-computer-plaid, open-weight-momentum-early-april, claude-computer-use-late-march, perplexity-personal-computer, desktop-mobile-computer-use-february, pig-homepage, legacy-ai-tools-roadmap-xlsx, codex-for-work-2026-05-01, amazon-quick-work-context-assistant-2026-04-29, gemini-downloadable-files-2026-04-30, knowledge-work-os-agent-apps-2026-04-28, peekaboo-repo-2026-05-13, website-future-agent-readable-2026-07-02, vercel-agents-new-software-2026-07-03, codex-general-work-agents-2026-07, agent-ready-saas-mcp-2026-06, gemini-computer-use-aside-2026-06, cloudflare-agent-internet-monetization-2026-07, expand-fetch-launch-2026-10, weinstein-computer-use-180-degrees-2026-09-30, cua-spaces-connect-your-agent-docs, trycua-cua-repo-2026-11, ainews-cua-s1-forms-2026-09-19, perplexity-computer-local-mac-2026-10-20, vals-cua-bench-2026-10-13, openai-computer-use-healthcare-2026-11-16, 2026-12-14-meet-skydive, 2026-12-27-skydive-help-mac-windows, 2026-12-18-chatgpt-2134029835479499198, 2026-11-17-gemini-tasks, 2026-11-19-gemini-use-your-mac, 2026-12-09-gemini-agent-expansion, 2026-12-09-gemini-agent-and-minis-workspace, 2026-12-09-whats-new-gemini-agent-cloud, 2026-12-14-new-gemini-agent-consumer, 2026-11-17-sundarpichai-2122741728247738688, 2026-12-16-geminiapp-2133238511910396355, 2026-12-27-agent-desktop-readme, 2026-12-27-nvidia-noca-overview, 2026-12-07-ramp-browser-automation-code, 2026-10-23-build-2113661506634305834, 2026-12-10-michael_chomsky-2130920904154910951]
+sources: [perplexity-computer-plaid, open-weight-momentum-early-april, claude-computer-use-late-march, perplexity-personal-computer, desktop-mobile-computer-use-february, pig-homepage, legacy-ai-tools-roadmap-xlsx, codex-for-work-2026-05-01, amazon-quick-work-context-assistant-2026-04-29, gemini-downloadable-files-2026-04-30, knowledge-work-os-agent-apps-2026-04-28, peekaboo-repo-2026-05-13, website-future-agent-readable-2026-07-02, vercel-agents-new-software-2026-07-03, codex-general-work-agents-2026-07, agent-ready-saas-mcp-2026-06, gemini-computer-use-aside-2026-06, cloudflare-agent-internet-monetization-2026-07, expand-fetch-launch-2026-10, weinstein-computer-use-180-degrees-2026-09-30, cua-spaces-connect-your-agent-docs, trycua-cua-repo-2026-11, ainews-cua-s1-forms-2026-09-19, perplexity-computer-local-mac-2026-10-20, vals-cua-bench-2026-10-13, openai-computer-use-healthcare-2026-11-16, 2026-12-14-meet-skydive, 2026-12-27-skydive-help-mac-windows, 2026-12-18-chatgpt-2134029835479499198, 2026-11-17-gemini-tasks, 2026-11-19-gemini-use-your-mac, 2026-12-09-gemini-agent-expansion, 2026-12-09-gemini-agent-and-minis-workspace, 2026-12-09-whats-new-gemini-agent-cloud, 2026-12-14-new-gemini-agent-consumer, 2026-11-17-sundarpichai-2122741728247738688, 2026-12-16-geminiapp-2133238511910396355, 2026-12-27-agent-desktop-readme, 2026-12-27-nvidia-noca-overview, 2026-12-07-ramp-browser-automation-code, 2026-10-23-build-2113661506634305834, 2026-12-10-michael_chomsky-2130920904154910951, 2026-10-31-huggingface-mage-vl-cowork, 2026-10-30-huggingpapers-2116207128411005054, 2026-10-28-farzatv-2115593097044426997]
 ---
 
 # State of Computer Use
@@ -41,6 +41,9 @@ Computer use is also broadening into thinner action layers: desktop Electron app
 
 **Driving apps without a vendor:** Vercel Labs' [agent-desktop](https://github.com/vercel-labs/agent-desktop) (Mac, Windows, Linux) reads the accessibility tree instead of screenshots (up to 96% fewer tokens, builder claim), Nvidia's open-source NOCA is a computer-use tool for any model, and Ramp's browser agent has one code-running tool plus a Markdown playbook per site instead of many custom tools. Cursor's cloud agents also gained desktop computer use *(as of 2026-12-10)*.
 
+- **Mage-VL-Cowork** — Microsoft; 4B open model that switches between clicking and code, 66.0% on OSWorld-Verified, ahead of 27B and 30B agents *(as of 2026-10-30)*
+- **Heyclicky** — cursor assistant that draws explanations on the user's screen, Mac and Windows *(as of 2026-10-28)*
+
 ### Agent-readable web infrastructure
 
 Web surfaces optimized for agents rather than only for humans.
@@ -62,11 +65,11 @@ The reader side of the agent-readable web: APIs that fetch and clean arbitrary p
 - [2026-12-10] Added open desktop-driving tools (agent-desktop, NOCA) and Ramp's single code-running tool.
 - [2026-11-24] Added [Cua](../tools/cua.md): Cua Spaces lets coding agents create and drive their own macOS/Linux desktops over MCP, and its open CUA-S1-FORMS model scores form-filling decisions for computer use.
 - [2026-11-16] OpenAI ships computer-use agents for healthcare: EHR and payer-portal work in ChatGPT for Healthcare, Codex and the API; CVS Health clears backlogs and runs tens of thousands of consults a day through them.
+- [2026-10-30] Added Mage-VL-Cowork and Heyclicky.
 - [2026-10-20] Perplexity Computer can run fully local on Apple-silicon Macs: model, harness and execution on-device across local files and Mac apps, no credits used, open to Pro, Max and Enterprise.
 - [2026-10-14] Added `Agent web data extraction` with [Expand Fetch](../tools/expand-fetch.md), the reader-side counterpart to sites serving agent-native Markdown.
 - [2026-10-13] Vals AI's CUA-bench: real-time play of six commercial games (three held out) from pixels only; no tested model averages 20 of 100.
 - [2026-09-30] OpenAI's Ari Weinstein calls computer use "180 degrees different" from a year ago: self-debugging agents, multi-modal input (accessibility trees, DOM, App Shots), code-writing multi-action steps, GPT-6.1 Sol at ~1/7 of Astra's computer-use cost, and agents testing the software they build.
-- [2026-07-08] Cloudflare Monetization Gateway adds an agent-internet monetization signal: metered access for pages, datasets, APIs, and MCP tools.
 
 ## Sources
 
@@ -104,3 +107,6 @@ The reader side of the agent-readable web: APIs that fetch and clean arbitrary p
 - [Browser Automation as a Code Optimization Problem](../sources/articles/2026-12-07-ramp-browser-automation-code.md)
 - [Grok Build (@build) on X](../sources/tweets/2026-10-23-build-2113661506634305834.md)
 - [Michael (@michael_chomsky) on X](../sources/tweets/2026-12-10-michael_chomsky-2130920904154910951.md)
+- [microsoft/Mage-VL-Cowork model card](../sources/articles/2026-10-31-huggingface-mage-vl-cowork.md)
+- [DailyPapers on Mage-VL-Cowork](../sources/tweets/2026-10-30-huggingpapers-2116207128411005054.md)
+- [Heyclicky real-time graphics](../sources/tweets/2026-10-28-farzatv-2115593097044426997.md)

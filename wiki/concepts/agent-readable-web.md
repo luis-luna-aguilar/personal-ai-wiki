@@ -4,7 +4,7 @@ type: concept
 domains: [agents, computer-use]
 tags: [agentic]
 as_of: 2026-11-25
-sources: [website-future-agent-readable-2026-07-02, vercel-agents-new-software-2026-07-03, agent-ready-saas-mcp-2026-06, cloudflare-agent-internet-monetization-2026-07, expand-fetch-launch-2026-10, openai-chatgpt-wallet-2026-11-13, every-what-we-let-our-agents-buy-2026-11-19, 2026-09-17-cloudflare-blocks-agents-ad-pages, 2026-11-10-welcome-to-b2a-economy, 2026-11-25-superhuman-p-anthropic-lets-you-build-custom-mac-or-pc-apps-with-claude]
+sources: [website-future-agent-readable-2026-07-02, vercel-agents-new-software-2026-07-03, agent-ready-saas-mcp-2026-06, cloudflare-agent-internet-monetization-2026-07, expand-fetch-launch-2026-10, openai-chatgpt-wallet-2026-11-13, every-what-we-let-our-agents-buy-2026-11-19, 2026-09-17-cloudflare-blocks-agents-ad-pages, 2026-11-10-welcome-to-b2a-economy, 2026-11-25-superhuman-p-anthropic-lets-you-build-custom-mac-or-pc-apps-with-claude, 2026-11-10-resend-pricing-md, 2026-11-10-resend-mcp-server, 2026-02-20-cloudflare-code-mode-mcp, 2026-11-10-email-designing-for-agents-zeno-rocha-resend]
 ---
 
 # Agent-readable web
@@ -21,6 +21,8 @@ The agent-readable web is the shift from one website experience for everyone tow
 - The reader side is maturing in parallel: fetch APIs such as [Expand Fetch](../tools/expand-fetch.md) clean arbitrary pages for agents because most sites still serve only human HTML; Expand argues lossy conversion (dropped icons, broken tables, missing page JSON) makes agents confidently wrong.
 - Commerce is the sharpest case. OpenAI's Commerce Partner Playbook (2026-11-13) asks merchants to publish product feeds, recognise signed agent requests through Web Bot Auth rather than block them, and add plugins or WebMCP tools. Copy matters as much as format: in Every's simulated-shopper test the same product sold to a Claude Sonnet shopper 4% of the time with hype copy written for humans and 97% with copy written for AI shoppers. See [Agentic commerce](../trends/agentic-commerce.md).
 - The web is splitting on shopping agents: Cloudflare blocks them by default on pages that carry ads (2026-09-17), Amazon blocks Muse and others, and Walmart welcomes them.
+- **Pricing as Markdown.** Adding `.md` to Resend's pricing URL returns a table an agent reads in one request, instead of a slider made for people.
+- **Two opposite MCP designs.** Resend's server grew from about 20 tools to more than 80, so chat users can do what the dashboard does; Cloudflare's Code Mode server covers its whole API with two tools, `search()` and `execute()`.
 
 ## Why it matters
 
@@ -36,6 +38,7 @@ Computer-use agents can operate through visual UIs, but that is often the most e
 ## Recent changes
 
 - [2026-11-19] Commerce case added: OpenAI's merchant playbook (product feeds, Web Bot Auth, WebMCP) and Every's copy test (4% vs. 97% sales to a simulated Claude shopper).
+- [2026-11-10] Added Resend's Markdown pricing and the many-tools versus two-tools MCP contrast.
 - [2026-10-14] Expand Fetch launch adds the reader-side view: trained page-to-Markdown and hidden-JSON models for sites that don't serve agent-native formats.
 - [2026-09-17] Cloudflare default block of agents on ad-supported pages.
 - [2026-07-08] Cloudflare Monetization Gateway adds a usage-based billing signal for the agent-readable web: pages, datasets, APIs, and MCP tools can be monetized for machine access.
@@ -54,3 +57,7 @@ Computer-use agents can operate through visual UIs, but that is often the most e
 - [Cloudflare Blocks AI Agents From Ad-Supported Pages | PYMNTS.com](../sources/articles/2026-09-17-cloudflare-blocks-agents-ad-pages.md)
 - [Welcome to the B2A Economy | Andreessen Horowitz](../sources/articles/2026-11-10-welcome-to-b2a-economy.md)
 - [Anthropic lets you build custom Mac or PC apps with Claude](../sources/newsletters/2026-11-25-superhuman-p-anthropic-lets-you-build-custom-mac-or-pc-apps-with-claude.md)
+- [Resend pricing.md](../sources/articles/2026-11-10-resend-pricing-md.md)
+- [Resend MCP server documentation](../sources/articles/2026-11-10-resend-mcp-server.md)
+- [Code Mode: an entire API in 1,000 tokens (Cloudflare)](../sources/articles/2026-02-20-cloudflare-code-mode-mcp.md)
+- [Designing for agents (Resend interview)](../sources/newsletters/2026-11-10-email-designing-for-agents-zeno-rocha-resend.md)

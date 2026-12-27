@@ -16,7 +16,9 @@ SpAItial Echo-3 builds 3D environments from phone scans of real rooms.
 ## Influenced pages
 
 - [State of Video](../../state-of/video.md)
+- [ChatGPT](../../tools/chatgpt.md)
 
 ## Key claims extracted
 
 - SpAItial Echo-3 builds 3D environments from phone scans of real rooms.
+- ChatGPT added iCloud Mail and iCloud Calendar plugins on all plans, signed in with an Apple app-specific password.

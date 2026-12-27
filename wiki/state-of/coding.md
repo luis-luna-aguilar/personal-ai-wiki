@@ -4,7 +4,7 @@ type: state-of
 domains: [coding]
 tags: []
 as_of: 2026-12-23
-sources: [sdd-3-tools-fowler, cursor-3-launch, stripe-cli, claude-code-monitor, openai-pro-100, cursor-pr-demos, shopify-ai-toolkit, cursor-bugbot-learning, claude-code-routines, openai-codex-ongoing-tasks, orca-homepage, coding-agent-control-planes, claude-code-leak-architecture, cursor-3-orchestration-bet, skills-and-plugin-packaging-late-march, cursor-cloud-agents-march, claude-code-scheduled-tasks-march, codex-security-march, agentic-devops-deep-research, cursor-sdk-agent-runtime-2026-04-30, symphony-devin-terminal-orchestration-2026-04-28, end-of-finetuning-debate-2026-05-13, claude-code-goal-fastmode-fleetview-2026-05-13, claude-code-agent-view-2026-05-13, model-harness-fit-2026-05-13, agent-first-ide-convergence-may-2026, dynamic-workflows-claude-code, fable-ban-june-2026, spacex-cursor-june-2026, ainews-frontiercode-june-2026, ainews-not-much-happened-2026-07-02, every-sonnet-5-vibe-check-2026-07-02, the-code-devin-security-2026-07-02, every-tale-of-two-models-2026-07-05, claude-code-getting-started-with-loops-2026-06-30, claude-sonnet-5-official-2026-06-30, cursor-ios-mobile-app-2026-06, devinai-blog-windsurf-adaptive, devinai-blog-agentic-map-reduce, cognitioncom-blog-devin-fusion, every-copilot-studio-microsoft-2026-08-03, dietrichgebert-ponytail, rauchg-gdp-ts-2026-10, tester-army-e2e, ainews-muse-wonder-launch-2026-10-13, claude-ship-launch-2026-11-23, cursor-projects-launch-2026-09-10, cognition-swe-2-2026-09-10, cognition-code-scans-2026-09-16, conduct-series-b-2026-12-10, conduct-company-site-2026-12, claude-opus-sonnet-5-6-launch, openai-introducing-gpt-6-3-astra, cognition-swe-2-1, artificialanlys-2133622264377847972-2026-12-17, cursor-is-now-grok-build-2026-11-30, batch-384-2026-12-18]
+sources: [sdd-3-tools-fowler, cursor-3-launch, stripe-cli, claude-code-monitor, openai-pro-100, cursor-pr-demos, shopify-ai-toolkit, cursor-bugbot-learning, claude-code-routines, openai-codex-ongoing-tasks, orca-homepage, coding-agent-control-planes, claude-code-leak-architecture, cursor-3-orchestration-bet, skills-and-plugin-packaging-late-march, cursor-cloud-agents-march, claude-code-scheduled-tasks-march, codex-security-march, agentic-devops-deep-research, cursor-sdk-agent-runtime-2026-04-30, symphony-devin-terminal-orchestration-2026-04-28, end-of-finetuning-debate-2026-05-13, claude-code-goal-fastmode-fleetview-2026-05-13, claude-code-agent-view-2026-05-13, model-harness-fit-2026-05-13, agent-first-ide-convergence-may-2026, dynamic-workflows-claude-code, fable-ban-june-2026, spacex-cursor-june-2026, ainews-frontiercode-june-2026, ainews-not-much-happened-2026-07-02, every-sonnet-5-vibe-check-2026-07-02, the-code-devin-security-2026-07-02, every-tale-of-two-models-2026-07-05, claude-code-getting-started-with-loops-2026-06-30, claude-sonnet-5-official-2026-06-30, cursor-ios-mobile-app-2026-06, devinai-blog-windsurf-adaptive, devinai-blog-agentic-map-reduce, cognitioncom-blog-devin-fusion, every-copilot-studio-microsoft-2026-08-03, dietrichgebert-ponytail, rauchg-gdp-ts-2026-10, tester-army-e2e, ainews-muse-wonder-launch-2026-10-13, claude-ship-launch-2026-11-23, cursor-projects-launch-2026-09-10, cognition-swe-2-2026-09-10, cognition-code-scans-2026-09-16, conduct-series-b-2026-12-10, conduct-company-site-2026-12, claude-opus-sonnet-5-6-launch, openai-introducing-gpt-6-3-astra, cognition-swe-2-1, artificialanlys-2133622264377847972-2026-12-17, cursor-is-now-grok-build-2026-11-30, batch-384-2026-12-18, 2026-12-17-cohere-introducing-north-code, 2026-12-17-cohere-2133571424124338343]
 ---
 
 # State of Coding
@@ -59,6 +59,7 @@ CLI-based AI coding agents that still anchor in the terminal, but are increasing
 - **Multi-model setups lead:** Copilot Fusion and Perplexity's CLI (Gemini 4 Carbon checked by an Opus 5.5 critic) tie at 60 on Coding Agent Index v2.1 *(as of 2026-12-18)*
 - [Cline](../tools/cline.md) — open-source agent, being acquired by Replit; hosted services winding down *(as of 2026-12-16)*
 - [Factory](../tools/factory.md) — free for individuals who bring their own subscription or keys *(as of 2026-12-09)*
+- **North Code** — Cohere; model-agnostic enterprise coding platform with code and security review agents under central governance, managed first and on-premises from 2027 *(as of 2026-12-17)*
 
 ### Agent test sandboxes
 
@@ -105,6 +106,7 @@ Agents that change the custom code and configuration inside a company's systems 
 
 - [2026-12-21] New flagship models behind the leading terminal agents: Claude Opus and Sonnet 5.6, GPT-6.3 Astra.
 - [2026-12-18] Multi-model tools lead the Coding Agent Index (GitHub Copilot Fusion, Perplexity); added GitHub Copilot, Sakana Code and MAI Code 2.1; Cursor is now Grok Build.
+- [2026-12-17] Added Cohere North Code.
 - [2026-12-16] Cline joins Replit.
 - [2026-12-10] New "Enterprise systems change" section (new `enterprise-systems-change` subcategory) with Conduct, which raised a $100M Series B at $1.35B for agents that plan, build and test changes to SAP and Salesforce customizations.
 - [2026-11-23] New "AI code review" section (new `ai-code-review` subcategory) with Claude Ship: Anthropic's review, fix, and policy-based approval agents for pull requests, in beta.
@@ -112,7 +114,6 @@ Agents that change the custom code and configuration inside a company's systems 
 - [2026-10-19] New "Coding discipline skills" section: gdp-ts (compile-time authorization proofs for TypeScript, with an agent skill) joins Ponytail.
 - [2026-10-12] Added Muse Code to Terminal coding agent: with Meta's new Muse Wonder Full it scores 68 on Artificial Analysis's Coding Agents Index, tying Claude Code + Sonnet 5.5.
 - [2026-09-16] Devin line refreshed: SWE-2 replaces SWE-1.7 as Cognition's model, Fusion reaches Desktop and CLI, and Code Scans extend Agentic MapReduce beyond security.
-- [2026-09-10] Cursor launched Projects (beta): long-running coordinator agents that delegate to cloud and local workers and subscribe to PRs, Slack channels and schedules.
 
 ## Sources
 
@@ -122,3 +123,5 @@ Agents that change the custom code and configuration inside a company's systems 
 - [Artificial Analysis on X — Coding Agent Index v2.1](../sources/tweets/artificialanlys-2133622264377847972-2026-12-17.md)
 - [SpaceXSI — Cursor is now Grok Build](../sources/articles/cursor-is-now-grok-build-2026-11-30.md)
 - [The Batch issue 384](../sources/newsletters/batch-384-2026-12-18.md)
+- [Introducing North Code (Cohere)](../sources/articles/2026-12-17-cohere-introducing-north-code.md)
+- [North Code launch thread](../sources/tweets/2026-12-17-cohere-2133571424124338343.md)

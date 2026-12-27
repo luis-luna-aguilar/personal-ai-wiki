@@ -14,7 +14,7 @@ One story from the 6 October 2026 AINews issue ("Reflection Beam"): Cognition la
 
 ## Influenced pages
 
-- [Agent memory](../../concepts/agent-memory.md) — launch date and Dreaming description
+- [Writing and checking agent memory](../../concepts/agent-memory-writing.md) — launch date and Dreaming description
 - [Knowledge term map](../../concepts/knowledge-term-map.md) — "dreaming" term-map row
 - [Devin](../../tools/devin.md) — Memory subsection and Recent-changes entry
 

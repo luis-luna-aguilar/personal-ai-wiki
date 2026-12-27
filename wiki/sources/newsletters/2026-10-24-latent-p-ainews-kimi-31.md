@@ -17,8 +17,10 @@ Bolt was shown on a Jetson Orin Nano 8GB; Ollama lists 128K context and vision.
 
 - [Nemotron 3.5 Lightning](../../models/nemotron-35-lightning.md)
 - [MiniMax M3](../../models/minimax-m3.md)
+- [Kimi K3.1 Pro and K3.2 Flash](../../models/kimi-k3-1-pro.md)
 
 ## Key claims extracted
 
 - Bolt was shown on a Jetson Orin Nano 8GB; Ollama lists 128K context and vision.
 - Follow-up coverage of M3.1 Flash.
+- Posts quoting Moonshot say removing cyber data from training lowered an internal cyber score from 90.5% to 81%.

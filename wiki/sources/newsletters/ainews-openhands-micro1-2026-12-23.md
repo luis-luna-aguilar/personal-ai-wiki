@@ -25,6 +25,10 @@ Daily recap; used for the security-model and open-weight items.
 - [State of Voice AI](../../state-of/voice.md)
 - [State of Open-weight and Local Models](../../state-of/open-models.md)
 - [Retrieval and document-parsing models](../../concepts/retrieval-and-document-models.md)
+- [Claude app](../../tools/claude-app.md)
+- [State of Finance](../../state-of/finance.md)
+- [Devin](../../tools/devin.md)
+- [Perplexity Computer](../../tools/perplexity-computer.md)
 
 ## Key claims extracted
 
@@ -38,3 +42,5 @@ Daily recap; used for the security-model and open-weight items.
 - A startup codebase sold for about $25K plus about $15K for its records
 - Weights and the technical report are planned for next year.
 - ZONOS3-Small, Dory2.0, Racine embeddings and FLUX Video Upscaler V2 were released.
+- ChatGPT for Financial Services moved to GPT-6.3 Astra.
+- Cognition launched Devin for iOS with voice calls; Perplexity Computer added Modal-powered cloud GPUs in Max preview.

@@ -5,7 +5,7 @@ domains: [agents, coding]
 subcategory: agent-orchestration
 tags: [cognition, agentic]
 as_of: 2026-11-25
-sources: [devinai-bots, devin-docs-all-bots]
+sources: [devinai-bots, devin-docs-all-bots, 2026-11-17-cognition-2122737511684587551, 2026-11-17-xujennyc-2122736068072198168]
 ---
 
 # Devin Bots
@@ -25,6 +25,8 @@ Cognition's entry into the AI-teammate category, alongside [Grok Bot](grok-bot.m
 
 Bilt's VP of Engineering says its Bots merged about 1,600 PRs in one week; Fireworks AI says productivity tripled. Decagon and Reducto describe it as engineering-focused rather than a calendar or email summarizer. It ran as a beta before launch.
 
+Cognition says beta testers merged 4.5x more PRs per message. One solo mobile game studio owner reports going from 50 PRs a week to 1,900 and 6x revenue with about 20 AI teammates doing builds, QA, store reviews and analytics (self-reported, not audited).
+
 ## Weaknesses / caveats
 
 - No pricing published.
@@ -35,8 +37,11 @@ Bilt's VP of Engineering says its Bots merged about 1,600 PRs in one week; Firew
 
 - [2026-11-25] All Bots view documented: Canvas, List and Gallery layouts across every Bot's sessions, Needs you / Working / Done status, team-shared and archived Bots.
 - [2026-11-23] Launched: persistent AI teammates that split a goal across parallel Devin sessions on separate VMs, reachable by text, Slack or phone, with schedules, triggers and bot-to-bot handoff.
+- [2026-11-17] Added launch-thread results and a studio owner's self-reported numbers.
 
 ## Sources
 
 - [Cognition — Devin Bots product page](../sources/articles/devinai-bots.md)
 - [Devin docs — All Bots views for Devin Bots](../sources/articles/devin-docs-all-bots.md)
+- [Devin Bots launch thread](../sources/tweets/2026-11-17-cognition-2122737511684587551.md)
+- [A studio owner on running about 20 agents](../sources/tweets/2026-11-17-xujennyc-2122736068072198168.md)

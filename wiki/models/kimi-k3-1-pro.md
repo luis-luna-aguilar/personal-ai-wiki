@@ -5,7 +5,7 @@ domains: [models, coding]
 subcategory: open-weight-model
 tags: [moonshot-ai, open-weights, agentic]
 as_of: 2026-12-24
-sources: [kimi-k3-1-pro-blog, kimi-k3-1-pro-model-card, thecode-kimi-k3-1-pro-2026-10-26, vectorlab-kimi-k3-1-2026-10-31, ainews-gemini-helium-gpt-live-1-2-2026-12-19, kimi-k3-2-flash-blog, ainews-agent-oversight-2026-12-24]
+sources: [kimi-k3-1-pro-blog, kimi-k3-1-pro-model-card, thecode-kimi-k3-1-pro-2026-10-26, vectorlab-kimi-k3-1-2026-10-31, ainews-gemini-helium-gpt-live-1-2-2026-12-19, kimi-k3-2-flash-blog, ainews-agent-oversight-2026-12-24, 2026-10-23-artificialanlys-2113765233462481276, 2026-10-24-latent-p-ainews-kimi-31]
 ---
 
 # Kimi K3.1 Pro and K3.2 Flash
@@ -25,6 +25,7 @@ Moonshot AI's current models. K3.1 Pro is a post-training update of [Kimi K3](..
 
 - $0.30/$1.20; 1M context; image and video input; open weights promised.
 - Top open model on Code Arena WebDev; available in [Kimi Code](../tools/kimi-code.md).
+- **Cyber defense** (Artificial Analysis, 2026-10-23): 64% on its Cyber Index, the top openly available model, with 95% on CyberGym-E2E-AA and no safety refusals. Moonshot removed cyber data from training; posts quoting it say an internal score fell from 90.5% to 81%
 
 ## Weaknesses / caveats
 
@@ -34,6 +35,7 @@ Moonshot AI's current models. K3.1 Pro is a post-training update of [Kimi K3](..
 
 - [2026-12-22] K3.2 Flash released at $0.30/$1.20.
 - [2026-11-04] K3.1 Pro open weights published.
+- [2026-10-23] Added Artificial Analysis Cyber Index result and the cyber-data removal.
 - [2026-10-23] K3.1 Pro announced, replacing K3.
 
 ## Sources
@@ -45,3 +47,5 @@ Moonshot AI's current models. K3.1 Pro is a post-training update of [Kimi K3](..
 - [AINews — Gemini Helium, GPT-Live-1.2, Muse Glimmer 1.5](../sources/newsletters/ainews-gemini-helium-gpt-live-1-2-2026-12-19.md)
 - [Moonshot — Kimi K3.2 Flash tech blog](../sources/articles/kimi-k3-2-flash-blog.md)
 - [AINews — 24 December 2026 recap (agent oversight, GLM-5.4 weights)](../sources/newsletters/ainews-agent-oversight-2026-12-24.md)
+- [Artificial Analysis Cyber Index: Kimi K3.1 Pro](../sources/tweets/2026-10-23-artificialanlys-2113765233462481276.md)
+- [(AINews) Kimi 3.1 Pro 104BA-2.8T: Fable-5.1-Class Open Weights narrows Closed-AI lead to 1 month... and Pro Highspeed API with 2-3× speed](../sources/newsletters/2026-10-24-latent-p-ainews-kimi-31.md)

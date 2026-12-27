@@ -5,14 +5,14 @@ domains: [coding, agents]
 subcategory: terminal-coding-agent
 tags: [anthropic, cli, agentic]
 as_of: 2026-12-21
-sources: [claude-code-monitor, claude-code-routines, claude-code-leak-architecture, claude-computer-use-late-march, anthropic-desktop-agent-expansion-late-march, coding-agents-review-and-orchestration-march, claude-code-scheduled-tasks-march, anthropic-persistent-workflow-surfaces-february, memory-vs-context-rot-february, thecode-april-22-2026, claude-code-worktree-autofix, claude-code-ultrareview, claude-code-one-time-scheduling, claude-code-product-management-2026-05-01, claude-code-goal-fastmode-fleetview-2026-05-13, claude-code-agent-view-2026-05-13, agent-native-product-management-2026-05-13, claude-code-fast-mode-default-2026-05, dynamic-workflows-claude-code, claude-code-getting-started-with-loops-2026-06-30, codex-general-work-agents-2026-07, ainews-opus-48-dynamic-workflows-2026-05, every-claude-dynamic-workflows-reliability-2026-06, claude-code-design-sync-2026-07, claude-sonnet-5-official-2026-06-30, every-urge-to-merge-2026-07-14, thecode-claude-code-effort-levels-2026-07-17, zawinskis-law-multiagents-2026-08-08, every-copilot-studio-microsoft-2026-08-03, claude-security-product-page, latent-space-thariq-claude-code-next-era-2026-09-29, claudedevs-cloud-sessions-ga-2026-09-23, ainews-claude-code-cloud-sessions-projects-2026-09-24, claude-projects-redesigned-2026-09-17, claudeai-projects-one-conversation-2026-09-17, emollick-claude-projects-mysteries-2026-09-17, tamaratran-fast-jev-compaction, claude-ship-launch-2026-11-23, ainews-claude-code-agents-md-2026-09-19, latent-space-claude-mods-2026-10-21, claudedevs-code-mode-2026-11-17, claude-code-code-mode-docs-2026-11-25, claude-talk-instead-of-type, tomshardware-claude-code-game-cloning-limits-2026-11-02, xcode-27-3-release-notes-2026-12-27, roundtablespace-2119043277173207238-2026-11-07, claude-auto-mode-default-2026-08-07, cursor-claude-code-extension-notice-2026-10-29, thn-claude-code-dont-ask-again-secrets-2026-11-07, claude-help-center-holiday-usage-increase-2026-12-21, claude-max-plans-renamed-max-and-ultra-2026-10-30, ainews-mai-transcribe-medgemma-2026-12-04, 2026-11-03-claudedevs-2117670658113155075, 2026-11-04-claudedevs-2118063143167693011, 2026-12-07-pirat_nation-2129925142092345754, 2026-11-16-claudedevs-2122439098740674839, 2026-11-16-claudedevs-2122457608963395586, 2026-11-16-claude-code-desktop-ios-simulator]
+sources: [claude-code-monitor, claude-code-routines, claude-code-leak-architecture, claude-computer-use-late-march, anthropic-desktop-agent-expansion-late-march, coding-agents-review-and-orchestration-march, claude-code-scheduled-tasks-march, anthropic-persistent-workflow-surfaces-february, memory-vs-context-rot-february, thecode-april-22-2026, claude-code-worktree-autofix, claude-code-ultrareview, claude-code-one-time-scheduling, claude-code-product-management-2026-05-01, claude-code-goal-fastmode-fleetview-2026-05-13, claude-code-agent-view-2026-05-13, agent-native-product-management-2026-05-13, claude-code-fast-mode-default-2026-05, dynamic-workflows-claude-code, claude-code-getting-started-with-loops-2026-06-30, codex-general-work-agents-2026-07, ainews-opus-48-dynamic-workflows-2026-05, every-claude-dynamic-workflows-reliability-2026-06, claude-code-design-sync-2026-07, claude-sonnet-5-official-2026-06-30, every-urge-to-merge-2026-07-14, thecode-claude-code-effort-levels-2026-07-17, zawinskis-law-multiagents-2026-08-08, every-copilot-studio-microsoft-2026-08-03, claude-security-product-page, latent-space-thariq-claude-code-next-era-2026-09-29, claudedevs-cloud-sessions-ga-2026-09-23, ainews-claude-code-cloud-sessions-projects-2026-09-24, claude-projects-redesigned-2026-09-17, claudeai-projects-one-conversation-2026-09-17, emollick-claude-projects-mysteries-2026-09-17, tamaratran-fast-jev-compaction, claude-ship-launch-2026-11-23, ainews-claude-code-agents-md-2026-09-19, latent-space-claude-mods-2026-10-21, claudedevs-code-mode-2026-11-17, claude-code-code-mode-docs-2026-11-25, claude-talk-instead-of-type, tomshardware-claude-code-game-cloning-limits-2026-11-02, xcode-27-3-release-notes-2026-12-27, roundtablespace-2119043277173207238-2026-11-07, claude-auto-mode-default-2026-08-07, cursor-claude-code-extension-notice-2026-10-29, thn-claude-code-dont-ask-again-secrets-2026-11-07, claude-help-center-holiday-usage-increase-2026-12-21, claude-max-plans-renamed-max-and-ultra-2026-10-30, ainews-mai-transcribe-medgemma-2026-12-04, 2026-11-03-claudedevs-2117670658113155075, 2026-11-04-claudedevs-2118063143167693011, 2026-12-07-pirat_nation-2129925142092345754, 2026-11-16-claudedevs-2122439098740674839, 2026-11-16-claudedevs-2122457608963395586, 2026-11-16-claude-code-desktop-ios-simulator, 2026-12-17-claudedevs-2133656801111679125]
 ---
 
 # Claude Code
 
 Anthropic's terminal-first AI coding agent. Runs in the shell, operates autonomously on files, shell commands, and tool calls, and is expanding toward supervised multi-session workflows; users increasingly treat it as a general-purpose agent harness for product, research, and operational work when those workflows can be represented as files, commands, skills, and review artifacts.
 
-## Current status (as of 2026-11-25)
+## Current status (as of 2026-12-21)
 
 - Terminal CLI agent with persistent project context via `CLAUDE.md` (or `AGENTS.md` when no CLAUDE.md exists) and project-local auto-memory (`MEMORY.md` plus topic files); most-used AI coding tool at 63% of respondents per Pragmatic Engineer's May 2025–Feb 2026 developer survey
 - Supports subagents, hooks, and background/event-driven flows; `--worktree` gives each session its own isolated git worktree for parallel work
@@ -29,6 +29,7 @@ Voice input in Claude Code is in beta (2026-12-17). An Xcode plugin (`xcode@clau
 - **Subagent status lines** are written by Haiku 5.5 from short notes, about 99% cheaper per update (v2.1.316+, 2026-11-04).
 - **Feedback reports:** reportedly on by default, Claude Code writes a report about its own failures using a few hundred of your tokens; nothing is sent without approval, and `/config` turns it off (third-party post, 2026-12-07).
 - **iOS simulator:** the desktop app (macOS, public beta) runs your app beside the chat, and since 2026-11-16 can fold and unfold an iPhone Duo to test both layouts.
+- On desktop, Claude Code now answers messages and takes added requests while it keeps working (2026-12-17)
 
 ## Monitor tool
 
@@ -111,6 +112,7 @@ Usage is doubled on Pro, Max, Ultra, Team and seat-based Enterprise from 2026-12
 ## Recent changes
 
 - [2026-12-21] Holiday usage doubling and Ultra 5-hour limit removal.
+- [2026-12-17] Desktop app replies to messages mid-task.
 - [2026-12-17] Voice in Claude Code (beta).
 - [2026-11-30] Claude Security, permissions and the agent-targeted incidents moved to [Claude Code security](claude-code-security.md); added game-cloning limits and the Xcode plugin.
 - [2026-11-29] Split: the Dynamic workflows section (use cases, how to run, availability, cost, Every reliability pattern, Bun rewrite) moved to [Claude Code dynamic workflows](claude-code-dynamic-workflows.md); a one-paragraph pointer remains.
@@ -119,7 +121,6 @@ Usage is doubled on Pro, Max, Ultra, Team and seat-based Enterprise from 2026-12
 - [2026-11-23] `/ship` command added (beta): pushes the change, opens the PR, and hands it to [Claude Ship](claude-ship.md) for review, fixes, and an approval decision.
 - [2026-11-17] Experimental Code Mode (`CLAUDE_CODE_EXPERIMENTAL_CODE_MODE=1`): Claude chains tool calls in one script and can reply while long commands run.
 - [2026-11-16] iPhone Duo support in the desktop iOS simulator.
-- [2026-11-04] Cheaper subagent status lines; October recap (session handling, usage insight, API credits).
 
 ## Sources
 
@@ -180,3 +181,4 @@ Usage is doubled on Pro, Max, Ultra, Team and seat-based Enterprise from 2026-12
 - [ClaudeDevs: iPhone Duo in the iOS simulator](../sources/tweets/2026-11-16-claudedevs-2122439098740674839.md)
 - [ClaudeDevs: how the Claude Code team thinks about verification](../sources/tweets/2026-11-16-claudedevs-2122457608963395586.md)
 - [Test iOS apps in the simulator - Claude Code Docs](../sources/articles/2026-11-16-claude-code-desktop-ios-simulator.md)
+- [Claude Code desktop replies mid-task](../sources/tweets/2026-12-17-claudedevs-2133656801111679125.md)
