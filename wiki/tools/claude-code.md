@@ -4,8 +4,8 @@ type: tool
 domains: [coding, agents]
 subcategory: terminal-coding-agent
 tags: [anthropic, cli, agentic]
-as_of: 2026-12-18
-sources: [claude-code-monitor, claude-code-routines, claude-code-leak-architecture, claude-computer-use-late-march, anthropic-desktop-agent-expansion-late-march, coding-agents-review-and-orchestration-march, claude-code-scheduled-tasks-march, anthropic-persistent-workflow-surfaces-february, memory-vs-context-rot-february, thecode-april-22-2026, claude-code-worktree-autofix, claude-code-ultrareview, claude-code-one-time-scheduling, claude-code-product-management-2026-05-01, claude-code-goal-fastmode-fleetview-2026-05-13, claude-code-agent-view-2026-05-13, agent-native-product-management-2026-05-13, claude-code-fast-mode-default-2026-05, dynamic-workflows-claude-code, claude-code-getting-started-with-loops-2026-06-30, codex-general-work-agents-2026-07, ainews-opus-48-dynamic-workflows-2026-05, every-claude-dynamic-workflows-reliability-2026-06, claude-code-design-sync-2026-07, claude-sonnet-5-official-2026-06-30, every-urge-to-merge-2026-07-14, thecode-claude-code-effort-levels-2026-07-17, zawinskis-law-multiagents-2026-08-08, every-copilot-studio-microsoft-2026-08-03, claude-security-product-page, latent-space-thariq-claude-code-next-era-2026-09-29, claudedevs-cloud-sessions-ga-2026-09-23, ainews-claude-code-cloud-sessions-projects-2026-09-24, claude-projects-redesigned-2026-09-17, claudeai-projects-one-conversation-2026-09-17, emollick-claude-projects-mysteries-2026-09-17, tamaratran-fast-jev-compaction, claude-ship-launch-2026-11-23, ainews-claude-code-agents-md-2026-09-19, latent-space-claude-mods-2026-10-21, claudedevs-code-mode-2026-11-17, claude-code-code-mode-docs-2026-11-25, claude-talk-instead-of-type, tomshardware-claude-code-game-cloning-limits-2026-11-02, xcode-27-3-release-notes-2026-12-27, roundtablespace-2119043277173207238-2026-11-07, claude-auto-mode-default-2026-08-07, cursor-claude-code-extension-notice-2026-10-29, thn-claude-code-dont-ask-again-secrets-2026-11-07]
+as_of: 2026-12-21
+sources: [claude-code-monitor, claude-code-routines, claude-code-leak-architecture, claude-computer-use-late-march, anthropic-desktop-agent-expansion-late-march, coding-agents-review-and-orchestration-march, claude-code-scheduled-tasks-march, anthropic-persistent-workflow-surfaces-february, memory-vs-context-rot-february, thecode-april-22-2026, claude-code-worktree-autofix, claude-code-ultrareview, claude-code-one-time-scheduling, claude-code-product-management-2026-05-01, claude-code-goal-fastmode-fleetview-2026-05-13, claude-code-agent-view-2026-05-13, agent-native-product-management-2026-05-13, claude-code-fast-mode-default-2026-05, dynamic-workflows-claude-code, claude-code-getting-started-with-loops-2026-06-30, codex-general-work-agents-2026-07, ainews-opus-48-dynamic-workflows-2026-05, every-claude-dynamic-workflows-reliability-2026-06, claude-code-design-sync-2026-07, claude-sonnet-5-official-2026-06-30, every-urge-to-merge-2026-07-14, thecode-claude-code-effort-levels-2026-07-17, zawinskis-law-multiagents-2026-08-08, every-copilot-studio-microsoft-2026-08-03, claude-security-product-page, latent-space-thariq-claude-code-next-era-2026-09-29, claudedevs-cloud-sessions-ga-2026-09-23, ainews-claude-code-cloud-sessions-projects-2026-09-24, claude-projects-redesigned-2026-09-17, claudeai-projects-one-conversation-2026-09-17, emollick-claude-projects-mysteries-2026-09-17, tamaratran-fast-jev-compaction, claude-ship-launch-2026-11-23, ainews-claude-code-agents-md-2026-09-19, latent-space-claude-mods-2026-10-21, claudedevs-code-mode-2026-11-17, claude-code-code-mode-docs-2026-11-25, claude-talk-instead-of-type, tomshardware-claude-code-game-cloning-limits-2026-11-02, xcode-27-3-release-notes-2026-12-27, roundtablespace-2119043277173207238-2026-11-07, claude-auto-mode-default-2026-08-07, cursor-claude-code-extension-notice-2026-10-29, thn-claude-code-dont-ask-again-secrets-2026-11-07, claude-help-center-holiday-usage-increase-2026-12-21, claude-max-plans-renamed-max-and-ultra-2026-10-30, ainews-mai-transcribe-medgemma-2026-12-04]
 ---
 
 # Claude Code
@@ -99,8 +99,13 @@ That matters because it shifts the product story away from "Anthropic has a stro
 - As Claude Code broadens into goals, background sessions, remote control, worktrees, and product-management workflows, the product is increasingly a workflow container; the risk is surface sprawl unless teams standardize commands, skills, and review habits.
 - Claude Code now refuses to closely clone specific games (Anthropic staff confirmed the limit on 2026-10-30); users report that legitimate reverse-engineering tasks are blocked too, and that the limit cannot be switched off.
 
+## Limits (as of 2026-12-21)
+
+Usage is doubled on Pro, Max, Ultra, Team and seat-based Enterprise from 2026-12-21 to 2027-01-03, with one limit reset. On the Max tiers, now named Max and Ultra, verified Ultra accounts have no 5-hour limit. One analysis puts a $200 Ultra plan at about $11,726 of Opus 5.5 usage at API prices (58.6x, SemiAnalysis).
+
 ## Recent changes
 
+- [2026-12-21] Holiday usage doubling and Ultra 5-hour limit removal.
 - [2026-12-17] Voice in Claude Code (beta).
 - [2026-11-30] Claude Security, permissions and the agent-targeted incidents moved to [Claude Code security](claude-code-security.md); added game-cloning limits and the Xcode plugin.
 - [2026-11-29] Split: the Dynamic workflows section (use cases, how to run, availability, cost, Every reliability pattern, Bun rewrite) moved to [Claude Code dynamic workflows](claude-code-dynamic-workflows.md); a one-paragraph pointer remains.
@@ -110,7 +115,6 @@ That matters because it shifts the product story away from "Anthropic has a stro
 - [2026-11-17] Experimental Code Mode (`CLAUDE_CODE_EXPERIMENTAL_CODE_MODE=1`): Claude chains tool calls in one script and can reply while long commands run.
 - [2026-10-21] Split: the "Best practices (Anthropic engineering)" and "/ultrareview" sections moved to [Claude Code practices](../workflows/claude-code-practices.md); one-line pointers remain.
 - [2026-10-19] Split: the loop-taxonomy table and loop guidance moved to [Agent loop design](../workflows/agent-loop-design.md) (one-line pointer remains); Claude Security detail (Enterprise public beta on Mythos 5.1, adversarial self-verification, per-finding patches, Claude Code plugin beta, as of 2026-09-09) moved here from the [State of Cybersecurity](../state-of/cybersecurity.md) leader line.
-- [2026-09-29] Thariq Shihipar (Latent Space) details Claude Mods (in-process function hooks: forked cache-sharing subagents, UI changes, composable modes), Projects, the "cloud brain, local hands" direction, and advice to start new projects without a CLAUDE.md.
 
 ## Sources
 
@@ -162,3 +166,6 @@ That matters because it shifts the product story away from "Anthropic has a stro
 - [Claude — Auto mode as the default in Claude Code](../sources/articles/claude-auto-mode-default-2026-08-07.md)
 - [Cursor — Claude Code extension security notice](../sources/articles/cursor-claude-code-extension-notice-2026-10-29.md)
 - [The Hacker News — Claude Code “don’t ask again” file leaks secrets](../sources/articles/thn-claude-code-dont-ask-again-secrets-2026-11-07.md)
+- [Claude Help Center: holiday usage increase](../sources/articles/claude-help-center-holiday-usage-increase-2026-12-21.md)
+- [Claude: Max plans renamed Max and Ultra](../sources/tweets/claude-max-plans-renamed-max-and-ultra-2026-10-30.md)
+- [AINews — MAI-Transcribe-2.5, MedGemma 2](../sources/newsletters/ainews-mai-transcribe-medgemma-2026-12-04.md)

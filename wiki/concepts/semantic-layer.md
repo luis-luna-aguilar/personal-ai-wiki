@@ -3,8 +3,8 @@ title: Semantic layer
 type: concept
 domains: [agents]
 tags: [agentic, knowledge-cluster]
-as_of: 2026-09-10
-sources: [posthog-semantic-layer-2026-08-21, helixdb-helix-foundry-2026-10-19, openai-chatgpt-data-agent-2026-09-10]
+as_of: 2026-12-16
+sources: [posthog-semantic-layer-2026-08-21, helixdb-helix-foundry-2026-10-19, openai-chatgpt-data-agent-2026-09-10, databricks-introducing-unity-ontology-2026-12-16]
 ---
 
 # Semantic layer
@@ -28,6 +28,10 @@ Metrics layer, governed metric catalog. "Context warehouse" is PostHog's product
 
 Agent hallucination on business metrics is a governance problem, not a model-capability problem — a smarter model still has to invent an answer if the definition genuinely doesn't exist anywhere machine-readable. A semantic layer is the concrete fix: give every agent (and human) exactly one place to check whether a governed answer already exists before it derives its own.
 
+## Unity Ontology (as of 2026-12-16)
+
+Databricks renamed Genie Ontology to Unity Ontology, moved it into Unity Catalog and open sourced it in Unity Catalog OSS. See [Databricks](../tools/databricks.md).
+
 ## Related
 
 - [Knowledge architectures](knowledge-architectures.md) — the hub that places this page against knowledge layers, agent memory, company brains, and ontologies
@@ -39,6 +43,7 @@ Agent hallucination on business metrics is a governance problem, not a model-cap
 
 ## Recent changes
 
+- [2026-12-16] Databricks open sources Unity Ontology.
 - [2026-10-19] Linked the local data-workspace variant (Helix Foundry) now recorded under this row on the Knowledge architectures hub.
 - [2026-09-10] OpenAI's Data agent in ChatGPT Work grounds warehouse analysis in semantic layers (dbt, Snowflake Horizon, Databricks Genie Ontology, BI dashboards) and enforces per-user table, row and column permissions.
 - [2026-08-21] Page created from PostHog's account of building a semantic layer into its context warehouse.
@@ -48,3 +53,4 @@ Agent hallucination on business metrics is a governance problem, not a model-cap
 - [PostHog — Building a semantic layer](../sources/tweets/posthog-semantic-layer-2026-08-21.md)
 - [HelixDB/helix-foundry (GitHub)](../sources/repos/helixdb-helix-foundry-2026-10-19.md)
 - [OpenAI — Now everyone can put data to work (Data agent in ChatGPT Work)](../sources/articles/openai-chatgpt-data-agent-2026-09-10.md)
+- [Databricks: Introducing Unity Ontology](../sources/articles/databricks-introducing-unity-ontology-2026-12-16.md)

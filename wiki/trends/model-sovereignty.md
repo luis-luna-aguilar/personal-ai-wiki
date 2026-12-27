@@ -4,7 +4,7 @@ type: trend
 domains: [models]
 tags: [open-weights, moonshot-ai, huggingface]
 as_of: 2026-11-20
-sources: [fable-ban-june-2026, ainews-not-much-happened-2026-07-02, moonshot-kimi-k3-launch-2026-07-17, alibaba-qwen38-preview-2026-07-20, ainews-china-policy-openweight-2026-07-21, ainews-laguna-kratsios-2026-07-23, ainews-much-ado-about-open-weights-2026-07-28, ainews-fearing-rsi-pacing-letter-2026-07-29, anthropic-threat-report-sep-2026, batch-380-2026-11-20]
+sources: [fable-ban-june-2026, ainews-not-much-happened-2026-07-02, moonshot-kimi-k3-launch-2026-07-17, alibaba-qwen38-preview-2026-07-20, ainews-china-policy-openweight-2026-07-21, ainews-laguna-kratsios-2026-07-23, ainews-much-ado-about-open-weights-2026-07-28, ainews-fearing-rsi-pacing-letter-2026-07-29, anthropic-threat-report-sep-2026, batch-380-2026-11-20, tnw-deepseek-and-moonshot-reportedly-distilled-from-gpt-6-astra-2026-10-29]
 ---
 
 # Model sovereignty
@@ -46,9 +46,14 @@ NVIDIA formally launched the "Open Secure AI Alliance" on 2026-07-28 (Adobe, Cis
 - Whether the reported de facto restrictions on frontier Chinese open models (procurement, hosting liability) are enacted
 - Whether a mandatory pre-release review window is adopted, and whether it treats open and closed models differently
 
+## Distillation reports (as of 2026-10-29)
+
+The Information reports that DeepSeek and Moonshot relied on GPT-6 Astra to build K3.1 Pro and a V4.1-Flash update; neither confirmed it, and Anthropic's new safeguards reportedly cut data scraped from Claude by 90% to 99% (unverified).
+
 ## Recent changes
 
 - [2026-11-20] Preserved-thinking check applies to all Claude API accounts.
+- [2026-10-29] Reported distillation of GPT-6 Astra by DeepSeek and Moonshot.
 - [2026-10-19] Split from [Open-weight momentum broadens](open-weight-momentum-broadens.md): the model-sovereignty section moved here as its own trend page.
 - [2026-09-10] Anthropic disclosed distillation campaigns by seven China-based labs (Alibaba, Moonshot, DeepSeek, Zhipu, Xiaomi, SenseTime, MiniMax) run through proxy "transfer stations"; Moonshot's campaign targeted Opus, not Fable.
 - [2026-07-29] Corrects the prior entry: OpenAI in fact declined to join the Open Secure AI Alliance, per a more detailed 2026-07-29 AINews recap — the decision reportedly triggered internal employee backlash. The earlier "OpenAI signs" report (2026-07-28) appears to have been premature or imprecise.
@@ -72,3 +77,4 @@ NVIDIA formally launched the "Open Secure AI Alliance" on 2026-07-28 (Adobe, Cis
 - [AINews — Fearing RSI: OpenAI, Anthropic, GDM, Meta cosign letter to "pace" AI development](../sources/newsletters/ainews-fearing-rsi-pacing-letter-2026-07-29.md)
 - [Anthropic — Detecting and countering misuse of AI: September 2026](../sources/articles/anthropic-threat-report-sep-2026.md)
 - [The Batch issue 380](../sources/newsletters/batch-380-2026-11-20.md)
+- [TNW: DeepSeek and Moonshot reportedly distilled from GPT-6 Astra](../sources/articles/tnw-deepseek-and-moonshot-reportedly-distilled-from-gpt-6-astra-2026-10-29.md)

@@ -4,7 +4,7 @@ type: concept
 domains: [agents]
 tags: [anthropic]
 as_of: 2026-12-08
-sources: [anthropic-mcp, legacy-ai-tools-roadmap-xlsx, anthropic-mcp-deployment-surfaces, openai-chatgpt-mcp-surfaces, anthropic-mcp-production-systems, agent-ready-saas-mcp-2026-06, mcp-2026-07-28-stateless-rc, anthropic-acquires-stainless, google-io-agents-agents-agents, ainews-all-model-labs-are-now-agent-labs, amd-acquires-taalas-2026-08-07, ainews-andrew-ng-ai-engineering-2026-08-25, lovable-future-of-saas-2026-08-26, cloudflare-os-launch-2026-09-07, femke-plantinga-company-brains-2026-08-27, cerebras-knowledge-base, 2026-12-08-workload-authorization-grant, 2026-12-08-claudedevs-2130359349377986909, 2026-12-07-interoperable-context-letter, 2026-10-22-donating-agent-skills, 2026-11-24-claudedevs-2125289794871963935, 2026-10-22-claudedevs-2113328526413996100, 2026-10-22-ben_burtenshaw-2113298265857007801, 2026-10-23-claudedevs-2113698001889927608, 2026-11-25-latent-news-gemini-4-neon-marks-gdm-s-full-return-as-a-frontier-lab, 2026-11-23-canva-mcp-update]
+sources: [anthropic-mcp, legacy-ai-tools-roadmap-xlsx, anthropic-mcp-deployment-surfaces, openai-chatgpt-mcp-surfaces, anthropic-mcp-production-systems, agent-ready-saas-mcp-2026-06, mcp-2026-07-28-stateless-rc, anthropic-acquires-stainless, google-io-agents-agents-agents, ainews-all-model-labs-are-now-agent-labs, amd-acquires-taalas-2026-08-07, ainews-andrew-ng-ai-engineering-2026-08-25, lovable-future-of-saas-2026-08-26, cloudflare-os-launch-2026-09-07, femke-plantinga-company-brains-2026-08-27, cerebras-knowledge-base, 2026-12-08-workload-authorization-grant, 2026-12-08-claudedevs-2130359349377986909, 2026-12-07-interoperable-context-letter, 2026-10-22-donating-agent-skills, 2026-11-24-claudedevs-2125289794871963935, 2026-10-22-claudedevs-2113328526413996100, 2026-10-22-ben_burtenshaw-2113298265857007801, 2026-10-23-claudedevs-2113698001889927608, 2026-11-25-latent-news-gemini-4-neon-marks-gdm-s-full-return-as-a-frontier-lab, 2026-11-23-canva-mcp-update, google-workspace-developer-release-notes-2026-11-24, google-pricing-and-limit-changes-for-workspace-api-usage-2026-11-24]
 ---
 
 # Model Context Protocol
@@ -42,6 +42,10 @@ Model Context Protocol, usually shortened to MCP, is an open protocol for exposi
 - It is increasingly not just a transport layer but a design surface: Anthropic now explicitly recommends remote servers, intent-grouped tools, richer semantics like inline UI and elicitation, and skills layered on top of MCP rather than treated as a separate concern
 - In practice, MCP strategy now splits into local-first and remote-first deployment. Local MCP is the straightforward path for Claude Desktop; ChatGPT-style custom integrations currently point more toward publicly reachable remote MCP servers or connector/app surfaces
 
+## Google Workspace requires MCP for outside agents (as of 2026-11-24)
+
+From 2027-02-01, external AI agents must use Google's Workspace MCP servers or the `gwscli` tool; calling the REST APIs stays possible but is limited to Standard-tier quotas. Internal agentic use is exempt, and billing on the Scaled tier starts 2027-04-01.
+
 ## Related
 
 - [Model Hardware Standard](model-hardware-standard.md) — Anthropic's parallel standard for agents operating physical devices; MCP is one of its control paths.
@@ -49,6 +53,7 @@ Model Context Protocol, usually shortened to MCP, is an open protocol for exposi
 ## Recent changes
 
 - [2026-12-08] Per-agent credentials (Workload Authorization Grant) supported by some MCP servers.
+- [2026-11-24] Google Workspace will require MCP or gwscli for external agents from February 2027.
 - [2026-11-24] MCP Tasks generally available and Skills over MCP shipped.
 - [2026-09-09] Cerebras's internal knowledge base confirms the narrow-tool MCP design pattern (small, LLM-free, composable tools; client owns orchestration) with a second production example alongside Stainless's guidance.
 - [2026-09-07] Split the "company brain" pattern (Lovable's capabilities pivot, plus Cloudflare OS and a 9-implementation survey) out into its own page, [Company brain](company-brain.md), now that three independent examples share the same architecture.
@@ -86,3 +91,5 @@ Model Context Protocol, usually shortened to MCP, is an open protocol for exposi
 - [ClaudeDevs (@ClaudeDevs) on X](../sources/tweets/2026-10-23-claudedevs-2113698001889927608.md)
 - [(AINews) Gemini 4 Neon marks GDM's full return as a Frontier Lab](../sources/newsletters/2026-11-25-latent-news-gemini-4-neon-marks-gdm-s-full-return-as-a-frontier-lab.md)
 - [Building the design layer of the internet: opening Canva to every agent and developer](../sources/articles/2026-11-23-canva-mcp-update.md)
+- [Google Workspace developer release notes](../sources/articles/google-workspace-developer-release-notes-2026-11-24.md)
+- [Google: pricing and limit changes for Workspace API usage](../sources/newsletters/google-pricing-and-limit-changes-for-workspace-api-usage-2026-11-24.md)

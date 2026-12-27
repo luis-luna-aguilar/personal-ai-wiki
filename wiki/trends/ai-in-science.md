@@ -4,7 +4,7 @@ type: trend
 domains: [science]
 tags: []
 as_of: 2026-12-17
-sources: [self-driving-lab-radical-ai, claude-science-beta-2026-07-06, every-tale-of-two-models-2026-07-05, claude-science-workbench-2026-07, openai-erdos-unit-distance-2026-05, lila-sciences-automated-wet-lab-2026-07-16, anthropic-riemann-hypothesis-2026-08-11, gdm-reshuffle-discovery-loop-2026-08-06, john-platt-google-era-2026-09-22, model-hardware-standard-research-preview-2026-08-27, periodic-labs-neon-xrd-2026-09-15, anthropic-claude-conjectures-2026-12-17, openai-access-for-academic-researchers-2026-11-16, openai-science-at-the-frontier-2026-11-16, openai-2122377585523126615-2026-11-16, openai-2122380010287960095-2026-11-16]
+sources: [self-driving-lab-radical-ai, claude-science-beta-2026-07-06, every-tale-of-two-models-2026-07-05, claude-science-workbench-2026-07, openai-erdos-unit-distance-2026-05, lila-sciences-automated-wet-lab-2026-07-16, anthropic-riemann-hypothesis-2026-08-11, gdm-reshuffle-discovery-loop-2026-08-06, john-platt-google-era-2026-09-22, model-hardware-standard-research-preview-2026-08-27, periodic-labs-neon-xrd-2026-09-15, anthropic-claude-conjectures-2026-12-17, openai-access-for-academic-researchers-2026-11-16, openai-science-at-the-frontier-2026-11-16, openai-2122377585523126615-2026-11-16, openai-2122380010287960095-2026-11-16, discovery-loop-our-seed-round-2026-12-02]
 ---
 
 # AI in Science
@@ -63,9 +63,14 @@ Anthropic argues AI has advanced faster in coding than biology not because of in
 - **OpenAI** is expanding free ChatGPT access to up to 200,000 academic researchers. In its pilot study of 1,819 scientists, 251 surveyed participants estimated the same work would have taken 1.9 times as long without AI (self-reported).
 - **Anthropic** opened [Claude Conjectures](ai-in-biology.md), an open catalog of agent-generated biology hypotheses with up to $100M in grants.
 
+## Discovery Loop funding (as of 2026-12-02)
+
+Discovery Loop, founded in August by Jeff Dean, Sanjay Ghemawat, Oriol Vinyals and Quoc Le, announced a $1.2B seed led by Radical Ventures and Khosla Ventures, with Lightspeed, Kleiner Perkins, Doerr and Alphabet, to run automated improvement loops (more than 5,000 so far). It is a public benefit corporation.
+
 ## Recent changes
 
 - [2026-12-17] Added OpenAI researcher access and productivity survey, and Claude Conjectures
+- [2026-12-02] Discovery Loop raises a $1.2B seed.
 - [2026-10-21] Biology material (protein world models, virtual cells, AI-native drug design, ART, genomic language models) split out into a new dedicated page, [AI in Biology](ai-in-biology.md), at the user's request.
 - [2026-09-22] Added Google's ERA (Empirical Research Assistance): tree search over Gemini-mutated notebooks for any problem with a score function; 10+ papers, contrail counterfactual solved.
 - [2026-09-15] Added Periodic Labs' Neon: 1T-parameter Kimi K2.6 post-trained with midtraining and RL on its own lab XRD data (1,300 H200s); FrontierXRD 2.7% → 55.3%, above GPT-6 Astra and Claude Fable 5.1 at lower cost; LLM-judge reward calibrated to expert agreement.
@@ -74,7 +79,6 @@ Anthropic argues AI has advanced faster in coding than biology not because of in
 - [2026-08-11] Anthropic reported an unreleased research Claude variant improved a Riemann Hypothesis-related bound (proportion of zeta zeros proven on the critical line: 41.6% → 67.2%), via ~31M output tokens of retries/exploration — a second pure-math signal alongside OpenAI's Erdős disproof; not yet independently verified.
 - [2026-08-06] Jeff Dean, Sanjay Ghemawat, Oriol Vinyals, and Quoc Le left Google DeepMind to found autoresearch startup Discovery Loop; accompanied by a DeepMind leadership reshuffle (Hassabis to Chair of GDM/Chief Scientist of Alphabet, Kavukcuoglu to SVP of DeepMind)
 - [2026-07-16] Added Lila Sciences as a second self-driving-lab signal: cross-domain automated wet lab, 10T+ validated scientific reasoning tokens, ~2,500x gas-sorption speedup
-- [2026-07-06] Claude Science public beta confirms a science-workflow platform layer: reproducible artifacts, persistent kernels, 60+ scientific databases, scientific connectors, and local/HPC compute integration.
 
 ## Sources
 
@@ -94,3 +98,4 @@ Anthropic argues AI has advanced faster in coding than biology not because of in
 - [OpenAI — Science at the frontier](../sources/articles/openai-science-at-the-frontier-2026-11-16.md)
 - [OpenAI thread expanding access for scientists](../sources/tweets/openai-2122377585523126615-2026-11-16.md)
 - [OpenAI thread on scientist productivity](../sources/tweets/openai-2122380010287960095-2026-11-16.md)
+- [Discovery Loop: our seed round](../sources/articles/discovery-loop-our-seed-round-2026-12-02.md)

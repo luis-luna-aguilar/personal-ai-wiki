@@ -22,6 +22,7 @@ Things being watched that haven't solidified yet.
 - [trends/ai-workforce-reallocation-2035](../trends/ai-workforce-reallocation-2035.md) — McKinsey Global Institute forecast: ~11M US workers changing occupation by 2035, pathways and credential barriers *(as_of: 2026-09-29)*
 - [trends/llm-as-discovery-channel](../trends/llm-as-discovery-channel.md) — LLM-referred shoppers convert 54% more and spend 53% more time on site vs non-AI-referred traffic (Adobe Analytics, June 2026) *(as_of: 2026-06-15)*
 - [trends/synthetic-human-simulation](../trends/synthetic-human-simulation.md) — models trained on interviews, transaction data, and RCTs to reproduce real human behavior for concept testing and synthetic panels, led by Simile AI *(as_of: 2026-11-12)*
+- [trends/ai-adoption-and-productivity](../trends/ai-adoption-and-productivity.md) — how widely AI is used and what it changes in output: Anthropic Economic Index, Goldman investment estimate, JPMorganChase small-business data, McKinsey, Adecco, Anthropic 81K survey, Ramp, DeepMind transition model *(as_of: 2026-12-15)*
 
 ### Safety, governance and frontier access
 
@@ -33,6 +34,8 @@ Things being watched that haven't solidified yet.
 - [trends/model-sovereignty](../trends/model-sovereignty.md) — not being architecturally dependent on any single frontier model: the Fable 5 ban as trigger, open weights as escape hatch, US pressure on Chinese open models, the Kratsios/Moonshot distillation accusation, Anthropic's seven-lab distillation disclosure, and NVIDIA's Open Secure AI Alliance *(as_of: 2026-11-20)*
 - [trends/openai-frontier-gating](../trends/openai-frontier-gating.md) — how OpenAI gates its own frontier models under its Preparedness Framework: Astra's pre-release Critical-threshold classification and defender-only GPT-5.6-Cyber, the two-week RL-training pause, Astra internal-use restrictions, and GPT-6.2 shipping publicly at the Critical cyber threshold while Daybreak lags *(as_of: 2026-12-24)*
 - [trends/restricted-frontier-deployment](../trends/restricted-frontier-deployment.md) — frontier labs and governments may withhold, selectively deploy, or restrict highest-capability systems through partner programs, policy, export controls, or restricted previews; OpenAI's own gating split out to trends/openai-frontier-gating *(as_of: 2026-07-09)*
+- [trends/frontier-pacing](../trends/frontier-pacing.md) — labs slowing their own development: the 2026 pacing letter, Amodei's two essays, Anthropic's training delay and 14-day wait, OpenAI's principles, Altman's federal-agency proposal *(as_of: 2026-12-23)*
+- [trends/open-weight-restrictions](../trends/open-weight-restrictions.md) — TRACE Act, SAFE AI draft, China-model warning, DeepSeek withholding, weights released after launch *(as_of: 2026-12-12)*
 
 ### Security incidents and attacks
 
@@ -50,6 +53,9 @@ Things being watched that haven't solidified yet.
 - [trends/compute-infrastructure](../trends/compute-infrastructure.md) — frontier compute scale plus inference-system efficiency as competitive moats; open inference serving (DeepInfer economics, TorchTPU, EAGLE-4); outputmaxxing; lab economics and compute markets split to trends/compute-economics *(as_of: 2026-10-26)*
 - [trends/open-weight-momentum-broadens](../trends/open-weight-momentum-broadens.md) — open-weight competition is spreading beyond coding into multimodal, computer-use, long-context, and local-AI infrastructure; October US push (Muse Spark Open, Reflection Beam); sovereignty driver now on trends/model-sovereignty *(as_of: 2026-12-23)*
 - [trends/proprietary-data-becomes-model-moat](../trends/proprietary-data-becomes-model-moat.md) — proprietary operational data and domain evals may become moats, but vertical durability remains a strategic bet; Palantir AutoResearch productizes the data-to-owned-model flywheel and Microsoft's MAI Licensed Weights is the hyperscaler version *(as_of: 2026-11-18)*
+- [trends/ai-chip-export-controls](../trends/ai-chip-export-controls.md) — remote-access licence rule, Southeast Asia shipment halt and smuggling, NVIDIA leadership crisis, Chinese firms shifting to domestic chips, chip location-tracking bill *(as_of: 2026-12-23)*
+- [trends/compute-supply-constraints](../trends/compute-supply-constraints.md) — GPU rent and memory price rises, long-term HBM contracts, preemptible tiers, data-center moratoriums *(as_of: 2026-12-09)*
+- [trends/compute-and-open-models-map](../trends/compute-and-open-models-map.md) — map of compute, chip, data-center and open-model trends *(as_of: 2026-12-27)*
 
 ### Science and mathematics
 

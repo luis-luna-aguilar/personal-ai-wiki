@@ -18,7 +18,7 @@ Leaderboard snapshot.
 - [Remote Labor Index](../../benchmarks/remote-labor-index.md)
 - [Claude Fable 5.2 / Mythos 5.2](../../models/claude-fable-5-2.md)
 - [Claude Opus 5.6](../../models/claude-opus-5-6.md)
-- [AI labor-market effects](../../trends/ai-labor-market-effects.md)
+- [AI adoption and productivity data](../../trends/ai-adoption-and-productivity.md)
 
 ## Key claims extracted
 

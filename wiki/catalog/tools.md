@@ -61,6 +61,7 @@ Tools and products built on top of models. One page per tool.
 - [tools/muse-code](../tools/muse-code.md) — Meta's terminal coding agent (beta August 2026, GA September); only surface for Muse Wonder Full; AA Coding Agents Index 68, tying Claude Code + Sonnet 5.5 *(as_of: 2026-10-13)*
 - [tools/claude-code-security](../tools/claude-code-security.md) — Claude Code auto mode and deny rules, hijacked extension, secrets in saved commands, Claude Security pull-request review *(as_of: 2026-12-18)*
 - [tools/sakana-code](../tools/sakana-code.md) — Sakana AI’s Apache 2.0 coding agent and Fugu Max v2 model router *(as_of: 2026-12-23)*
+- [tools/cline](../tools/cline.md) — open-source (Apache 2.0) coding agent being acquired by Replit; hosted services winding down *(as_of: 2026-12-16)*
 
 ### Voice models
 
@@ -103,6 +104,7 @@ Tools and products built on top of models. One page per tool.
 - [tools/nvidia-openshell](../tools/nvidia-openshell.md) — NVIDIA's open-source runtime sandbox for local and open agents; 100+ firms joined its safety platform, OpenAI did not; telemetry on by default *(as_of: 2026-09-30)*
 - [tools/railway](../tools/railway.md) — bare-metal deployment platform rebuilding for agents; copy-on-write production forks, Central Station, "the pull request is dying"; October 2026 breach exposed stored customer secrets *(as_of: 2026-10-21)*
 - [tools/aws-emulator](../tools/aws-emulator.md) — free local emulator of AWS services for agent testing, built by agents *(as_of: 2026-11-12)*
+- [tools/supabase](../tools/supabase.md) — Postgres backend platform agents provision databases on; acquiring Turso *(as_of: 2026-10-28)*
 
 ### Agent eval tooling
 

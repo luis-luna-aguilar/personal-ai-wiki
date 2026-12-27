@@ -3,8 +3,8 @@ title: State of Finance
 type: state-of
 domains: [finance]
 tags: []
-as_of: 2026-11-23
-sources: [perplexity-computer-plaid, hebbia-homepage, legacy-ai-tools-roadmap-xlsx, stripe-agent-native-commerce-fraud-2026-04-29, finance-agent-workflows-2026-05-06, chatgpt-personal-finance-2026-05, thinking-machines-financial-expert-judgment-2026-07-02, superhuman-bridgewater-thinking-machines-2026-07-02, mistral-document-ai, landingai-agentic-document-extraction, latent-space-crossing-the-threshold-2026-10-14, chatgpt-for-accounting-page, openai-chatgpt-financial-services-2026-09-10]
+as_of: 2026-12-08
+sources: [perplexity-computer-plaid, hebbia-homepage, legacy-ai-tools-roadmap-xlsx, stripe-agent-native-commerce-fraud-2026-04-29, finance-agent-workflows-2026-05-06, chatgpt-personal-finance-2026-05, thinking-machines-financial-expert-judgment-2026-07-02, superhuman-bridgewater-thinking-machines-2026-07-02, mistral-document-ai, landingai-agentic-document-extraction, latent-space-crossing-the-threshold-2026-10-14, chatgpt-for-accounting-page, openai-chatgpt-financial-services-2026-09-10, 2026-10-22-unvetted-agents-us-bank-accounts, claude-intuit-quickbooks-plugins-2026-12-08]
 ---
 
 # State of Finance
@@ -47,9 +47,12 @@ AI is shifting the fraud attack surface and enabling agents as autonomous econom
 - **Stolen compute as the new stolen card.** Stripe's view (via Every newsletter): fraud is moving from payment credentials toward stolen API keys, tokens, credits, free-trial abuse, and unpaid compute bills. "Compute is the new cash."
 - **Agents as buyers** — wallets, spend growth and merchant responses are tracked on [Agentic commerce](../trends/agentic-commerce.md).
 - **Merchant implications.** Free-trial farming by automated agents, credit-consumption abuse, and unauthorized compute use are the emerging fraud patterns at the intersection of AI and commerce.
+- **Agents in bank accounts** — major US banks block or restrict third-party agents using customer logins; see [agentic commerce](../trends/agentic-commerce.md) *(as of 2026-10-22)*
+- **QuickBooks in Claude** — plugins read and write the general ledger with review *(as of 2026-12-08)*
 
 ## Recent changes
 
+- [2026-12-08] US banks restrict agents in accounts; QuickBooks plugins arrive in Claude.
 - [2026-11-24] Agent-buyer bullets (agents as purchasers, Stripe Link Agent Wallet spend) moved to the new [Agentic commerce](../trends/agentic-commerce.md) trend page; this section keeps the fraud bullets and a pointer.
 - [2026-11-23] OpenAI's ChatGPT for Accounting page: Accounting plugin plus app connectors and computer use for invoicing, reconciliation and month-end reporting, with reusable skills and human approval of every entry; added to Finance AI.
 - [2026-10-14] AIE NYC finance keynotes: OpenAI (ChatGPT for Financial Services), Anthropic (Claude for Financial Advisors), Two Sigma, and Bloomberg converge on placing controls (classifier routing, propose-not-act, deterministic checks outside the model) rather than stacking approvals; guidance on [Agent autonomy and governance](../training/agent-autonomy-and-governance.md).
@@ -59,7 +62,6 @@ AI is shifting the fraud attack surface and enabling agents as autonomous econom
 - [2026-05-06] Added packaged finance-agent workflow signal: Anthropic finance templates and Perplexity Computer professional-finance positioning are secondary-source entries pending primary verification.
 - [2026-04-29] Added agent-native commerce and compute-fraud framing from Stripe's perspective (via Every newsletter); stolen compute, agent-as-purchaser, free-trial farming
 - [2026-04-22] Added `Finance AI` subcategory with [Hebbia](../tools/hebbia.md) as the first dedicated finance-workflow product in the wiki
-- [2026-04-10] Page seeded from Perplexity Computer's Plaid integration signal (Superhuman AI newsletter)
 
 ## Sources
 
@@ -69,3 +71,5 @@ AI is shifting the fraud attack surface and enabling agents as autonomous econom
 - [Latent Space — Crossing the Threshold: autonomy and safety in financial agents](../sources/newsletters/latent-space-crossing-the-threshold-2026-10-14.md)
 - [OpenAI — ChatGPT for Accounting solutions page](../sources/articles/chatgpt-for-accounting-page.md)
 - [OpenAI — Introducing ChatGPT for Financial Services](../sources/articles/openai-chatgpt-financial-services-2026-09-10.md)
+- [Scoop: Unvetted AI agents are accessing U.S. bank accounts](../sources/articles/2026-10-22-unvetted-agents-us-bank-accounts.md)
+- [Claude: Intuit QuickBooks plugins](../sources/articles/claude-intuit-quickbooks-plugins-2026-12-08.md)

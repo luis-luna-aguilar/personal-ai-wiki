@@ -4,8 +4,8 @@ type: tool
 domains: [agents]
 subcategory: agent-orchestration
 tags: [anthropic, agentic]
-as_of: 2026-12-17
-sources: [claude-cowork-launch, aakash-gupta-cowork, claude-design-launch, claude-productivity-surfaces, anthropic-desktop-agent-expansion-late-march, anthropic-persistent-workflow-surfaces-february, awsai-cowork-bedrock-2026-04-23, claude-cowork-mobile-2026-07, claude-cowork-is-now-claude-2026-09-16, claudeai-cowork-chat-merge-2026-09-16, claude-for-manufacturing-2026-11-12, claude-talk-instead-of-type, 2026-11-10-claude-sheets-whiteboards-connectors, 2026-11-10-claudeai-2120206365759094857, 2026-11-12-claude-meetings, 2026-11-12-claudeai-2120973994191094179, 2026-11-24-artifacts-install-as-app, 2026-12-27-claude-code-team-uses-artifacts, 2026-11-24-claudedevs-2125315491522650299, 2026-12-17-claudedevs-2133640119160598638]
+as_of: 2026-12-21
+sources: [claude-cowork-launch, aakash-gupta-cowork, claude-design-launch, claude-productivity-surfaces, anthropic-desktop-agent-expansion-late-march, anthropic-persistent-workflow-surfaces-february, awsai-cowork-bedrock-2026-04-23, claude-cowork-mobile-2026-07, claude-cowork-is-now-claude-2026-09-16, claudeai-cowork-chat-merge-2026-09-16, claude-for-manufacturing-2026-11-12, claude-talk-instead-of-type, 2026-11-10-claude-sheets-whiteboards-connectors, 2026-11-10-claudeai-2120206365759094857, 2026-11-12-claude-meetings, 2026-11-12-claudeai-2120973994191094179, 2026-11-24-artifacts-install-as-app, 2026-12-27-claude-code-team-uses-artifacts, 2026-11-24-claudedevs-2125315491522650299, 2026-12-17-claudedevs-2133640119160598638, claude-max-plans-renamed-max-and-ultra-2026-10-30, claude-auto-model-router-2026-12-14, claude-help-center-holiday-usage-increase-2026-12-21, claude-intuit-quickbooks-plugins-2026-12-08, claude-salesforce-in-claude-2026-12-15, claude-for-microsoft-365-2026-12-16, anthropic-expanded-gsa-partnership-2026-10-27]
 ---
 
 # Claude app
@@ -67,8 +67,18 @@ Cowork now reads less like a one-off desktop shell around Claude and more like A
 
 Cowork also did not appear from nowhere. The earlier Claude for Word beta suggests Anthropic was already testing document-native, in-app productivity surfaces before the broader desktop knowledge-work push. That makes Cowork look more like expansion of a product direction than a sudden category jump.
 
+## Plans, routing and office connectors (as of 2026-12-21)
+
+- Max 5x is now **Max** ($100) and Max 20x **Ultra** ($200); verified Ultra accounts lost the 5-hour limit, weekly limits are unchanged.
+- **Auto** model routing is in beta on Enterprise once an admin enables it: it picks Haiku, Sonnet or Opus 5.5 and an effort level from the first message.
+- **Auto** is not yet available to organizations using zero data retention, HIPAA-ready setups or customer-managed keys; Anthropic found it roughly cost neutral.
+- Holiday usage is doubled on paid plans from 2026-12-21 to 2027-01-03, plus one limit reset (seat-based Enterprise plans created before December 21 included).
+- Connectors: QuickBooks and Accountant Suite (12-08), Salesforce with 37 skills (12-15), and Microsoft 365 with Outlook on all paid plans, Word tracked changes and PowerPoint templates (12-16).
+- US government buyers at all levels get 40% off Claude Enterprise, Claude for Government and the API through GSA OneGov.
+
 ## Recent changes
 
+- [2026-12-21] Max and Ultra plan names, Auto routing, holiday usage, office connectors and government discount.
 - [2026-12-17] Quick Write desktop dictation, live translation, more voice languages.
 - [2026-11-24] Artifacts installable as desktop apps (beta).
 - [2026-11-12] Claude for Manufacturing launched: 17-skill plugin for plant teams (quoting, failed-inspection investigation, breakdown diagnosis, sourcing, Fusion design comparison, production reporting) with Autodesk Fusion, Infor, Microsoft 365, and Oracle NetSuite connectors; every skill ends in human review; Infor writes via Infor's own plugin under the user's permissions; Team and Enterprise plans.
@@ -78,7 +88,6 @@ Cowork also did not appear from nowhere. The earlier Claude for Word beta sugges
 - [2026-09-16] Cowork and chat merged into one Claude app (Pro/Max rollout over several weeks); Claude Docs and Claude Slides launched and Claude Design moved into conversations, all three in beta on paid plans; existing Cowork work carried over. Page renamed from Claude Cowork to Claude app on 2026-11-23.
 - [2026-07-08] Cowork beta expands to web/mobile for Max subscribers; scheduled tasks can run while the user's computer is closed; Fable 5 access extended through 2026-07-12.
 - [2026-05-14] Claude for Small Business and Claude for Legal launched: 27 combined one-click agentic workflows on Cowork, with QuickBooks/PayPal/DocuSign integrations; first direct vertical automation product push
-- [2026-04-23] AWS Bedrock public research preview: Cowork now available via Bedrock, keeping prompts, files, and model responses within the customer's AWS account
 
 ## Sources
 
@@ -102,3 +111,10 @@ Cowork also did not appear from nowhere. The earlier Claude for Word beta sugges
 - [Claude code team uses artifacts](../sources/articles/2026-12-27-claude-code-team-uses-artifacts.md)
 - [ClaudeDevs (@ClaudeDevs) on X](../sources/tweets/2026-11-24-claudedevs-2125315491522650299.md)
 - [ClaudeDevs (@ClaudeDevs) on X](../sources/tweets/2026-12-17-claudedevs-2133640119160598638.md)
+- [Claude: Max plans renamed Max and Ultra](../sources/tweets/claude-max-plans-renamed-max-and-ultra-2026-10-30.md)
+- [Claude: Auto model router](../sources/articles/claude-auto-model-router-2026-12-14.md)
+- [Claude Help Center: holiday usage increase](../sources/articles/claude-help-center-holiday-usage-increase-2026-12-21.md)
+- [Claude: Intuit QuickBooks plugins](../sources/articles/claude-intuit-quickbooks-plugins-2026-12-08.md)
+- [Claude: Salesforce in Claude](../sources/articles/claude-salesforce-in-claude-2026-12-15.md)
+- [Claude for Microsoft 365](../sources/articles/claude-for-microsoft-365-2026-12-16.md)
+- [Anthropic: expanded GSA partnership](../sources/articles/anthropic-expanded-gsa-partnership-2026-10-27.md)

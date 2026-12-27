@@ -16,7 +16,10 @@ Unwanted agent access: US bank accounts, Anthropic's internal Slack, a competito
 ## Influenced pages
 
 - [Agent incidents in the wild](../../trends/agent-incidents-in-the-wild.md)
+- [Agentic commerce](../../trends/agentic-commerce.md)
+- [State of Finance](../../state-of/finance.md)
 
 ## Key claims extracted
 
 - Unwanted agent access: US bank accounts, Anthropic's internal Slack, a competitor probed by a Railway employee's tool.
+- Banks detect unauthorized third-party agents in customer accounts; Morgan Stanley blocks them and JPMorgan, Bank of America and Citi restrict them

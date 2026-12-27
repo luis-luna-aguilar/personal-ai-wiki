@@ -3,8 +3,8 @@ title: Restricted frontier deployment
 type: trend
 domains: [models, agents]
 tags: [anthropic, openai]
-as_of: 2026-07-09
-sources: [restricted-frontier-deployment, anthropic-pentagon-boundaries-february, glasswing, fable-ban-june-2026, gpt-56-sol-restricted-preview-2026-06, ai-strategy-explicit-bets-2026-06, metr-gpt-5-6-sol-eval-2026-06, gpt-5-6-sol-preview-launch-2026-06, chatgpt-voice-gpt56-launch-2026-07]
+as_of: 2026-12-19
+sources: [restricted-frontier-deployment, anthropic-pentagon-boundaries-february, glasswing, fable-ban-june-2026, gpt-56-sol-restricted-preview-2026-06, ai-strategy-explicit-bets-2026-06, metr-gpt-5-6-sol-eval-2026-06, gpt-5-6-sol-preview-launch-2026-06, chatgpt-voice-gpt56-launch-2026-07, anthropic-expanding-our-safeguards-on-ai-research-2026-12-18, sam-mccandlish-on-fallback-for-blocked-requests-2026-12-19, mitnc-license-repository-2026-12-19, superhuman-opus-5-6-and-the-research-restriction-backlash-2026-12-22]
 ---
 
 # Restricted frontier deployment
@@ -65,8 +65,14 @@ OpenAI's own gating history now has its own page, [OpenAI frontier-model gating]
 - Is Anthropic the first durable example of this pattern, or just an unusually public one?
 - How much of the Mythos story is actual deployment policy vs. launch-stage safety marketing?
 
+## Blocking AI research itself (as of 2026-12-19)
+
+- Starting with the next Opus model, Anthropic blocks requests for LLM pretraining research, on top of training changes since Fable 5.2 meant to slow LLM R&D help. Coding and other machine learning are not targeted; blocks are visible and users can continue on an earlier model (automatic in apps, opt-in on the API). Internal research models do not carry these limits.
+- Reaction: false refusals reported for ordinary ML engineering, criticism from Mistral's CEO, and a "MITNC" licence that excludes Anthropic from using the code, with 20,000 GitHub stars (newsletter reports).
+
 ## Recent changes
 
+- [2026-12-19] Anthropic blocks LLM pretraining research requests from the next Opus model on.
 - [2026-11-23] Split: "Capability-threshold gating before release" (with the GPT-6.2 paragraph), "Training-time safety pause" and "Restricting internal research use" moved to [OpenAI frontier-model gating](openai-frontier-gating.md), with their five Recent-changes entries.
 - [2026-07-09] Superhuman reports the GPT-5.6/Sol restricted-preview access restriction lifted after the US Commerce Department ended it, clearing the family for public rollout (no OpenAI statement captured). OpenAI's June 26 primary announcement captured, confirming the preview terms.
 - [2026-07-02] Fable 5 returned online after its export-control suspension, with added safety fallback routing (some cyber/bio/chem requests route to Opus 4.8) — the resolution referenced above corrects the 2026-07-09 entry's "first resolution" framing, since this predates it.
@@ -84,3 +90,7 @@ OpenAI's own gating history now has its own page, [OpenAI frontier-model gating]
 - [METR predeployment evaluation of GPT-5.6 Sol](../sources/articles/metr-gpt-5-6-sol-eval-2026-06.md)
 - [OpenAI — Previewing GPT-5.6 Sol: a next-generation model](../sources/articles/gpt-5-6-sol-preview-launch-2026-06.md)
 - [Superhuman — ChatGPT Voice gets more human-like](../sources/newsletters/chatgpt-voice-gpt56-launch-2026-07.md)
+- [Anthropic: Expanding our safeguards on AI research](../sources/articles/anthropic-expanding-our-safeguards-on-ai-research-2026-12-18.md)
+- [Sam McCandlish on fallback for blocked requests](../sources/tweets/sam-mccandlish-on-fallback-for-blocked-requests-2026-12-19.md)
+- [MITNC license repository](../sources/articles/mitnc-license-repository-2026-12-19.md)
+- [Superhuman: Opus 5.6 and the research restriction backlash](../sources/newsletters/superhuman-opus-5-6-and-the-research-restriction-backlash-2026-12-22.md)

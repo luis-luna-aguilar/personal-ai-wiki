@@ -24,3 +24,4 @@ OpenAI's 17 November 2026 launch of ChatGPT for Sales: a new Sales plugin with s
 - Business and Enterprise admins enable it under Plugins in the Admin Console, making the Sales and partner plugins available to members or installing them by default; members connect their own accounts
 - Partner-plugin and feature availability varies by plan, region and workspace settings
 - Customer quote: the Michael J. Fox Foundation uses the Salesforce plugin to research donor prospects and research partners
+- ChatGPT for Sales ships with more than 30 partner plugins

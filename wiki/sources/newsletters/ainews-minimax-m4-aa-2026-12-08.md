@@ -18,6 +18,7 @@ Recap.
 - [State of Video](../../state-of/video.md)
 - [Post-quantum migration (AI-accelerated)](../../trends/post-quantum-migration.md) — AI-found cryptographic weaknesses and the accelerated post-quantum move
 - [AI-claimed proofs of major open problems](../../trends/ai-math-claimed-proofs.md) — supporting original
+- [AI governance and policy](../../trends/ai-governance-and-policy.md)
 
 ## Key claims extracted
 
@@ -26,3 +27,5 @@ Recap.
 - Reuters reports that Google, OpenAI and Anthropic paused AI cryptography research at the NSA request.
 - Chrome and Edge plan to stop trusting ECDSA P-256 CA chains on March 15, 2027.
 - OpenAI posted six manuscripts claiming infinitely many exotic 4-spheres; the Lean proof covers one with a different argument.
+- California ASSURE Act would require embedded safety auditors; a Keep Human Control of AI Act was also introduced
+- The Information reports a federal review office delayed the release of GPT 6.2 Astra and Sol by about a week

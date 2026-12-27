@@ -3,8 +3,8 @@ title: Agentic commerce
 type: trend
 domains: [finance, agents]
 tags: [agentic]
-as_of: 2026-12-02
-sources: [stripe-agentic-commerce-holiday-2026-11-20, stripe-agent-native-commerce-fraud-2026-04-29, openai-chatgpt-wallet-2026-11-13, a16z-b2a-economy-2026-11-10, every-what-we-let-our-agents-buy-2026-11-19, 2026-12-02-dots-to-more-people, 2026-12-02-openai-2128136924430991456, 2026-10-06-introducing-personal-agent-protocol, 2026-11-13-releasing-personal-agent-protocol-1-0, 2026-12-27-personal-agent-protocol-site, 2026-09-17-cloudflare-blocks-agents-ad-pages, 2026-11-10-welcome-to-b2a-economy, 2026-11-25-superhuman-p-anthropic-lets-you-build-custom-mac-or-pc-apps-with-claude]
+as_of: 2026-12-10
+sources: [stripe-agentic-commerce-holiday-2026-11-20, stripe-agent-native-commerce-fraud-2026-04-29, openai-chatgpt-wallet-2026-11-13, a16z-b2a-economy-2026-11-10, every-what-we-let-our-agents-buy-2026-11-19, 2026-12-02-dots-to-more-people, 2026-12-02-openai-2128136924430991456, 2026-10-06-introducing-personal-agent-protocol, 2026-11-13-releasing-personal-agent-protocol-1-0, 2026-12-27-personal-agent-protocol-site, 2026-09-17-cloudflare-blocks-agents-ad-pages, 2026-11-10-welcome-to-b2a-economy, 2026-11-25-superhuman-p-anthropic-lets-you-build-custom-mac-or-pc-apps-with-claude, 2026-10-22-unvetted-agents-us-bank-accounts, the-code-agent-purchases-and-wells-fargo-2026-11-23, noah-shinn-meta-restricts-personal-assistants-on-whatsapp-2026-12-10]
 ---
 
 # Agentic commerce
@@ -35,6 +35,11 @@ Payment, fraud and identity systems were built for human buyers. a16z reports st
 - Whether stores split into those that block agents and those that write for them
 - Stripe's promised Black Friday and Cyber Monday update
 
+## Friction from banks and platforms (as of 2026-12-10)
+
+- **US banks (2026-10-22):** they are detecting unauthorized third-party agents in customer accounts, some using the customer's credentials. Morgan Stanley blocks them; JPMorgan, Bank of America and Citi are restricting them and moving toward read-only access. A newsletter reports Wells Fargo holds customers responsible for their agents' actions from 2026-11-24.
+- **WhatsApp:** from 2026-12-14 Meta restricts personal assistants on WhatsApp; Instinct says it remains available there in Europe, Brazil and Turkey.
+
 ## Related
 
 - [State of Finance](../state-of/finance.md) — agent-native fraud patterns
@@ -44,6 +49,7 @@ Payment, fraud and identity systems were built for human buyers. a16z reports st
 
 ## Recent changes
 
+- [2026-12-10] US banks restrict agents in customer accounts; Meta restricts personal assistants on WhatsApp.
 - [2026-12-02] ChatGPT Wallet extended to eligible US Plus users.
 - [2026-11-24] Page created: the agent-buyer bullets split out of [State of Finance](../state-of/finance.md)'s "Agent-native commerce and fraud" section, plus ChatGPT Wallet, the a16z B2A figures and Every's delegation patterns.
 - [2026-11-20] Stripe agentic commerce data (Ernie Tedeschi): Link Agent Wallet daily spend ~80x since early September and doubled in a month; travel >40% of volume, retail ~1/3; over half of first-time agent buyers return.
@@ -68,3 +74,6 @@ Payment, fraud and identity systems were built for human buyers. a16z reports st
 - [Cloudflare Blocks AI Agents From Ad-Supported Pages | PYMNTS.com](../sources/articles/2026-09-17-cloudflare-blocks-agents-ad-pages.md)
 - [Welcome to the B2A Economy | Andreessen Horowitz](../sources/articles/2026-11-10-welcome-to-b2a-economy.md)
 - [Anthropic lets you build custom Mac or PC apps with Claude](../sources/newsletters/2026-11-25-superhuman-p-anthropic-lets-you-build-custom-mac-or-pc-apps-with-claude.md)
+- [Scoop: Unvetted AI agents are accessing U.S. bank accounts](../sources/articles/2026-10-22-unvetted-agents-us-bank-accounts.md)
+- [The Code: agent purchases and Wells Fargo](../sources/newsletters/the-code-agent-purchases-and-wells-fargo-2026-11-23.md)
+- [Noah Shinn: Meta restricts personal assistants on WhatsApp](../sources/tweets/noah-shinn-meta-restricts-personal-assistants-on-whatsapp-2026-12-10.md)

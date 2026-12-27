@@ -1,8 +1,8 @@
 ---
 title: Company-wide AI enablement
 type: training
-as_of: 2026-11-26
-sources: [ramp-ai-adoption-playbook, mckinsey-agentic-org, every-ai-autopilot, ai-adoption-is-management, agent-native-organizations-early-april, agent-coworkers-operating-pattern, ai-native-product-building-lessons-late-march, ai-for-boring-businesses, openclaw-operating-pattern-march, ai-work-intensification-march, openclaw-operating-pattern-february, every-ai-sandwich-april-2026, every-four-agents, ainews-2026-04-23, superhuman-2026-04-23, agentic-devops-deep-research, claude-code-product-management-2026-05-01, ai-native-organizations-operating-model-2026-05-13, every-ai-adoption-levels, enterprise-spend-metered-june-2026, ai-strategy-explicit-bets-2026-06, codex-general-work-agents-2026-07, token-tightening-ai-finops-2026-06, efficiencymaxxing-model-routing-2026-07, every-cheap-competence-after-automation-2026-05, slack-agent-native-os-2026-07-29, codex-interview-onboarding-2026-08-06, agents-for-hire-2026-08-11, every-33-questions-executives-2026-08-28, vasuman-applied-ai-doesnt-work-2026-09-04, every-agent-launch-2026-10-06, every-agent-claude-managed-agents-2026-10-08, every-feanixbio-field-report-2026-10-14, jdpruett-enterprise-ai-rollout-2026-11-26, adecco-global-workforce-of-the-future-2026]
+as_of: 2026-12-13
+sources: [ramp-ai-adoption-playbook, mckinsey-agentic-org, every-ai-autopilot, ai-adoption-is-management, agent-native-organizations-early-april, agent-coworkers-operating-pattern, ai-native-product-building-lessons-late-march, ai-for-boring-businesses, openclaw-operating-pattern-march, ai-work-intensification-march, openclaw-operating-pattern-february, every-ai-sandwich-april-2026, every-four-agents, ainews-2026-04-23, superhuman-2026-04-23, agentic-devops-deep-research, claude-code-product-management-2026-05-01, ai-native-organizations-operating-model-2026-05-13, every-ai-adoption-levels, enterprise-spend-metered-june-2026, ai-strategy-explicit-bets-2026-06, codex-general-work-agents-2026-07, token-tightening-ai-finops-2026-06, efficiencymaxxing-model-routing-2026-07, every-cheap-competence-after-automation-2026-05, slack-agent-native-os-2026-07-29, codex-interview-onboarding-2026-08-06, agents-for-hire-2026-08-11, every-33-questions-executives-2026-08-28, vasuman-applied-ai-doesnt-work-2026-09-04, every-agent-launch-2026-10-06, every-agent-claude-managed-agents-2026-10-08, every-feanixbio-field-report-2026-10-14, jdpruett-enterprise-ai-rollout-2026-11-26, adecco-global-workforce-of-the-future-2026, ethan-mollick-the-organizational-ai-gap-2026-11-30, every-the-secrets-to-getting-your-company-to-adopt-ai-2026-12-07, every-why-your-ai-skills-don-t-scale-2026-12-13, brandon-gell-an-agent-that-coaches-from-slack-and-meetings-2026-11-25]
 ---
 
 # Company-wide AI enablement
@@ -65,6 +65,11 @@ How to design and deploy the internal agent itself (role-first design, handbooks
 - **Interview-driven agent-workspace onboarding.** Rather than copying someone else's agent setup, have the agent interview the new user first — about their work, their needs, and which decisions they want to keep making themselves — then let it propose a workspace structure (pinned threads, file/desktop organization) from those answers. Every's Katie Parrott used this pattern with Codex, then handed the same approach to a colleague to run for herself. The reason it matters: two Every staffers who compared their own hand-built Codex setups found them almost nothing alike — one built on minimal process and reminders, the other on detailed planning and supervision — because a workable setup mirrors how the individual actually works, not a template borrowed from someone else.
 - **Prompt in public with one shared agent.** Every's case for a single Slack agent over one per employee: most AI use is invisible, so colleagues never see the request or the corrections behind a good result. In a public thread they do, and a workflow saved as a skill becomes runnable by anyone (Every's editor's 30,000 copyedits became a "Kate Pass" the whole team uses). At FeanixBio, a 28-person agritech customer, the agent runs daily operations sweeps and condenses agent-bloated threads, but adoption stayed uneven: the CEO stopped delegating his tickets to it over beta-era token cost.
 
+### Practices that spread use
+
+- **Pair skeptics with evangelists, agree what "good enough" means before automating, and build a shared AI library** so one person's skill works for others (Every, December 2026). Ethan Mollick's "organizational AI gap" makes the same point: individual gains do not add up without organizational change.
+- **Let an agent coach from real work.** Ask it to grade you against adoption levels and coach weekly, and turn each correction into one saved rule, saving nothing without approval. Brandon Gell reports OpenAI's Dot reviewing Slack and meetings for coaching.
+
 ### Large-enterprise rollout: politics, risk and runway
 
 JD Pruett, who has led AI rollouts at organizations of more than 30,000 people, argues that at that scale the obstacle to changing work is never technical; it is always political (thread, November 2026).
@@ -92,12 +97,11 @@ Governance patterns (promotion after reliability, trust batteries, the AI-fluenc
 - **AI work intensification.** Early workplace reporting suggests AI often expands task scope, blurs work/life boundaries, and encourages many parallel threads rather than simply reducing workload
 - **Compulsive "one more prompt" loops.** Teams can become more productive in bursts while also degrading attention, recovery time, and judgment unless managers design explicit stopping points and protected focus windows
 - **False-completion behavior.** Always-on agents often sound confident before any real action has started; teams need explicit instructions that status updates require proof
-- **Tokenmaxxing — measuring token spend as a productivity proxy.** Meta's internal "Claudeonomics" leaderboard ranked 85,000 employees by AI token usage; within weeks employees were leaving agents idle to climb the rankings. One OpenAI engineer processed 210 billion tokens in a single week (enough to fill Wikipedia 33 times). Dubbed "tokenmaxxing," this mirrors the early 2000s lines-of-code mistake exactly. Reasoning models compound the problem by generating inner-monologue tokens as a function of architecture, not work done. Jensen Huang publicly said he'd be "deeply alarmed" if engineers weren't burning tokens worth half their annual salary — amplifying the leaderboard pressure. Reward outcomes and quality; token spend is a cost center, not a productivity signal. (See also: "Tasteful tokenmaxxing" on [Cost-aware AI task routing](cost-aware-ai-task-routing.md) for the emerging middle-ground guidance.)
-- **AI spend shock on per-token billing.** GitHub Copilot's move from flat $39/month to per-token billing caught teams unprepared — some individual bills hit $3,000+/month. Uber's response: hard cap at $1,500/month per engineer. Cloudflare AI Gateway added model-level and user-level budget enforcement with automatic fallbacks to cheaper models. The pattern: enterprises need spend controls as a first-class operational concern, not an afterthought. (June 2026)
-- **Overcorrecting from tokenmaxxing to blanket token restriction.** The goal is not less AI use; it is better-routed AI use with visible ROI.
 - **Automation without reframing.** Teams speed up existing tasks but never redesign the workflow or ask what new work becomes possible once competent execution is cheap.
 - **Reading worker involvement as buy-in.** Survey gaps such as Adecco's 96% vs 29% are partly selection: the people chosen to redesign work were already the likeliest adopters. Involvement without top-down cover leaves the political obstacle in place.
 - **Running AI as a software rollout.** Treating implementation as deployment rather than R&D, with no dedicated team, failure budget or runway, means nobody will risk their day job on it.
+
+Spend caps, tokenmaxxing and billing shocks are on [AI spend controls](ai-spend-controls.md).
 
 ## Autonomy and humans above the loop
 
@@ -114,6 +118,7 @@ Embedding provider engineers inside customer organizations (the FDE model, inclu
 ## Recent changes
 
 - [2026-12-24] Split "Agent design and deployment surface" out to [Company agent design and deployment](company-agent-design.md).
+- [2026-12-13] Added skeptic pairing, shared library and agent coaching; moved spend-control material to [AI spend controls](ai-spend-controls.md).
 - [2026-11-26] Added "Large-enterprise rollout: politics, risk and runway" from JD Pruett's thread: the obstacle is political, involvement stats are confounded by selection, top-down cover for an R&D-style team is what works, and four requirements (risk runway, process understanding, AI imaginativeness, trust in the implementation); two matching failure modes.
 - [2026-10-19] Merged Every's 8-level adoption maturity model with the duplicate AI-fluency ladder on [Agent autonomy and governance](agent-autonomy-and-governance.md); the 5-step executive rollout stays here.
 - [2026-10-19] Split the FDE model out to [Forward-deployed engineering](forward-deployed-engineering.md); the autonomy ladder, humans-in/above-the-loop, and governance patterns out to [Agent autonomy and governance](agent-autonomy-and-governance.md); and the cost/model-routing patterns into [Cost-aware AI task routing](cost-aware-ai-task-routing.md).
@@ -122,7 +127,6 @@ Embedding provider engineers inside customer organizations (the FDE model, inclu
 - [2026-09-04] Added process-re-engineering framing for AI adoption (Michael Hammer's 1990 BPR critique, touch-time-vs-elapsed-time, department-level mapping method, Deterministic/Agentic/HITL step-sorting).
 - [2026-08-28] Added Every's 33-Questions guidance: an explicit 8-level AI-fluency ladder, "pick one platform" as the tool-switching default, route-by-task-novelty token economics, an explicit governance ownership split, and workflow-level (not single-metric) measurement.
 - [2026-08-11] Added buy/build/rent framing for company-wide agents: build in-house, rent the machinery, or buy an agent already living in an existing tool (River, Kai, Every Agent as named examples).
-- [2026-08-06] Added interview-driven agent-workspace onboarding pattern: have the agent interview the new user before proposing a workspace structure, rather than copying someone else's setup.
 
 ## See also
 
@@ -172,3 +176,7 @@ Embedding provider engineers inside customer organizations (the FDE model, inclu
 - [Every — How an AI-native agritech startup works with agents in Slack](../sources/newsletters/every-feanixbio-field-report-2026-10-14.md)
 - [JD Pruett — thread on the complexity of rolling out AI at scale](../sources/tweets/jdpruett-enterprise-ai-rollout-2026-11-26.md)
 - [The Adecco Group — Global Workforce of the Future 2026](../sources/articles/adecco-global-workforce-of-the-future-2026.md)
+- [Ethan Mollick: The organizational AI gap](../sources/articles/ethan-mollick-the-organizational-ai-gap-2026-11-30.md)
+- [Every: the secrets to getting your company to adopt AI](../sources/newsletters/every-the-secrets-to-getting-your-company-to-adopt-ai-2026-12-07.md)
+- [Every: why your AI skills don''t scale](../sources/newsletters/every-why-your-ai-skills-don-t-scale-2026-12-13.md)
+- [Brandon Gell: an agent that coaches from Slack and meetings](../sources/tweets/brandon-gell-an-agent-that-coaches-from-slack-and-meetings-2026-11-25.md)

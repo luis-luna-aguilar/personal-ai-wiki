@@ -4,7 +4,7 @@ type: training
 domains: [agents]
 tags: [agentic]
 as_of: 2026-12-15
-sources: [fde-race-may-2026, eng-leadership-openai-fde-2026-09-14, eugenalpeza-fde-boom-product-gap-2026-09-29, every-fde-openings-trueup-2026-11-13, every-ode-field-evidence-2026-11-11, every-rollouts-fail-on-people-2026-11-19, latent-space-ganesh-fde-best-practices-2026-09-12, 2026-12-27-infrastructure-slows-agent-builds, 2026-12-09-mardehaym-2130668540495864295, 2026-12-15-ambricken-2132880941995413784]
+sources: [fde-race-may-2026, eng-leadership-openai-fde-2026-09-14, eugenalpeza-fde-boom-product-gap-2026-09-29, every-fde-openings-trueup-2026-11-13, every-ode-field-evidence-2026-11-11, every-rollouts-fail-on-people-2026-11-19, latent-space-ganesh-fde-best-practices-2026-09-12, 2026-12-27-infrastructure-slows-agent-builds, 2026-12-09-mardehaym-2130668540495864295, 2026-12-15-ambricken-2132880941995413784, jesse-zhang-decagon-on-forward-deployed-work-2026-08-11, anthropic-partner-path-forward-deployed-engineer-2026-11-24, openai-academy-new-learning-paths-2026-09-21]
 ---
 
 # Forward-deployed engineering (FDE)
@@ -64,9 +64,15 @@ Vinoo Ganesh (Kepler CEO; at Palantir he ran Project Frontline, the rotation abo
 
 This agrees with OpenAI's "make yourself unneeded" norm above and with the product-gap argument's view that the lasting asset is the platform, not the engagement.
 
+## Automating the work, and training for it (as of 2026-12-08)
+
+- Jesse Zhang (Decagon) says two-thirds of deployment work is now done autonomously by its Duet agent: use FDEs to discover the workflow, then remove them from it.
+- Training routes appeared: an Anthropic partner path for forward-deployed engineers and new OpenAI Academy learning paths.
+
 ## Recent changes
 
 - [2026-12-14] Added Anthropic's field evidence that agent projects stall on data access and tool servers.
+- [2026-12-08] Decagon automates most deployment work; FDE training paths appear.
 - [2026-11-19] Added role-demand data (FDE openings 4.6x; front-end −51%, iOS −46%), field evidence from Ode (onboarding ~100 → ~30 hours, no layoffs across six clients; rollouts fail on people), and Vinoo Ganesh's test for a real FDE role (nouns and verbs, product output, report to product, not sales).
 - [2026-10-19] Page created, split out of [Company-wide AI enablement](company-wide-ai-enablement.md)'s "Forward-deployed engineer (FDE) model" section.
 - [2026-09-29] Added "The product-gap argument" (Eugen Alpeza, Edra): FDE work as translation operators could own, ContextOps, executable coverage, the escalation-to-procedure learning loop, and the case against fine-tuning on company history.
@@ -91,3 +97,6 @@ This agrees with OpenAI's "make yourself unneeded" norm above and with the produ
 - [Infrastructure slows agent builds](../sources/articles/2026-12-27-infrastructure-slows-agent-builds.md)
 - [Mark Ajzenstadt (@mardehaym) on X](../sources/tweets/2026-12-09-mardehaym-2130668540495864295.md)
 - [Alexander Bricken (@ambricken) on X](../sources/tweets/2026-12-15-ambricken-2132880941995413784.md)
+- [Jesse Zhang (Decagon) on forward-deployed work](../sources/tweets/jesse-zhang-decagon-on-forward-deployed-work-2026-08-11.md)
+- [Anthropic partner path: forward-deployed engineer](../sources/articles/anthropic-partner-path-forward-deployed-engineer-2026-11-24.md)
+- [OpenAI Academy: new learning paths](../sources/articles/openai-academy-new-learning-paths-2026-09-21.md)

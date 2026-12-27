@@ -68,3 +68,6 @@ Older recent-change entries spilled from [Claude Code](../../tools/claude-code.m
 ## Archived from current page on 2026-12-27
 
 - [2026-09-23] Cloud sessions left research preview (`claude --cloud`, web, mobile, desktop): work continues with the laptop closed on normal plan usage, plus a one-time $100 Pro / $250 Max credit; Projects launched alongside and now also run locally.
+
+## Archived from current page on 2026-12-27
+- [2026-09-29] Thariq Shihipar (Latent Space) details Claude Mods (in-process function hooks: forked cache-sharing subagents, UI changes, composable modes), Projects, the "cloud brain, local hands" direction, and advice to start new projects without a CLAUDE.md.

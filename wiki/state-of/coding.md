@@ -57,6 +57,7 @@ CLI-based AI coding agents that still anchor in the terminal, but are increasing
 - [GPT-6.3 Astra](../models/gpt-6-3-astra.md) — OpenAI's newest model behind Codex *(as of 2026-12-11)*
 - [MAI Code 2.1](../models/mai-code-2.md) — Microsoft; level with GPT-6.2 Astra max on the Coding Agent Index at about a tenth of the cost, promotional price *(as of 2026-12-12)*
 - **Multi-model setups lead:** Copilot Fusion and Perplexity's CLI (Gemini 4 Carbon checked by an Opus 5.5 critic) tie at 60 on Coding Agent Index v2.1 *(as of 2026-12-18)*
+- [Cline](../tools/cline.md) — open-source agent, being acquired by Replit; hosted services winding down *(as of 2026-12-16)*
 
 ### Agent test sandboxes
 
@@ -99,6 +100,7 @@ Agents that change the custom code and configuration inside a company's systems 
 
 - [2026-12-21] New flagship models behind the leading terminal agents: Claude Opus and Sonnet 5.6, GPT-6.3 Astra.
 - [2026-12-18] Multi-model tools lead the Coding Agent Index (GitHub Copilot Fusion, Perplexity); added GitHub Copilot, Sakana Code and MAI Code 2.1; Cursor is now Grok Build.
+- [2026-12-16] Cline joins Replit.
 - [2026-12-10] New "Enterprise systems change" section (new `enterprise-systems-change` subcategory) with Conduct, which raised a $100M Series B at $1.35B for agents that plan, build and test changes to SAP and Salesforce customizations.
 - [2026-11-23] New "AI code review" section (new `ai-code-review` subcategory) with Claude Ship: Anthropic's review, fix, and policy-based approval agents for pull requests, in beta.
 - [2026-10-19] New "AI end-to-end testing" section (new `ai-e2e-testing` subcategory) with TesterArmy e2e: agent-driven end-to-end tests for web and mobile that record verified agent steps and replay them without model calls.
@@ -106,7 +108,6 @@ Agents that change the custom code and configuration inside a company's systems 
 - [2026-10-12] Added Muse Code to Terminal coding agent: with Meta's new Muse Wonder Full it scores 68 on Artificial Analysis's Coding Agents Index, tying Claude Code + Sonnet 5.5.
 - [2026-09-16] Devin line refreshed: SWE-2 replaces SWE-1.7 as Cognition's model, Fusion reaches Desktop and CLI, and Code Scans extend Agentic MapReduce beyond security.
 - [2026-09-10] Cursor launched Projects (beta): long-running coordinator agents that delegate to cloud and local workers and subscribe to PRs, Slack channels and schedules.
-- [2026-08-03] Codex usage reportedly grew from ~6-7M to ~10M users within a week of the GPT-5.6 Sol launch; Pragmatic Engineer's May 2025-Feb 2026 survey found Claude Code the most-used AI coding tool at 63% of respondents, with GitHub Copilot losing the category lead it held since inventing it in 2021; separately, an Every hands-on account described Microsoft's Copilot Studio (no-code agent builder, distinct from the consumer Copilot app and GitHub Copilot) as capable but confusingly onboarded — secondary account, mostly paywalled.
 
 ## Sources
 

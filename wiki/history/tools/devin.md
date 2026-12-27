@@ -30,3 +30,6 @@ Older recent-change entries spilled from [Devin](../../tools/devin.md).
 ## Archived from current page on 2026-12-27
 
 - [2026-09-11] Fusion reaches Devin Desktop and CLI; with SWE-2 as sidekick it cuts cost 11–46% across five benchmarks; Cognition argues for pricing per task, not per token.
+
+## Archived from current page on 2026-12-27
+- [2026-09-15] AWS Strategic Collaboration Agreement: Devin on AWS Marketplace and deployable single-tenant in a customer-chosen region inside a dedicated VPC.

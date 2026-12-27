@@ -15,6 +15,8 @@ Every practical enablement page in the wiki, grouped by who it is for. Training 
 - [AI adoption: evidence from practice](ai-adoption-evidence.md) — for leaders wanting proof: named company rollouts, agents as teammates, Every's "Claudie" case, Ramp attribution, Helena/Plus One sidekick framing, the Fortune 100 accountant, reorganizing-around-AI cases (law firms, broadened roles, agent-readable data warehouse).
 - [Agent autonomy and governance](agent-autonomy-and-governance.md) — what agents may do: autonomy ladder, adoption fluency levels 9–10, humans above the loop, insider-risk framing, AIUC certification and insurance.
 - [Forward-deployed engineering (FDE)](forward-deployed-engineering.md) — for AI providers and enterprise buyers: embedded engineers in customer orgs; OpenAI's FDE org, Palantir lineage, TrueUp role growth, spotting relabelled FDE roles.
+- [AI spend controls](ai-spend-controls.md) — what should we cap, and how? Apple, Accenture, Goldman, Uber limits, tokenmaxxing, Claudeonomics leaderboard, billing shock.
+- [Training-data use and opt-outs](ai-data-use-and-opt-outs.md) — does this tool train on our data? ChatGPT, Claude, Copilot settings, robots.txt opt-out, Character.AI sale, OpenRouter CSAM screening.
 
 ## Engineering teams
 - [AI enablement — software development](ai-enablement-software-development.md) — for engineering leaders: rolling out coding agents; parallel-session ceilings, review loops, fleet configuration, CI cost, Shopify near-100% adoption.

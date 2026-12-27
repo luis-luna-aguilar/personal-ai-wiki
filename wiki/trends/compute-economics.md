@@ -3,8 +3,8 @@ title: 'Compute economics: lab accounts and GPU markets'
 type: trend
 domains: [models]
 tags: [anthropic, openai]
-as_of: 2026-11-20
-sources: [openai-economics-june-2026, anthropic-s1-filing-2026-10-26, every-anthropic-s1-2-trillion-2026-10-26, every-six-month-shelf-life-2026-10-28, every-anthropic-ipo-opens-2026-11-19, anthropic-ipo-close-2026-11-20, latent-space-sf-compute-order-book-2026-10-20]
+as_of: 2026-12-03
+sources: [openai-economics-june-2026, anthropic-s1-filing-2026-10-26, every-anthropic-s1-2-trillion-2026-10-26, every-six-month-shelf-life-2026-10-28, every-anthropic-ipo-opens-2026-11-19, anthropic-ipo-close-2026-11-20, latent-space-sf-compute-order-book-2026-10-20, cnbc-openai-funding-round-led-by-uae-investors-2026-10-22, techcrunch-brockman-on-ipo-readiness-2026-11-05, ainews-argon-removed-agy-2026-12-02, superhuman-december-3-2026-12-03]
 ---
 
 # Compute economics: lab accounts and GPU markets
@@ -40,12 +40,18 @@ GPU time is starting to trade like a commodity, and the grid-like framing on [Co
 - **Index risk:** cash-settled compute indices built on thin data can be manipulated, as LIBOR was.
 - **Neutrality:** Conrad argues no chip maker, cloud or large inference business can run a trusted exchange, because it could move the forward price; SF Compute owns no hardware for that reason.
 
+## Funding and burn at OpenAI (as of 2026-12-03)
+
+- OpenAI is reported raising up to $30B at a $1.25T pre-money valuation led by UAE investors (CNBC, 2026-10-22); Brockman says it could be ready to IPO in 2027.
+- Later reports: it is struggling to close $20B at $1.25T (FT), expects to burn $45B this year, and had a last-quarter operating loss of about $13.5B against Anthropic's $567M. These are press reports relayed by newsletters.
+
 ## Related
 
 - [Compute infrastructure as decisive competitive moat](compute-infrastructure.md) — the compute-scale and inference-efficiency thesis these accounts and markets price
 
 ## Recent changes
 
+- [2026-12-03] OpenAI funding round, burn and operating-loss reports.
 - [2026-11-29] Page created, split out of [Compute infrastructure](compute-infrastructure.md)'s "Lab and subscription economics" and "Compute markets" sections.
 - [2026-11-23] Lab and subscription economics section (June 2026: OpenAI FY2025 financials, SemiAnalysis subscriber compute costs, Scale "6% Report", Oracle) moved to [Compute infrastructure](compute-infrastructure.md) from [State of Models](../state-of/models.md).
 - [2026-11-20] Added Anthropic's S-1 and IPO under Lab and subscription economics: revenue and customer concentration, six-month model shelf life, 85% reported vs ~45% all-in gross margin, compute contracts rising to ~$155B/yr by 2028 against $131.7B cash; IPO closed with ~$91.6B to Anthropic plus $26B from seven compute suppliers.
@@ -60,3 +66,7 @@ GPU time is starting to trade like a commodity, and the grid-like framing on [Co
 - [Every — Anthropic's IPO opens at a $2T market cap](../sources/newsletters/every-anthropic-ipo-opens-2026-11-19.md)
 - [Anthropic announces closing of its IPO](../sources/articles/anthropic-ipo-close-2026-11-20.md)
 - [Latent Space — The Programmable Data Center (Evan Conrad, SF Compute)](../sources/newsletters/latent-space-sf-compute-order-book-2026-10-20.md)
+- [CNBC: OpenAI funding round led by UAE investors](../sources/articles/cnbc-openai-funding-round-led-by-uae-investors-2026-10-22.md)
+- [TechCrunch: Brockman on IPO readiness](../sources/articles/techcrunch-brockman-on-ipo-readiness-2026-11-05.md)
+- [AINews — Amazon Ergo; Argon leaves Antigravity](../sources/newsletters/ainews-argon-removed-agy-2026-12-02.md)
+- [Superhuman, December 3](../sources/newsletters/superhuman-december-3-2026-12-03.md)

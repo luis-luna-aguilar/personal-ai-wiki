@@ -4,7 +4,7 @@ type: state-of
 domains: [legal]
 tags: []
 as_of: 2026-11-24
-sources: [harvey-legal-is-next, wilson-homepage, legacy-ai-tools-roadmap-xlsx, microsoft-word-legal-agent, openai-astra-for-law-2026-09-17, harvey-astra-for-law-plugin-2026-09-17, openai-introducing-gpt-6-2-astra-sol, openai-astra-for-law-6-2-2026-11-17, amiruci-2125267897606099436-2026-11-24]
+sources: [harvey-legal-is-next, wilson-homepage, legacy-ai-tools-roadmap-xlsx, microsoft-word-legal-agent, openai-astra-for-law-2026-09-17, harvey-astra-for-law-plugin-2026-09-17, openai-introducing-gpt-6-2-astra-sol, openai-astra-for-law-6-2-2026-11-17, amiruci-2125267897606099436-2026-11-24, claude-for-legal-artifacts-2026-10-28, superhuman-claude-for-legal-workflows-2026-10-29]
 ---
 
 # State of Legal
@@ -23,6 +23,7 @@ End-to-end AI products built specifically for legal workflows (matters, contract
 - [Astra for Law](../tools/astra-for-law.md) — OpenAI; GPT-6.2 Astra plus a legal search index (310M+ URLs, U.S.-centered), legal-writing instructions, and firm controls; first on Harvey LAB-AA at 20.8% with the fewest material hallucinations; any ChatGPT Enterprise customer can request access, API by request *(as of 2026-11-23)*
 - [Wilson](../tools/wilson.md) — legal AI for in-house teams, centered on contract review, redlines, and workflow support rather than a broad all-of-legal platform story *(as of 2026-04-22)*
 - [Microsoft Word Legal Agent](../tools/microsoft-word-legal-agent.md) — Microsoft; contract review and redlining agent inside Word, with playbook review, cited changes, tracked changes, version comparison, and deterministic document-edit resolution *(as of 2026-05-01)*
+- **Claude for Legal** — pre-built legal workflows, 60+ connectors since launch, and artifacts for legal work *(as of 2026-10-28)*
 
 ## Benchmark leaders
 
@@ -33,6 +34,7 @@ End-to-end AI products built specifically for legal workflows (matters, contract
 - [2026-11-24] Post-trained Muse Spark Open tops Harvey LAB all-pass
 - [2026-11-23] Astra for Law moved to GPT-6.2 Astra; OpenAI reports it above the base model on Harvey LAB-AA.
 - [2026-11-17] Astra for Law leader line: first on Harvey LAB-AA (20.8%) with the fewest material hallucinations, and open to every ChatGPT Enterprise customer on request; replaces "selected firms first, API coming".
+- [2026-10-28] Claude for Legal gains artifacts.
 - [2026-09-17] Added [Astra for Law](../tools/astra-for-law.md) under `Legal AI`: OpenAI's legal configuration of GPT-6 Astra, offered to firms directly and as a foundation for Harvey and Legora; Harvey line notes its new ChatGPT Enterprise plugin.
 - [2026-06-04] Updated the Harvey line with its June hybrid-routing benchmark result (18% all-pass at ~60% lower cost); removed the page's stale "very sparse" framing now that three tools are tracked; added a `## Sources` section
 - [2026-05-01] Added [Microsoft Word Legal Agent](../tools/microsoft-word-legal-agent.md) under `Legal AI`; first native-Word contract-redlining agent with a deterministic edit resolution layer
@@ -49,3 +51,5 @@ End-to-end AI products built specifically for legal workflows (matters, contract
 - [Harvey (@harvey) — Harvey plugin for Astra for Law in ChatGPT Enterprise](../sources/tweets/harvey-astra-for-law-plugin-2026-09-17.md)
 - [Astra for Law leads in legal intelligence (OpenAI)](../sources/articles/openai-astra-for-law-6-2-2026-11-17.md)
 - [amiruci thread on post-training open models with Harvey](../sources/tweets/amiruci-2125267897606099436-2026-11-24.md)
+- [Claude for Legal: artifacts](../sources/articles/claude-for-legal-artifacts-2026-10-28.md)
+- [Superhuman: Claude for Legal workflows](../sources/newsletters/superhuman-claude-for-legal-workflows-2026-10-29.md)

@@ -880,3 +880,18 @@ grep "^- \[" wiki/log.md | tail -20
 - [2026-12-27] **lint** | refactor trends/agi-timeline-claims | measured acceleration moved to trends/ai-rd-acceleration
 - [2026-12-27] **lint** | refactor concepts/harness | reliability and design principles moved to concepts/harness-design-principles
 - [2026-12-27] **lint** | refactor workflows/multi-agent-coordination | 1,000-agent run moved to workflows/multi-agent-coordination-evidence
+- [2026-12-27] **ingest** | frontier pacing and lab self-limits | 3 pages updated, 1 created
+- [2026-12-27] **ingest** | government review, lawsuits, Paris Call and bills | 3 pages updated, 0 created
+- [2026-12-27] **ingest** | open-weight restrictions and closed-first launches | 0 pages updated, 1 created
+- [2026-12-27] **ingest** | chip export controls, diversion and NVIDIA leadership | 1 pages updated, 1 created
+- [2026-12-27] **ingest** | compute supply, data centers, funding and MAX | 2 pages updated, 1 created
+- [2026-12-27] **ingest** | OpenRouter, agent usage and token economics | 4 pages updated, 0 created
+- [2026-12-27] **ingest** | AI spend, plans, limits and credits | 5 pages updated, 1 created
+- [2026-12-27] **ingest** | restricted capabilities: research blocks, GPT-Ada, Mistral Discovery | 3 pages updated, 0 created
+- [2026-12-27] **ingest** | text watermarking, data retention and training opt-outs | 2 pages updated, 2 created
+- [2026-12-27] **ingest** | security incidents and disclosure | 2 pages updated, 0 created
+- [2026-12-27] **ingest** | agents in banking, commerce, search and ads | 4 pages updated, 0 created
+- [2026-12-27] **ingest** | economy, productivity, hiring and interviews | 5 pages updated, 1 created
+- [2026-12-27] **ingest** | office connectors, role bundles and government access | 3 pages updated, 0 created
+- [2026-12-27] **ingest** | tooling deals, Cline, Supabase, Databricks, Cognition, research labs | 8 pages updated, 2 created
+- [2026-12-27] **lint** | refactor trends/ai-governance-and-policy, ai-labor-market-effects, compute-infrastructure, trends-map, training/company-wide-ai-enablement | lab pacing to frontier-pacing; adoption and productivity data to ai-adoption-and-productivity; memory pricing to compute-supply-constraints; compute map lines to compute-and-open-models-map; spend failure modes to ai-spend-controls

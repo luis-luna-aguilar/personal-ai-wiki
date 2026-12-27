@@ -106,3 +106,6 @@
 
 - [2026-10-21] Added [Claude Duet](../../tools/claude-duet.md) to Agent orchestration: Anthropic's always-on personal agent (research preview on Opus 5.5), joining ChatGPT dots, Grok Bot and Meta Muse.
 - [2026-10-19] Added [Helix Foundry](../../tools/helix-foundry.md) to Knowledge platforms: HelixDB's local-first data workspace that joins a company's data sources into one graph and answers with SQL cited to versioned snapshots.
+
+## Archived from current page on 2026-12-27
+- [2026-10-23] Claude Cowork merged with chat into one Claude app (Pro/Max from 2026-09-16, Enterprise GA 2026-10-23); its leader line now points to the renamed [Claude app](../tools/claude-app.md) page.

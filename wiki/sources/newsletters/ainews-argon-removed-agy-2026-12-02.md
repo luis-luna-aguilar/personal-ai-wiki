@@ -15,8 +15,10 @@ Recap used for Ergo and Antigravity.
 ## Influenced pages
 
 - [Gemini](../../tools/gemini.md)
+- [Compute economics: lab accounts and GPU markets](../../trends/compute-economics.md)
 
 ## Key claims extracted
 
 - Gemini 3.8 Flash and Argon were removed from Antigravity.
 - Amazon Ergo is the new top US open-weight model.
+- The FT reports OpenAI is struggling to close $20B at a $1.25T valuation, with last-quarter operating losses of about $13.5B against $567M for Anthropic

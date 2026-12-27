@@ -20,3 +20,7 @@
 ## Archived from current page on 2026-12-27
 
 - [2026-09-29] DevDay: Security Cloud, Ultrafast (up to 8x faster at 6x price), Sign in with ChatGPT for partner apps, and plan re-tiering with a new $500 Pro tier.
+
+## Archived from current page on 2026-12-27
+- [2026-09-30] Computer use in Codex now writes JavaScript that performs many actions per step and reads accessibility trees and the DOM instead of only screenshots; App Shots (double Command press) bring an app's full accessibility representation into a chat. OpenAI says GPT-6.1 Sol runs computer use at ~1/7 of Astra's cost, and the same implementation is now in the Agents API.
+- [2026-09-30] Codex cloud environments keep sessions running with the laptop closed, alongside a refreshed Codex CLI with worktrees and `/agents` (per AINews); see [Agent runtime platforms](../../concepts/agent-runtime-platforms.md).

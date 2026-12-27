@@ -19,6 +19,7 @@ OpenAI's research and customer post on computer-use agents for clinical and admi
 - [State of Computer Use](../../state-of/computer-use.md) — vertical-deployment pointer
 - [State of Healthcare](../../state-of/healthcare.md) — Recent-changes entry
 - [GPT-6 Luna](../../models/gpt-6-luna.md) — HealthAdminBench cost result
+- [Codex](../../tools/codex.md)
 
 ## Key claims extracted
 
@@ -31,3 +32,4 @@ OpenAI's research and customer post on computer-use agents for clinical and admi
 - Startups: Assort, Bunkerhill, Forus, Gravity, Tennr; Assort uses computer use in Codex to close Athena referrals its API cannot
 - Controls: role-based access, audit logs, configurable approval steps and agent environments; organization data not used for training; HIPAA requires BAA-eligible services and required retention settings
 - Available in ChatGPT for Healthcare, ChatGPT for Clinicians (ChatGPT Work and Codex) and the OpenAI API
+- OpenAI extends computer use for healthcare teams

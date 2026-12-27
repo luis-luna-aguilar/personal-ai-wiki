@@ -16,7 +16,9 @@ The Batch 379 — keyword search on a long report (published 2026-11-13).
 ## Influenced pages
 
 - [Agent-local search](../../concepts/agent-local-search.md) — keyword search against embedding RAG
+- [State of Cybersecurity](../../state-of/cybersecurity.md)
 
 ## Key claims extracted
 
 - On 51 questions over a 780-page report the READ agent answered 58.8%, chunk-and-embed 15.7% (27.5% in an agent loop) and plain BM25 51.0%, statistically close to READ.
+- The Binance theft of $6.3 billion involved compromised internal AI tools

@@ -17,3 +17,6 @@ Older recent-change entries spilled from [Company-wide AI enablement](../../trai
 ## Archived from current page on 2026-11-23
 
 - [2026-06-30] Added explicit-bets strategy exercise: name token, lock-in, wrapper, vertical, data-moat, regulation, and switching-cost assumptions before committing AI strategy.
+
+## Archived from current page on 2026-12-27
+- [2026-08-06] Added interview-driven agent-workspace onboarding pattern: have the agent interview the new user before proposing a workspace structure, rather than copying someone else's setup.

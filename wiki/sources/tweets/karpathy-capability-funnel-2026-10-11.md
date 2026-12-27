@@ -16,7 +16,7 @@ Karpathy reposts his 9 April 2026 tweet (people "speaking past each other" about
 ## Influenced pages
 
 - [Agent autonomy and governance](../../training/agent-autonomy-and-governance.md) — population-scale funnel and its drivers added to the adoption and fluency levels section
-- [AI labor-market effects](../../trends/ai-labor-market-effects.md) — new Current-status bullet on the distribution of exposure
+- [AI adoption and productivity data](../../trends/ai-adoption-and-productivity.md) — new Current-status bullet on the distribution of exposure
 
 ## Key claims extracted
 

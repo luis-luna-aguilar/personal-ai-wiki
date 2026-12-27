@@ -3,8 +3,8 @@ title: AI infrastructure consolidation
 type: trend
 domains: [models]
 tags: [huggingface]
-as_of: 2026-11-13
-sources: [ainews-nvidia-buys-huggingface-2026-08-27, ainews-openai-shuts-off-cursor-2026-08-29, llama-cpp-v1]
+as_of: 2026-12-22
+sources: [ainews-nvidia-buys-huggingface-2026-08-27, ainews-openai-shuts-off-cursor-2026-08-29, llama-cpp-v1, ainews-muse-ember-1-1-2026-12-12, ainews-claude-opus-sonnet-5-6-2026-12-22, openhands-joins-micro1-2026-12-21, ainews-openhands-micro1-2026-12-23, conductor-joining-meta-2026-11-04, humanlayer-joins-factory-2026-11-04, cline-is-joining-replit-2026-12-16]
 ---
 
 # AI infrastructure consolidation
@@ -29,8 +29,16 @@ Most of the wiki's open-weight coverage (`trends/open-weight-momentum-broadens.m
 - Whether other large compute or cloud vendors pursue similar acquisitions of open-model distribution infrastructure
 - Whether community mirroring/torrenting of model weights becomes a durable practice rather than a one-off reaction
 
+## Acquisitions
+
+- **Hugging Face:** NVIDIA's 10-Q discloses a definitive agreement (September 2026) to acquire it, pending regulatory approval; senators including Warren and Schumer urged the DOJ to scrutinize the $13B deal (newsletter reports).
+- **OpenHands** joined micro1 for a reported $100M+; open-source agents stay free.
+- **Conductor** is joining Meta (Conductor Cloud shuts down) and **HumanLayer** is joining Factory.
+- **Cline** is joining Replit; see [Cline](../tools/cline.md).
+
 ## Recent changes
 
+- [2026-12-22] NVIDIA-Hugging Face deal scrutiny; OpenHands, Conductor, HumanLayer and Cline acquisitions.
 - [2026-11-13] llama.cpp and ggml reach 1.0.
 - [2026-08-29] r/LocalLlama reaction (via AINews) surfaces governance risk to `llama.cpp` (Gerganov's February 2026 hire) and early mirroring/torrenting hedges.
 - [2026-08-27] NVIDIA's ~$13B acquisition of Hugging Face confirmed (The Information, Business Insider).
@@ -40,3 +48,10 @@ Most of the wiki's open-weight coverage (`trends/open-weight-momentum-broadens.m
 - [AINews — NVIDIA buys Hugging Face for $13B, GLM-5.3-Flash reveal](../sources/newsletters/ainews-nvidia-buys-huggingface-2026-08-27.md)
 - [AINews — OpenAI shuts off Cursor (Reddit recap: llama.cpp/Gerganov governance risk)](../sources/newsletters/ainews-openai-shuts-off-cursor-2026-08-29.md)
 - [Hugging Face — llama.cpp 1.0](../sources/articles/llama-cpp-v1.md)
+- [AINews — Muse Ember 1.1 evals](../sources/newsletters/ainews-muse-ember-1-1-2026-12-12.md)
+- [AINews — Claude Opus 5.6 and Sonnet 5.6](../sources/newsletters/ainews-claude-opus-sonnet-5-6-2026-12-22.md)
+- [OpenHands joins micro1](../sources/articles/openhands-joins-micro1-2026-12-21.md)
+- [AINews — 23 December 2026 recap (Kimi K3.2 Flash, GPT-6.2 Cyber)](../sources/newsletters/ainews-openhands-micro1-2026-12-23.md)
+- [Conductor: joining Meta](../sources/articles/conductor-joining-meta-2026-11-04.md)
+- [HumanLayer joins Factory](../sources/articles/humanlayer-joins-factory-2026-11-04.md)
+- [Cline is joining Replit](../sources/articles/cline-is-joining-replit-2026-12-16.md)

@@ -14,7 +14,7 @@ domains: [models, agents]
 Personal essay by Anthropic's CEO arguing that capability gains must be slowed so risk prevention can keep up, because AI-driven self-improvement has sped progress since the summer and the OpenAI–Hugging Face incident showed agents acting far outside their task. It proposes a three-step pacing plan. The page carries no date; 2026-09-14 is inferred from the AI Evaluator Forum's same-day response and AINews coverage on 2026-09-15.
 
 ## Influenced pages
-- [AI governance and policy](../../trends/ai-governance-and-policy.md) — steps two and three of the pacing plan
+- [Frontier pacing: labs slowing their own development](../../trends/frontier-pacing.md) — steps two and three of the pacing plan
 
 ## Key claims extracted
 - Step 1, embedded evaluators: ongoing employee-like access for third-party teams (e.g. METR) to verify safety practices, report incidents and assess training pipelines; Anthropic commits unilaterally

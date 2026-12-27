@@ -14,6 +14,7 @@ OpenAI's business-solutions page for accountants. An Accounting plugin, installe
 
 ## Influenced pages
 - [State of Finance](../../state-of/finance.md) — new ChatGPT for Accounting bullet under Finance AI
+- [Codex](../../tools/codex.md)
 
 ## Key claims extracted
 - Accounting plugin for ChatGPT covers invoice processing, reconciliation and reporting; installed via the ChatGPT desktop app
@@ -22,3 +23,4 @@ OpenAI's business-solutions page for accountants. An Accounting plugin, installe
 - ChatGPT Business and Enterprise data isn't used for training by default; admins choose enabled apps; users connect their own accounts under existing permissions
 - The accountant reviews and approves entries and reports
 - A regional controller quoted on the page estimates five to six hours a month saved drafting revenue-variance explanations
+- OpenAI publishes an accounting solution for ChatGPT

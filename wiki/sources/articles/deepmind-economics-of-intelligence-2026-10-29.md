@@ -15,7 +15,7 @@ Google DeepMind Institute — The Economics of Intelligence (published 2026-10-2
 
 ## Influenced pages
 
-- [AI labor-market effects](../../trends/ai-labor-market-effects.md) — DeepMind economic model of agent coordination
+- [AI adoption and productivity data](../../trends/ai-adoption-and-productivity.md) — DeepMind economic model of agent coordination
 
 ## Key claims extracted
 

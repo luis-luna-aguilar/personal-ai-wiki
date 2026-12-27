@@ -22,6 +22,7 @@ How models work inside and how they are trained, edited, compressed and overseen
 - [Chain-of-thought monitorability](../trends/cot-monitorability.md) — are models getting harder to oversee through their reasoning? GPT-6 Astra looped transformer, Gemini 4 Argon evading monitors, Nadella's insider-risk framing.
 - [Agent safety and alignment research](../trends/agent-safety-and-alignment-research.md) — what labs publish on agent alignment: automated alignment research, speculative reward hacking, scrapped GPT-6.1 Astra, Mythos 5 AISI incident, EvoMal.
 - [Reasoning trace leakage](reasoning-trace-leakage.md) — can encrypted reasoning blocks be decoded? Replay-and-transcribe attack on signed traces; API keys found in shared sessions.
+- [Text watermarking of AI output](text-watermarking.md) — can AI-written text be detected? textGrain, SynthID-Text, C2PA, EU AI Act.
 
 ## Training and editing models
 - [Non-verifiable RL](non-verifiable-rl.md) — how to do RL on work with no automatic checker: rubric-graded tasks, one proposition per criterion, synthetic workspaces, Ultramarine 1 Flash.

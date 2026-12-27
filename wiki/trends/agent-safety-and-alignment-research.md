@@ -4,7 +4,7 @@ type: trend
 domains: [agents]
 tags: []
 as_of: 2026-12-22
-sources: [ainews-openai-shuts-off-cursor-2026-08-29, ainews-fal-h3-max-live-2026-09-01, every-vibe-check-gpt-6-astra-2026-09-03, ainews-navier-stokes-2026-09-09, goodfire-already-clean-2026-10, latent-space-thariq-pacing-the-frontier-2026-09-29, ainews-devday-agent-safety-roundup-2026-09-30, anthropic-alignment-assessment-ukaisi, goodfire-neurons-interpretable-basis-2026-11, anthropic-accenture-embedded-evaluation-2026-09-18, aef-1-minimum-operating-conditions, ainews-accenture-evaluation-reaction-2026-09-19, openai-update-aware-reasoning-2026-12-08]
+sources: [ainews-openai-shuts-off-cursor-2026-08-29, ainews-fal-h3-max-live-2026-09-01, every-vibe-check-gpt-6-astra-2026-09-03, ainews-navier-stokes-2026-09-09, goodfire-already-clean-2026-10, latent-space-thariq-pacing-the-frontier-2026-09-29, ainews-devday-agent-safety-roundup-2026-09-30, anthropic-alignment-assessment-ukaisi, goodfire-neurons-interpretable-basis-2026-11, anthropic-accenture-embedded-evaluation-2026-09-18, aef-1-minimum-operating-conditions, ainews-accenture-evaluation-reaction-2026-09-19, openai-update-aware-reasoning-2026-12-08, eric-steinberger-magic-pivots-to-alignment-research-2026-12-09, magic-the-alignment-pivot-2026-12-09, longrun-2026-12-09]
 ---
 
 # Agent safety and alignment research
@@ -51,8 +51,14 @@ These three data points share a theme: as agent autonomy increases, both the *me
 - Whether outside replications and larger models confirm Goodfire's single-model neuron results, or whether superposition holds up at scale
 - Which further embedded evaluators Anthropic names, whether other labs sign similar deals, and whether AEF-1 or another standard becomes the test of their independence
 
+### Labs pivoting to alignment (as of 2026-12-09)
+
+- **Magic** says it is stopping its frontier-model chase to work on robust alignment: private evaluations, post-RL checks and standards, partnering with Apollo Research (Eric Steinberger).
+- **Longrun** is a new effort on the same theme of robust alignment.
+
 ## Recent changes
 
+- [2026-12-09] Magic pivots to alignment research; Longrun appears.
 - [2026-12-09] Training-data attacks, GRAFT and probe monitors split out to their own page
 - [2026-11-23] Split: chain-of-thought monitorability (Astra system card and looped-transformer debate, Gemini 4 Argon, Nadella on CoT transparency) moved to [Chain-of-thought monitorability](cot-monitorability.md).
 - [2026-11-15] Goodfire's companion report supports reading neurons directly on Qwen3.6-35B-A3B: most neurons have one dominant mode; agent-written descriptions predict firing 95% of the time in the strongest range.
@@ -86,3 +92,6 @@ These three data points share a theme: as agent autonomy increases, both the *me
 - [AI Evaluator Forum — AEF-1: Minimum Operating Conditions for Independent Third-Party AI Evaluations](../sources/articles/aef-1-minimum-operating-conditions.md)
 - [AINews — Reaction to the Anthropic–Accenture evaluation partnership](../sources/newsletters/ainews-accenture-evaluation-reaction-2026-09-19.md)
 - [OpenAI — Update-aware reasoning in an internal model](../sources/articles/openai-update-aware-reasoning-2026-12-08.md)
+- [Eric Steinberger: Magic pivots to alignment research](../sources/tweets/eric-steinberger-magic-pivots-to-alignment-research-2026-12-09.md)
+- [Magic: the alignment pivot](../sources/articles/magic-the-alignment-pivot-2026-12-09.md)
+- [Longrun](../sources/articles/longrun-2026-12-09.md)

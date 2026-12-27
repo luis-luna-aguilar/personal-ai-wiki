@@ -3,8 +3,8 @@ title: LLMs as commercial discovery channel
 type: trend
 domains: [models]
 tags: []
-as_of: 2026-06-15
-sources: [ai-referred-shoppers-june-2026]
+as_of: 2026-11-10
+sources: [ai-referred-shoppers-june-2026, openai-chatgpt-ads-expand-2026-10-21, the-verge-chatgpt-search-volume-against-google-2026-11-03, openai-introducing-businesses-in-chatgpt-2026-11-10, alphabet-q3-2026-earnings-release-2026-10-28, the-verge-reddit-ceo-on-google-ai-mode-traffic-2026-10-29, latent-space-ainews-october-31-2026-10-31]
 ---
 
 # LLMs as commercial discovery channel
@@ -43,10 +43,23 @@ For any business selling products or services, this makes LLM visibility a comme
 - Is the intent gap causal (LLMs self-select for high-intent queries) or does the LLM framing itself raise purchase intent?
 - Do different LLMs (ChatGPT vs Gemini vs others) produce meaningfully different conversion rates?
 
+## Ads, business profiles and search traffic (as of 2026-11-10)
+
+- **ChatGPT scale:** OpenAI reports 1.2B weekly users, ads extended to 89 countries and more than 100,000 advertisers (2026-10-21). It puts ChatGPT search volume at about 20% of Google's (2026-11-03).
+- **Businesses in ChatGPT (beta, 2026-11-10):** companies can claim a profile, publish a Business Agent and see how they are mentioned; agent chats are kept separate from independent answers.
+- **Google:** Search and other revenue grew 12% in Q3 2026. Reddit's CEO says AI Mode does not send traffic, with search referrals down more than 1M a week in October. Google's chief business officer linked growth in AI Mode queries to lower monetization.
+
 ## Recent changes
 
+- [2026-11-10] Added ChatGPT ads scale, Businesses in ChatGPT and Google search-traffic data.
 - [2026-06-15] First major dataset confirms LLM-referred shoppers convert 54% more and spend 53% more time on site (Adobe Analytics via Reuters, US retail)
 
 ## Sources
 
 - [LLM-referred shoppers outperform traditional traffic — Adobe Analytics (June 2026)](../sources/newsletters/ai-referred-shoppers-june-2026.md)
+- [OpenAI: ChatGPT ads expand](../sources/articles/openai-chatgpt-ads-expand-2026-10-21.md)
+- [The Verge: ChatGPT search volume against Google](../sources/articles/the-verge-chatgpt-search-volume-against-google-2026-11-03.md)
+- [OpenAI: Introducing Businesses in ChatGPT](../sources/articles/openai-introducing-businesses-in-chatgpt-2026-11-10.md)
+- [Alphabet Q3 2026 earnings release](../sources/articles/alphabet-q3-2026-earnings-release-2026-10-28.md)
+- [The Verge: Reddit CEO on Google AI Mode traffic](../sources/articles/the-verge-reddit-ceo-on-google-ai-mode-traffic-2026-10-29.md)
+- [Latent Space: AINews, October 31](../sources/newsletters/latent-space-ainews-october-31-2026-10-31.md)

@@ -14,6 +14,7 @@ domains: [models]
 AINews's 2026-08-19 issue leads with DRAM/memory-price shortage coverage (Tom's Hardware) and covers OpenAI's two-week pause of frontier RL training for safety/security hardening, Qwen3.8-27B's local momentum, GLM-5.3's API launch, Mojo going open-source, and empirical multi-agent coordination research.
 
 ## Influenced pages
+- [Compute supply constraints: prices, memory and data-center opposition](../../trends/compute-supply-constraints.md)
 
 - [Qwen 3.8 27B](../../models/qwen-3-8-27b.md) — new page
 - [Open-weight momentum broadens](../../trends/open-weight-momentum-broadens.md) — Current-signal bullet

@@ -68,6 +68,7 @@ Ideas and techniques.
 - [concepts/quantization](../concepts/quantization.md) — LLM weight compression: 4× smaller, 2× faster, 5-10% accuracy loss; makes local deployment practical *(as_of: 2026-11-13)*
 - [concepts/reasoning-trace-leakage](../concepts/reasoning-trace-leakage.md) — encrypted/signed CoT from Claude, GPT, and Gemini can be decoded and replayed onto a different model/session/user; leaked API keys/emails/passwords found in public traces *(as_of: 2026-08-12)*
 - [concepts/weight-space-programming](../concepts/weight-space-programming.md) — frontier models reading and editing a small model's weights directly, without training: Astra's Qwen3.5-0.8B loop fix (MATH-500 7.9%→48.1%) and Cmpnd's dspy-wsp optimizer for decision models *(as_of: 2026-11-13)*
+- [concepts/text-watermarking](../concepts/text-watermarking.md) — statistical watermarks in Claude and ChatGPT text, EU AI Act, detection limits *(as_of: 2026-12-21)*
 
 ### Security (see state-of/cybersecurity)
 

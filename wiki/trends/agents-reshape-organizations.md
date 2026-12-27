@@ -3,8 +3,8 @@ title: Agents reshape organizations (leverage moves from individual to org)
 type: trend
 domains: [agents, coding]
 tags: [agentic]
-as_of: 2026-11-25
-sources: [harvey-legal-is-next, ramp-ai-adoption-playbook, postman-ai-org-chart, mckinsey-agentic-org, ai-adoption-is-management, agent-native-organizations-early-april, agent-coworkers-operating-pattern, cursor-third-era, knowledge-work-os-agent-apps-2026-04-28, frontier-labs-deployment-services-2026-05-13, ai-native-organizations-operating-model-2026-05-13, stanford-labor-june-2026, ainews-fable5-june-2026, github-kyle-daigle-june-2026, software-factories-fde-2026-07, anthropic-81k-economics, satya-nadella-no-priors-june-2026, anthropic-employment-report-2026-10, anthropic-working-with-ai-2026-11]
+as_of: 2026-12-21
+sources: [harvey-legal-is-next, ramp-ai-adoption-playbook, postman-ai-org-chart, mckinsey-agentic-org, ai-adoption-is-management, agent-native-organizations-early-april, agent-coworkers-operating-pattern, cursor-third-era, knowledge-work-os-agent-apps-2026-04-28, frontier-labs-deployment-services-2026-05-13, ai-native-organizations-operating-model-2026-05-13, stanford-labor-june-2026, ainews-fable5-june-2026, github-kyle-daigle-june-2026, software-factories-fde-2026-07, anthropic-81k-economics, satya-nadella-no-priors-june-2026, anthropic-employment-report-2026-10, anthropic-working-with-ai-2026-11, openai-enterprise-ai-in-2027-2026-12-15, openai-enterprise-usage-data-2026-12-15, a16z-charts-of-the-week-agents-take-cache-2026-12-11, latent-space-how-y-combinator-reinvented-itself-for-ai-2026-12-21]
 ---
 
 # Agents reshape organizations (leverage moves from individual to org)
@@ -57,6 +57,12 @@ Adoption, labor-market, and productivity statistics (a16z, Ramp, McKinsey, Stanf
 - Whether "humans above the loop" becomes the dominant framing for redesigned knowledge-work processes — and which functions get there first
 - Whether the bottleneck-shifts-to-coordination claim shows up in headcount, org-chart, or pricing changes
 
+### Agent use and startup shape (as of 2026-12-21)
+
+- **Enterprise usage (OpenAI's own data, 2026-12-15):** agentic products are 76% of enterprise output tokens, up from 38% six months earlier. Firms in the top 10% use 8.1x the output tokens per active user of typical firms (4.9x in May) and regular browser or computer use is 15% of users against 2%.
+- **Token economics (a16z on OpenRouter data):** agents produce 79% of tokens and 21% of generations; 93% of their input tokens are cache reads against about 28% for people, and agentic token prices fell almost 90% year to date.
+- **Y Combinator:** companies now routinely go from zero to $2M ARR within the three-month batch, some reach $10M ARR with four people, and some early teams hire two salespeople per engineer. Hard tech rose from 5-10% of a batch to over 20% (Jared Friedman, newsletter interview).
+
 ## Related
 
 - [Agentic thinking](../concepts/agentic-thinking.md) — Junyang Lin argues the competitive edge is shifting from model training to environment design and harness engineering, reinforcing the thesis that organizational leverage matters more than individual model capability
@@ -73,6 +79,7 @@ Adoption, labor-market, and productivity statistics (a16z, Ramp, McKinsey, Stanf
 
 ## Recent changes
 
+- [2026-12-21] Added enterprise agent-usage data and Y Combinator startup shape.
 - [2026-12-15] Split: agent-scale and attention-bottleneck figures moved to [Agent scale inside companies](agent-scale-inside-labs.md).
 - [2026-11-25] Added Anthropic's 58-company customer interviews: high-value deployments require reorganization; top-down automation vs bottom-up experimentation vs reorganizing around AI; bottlenecks are mostly internal.
 - [2026-10-19] Moved practice-level autonomy examples (trust battery, AI sandwich, Shipper's org-model prediction, Tempo) to [AI adoption: evidence from practice](../training/ai-adoption-evidence.md); archived the March 2026 OpenClaw bullets to history; marked the "is this happening in practice" open question resolved.
@@ -99,3 +106,7 @@ Adoption, labor-market, and productivity statistics (a16z, Ramp, McKinsey, Stanf
 - [Software factories and forward-deployed agent engineering](../sources/newsletters/software-factories-fde-2026-07.md)
 - [How employment is changing at Anthropic (Anthropic Institute)](../sources/articles/anthropic-employment-report-2026-10.md)
 - [Anthropic — Working with AI (58-company customer interviews)](../sources/articles/anthropic-working-with-ai-2026-11.md)
+- [OpenAI: Enterprise AI in 2027](../sources/articles/openai-enterprise-ai-in-2027-2026-12-15.md)
+- [OpenAI enterprise usage data](../sources/articles/openai-enterprise-usage-data-2026-12-15.md)
+- [a16z Charts of the Week: Agents Take Cache](../sources/articles/a16z-charts-of-the-week-agents-take-cache-2026-12-11.md)
+- [Latent Space: how Y Combinator reinvented itself for AI](../sources/newsletters/latent-space-how-y-combinator-reinvented-itself-for-ai-2026-12-21.md)

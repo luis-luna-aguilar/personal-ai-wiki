@@ -19,6 +19,8 @@ Daily recap; used for the security-model and open-weight items.
 - [Seedance 2.6](../../tools/seedance-2-6.md)
 - [State of Video](../../state-of/video.md)
 - [Routing as infrastructure: evidence from practice](../../training/routing-infrastructure-evidence.md) — provider endpoint accuracy, cost and latency spread
+- [AI infrastructure consolidation](../../trends/ai-infrastructure-consolidation.md)
+- [Proprietary data becomes model moat](../../trends/proprietary-data-becomes-model-moat.md)
 
 ## Key claims extracted
 
@@ -27,3 +29,6 @@ Daily recap; used for the security-model and open-weight items.
 - Dreamina Seedance 2.6 took #2 on Arena text-to-video, image-to-video and video edit.
 - Dreamina Seedance 2.6 took #2 on Arena text-to-video, image-to-video and video edit.
 - Across 28 DeepSeek V4.1 Flash endpoints latency varies about 10x and cost about 34x.
+- micro1 acquired OpenHands for over $100M including retention packages; 28 people including founders
+- A bankruptcy judge cleared Google's purchase of Spirit Airlines business data for $10M
+- A startup codebase sold for about $25K plus about $15K for its records

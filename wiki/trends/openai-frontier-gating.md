@@ -4,7 +4,7 @@ type: trend
 domains: [models, agents]
 tags: [openai]
 as_of: 2026-12-24
-sources: [zawinskis-law-multiagents-2026-08-08, anthropic-riemann-hypothesis-2026-08-11, ainews-memory-prices-openai-pause-2026-08-19, openai-research-acceleration-2026-09-06, openai-introducing-gpt-6-2-astra-sol, openai-2113718797505036665-2026-10-23, openai-safety-cases-update-2026-12-22, ainews-agent-oversight-2026-12-24]
+sources: [zawinskis-law-multiagents-2026-08-08, anthropic-riemann-hypothesis-2026-08-11, ainews-memory-prices-openai-pause-2026-08-19, openai-research-acceleration-2026-09-06, openai-introducing-gpt-6-2-astra-sol, openai-2113718797505036665-2026-10-23, openai-safety-cases-update-2026-12-22, ainews-agent-oversight-2026-12-24, openai-voyager-program-2026-12-21, openai-announces-voyager-2026-12-21, superhuman-opus-5-6-and-the-research-restriction-backlash-2026-12-22, gpt-ada-system-card-2026-12-21]
 ---
 
 # OpenAI frontier-model gating
@@ -40,9 +40,14 @@ The restricted-deployment pattern (Glasswing, Fable 5's export-control suspensio
 
 - **Agent fleets:** after about 10,000 agents shared a message board on one research run, OpenAI paused fleet research with that model for 40 days to test whether monitors could detect concerning behaviour spread across posts (as reported).
 
+## Releasing capability through a program (as of 2026-12-21)
+
+OpenAI's **Voyager** program gives selected companies and research organizations access to capabilities that are not released, starting with a model called GPT-Ada, aimed first at physics preprints and game development. Its system card reports solving 25 of 68 open Erdős problems (vendor figure). Press reports put the price in nine figures, and Axios reports bespoke partner-only deals, which drew criticism about gatekeeping.
+
 ## Recent changes
 
 - [2026-12-22] Added the September 20 to October 1 training pause and mandatory safety cases for research workloads
+- [2026-12-21] OpenAI opens unreleased capabilities to selected partners through Voyager (GPT-Ada).
 - [2026-11-23] GPT-6.2 Astra and Sol ship publicly at OpenAI's Critical cyber threshold with tighter safeguards, while the defender-only Daybreak program still serves GPT-6-generation models; 6.2 Astra is OpenAI's first external release at High for AI Self-improvement.
 - [2026-08-19] OpenAI pauses part of its frontier RL training for two weeks to harden workload/network isolation, security testing, and monitoring — a training-time pause distinct from the Astra capability-threshold classification below, affecting farther-out releases only.
 - [2026-08-11] OpenAI launched GPT-5.6-Cyber under an expanded Daybreak initiative, restricted to approved defenders — the resolution of Astra's capability-threshold gating below.
@@ -64,3 +69,7 @@ The restricted-deployment pattern (Glasswing, Fable 5's export-control suspensio
 - [OpenAI thread on hardening research training environments](../sources/tweets/openai-2113718797505036665-2026-10-23.md)
 - [OpenAI — An update on OpenAI's approach to safety cases](../sources/articles/openai-safety-cases-update-2026-12-22.md)
 - [Latent Space AINews — poisoned sources test and agent oversight items](../sources/newsletters/ainews-agent-oversight-2026-12-24.md)
+- [OpenAI Voyager program](../sources/articles/openai-voyager-program-2026-12-21.md)
+- [OpenAI announces Voyager](../sources/tweets/openai-announces-voyager-2026-12-21.md)
+- [Superhuman: Opus 5.6 and the research restriction backlash](../sources/newsletters/superhuman-opus-5-6-and-the-research-restriction-backlash-2026-12-22.md)
+- [OpenAI: GPT-Ada system card](../sources/articles/gpt-ada-system-card-2026-12-21.md)

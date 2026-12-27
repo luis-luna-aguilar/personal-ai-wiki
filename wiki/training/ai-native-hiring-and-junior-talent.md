@@ -2,8 +2,8 @@
 title: AI-native hiring and the junior talent pipeline
 type: training
 domains: [coding]
-as_of: 2026-10-19
-sources: [the-code-2026-04-23, shopify-latent-space-april-2026, lennysan-simonw-interview, mckinsey-agentic-org, stanford-labor-june-2026, anthropic-employment-report-2026-10, mckinsey-workforce-in-motion-2026-09, latent-space-airbnb-inside-out-ai-2026-10-02]
+as_of: 2026-11-02
+sources: [the-code-2026-04-23, shopify-latent-space-april-2026, lennysan-simonw-interview, mckinsey-agentic-org, stanford-labor-june-2026, anthropic-employment-report-2026-10, mckinsey-workforce-in-motion-2026-09, latent-space-airbnb-inside-out-ai-2026-10-02, felix-rieseberg-hunger-beats-tenure-2026-10-27, jane-street-software-engineering-interviews-are-changing-2026-11-02]
 ---
 
 # AI-native hiring and the junior talent pipeline
@@ -49,6 +49,11 @@ The hollow pipeline concern is now data-backed: if the entry-level disappears, t
 
 **Junior-craft safeguard: explain every PR (Airbnb, October 2026).** With 60% of Airbnb's code AI-authored, CTO Ahmad Al-Dahle names junior engineers' craft as his one worry. His rule: every engineer must be able to explain any PR they ship, even one AI wrote, so juniors still build understanding of the code they own (see [Engineering AI adoption: evidence from practice](engineering-ai-adoption-evidence.md)).
 
+## Interview changes (as of 2026-11-02)
+
+- **Anthropic** (Felix Rieseberg's account) dropped coding interviews for his team because Claude is better at them, and looks at prototypes and drive instead.
+- **Jane Street** is trialing LLM-assisted and review or debugging rounds in campus onsites, while most rounds remain traditional.
+
 ## Related
 
 - [AI enablement — software development](ai-enablement-software-development.md) — broader engineering adoption patterns
@@ -56,6 +61,7 @@ The hollow pipeline concern is now data-backed: if the entry-level disappears, t
 
 ## Recent changes
 
+- [2026-11-02] Anthropic team drops coding interviews; Jane Street trials LLM rounds.
 - [2026-10-19] Page created, split out of [AI enablement — software development](ai-enablement-software-development.md)'s "Hiring AI-native engineers" and "The junior talent problem" sections.
 - [2026-10-19] Added Anthropic's internal employment data: junior technical hires 27% → 9%, managers hiring less due to AI, and scorecards shifting from domain expertise to autonomy and judgment.
 - [2026-10-02] Added Airbnb CTO Ahmad Al-Dahle's junior-craft safeguard: every engineer must be able to explain any PR they ship, even one AI wrote.
@@ -71,3 +77,5 @@ The hollow pipeline concern is now data-backed: if the entry-level disappears, t
 - [How employment is changing at Anthropic (Anthropic Institute)](../sources/articles/anthropic-employment-report-2026-10.md)
 - [McKinsey Global Institute — "Workforce in motion: Skills and pathways to future jobs in the United States"](../sources/articles/mckinsey-workforce-in-motion-2026-09.md)
 - [Latent Space — Inside-Out AI: Rebuilding Airbnb](../sources/newsletters/latent-space-airbnb-inside-out-ai-2026-10-02.md)
+- [Felix Rieseberg: Hunger beats tenure](../sources/articles/felix-rieseberg-hunger-beats-tenure-2026-10-27.md)
+- [Jane Street: software engineering interviews are changing](../sources/articles/jane-street-software-engineering-interviews-are-changing-2026-11-02.md)

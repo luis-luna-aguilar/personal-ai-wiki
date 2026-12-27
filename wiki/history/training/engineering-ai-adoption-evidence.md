@@ -11,3 +11,6 @@
 ## Archived from current page on 2026-12-27
 
 - [2025-07-23] Added Faros review-queue figures (older data)
+
+## Archived from current page on 2026-12-27
+- [2026-07-16] Added the Bun Zig→Rust rewrite case study: one implementer and two fresh-context adversarial reviewers, pilot-then-scale, ~$165K in tokens.

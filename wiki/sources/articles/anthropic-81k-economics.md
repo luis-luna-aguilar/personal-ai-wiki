@@ -15,7 +15,7 @@ Anthropic survey of 80,508 Claude users on AI's economic impact. Respondents sha
 
 ## Influenced pages
 
-- [AI labor-market effects](../../trends/ai-labor-market-effects.md) — empirical evidence on productivity type, job threat patterns, career stage gap (moved from Agents reshape organizations)
+- [AI adoption and productivity data](../../trends/ai-adoption-and-productivity.md) — empirical evidence on productivity type, job threat patterns, career stage gap (moved from Agents reshape organizations)
 
 ## Key claims extracted
 

@@ -4,7 +4,7 @@ type: trend
 domains: [models]
 tags: [anthropic]
 as_of: 2026-10-26
-sources: [ainews-2026-04-21, runtime-improvements-improve-agent-economics, google-cloud-next-2026, ainews-2026-04-25, ai-earnings-capex-2026-04-30, inference-inflection-agent-runtime-2026-04-30, parallel-web-agent-apis-2026-04-30, persistent-cloud-computers-agents-2026-05-01, stripe-agent-native-commerce-fraud-2026-04-29, ainews-not-much-happened-2026-07-02, local-ai-infrastructure-2026-06, outputmaxxing-amp-compute-utilization-2026-06, railway-agent-native-cloud-2026-05-20, daytona-giving-agents-computers-2026-05-21, modal-agent-experience-2026-07-08, ainews-new-ai-infra-unicorns-2026-05-22, amd-acquires-taalas-2026-08-07, ainews-memory-prices-openai-pause-2026-08-19, anthropic-s1-filing-2026-10-26, ainews-deepseek-deepinfer-2026-10-21, ainews-inference-systems-2026-10-22]
+sources: [ainews-2026-04-21, runtime-improvements-improve-agent-economics, google-cloud-next-2026, ainews-2026-04-25, ai-earnings-capex-2026-04-30, inference-inflection-agent-runtime-2026-04-30, parallel-web-agent-apis-2026-04-30, persistent-cloud-computers-agents-2026-05-01, stripe-agent-native-commerce-fraud-2026-04-29, ainews-not-much-happened-2026-07-02, local-ai-infrastructure-2026-06, outputmaxxing-amp-compute-utilization-2026-06, railway-agent-native-cloud-2026-05-20, daytona-giving-agents-computers-2026-05-21, modal-agent-experience-2026-07-08, ainews-new-ai-infra-unicorns-2026-05-22, amd-acquires-taalas-2026-08-07, ainews-memory-prices-openai-pause-2026-08-19, anthropic-s1-filing-2026-10-26, ainews-deepseek-deepinfer-2026-10-21, ainews-inference-systems-2026-10-22, modular-the-max-license-2026-10-22, chris-lattner-on-max-source-availability-2026-10-23]
 ---
 
 # Compute infrastructure as decisive competitive moat
@@ -26,8 +26,9 @@ Frontier AI labs are securing compute capacity at a scale that creates structura
 - Production-grade inference serving is going open source, and its economics are now partly visible. DeepSeek's DeepInfer (October 2026), the engine behind [V4.1 Flash](../models/deepseek-v4-1-flash.md), reports $38 revenue per accelerator-hour off-peak with 96% of input tokens served from a 3-day SSD cache; commentators' accelerator-only margin estimates run about 74–87% at $5–10/hr hardware cost, before storage, networking and staff, and depend on that cache-heavy token mix. vLLM matched its decode throughput within 6%. In the same week Google open-sourced TorchTPU (native PyTorch on TPU; SGLang's plugin reportedly serves production inference at Meta), and EAGLE-4 claimed 3.59x over plain decoding on Qwen3.8-27B with gains shrinking at higher concurrency.
 - Compute moat is not only cluster size. AMP's "outputmaxxing" thesis argues that utilization, scheduling, power, and systems coordination determine how much useful work a lab extracts from its GPUs.
 - The source frames future AI infrastructure as more grid-like: FLOPs flowing across capacity similar to electricity, with scheduling and market coordination becoming core infrastructure problems.
-- Memory pricing has reversed its usual decline: 128GB DDR5 kits reportedly cost ~10x their lowest-ever price, hyperscalers have pre-committed most of 2027's global DRAM production capacity, and DRAM is now worth over half as much per kilogram as gold (Tom's Hardware, via AINews). In the same window, Cerebras announced CS-4 — same 5nm wafer/4T transistors/900k cores as WSE-3, but redesigned power delivery and cooling roughly double per-wafer throughput (250 PFLOPs per WSE-3 Turbo, 750 PFLOPs for a 3-wafer rack), with a claimed 4,400+ tok/s per user on GPT-OSS-120B, up to 30x faster than GPU-based systems. Together the two data points show compute-infrastructure economics diverging on two axes at once: memory getting structurally more expensive while specialized inference silicon gets structurally faster.
 - Anthropic's S-1 (2026-10-26) gives the first audited frontier-lab accounts: compute contracts reach about $155B a year by 2028 (see [Compute economics](compute-economics.md)).
+
+Memory prices, GPU rents and data-center opposition are on [Compute supply constraints](compute-supply-constraints.md).
 
 ## Why it matters
 
@@ -57,6 +58,10 @@ What frontier compute costs the labs that buy it (OpenAI's leaked FY2025 financi
 - Whether runtime-efficiency gains show up in noticeably cheaper long-context or always-on agent products
 - Whether hardware pricing and memory-footprint improvements keep narrowing the advantage of hyperscaler-scale compute deals
 
+## MAX source availability (as of 2026-10-22)
+
+Modular's MAX inference engine source is now available under a simplified, royalty-free MAX License (source available, not an open-source licence); the Mojo compiler was open sourced in August.
+
 ## Related
 
 - [Compute economics](compute-economics.md) — what compute costs the labs and how it trades: OpenAI financials, subscriber compute costs, Anthropic's S-1, SF Compute
@@ -66,6 +71,7 @@ What frontier compute costs the labs that buy it (OpenAI's leaked FY2025 financi
 ## Recent changes
 
 - [2026-11-29] Split: the Lab and subscription economics section (June 2026 OpenAI financials, subscriber compute costs, Scale "6% Report", Oracle, and the Anthropic S-1/IPO subsection) and the Compute markets section (SF Compute) moved to [Compute economics](compute-economics.md), with their three Recent-changes entries; a pointer remains.
+- [2026-10-22] MAX source available under a royalty-free MAX License.
 - [2026-10-22] Added open inference serving: DeepSeek's DeepInfer ($38 revenue per accelerator-hour, 96% cache hits, commentators' 74–87% accelerator-only margins), vLLM's within-6% decode match, Google's TorchTPU and EAGLE-4 speculative decoding.
 - [2026-08-19] DRAM/memory prices reportedly up to ~10x their lowest-ever level, with 2027 production capacity largely pre-committed by hyperscalers; Cerebras announces CS-4, roughly doubling per-wafer inference throughput over WSE-3 (4,400+ tok/s/user on GPT-OSS-120B, claimed up to 30x faster than GPUs).
 - [2026-08-07] AMD (Lisa Su) acquired custom-ASIC inference startup Taalas, which etches specific model weights directly into silicon — a concrete vertical-integration move by a major GPU vendor, though the source itself notes unresolved skepticism about etched-LLM economics from its own podcast coverage.
@@ -97,3 +103,5 @@ What frontier compute costs the labs that buy it (OpenAI's leaked FY2025 financi
 - [Anthropic files S-1 with the SEC](../sources/articles/anthropic-s1-filing-2026-10-26.md)
 - [AINews — DeepSeek DeepInfer open-sources its production inference stack (21 October 2026)](../sources/newsletters/ainews-deepseek-deepinfer-2026-10-21.md)
 - [AINews — Inference systems: DeepInfer economics, TorchTPU, EAGLE-4 (22 October 2026)](../sources/newsletters/ainews-inference-systems-2026-10-22.md)
+- [Modular: the MAX license](../sources/articles/modular-the-max-license-2026-10-22.md)
+- [Chris Lattner on MAX source availability](../sources/tweets/chris-lattner-on-max-source-availability-2026-10-23.md)

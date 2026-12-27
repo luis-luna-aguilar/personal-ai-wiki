@@ -15,7 +15,7 @@ Anthropic's announcement of its first embedded-evaluation partner, the first ste
 
 ## Influenced pages
 - [Agent safety and alignment research](../../trends/agent-safety-and-alignment-research.md) — third-party evaluation bullet
-- [AI governance and policy](../../trends/ai-governance-and-policy.md) — first embedded-evaluator partner named
+- [Frontier pacing: labs slowing their own development](../../trends/frontier-pacing.md) — first embedded-evaluator partner named
 
 ## Key claims extracted
 - Anthropic and Accenture each expect to invest at least $1B over five years in independent-evaluation capacity

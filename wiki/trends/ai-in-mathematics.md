@@ -3,8 +3,8 @@ title: AI in mathematics
 type: trend
 domains: [science]
 tags: []
-as_of: 2026-11-21
-sources: [openai-erdos-unit-distance-2026-05, anthropic-riemann-hypothesis-2026-08-11, ainews-navier-stokes-2026-09-09, openai-sharing-ai-progress-in-mathematics-2026-10-06, ainews-openai-722-math-manuscripts-2026-10-07, ainews-openai-math-release-pushback-2026-10-08, cognitioncom-blog-factoring-rsa-260, alpoge-riemann-remark-2026-11-20, lean-riemann-verification-2026-11-21]
+as_of: 2026-12-22
+sources: [openai-erdos-unit-distance-2026-05, anthropic-riemann-hypothesis-2026-08-11, ainews-navier-stokes-2026-09-09, openai-sharing-ai-progress-in-mathematics-2026-10-06, ainews-openai-722-math-manuscripts-2026-10-07, ainews-openai-math-release-pushback-2026-10-08, cognitioncom-blog-factoring-rsa-260, alpoge-riemann-remark-2026-11-20, lean-riemann-verification-2026-11-21, mistral-announces-mistral-discovery-2026-12-22, openai-voyager-program-2026-12-21, gpt-ada-system-card-2026-12-21]
 ---
 
 # AI in mathematics
@@ -39,8 +39,13 @@ Checking, formalizing and digesting AI-produced proofs now has its own page, [AI
 
 The Erdős and Riemann results share a pattern worth watching: both come from *general-purpose* reasoning models rather than math-specialized systems, both rely on massive inference-time search/retries rather than a single insight, and both are disclosed by the lab itself with varying degrees of independent verification (Erdős: fully verified and co-published with mathematicians; Riemann: not yet). That verification gap is the load-bearing caveat for this whole trend — a lab's own announcement is not the same evidentiary weight as a peer-reviewed or externally reproduced result, and this page should keep tracking which is which as more results land. Tao's "proof indigestion" observation (see [AI math verification](ai-math-verification.md)) adds a third dimension to watch alongside the verification-gap point above: even a fully machine-verified proof can still be a bottleneck if no human can extract and communicate its reasoning. The Navier-Stokes claim (2026-09-08) adds a fourth dimension: massive parallel test-time compute plus orchestration is now a first-class scaling axis in its own right, distinct from pretraining or post-training, and the priority dispute it triggered raises a genuine governance question — whether rumor-driven competitive races between labs pressure mathematicians toward secrecy rather than the open collaboration that let the Erdős result be verified so thoroughly. The 722-manuscript release (2026-10-06) turns that caveat into a capacity problem: when one release produces hundreds of papers, expert review, not discovery, sets the pace. The RSA-260 factorization (2026-09-09) is a different kind of contribution: no new theorem, but a coding-agent swarm re-engineering a mature open-source math pipeline for new hardware, with an expert human supplying decomposition and measurement rather than proofs.
 
+## Dedicated research efforts (as of 2026-12-22)
+
+Mistral announced **Mistral Discovery**, a research team working on open science, with no dedicated models yet (2026-12-22). OpenAI's GPT-Ada system card reports 25 of 68 open Erdős problems solved (vendor figure); access is through the [Voyager program](openai-frontier-gating.md).
+
 ## Recent changes
 
+- [2026-12-22] Mistral Discovery announced; GPT-Ada reports 25 of 68 open Erdős problems.
 - [2026-11-23] Verification and formalization (Tao's "proof indigestion", Anthropic's Fermat's Last Theorem formalization, dedicated math tooling) split out to a new page, [AI math verification](ai-math-verification.md), at the user's request.
 - [2026-11-21] Full Riemann Hypothesis proof claim and later claims tracked on a new page, AI-claimed proofs of major open problems
 - [2026-10-15] OpenAI adds $5M for a Simons Foundation initiative to help mathematicians examine and build on AI-produced results, including its 722-manuscript release.
@@ -50,7 +55,6 @@ The Erdős and Riemann results share a pattern worth watching: both come from *g
 - [2026-09-07] Split out of [AI in Science](ai-in-science.md) into its own page, at the user's request, once pure-math signals (Erdős, Riemann Hypothesis) accumulated enough weight to warrant separate tracking from the page's broader biology/materials/self-driving-lab focus.
 - [2026-08-13] Unconfirmed: a tweet from mathematician Steven Strogatz reported that a neurosurgery resident used ChatGPT 5.6 to solve an open numerical-linear-algebra problem; no name, paper, or institutional confirmation exists yet. Not added to Current status pending verification.
 - [2026-08-11] Anthropic reported an unreleased research Claude variant improved a Riemann Hypothesis-related bound (41.6% → 67.2% of zeta zeros proven on the critical line), via ~31M output tokens of retries/exploration; not yet independently verified.
-- [2026-05-20] OpenAI's general-purpose reasoning model disproved the 1946 Erdős planar unit-distance conjecture, verified by external mathematicians with a companion paper — the first pure-math signal in this cluster.
 
 ## Sources
 
@@ -63,3 +67,6 @@ The Erdős and Riemann results share a pattern worth watching: both come from *g
 - [Cognition — Factoring RSA-260](../sources/articles/cognitioncom-blog-factoring-rsa-260.md)
 - [Levent Alpöge — Remark on the Riemann Hypothesis proof](../sources/papers/alpoge-riemann-remark-2026-11-20.md)
 - [Lean FRO and Mathlib Initiative — Lean verification of the Riemann Hypothesis](../sources/articles/lean-riemann-verification-2026-11-21.md)
+- [Mistral announces Mistral Discovery](../sources/tweets/mistral-announces-mistral-discovery-2026-12-22.md)
+- [OpenAI Voyager program](../sources/articles/openai-voyager-program-2026-12-21.md)
+- [OpenAI: GPT-Ada system card](../sources/articles/gpt-ada-system-card-2026-12-21.md)

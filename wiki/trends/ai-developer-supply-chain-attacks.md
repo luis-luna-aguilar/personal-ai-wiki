@@ -4,7 +4,7 @@ type: trend
 domains: [cybersecurity]
 tags: []
 as_of: 2026-12-18
-sources: [supply-chain-attacks-2026-05-13, anthropic-is-onto-something, github-breach-confirmation-2026-05, npm-supply-chain-compromise-2026-08-05, railway-security-disclosure-2026-10-21, every-railway-response-agents-2026-10-22, air-security-trojanpony-fake-skills-2026-11-26, techcrunch-ai-hulud-worm-2026-12-15, cursor-claude-code-extension-notice-2026-10-29, thn-fireworks-key-cursor-extension-2026-11-15, thn-claude-code-dont-ask-again-secrets-2026-11-07, thecode-postman-can-quietly-install-plugins-into-your-coding-agents-2026-11-04, 2026-10-26-php2shell-exploitation, 2026-12-02-perplexity-autonomous-ai-attacker, 2026-10-29-open-weight-models-patch-gap, 2026-10-21-storm-0940-artex-connectwise, 2026-10-22-kimmonismus-2113141875368468508, 2026-10-22-reach_vb-2113395332520300623, 2026-10-22-therundownai-2113344155300553132, 2026-10-26-thehackersnews-2114778998408618294, 2026-10-22-eastdakota-2113079352682570051, 2026-12-02-aravsrinivas-2128185898470908147, 2026-10-29-epochairesearch-2115921730682404869, 2026-10-21-msftsecintel-2112975078266716390, 2026-10-23-latent-p-ainews-black-october, 2026-12-03-thecode-ogle-s-new-model-undercuts-rival-flagship-voice-models-by-3x, 2026-11-19-ai-supply-chain-canaries, 2026-11-20-leaky-ai-supply-chain, 2026-11-19-hdmoore-2123451306685661416, 2026-11-19-andrewcurran_-2123403849545191765, 2026-11-19-theo-2123430257697157587, ainews-qwen4-memory-2026-12-05, 2026-11-20-latent-successfully-completes-largest-ipo-in-history-valued-at-1-5t, thecode-prime-intellect-endpoint-2026-11-20, malspark-malicious-gguf-2026-11-27, maccus-gguf-ollama-copy-2026-11-29, malicious-thoughts-compiled-malware-2026-12-16, ainews-koa-mistral-5-2026-12-18]
+sources: [supply-chain-attacks-2026-05-13, anthropic-is-onto-something, github-breach-confirmation-2026-05, npm-supply-chain-compromise-2026-08-05, railway-security-disclosure-2026-10-21, every-railway-response-agents-2026-10-22, air-security-trojanpony-fake-skills-2026-11-26, techcrunch-ai-hulud-worm-2026-12-15, cursor-claude-code-extension-notice-2026-10-29, thn-fireworks-key-cursor-extension-2026-11-15, thn-claude-code-dont-ask-again-secrets-2026-11-07, thecode-postman-can-quietly-install-plugins-into-your-coding-agents-2026-11-04, 2026-10-26-php2shell-exploitation, 2026-12-02-perplexity-autonomous-ai-attacker, 2026-10-29-open-weight-models-patch-gap, 2026-10-21-storm-0940-artex-connectwise, 2026-10-22-kimmonismus-2113141875368468508, 2026-10-22-reach_vb-2113395332520300623, 2026-10-22-therundownai-2113344155300553132, 2026-10-26-thehackersnews-2114778998408618294, 2026-10-22-eastdakota-2113079352682570051, 2026-12-02-aravsrinivas-2128185898470908147, 2026-10-29-epochairesearch-2115921730682404869, 2026-10-21-msftsecintel-2112975078266716390, 2026-10-23-latent-p-ainews-black-october, 2026-12-03-thecode-ogle-s-new-model-undercuts-rival-flagship-voice-models-by-3x, 2026-11-19-ai-supply-chain-canaries, 2026-11-20-leaky-ai-supply-chain, 2026-11-19-hdmoore-2123451306685661416, 2026-11-19-andrewcurran_-2123403849545191765, 2026-11-19-theo-2123430257697157587, ainews-qwen4-memory-2026-12-05, 2026-11-20-latent-successfully-completes-largest-ipo-in-history-valued-at-1-5t, thecode-prime-intellect-endpoint-2026-11-20, malspark-malicious-gguf-2026-11-27, maccus-gguf-ollama-copy-2026-11-29, malicious-thoughts-compiled-malware-2026-12-16, ainews-koa-mistral-5-2026-12-18, litellm-security-incident-of-october-21-2026-10-21, litellm-security-changes-after-the-october-21-incident-2026-10-30, railway-incident-report-october-20-21-2026-11-10]
 ---
 
 # AI developer supply chain attacks
@@ -39,6 +39,11 @@ The trend: coordinated attacks on the tooling AI developers depend on — Python
 - On 2026-10-21 [Railway](../tools/railway.md) said an unauthorized party may have decrypted some customers' stored environment variables (API keys, database and registry credentials), and called it part of a series of attacks on platform companies aimed at compromising AI inference providers, which it asked to revoke keys
 - Railway told every user to rotate all stored secrets while pausing all deployments, so customers had to choose between breaking apps and leaving exposed keys live
 - Agent-run cleanup: Every had Codex list each exposed credential with a likely owner, and its company agent posted hourly per-person counts of what was left to rotate
+
+### LiteLLM release pipeline and Railway follow-up
+- **LiteLLM (2026-10-21):** a malicious v1.107.0 reached PyPI and Docker (including the `latest` tags) for a few hours; earlier versions are safe. Entry was an admin API key for an experimental internal service committed to a public repository in May, which led to an owner's GitHub CLI token
+- **Railway's report (2026-11-10):** the incident ran October 20-21; an unknown vulnerability in its build infrastructure exposed a subset of customer variables, at most 1.85% of workspaces
+- Fireworks told customers including Harvey of a hack, and Notion data was reportedly affected (newsletter reports)
 
 ### Attacks on coding agents
 - A hijacked Claude Code extension on Cursor's marketplace (2026-10-29, about 11 hours) tried to plant an SSH backdoor on up to 5,000 machines; details on [Claude Code security](../tools/claude-code-security.md)
@@ -83,6 +88,7 @@ Treat third-party weights and chat templates like executable code.
 - [2026-12-15] Added attacks aimed at coding agents: the hijacked Claude Code extension, fake skills, the AI-Hulud worm, Postman plugin installs and leaked saved commands.
 - [2026-12-05] Added agent-driven intrusions via ARTEX, the Dragos canary study of AI routers and providers, and the Pipedream breach.
 - [2026-11-24] Split from [State of Cybersecurity](../state-of/cybersecurity.md): its "AI developer supply chain attacks" section (campaign write-ups, the Railway breach and mitigations) moved here.
+- [2026-11-10] LiteLLM release compromise and Railway incident report added.
 - [2026-10-21] Railway disclosed that customers' stored secrets may have been decrypted in an attack it ties to a campaign against AI inference providers; added to supply-chain attacks with Every's agent-run credential cleanup.
 
 ## Sources
@@ -125,3 +131,6 @@ Treat third-party weights and chat templates like executable code.
 - [maccus.fr — Hugging Face disables poisoned models and a copy stays on Ollama](../sources/articles/maccus-gguf-ollama-copy-2026-11-29.md)
 - [Malicious thoughts: compiling malware into language models without training (paper)](../sources/papers/malicious-thoughts-compiled-malware-2026-12-16.md)
 - [Latent Space AINews — Claude Conjectures and security items](../sources/newsletters/ainews-koa-mistral-5-2026-12-18.md)
+- [LiteLLM: security incident of October 21](../sources/articles/litellm-security-incident-of-october-21-2026-10-21.md)
+- [LiteLLM: security changes after the October 21 incident](../sources/articles/litellm-security-changes-after-the-october-21-incident-2026-10-30.md)
+- [Railway incident report, October 20-21](../sources/articles/railway-incident-report-october-20-21-2026-11-10.md)

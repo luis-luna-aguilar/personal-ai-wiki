@@ -14,7 +14,7 @@ Press release for the seventh edition of the Adecco Group's annual workforce sur
 
 ## Influenced pages
 
-- [AI labor-market effects](../../trends/ai-labor-market-effects.md) — new survey bullet
+- [AI adoption and productivity data](../../trends/ai-adoption-and-productivity.md) — new survey bullet
 - [Company-wide AI enablement](../../training/company-wide-ai-enablement.md) — the 96% vs 29% involvement figure behind Pruett's argument
 
 ## Key claims extracted

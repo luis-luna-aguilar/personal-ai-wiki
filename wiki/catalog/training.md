@@ -57,3 +57,5 @@ Practical guidance for teaching teams and businesses to use AI well.
 ### Hiring and talent
 
 - [training/ai-native-hiring-and-junior-talent](../training/ai-native-hiring-and-junior-talent.md) — for hiring managers and talent leads: AI-assisted build interviews, autonomy and judgment over domain depth, the junior/mid-career pipeline risk, and the explain-every-PR safeguard *(as_of: 2026-10-19)*
+- [training/ai-spend-controls](../training/ai-spend-controls.md) — per-person AI budgets and caps: Apple, Accenture, Goldman, Uber, tokenmaxxing, billing shocks *(as_of: 2026-12-06)*
+- [training/ai-data-use-and-opt-outs](../training/ai-data-use-and-opt-outs.md) — which tools train on what you type and how to opt out; zero-data-retention exceptions *(as_of: 2026-12-02)*

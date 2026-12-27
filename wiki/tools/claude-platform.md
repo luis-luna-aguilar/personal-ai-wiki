@@ -5,7 +5,7 @@ domains: [agents]
 subcategory: agent-orchestration
 tags: [anthropic, closed-source]
 as_of: 2026-12-22
-sources: [claude-code-fast-mode-default-2026-05, claude-managed-agents-updates-2026-05, ainews-poolside-nvidia-2026-08-21, claude-sonnet-5-5-launch, claude-haiku-5-5-launch-2026-10-19, claude-platform-linked-billing-2026-11-17, anthropic-api-version-2026-10-21, claude-platform-release-notes-2026-12-27, claude-structured-outputs-docs-2026-12-27, claude-api-data-retention-docs-2026-12-27, skalskip92-2135138434243301693-2026-12-21, claude-async-tools-docs-2026-12-27, claude-managed-agents-permission-policies-2026-12-27, claudedevs-2130763921577726006-2026-12-09, claudedevs-2130819221160431840-2026-12-10, claude-api-overview-docs-2026-12-27, claudedevs-2115923971279614171-2026-10-29, 2026-11-12-self-hosted-managed-agents, 2026-12-09-async-tools, 2026-12-27-managed-agents-risk-detection, 2026-12-22-claude-changelog-late-december, 2026-11-12-claudedevs-2120938988165091693, 2026-12-09-claudedevs-2130723893526552608]
+sources: [claude-code-fast-mode-default-2026-05, claude-managed-agents-updates-2026-05, ainews-poolside-nvidia-2026-08-21, claude-sonnet-5-5-launch, claude-haiku-5-5-launch-2026-10-19, claude-platform-linked-billing-2026-11-17, anthropic-api-version-2026-10-21, claude-platform-release-notes-2026-12-27, claude-structured-outputs-docs-2026-12-27, claude-api-data-retention-docs-2026-12-27, skalskip92-2135138434243301693-2026-12-21, claude-async-tools-docs-2026-12-27, claude-managed-agents-permission-policies-2026-12-27, claudedevs-2130763921577726006-2026-12-09, claudedevs-2130819221160431840-2026-12-10, claude-api-overview-docs-2026-12-27, claudedevs-2115923971279614171-2026-10-29, 2026-11-12-self-hosted-managed-agents, 2026-12-09-async-tools, 2026-12-27-managed-agents-risk-detection, 2026-12-22-claude-changelog-late-december, 2026-11-12-claudedevs-2120938988165091693, 2026-12-09-claudedevs-2130723893526552608, claude-offer-zero-data-retention-with-enterprise-frontier-safeguards-2026-12-17, claude-platform-docs-data-retention-overview-2026-12-17, the-register-claude-and-openai-models-on-premises-through-aws-2026-12-02, openai-on-aws-on-premises-availability-2026-12-02]
 ---
 
 # Claude Platform
@@ -34,10 +34,18 @@ Anthropic's developer platform: the Claude API, the Console where organizations 
 
 - Linked-billing requests run in the platform's organization, so the customer's IP allowlists, encryption keys and data-retention settings do not apply to them.
 
+## Data retention (as of 2026-12-17)
+
+- **Zero data retention with Enterprise Frontier Safeguards** is in public beta: eligible organizations, and builders for their eligible customers, can use models including Fable 5.2 while safety data stays in the customer's own storage.
+- **Claude Opus 5.6 requires 30-day retention** unless the organization qualifies for zero data retention; Bedrock and Google Cloud differ, and it is not HIPAA eligible.
+- OpenAI announced a comparable zero-retention option with private safety processing.
+- Claude and OpenAI models can also run on premises through AWS AI Factories on Bedrock.
+
 ## Recent changes
 
 - [2026-12-22] Resumable messages in public beta.
 - [2026-12-21] Claude 5.6 structured outputs can rarely miss the schema, and Opus 5.6 requires 30-day retention unless zero data retention applies.
+- [2026-12-17] Zero data retention with Enterprise Frontier Safeguards; Opus 5.6 retention rule; on-premises option.
 - [2026-12-10] Async tools and an automatic permission policy for Managed Agents; update older SDK tool runners.
 - [2026-12-09] Async tool calls added to the Messages API.
 - [2026-11-17] Linked billing launched in beta: organization links with per-platform spend limits replace shared API keys.
@@ -45,7 +53,6 @@ Anthropic's developer platform: the Claude API, the Console where organizations 
 - [2026-10-21] API version 2026-10-21 removes `temperature`, `top_p` and `top_k` from the Messages API; new major SDKs default to it; 2023-06-01 stays supported.
 - [2026-10-07] Monthly Platform API credits added for Max and Team subscriptions.
 - [2026-08-21] Computer use, browser tool, Skills API and Files API reach GA.
-- [2026-05-20] MCP tunnels managed from Console workspace settings.
 
 ## Related
 
@@ -77,3 +84,7 @@ Anthropic's developer platform: the Claude API, the Console where organizations 
 - [Changelog](../sources/articles/2026-12-22-claude-changelog-late-december.md)
 - [ClaudeDevs (@ClaudeDevs) on X](../sources/tweets/2026-11-12-claudedevs-2120938988165091693.md)
 - [ClaudeDevs (@ClaudeDevs) on X](../sources/tweets/2026-12-09-claudedevs-2130723893526552608.md)
+- [Claude: Offer zero data retention with Enterprise Frontier Safeguards](../sources/articles/claude-offer-zero-data-retention-with-enterprise-frontier-safeguards-2026-12-17.md)
+- [Claude Platform docs: data retention overview](../sources/articles/claude-platform-docs-data-retention-overview-2026-12-17.md)
+- [The Register: Claude and OpenAI models on premises through AWS](../sources/articles/the-register-claude-and-openai-models-on-premises-through-aws-2026-12-02.md)
+- [OpenAI on AWS on-premises availability](../sources/tweets/openai-on-aws-on-premises-availability-2026-12-02.md)

@@ -4,8 +4,8 @@ type: tool
 domains: [agents]
 subcategory: ai-assistant
 tags: [closed-source]
-as_of: 2026-06-17
-sources: [databricks-summit-june-2026]
+as_of: 2026-12-16
+sources: [databricks-summit-june-2026, databricks-introducing-unity-ontology-2026-12-16, databricks-passes-8b-revenue-run-rate-2026-12-16]
 ---
 
 # Databricks
@@ -39,10 +39,18 @@ Data and AI platform for enterprises. Historically focused on data engineering (
 - All details from secondary newsletter coverage; primary Databricks documentation not yet fetched
 - Enterprise-first; not relevant for teams without existing Databricks investment
 
+## Unity Ontology and funding (as of 2026-12-16)
+
+- Genie Ontology is now **Unity Ontology** inside Unity Catalog, open sourced in Unity Catalog OSS, with Ontology Manager generally available, MCP access, and OWL/RDF standards (Ossie import and export coming).
+- Raised $4B at a $236B valuation led by TPG, with revenue run-rate above $8B and growth above 70% a year.
+
 ## Recent changes
 
+- [2026-12-16] Unity Ontology open sourced; $4B raise at $236B.
 - [2026-06-17] Genie One, Unity AI Gateway, and Lakebase announced at annual summit; Iceberg/Delta unification
 
 ## Sources
 
 - [Databricks summit announcements — June 2026](../sources/newsletters/databricks-summit-june-2026.md)
+- [Databricks: Introducing Unity Ontology](../sources/articles/databricks-introducing-unity-ontology-2026-12-16.md)
+- [Databricks passes $8B revenue run-rate](../sources/articles/databricks-passes-8b-revenue-run-rate-2026-12-16.md)

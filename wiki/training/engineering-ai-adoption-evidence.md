@@ -3,7 +3,7 @@ title: "Engineering AI adoption: evidence from practice"
 type: training
 domains: [coding]
 as_of: 2026-12-17
-sources: [shopify-latent-space-april-2026, ramp-ai-adoption-playbook, garrytan-gstack-repo, lennysan-simonw-interview, agentic-coding-trap-may-2026, stanford-labor-june-2026, shopify-claude-code-bessemer-2026-05, github-kyle-daigle-june-2026, ainews-june-05-2026, cognitioncom-blog-ai-productivity, bun-rust-rewrite-2026-07-16, openais-new-model-for-cyber-attacks-2026-07-16, anthropic-ci-test-impact-analysis-2026-09-14, anthropic-redesigning-source-control-2026-10-15, developersopenaicom-blog-maintaining-software-gpt-6, latent-space-airbnb-inside-out-ai-2026-10-02, spotify-quality-at-higher-velocity-2026-09, ainews-claude-code-90-percent-2026-10-17, anthropic-messages-api-rust-migration-2026-11-25, linearb-ai-code-review-bottleneck-2026-11-10, faros-ai-acceleration-whiplash-2026-04-12, latent-p-top-5-ai-dev-trends-2026-2026-12-17, port-shopify-software-factory-2026-12-16, faros-ai-productivity-paradox-2025-07-23]
+sources: [shopify-latent-space-april-2026, ramp-ai-adoption-playbook, garrytan-gstack-repo, lennysan-simonw-interview, agentic-coding-trap-may-2026, stanford-labor-june-2026, shopify-claude-code-bessemer-2026-05, github-kyle-daigle-june-2026, ainews-june-05-2026, cognitioncom-blog-ai-productivity, bun-rust-rewrite-2026-07-16, openais-new-model-for-cyber-attacks-2026-07-16, anthropic-ci-test-impact-analysis-2026-09-14, anthropic-redesigning-source-control-2026-10-15, developersopenaicom-blog-maintaining-software-gpt-6, latent-space-airbnb-inside-out-ai-2026-10-02, spotify-quality-at-higher-velocity-2026-09, ainews-claude-code-90-percent-2026-10-17, anthropic-messages-api-rust-migration-2026-11-25, linearb-ai-code-review-bottleneck-2026-11-10, faros-ai-acceleration-whiplash-2026-04-12, latent-p-top-5-ai-dev-trends-2026-2026-12-17, port-shopify-software-factory-2026-12-16, faros-ai-productivity-paradox-2025-07-23, dx-state-of-ai-impact-in-engineering-q3-2026-10-01, lookahead-state-of-ai-engineering-2026-2026-10-09, the-code-how-much-companies-spend-on-ai-coding-2026-10-27]
 ---
 
 # Engineering AI adoption: evidence from practice
@@ -56,9 +56,16 @@ Case studies and data behind [AI enablement — software development](ai-enablem
 
 Across over 10,000 developers on 1,255 teams, high-AI-adoption teams merged 98% more pull requests while review time rose 91%; Faros saw no company-level gain. This is vendor data from 2025, older than the figures above.
 
+## Code volume, review delays and output
+
+- **DX Q3 report (500+ companies):** AI-authored code is more than half of new code, and the teams with the most AI code wait more than twice as long for a first review.
+- **Lookahead:** a six-month project done in two, and an incident diagnosed in seven minutes instead of four hours (one company's account).
+- **Lendscape** doubled PR output while defects per 100 merged PRs fell from 17.3 to 7.5 (self-reported, newsletter). Ramp's Inspect agent wrote about 75% of merged PRs, and Uber attributed over 70% of pull requests to agents (newsletter report).
+
 ## Recent changes
 
 - [2026-12-17] Added LinearB and Faros review-queue data and a pointer to company factory deployments.
+- [2026-12-14] Added DX, Lookahead, Lendscape, Ramp and Uber figures.
 - [2026-11-25] Added Anthropic's Messages API Python-to-Rust migration: ~1,800x traffic growth, a partial Rust port that saved only 8–10% CPU, a first version in a week, ~70% less CPU per request and ~20% faster median time to first token, with no downtime.
 - [2026-10-19] Page created, split out of [AI enablement — software development](ai-enablement-software-development.md)'s "Evidence from practice" section; the origin keeps the guidance, patterns, and failure modes this evidence supports.
 - [2026-10-19] Added OpenAI Core Experimentation's GPT-6 maintenance case: 1,400+ merged cleanup PRs, 800k+ lines deleted, a 48% smaller container image, hundreds of stale flags removed, median CI time from ~10 to 4.5 minutes.
@@ -67,7 +74,6 @@ Across over 10,000 developers on 1,255 teams, high-AI-adoption teams merged 98% 
 - [2026-10-02] Added Airbnb's October numbers (60% AI-authored code, ~80% more features year over year, 1.6x PR throughput per engineer), prototype-first teams, on-call agents, and the explain-your-PR rule.
 - [2026-09-30] Added Spotify's quality review: merged changes doubled year over year, no AI-authored code as a direct incident cause, but change volume outran verification controls; rework rate flat while industry churn rose.
 - [2026-09-14] Added Anthropic's test-impact-analysis CI-scaling case study (25x CI job growth, three successive patches, a three-week stateless redesign, a dedicated Claude Tag monitoring session).
-- [2026-07-16] Added the Bun Zig→Rust rewrite case study: one implementer and two fresh-context adversarial reviewers, pilot-then-scale, ~$165K in tokens.
 
 ## See also
 
@@ -101,3 +107,6 @@ Across over 10,000 developers on 1,255 teams, high-AI-adoption teams merged 98% 
 - [Latent Space — Top 5 AI dev trends 2026](../sources/newsletters/latent-p-top-5-ai-dev-trends-2026-2026-12-17.md)
 - [Port — Shopify’s software factory (third-party compilation)](../sources/articles/port-shopify-software-factory-2026-12-16.md)
 - [Faros — The AI productivity paradox (2025)](../sources/articles/faros-ai-productivity-paradox-2025-07-23.md)
+- [DX: State of AI impact in engineering, Q3](../sources/articles/dx-state-of-ai-impact-in-engineering-q3-2026-10-01.md)
+- [Lookahead: State of AI engineering 2026](../sources/articles/lookahead-state-of-ai-engineering-2026-2026-10-09.md)
+- [The Code: how much companies spend on AI coding](../sources/newsletters/the-code-how-much-companies-spend-on-ai-coding-2026-10-27.md)
