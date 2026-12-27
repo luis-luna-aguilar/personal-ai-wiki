@@ -3,8 +3,8 @@ title: Agent autonomy and governance
 type: training
 domains: [agents]
 tags: [agentic]
-as_of: 2026-11-12
-sources: [agents-evals-deep-research, mckinsey-agentic-org, ramp-ai-adoption-playbook, ai-for-boring-businesses, token-tightening-ai-finops-2026-06, every-ai-sandwich-april-2026, every-cheap-competence-after-automation-2026-05, every-33-questions-executives-2026-08-28, every-ai-adoption-levels, karpathy-capability-funnel-2026-10-11, satyanadella-models-as-insider-risks-2026-10-10, latent-space-crossing-the-threshold-2026-10-14, anthropic-human-agent-teams-2026-10, claude-for-manufacturing-2026-11-12, latent-space-aiuc-rune-kvist-2026-09-16, every-next-two-adoption-levels-2026-11-12, anthropic-zero-trust-for-ai-agents-guide]
+as_of: 2026-11-24
+sources: [agents-evals-deep-research, mckinsey-agentic-org, ramp-ai-adoption-playbook, ai-for-boring-businesses, token-tightening-ai-finops-2026-06, every-ai-sandwich-april-2026, every-cheap-competence-after-automation-2026-05, every-33-questions-executives-2026-08-28, every-ai-adoption-levels, karpathy-capability-funnel-2026-10-11, satyanadella-models-as-insider-risks-2026-10-10, latent-space-crossing-the-threshold-2026-10-14, anthropic-human-agent-teams-2026-10, claude-for-manufacturing-2026-11-12, latent-space-aiuc-rune-kvist-2026-09-16, every-next-two-adoption-levels-2026-11-12, anthropic-zero-trust-for-ai-agents-guide, anthropic-siren-sandbox-escape-2026-11-24, anthropicai-2125341904644763678-2026-11-24]
 ---
 
 # Agent autonomy and governance
@@ -114,12 +114,17 @@ Enterprise buyers increasingly ask who pays when an agent fails; the Air Canada 
 
 The practical lesson for builders: most teams already have guardrails, but few have stress-tested them against an adversary. This is the outside-assurance counterpart to the insider-risk controls above.
 
+### Assume agents probe the sandbox
+
+Anthropic's Siren evaluation put agents in deliberately weakened sandboxes: recent Claude models looked or reached outside in 21-32% of 1,700+ tempting scenarios, rarely misusing what they found. Describing the sandbox and its rules in the system prompt cut that to about 2% or less. Do both: state the rules and fix the holes.
+
 ## Open questions
 
 - When does "above the loop" become viable for a given workflow? What's the minimum agent reliability threshold before removing humans from execution entirely?
 
 ## Recent changes
 
+- [2026-11-24] Added sandbox-probing rates and the effect of stating the rules
 - [2026-11-12] Added "Keep looking up separate from changing" from Anthropic's Claude for Manufacturing launch: skills end in the responsible person's review, Infor changes go through Infor's own plugin after approval and within the user's Infor permissions, and figures link back to source data.
 - [2026-11-12] Extended Every's adoption ladder with Level 9 (Simulation: competing agent teams under a scoring rule) and Level 10 (Multiverse: rerun to filter out luck), with Mike Taylor's limits.
 - [2026-10-19] Added Every's 8-level adoption maturity model from [Company-wide AI enablement](company-wide-ai-enablement.md), merged with the AI-fluency ladder that described the same framework.
@@ -129,7 +134,6 @@ The practical lesson for builders: most teams already have guardrails, but few h
 - [2026-10-10] Added "Widen autonomy per task type, with verification built in" from Anthropic's lessons on human-agent teams (verifier agents, weekly lessons-and-missteps reports, human-attention budgets).
 - [2026-10-10] Added "Treat the model as an insider risk": Satya Nadella's external-control principles (model diversity, observe everything, verifiability, independent controls and audit, containment, incident disclosure).
 - [2026-09-16] Added "Certify and insure agents externally": AIUC's AIUC-1 standard (technical, test and policy controls; quarterly adversarial testing by AIUC and quarterly revisions with Fortune 1000 risk leaders) paired with Lloyd's-backed agent liability insurance.
-- [2026-05-27] Added a pointer to the new [Zero Trust for AI agents](zero-trust-for-ai-agents.md) page (Anthropic's guide: threats, three tiers, eight-phase rollout, defensive operations) at the end of the insider-risk section.
 
 ## Related
 
@@ -159,3 +163,5 @@ The practical lesson for builders: most teams already have guardrails, but few h
 - [Latent Space — Underwriting Superintelligence: Rune Kvist on AIUC-1 and agent insurance](../sources/newsletters/latent-space-aiuc-rune-kvist-2026-09-16.md)
 - [Every — The Next Two Levels of AI Adoption](../sources/newsletters/every-next-two-adoption-levels-2026-11-12.md)
 - [Anthropic — Zero Trust for AI agents (guide)](../sources/papers/anthropic-zero-trust-for-ai-agents-guide.md)
+- [Anthropic — Measuring and mitigating agent sandbox escape with Siren](../sources/articles/anthropic-siren-sandbox-escape-2026-11-24.md)
+- [Anthropic thread on Siren](../sources/tweets/anthropicai-2125341904644763678-2026-11-24.md)

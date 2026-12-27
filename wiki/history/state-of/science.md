@@ -25,3 +25,7 @@
 
 - [2026-05-13] Added AI Co-Mathematician (Google DeepMind): 48% FrontierMath Tier 4; asynchronous stateful workbench for mathematicians; physics-intern (related) boosted Gemini 3.1 Pro from 17.7% → 31.4% on CritPt via specialized subagent decomposition
 - [2026-05-20] Added OpenAI's unnamed general-purpose reasoning model to `Frontier models used in science`: disproved the 1946 Erdős planar unit-distance conjecture, verified by external mathematicians (Alon, Gowers, Shankar, Tsimerman); OpenAI discloses no model name, runtime, or cost
+
+## Archived from current page on 2026-12-27
+
+- [2026-05-27] Added protein models and molecular biology subcategory with ESMFold2 as an open protein-world-model signal.

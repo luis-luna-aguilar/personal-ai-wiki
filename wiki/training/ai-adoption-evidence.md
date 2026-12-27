@@ -1,8 +1,8 @@
 ---
 title: "AI adoption: evidence from practice"
 type: training
-as_of: 2026-11-26
-sources: [every-four-agents, ai-for-boring-businesses, ai-native-organizations-operating-model-2026-05-13, lennysan-netflix-cpto-2026-07-20, ramp-ai-adoption-playbook, vasuman-applied-ai-doesnt-work-2026-09-04, every-ai-sandwich-april-2026, superhuman-autonomous-growth-agent-2026-05-21, latent-space-airbnb-inside-out-ai-2026-10-02, openai-chatgpt-data-agent-2026-09-10, anthropic-working-with-ai-2026-11, jdpruett-enterprise-ai-rollout-2026-11-26]
+as_of: 2026-12-10
+sources: [every-four-agents, ai-for-boring-businesses, ai-native-organizations-operating-model-2026-05-13, lennysan-netflix-cpto-2026-07-20, ramp-ai-adoption-playbook, vasuman-applied-ai-doesnt-work-2026-09-04, every-ai-sandwich-april-2026, superhuman-autonomous-growth-agent-2026-05-21, latent-space-airbnb-inside-out-ai-2026-10-02, openai-chatgpt-data-agent-2026-09-10, anthropic-working-with-ai-2026-11, jdpruett-enterprise-ai-rollout-2026-11-26, anthropic-your-thoughts-on-ai-2026-12-10, anthropic-your-thoughts-on-ai-data-2026-12-10]
 ---
 
 # AI adoption: evidence from practice
@@ -51,8 +51,13 @@ Concrete mechanisms companies use to grant agents autonomy and to place humans a
 - **Org architecture prediction: two models will coexist, one will lose.** Dan Shipper's forecast: (a) personal AI assistants with rich, maintained relationships will work well for high-trust, customizable tasks; (b) company-wide super-agents with department plugins will win for low-maintenance, lower-customization use cases. A third model — fleets of single-purpose agents — is predicted to lose because they require high maintenance without the relationship depth that makes personal assistants valuable.
 - **Tempo's "AI head of growth" agent (per Superhuman, 2026-05-21).** Superhuman's newsletter reports that Tempo launched an unprompted, always-on growth agent that builds and deploys a weekly growth plan by pulling from a company's ad accounts, reviews, and e-commerce platform, using seven distinct agent roles with decisions tracked live on a canvas; Superhuman puts the launch video at 1.5M+ views. Thinly sourced (single newsletter blurb, no primary product fetch, no independent coverage), but it is a named example of a single-purpose "agent employee" operating in a non-engineering business-ops function — the kind of foothold outside engineering that [Agents reshape organizations](../trends/agents-reshape-organizations.md) predicts but has had few named examples of so far. Revisit with a primary source (product page, case study, or independent coverage) before treating the specific mechanics (seven agent roles, canvas-tracked decisions) as established fact.
 
+### What 490,000 Claude users said
+
+Of 490,074 interviews, 187,098 transcripts are public. 76% of people describing AI's effect on their own finances said it helped, while over 80% of stories about other people were about someone left worse off. The top request to Anthropic was safer AI, and better access in lower-income countries. The sample is Claude users, not the public.
+
 ## Recent changes
 
+- [2026-12-10] Added findings from Anthropic interviews with about 490,000 users
 - [2026-11-26] Added JD Pruett's Fortune 100 accountant case: a willing expert hands over process knowledge but not the redesign of his own work.
 - [2026-11-25] Added "Reorganizing around AI" cases from Anthropic's 58-company customer interviews: three law firms, expert resistance to top-down agents, broadened roles, shared data warehouses, new review and context tasks.
 - [2026-10-19] Added an "Autonomy and org-architecture cases" section moved from [Agents reshape organizations](../trends/agents-reshape-organizations.md): Every's Claudie trust battery, the AI sandwich, Dan Shipper's two-org-models prediction, and Tempo's "AI head of growth" agent.
@@ -62,7 +67,6 @@ Concrete mechanisms companies use to grant agents autonomy and to place humans a
 - [2026-09-04] Added two process-redesign case data points: the UK Dept for Business and Trade's M365 Copilot trial (1.14 actions/user/day, no measurable productivity gain, 72% satisfied anyway) and Varick Agents' vendor-reported enterprise deployment results.
 - [2026-07-20] Netflix CPTO Elizabeth Stone's systems-thinking framing added, via Lenny Rachitsky.
 - [2026-05-21] Added Tempo's autonomous "AI head of growth" as a concrete non-engineering agent-employee example (seven agent roles, canvas-tracked decisions), per Superhuman's newsletter; single secondary blurb, flagged for follow-up if a primary source appears.
-- [2026-04-22] Added trust-battery pattern (Claudie/Every) and AI sandwich org architecture; Dan Shipper prediction: two org models coexist, single-purpose fleet loses
 
 ## See also
 
@@ -84,3 +88,5 @@ Concrete mechanisms companies use to grant agents autonomy and to place humans a
 - [OpenAI — Now everyone can put data to work (Data agent in ChatGPT Work)](../sources/articles/openai-chatgpt-data-agent-2026-09-10.md)
 - [Anthropic — Working with AI (58-company customer interviews)](../sources/articles/anthropic-working-with-ai-2026-11.md)
 - [JD Pruett — thread on the complexity of rolling out AI at scale](../sources/tweets/jdpruett-enterprise-ai-rollout-2026-11-26.md)
+- [Anthropic — Your thoughts on AI](../sources/articles/anthropic-your-thoughts-on-ai-2026-12-10.md)
+- [Anthropic — Your thoughts on AI: data download](../sources/articles/anthropic-your-thoughts-on-ai-data-2026-12-10.md)

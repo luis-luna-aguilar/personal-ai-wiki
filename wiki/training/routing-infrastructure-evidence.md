@@ -4,7 +4,7 @@ type: training
 domains: [agents, models]
 tags: [agentic]
 as_of: 2026-12-23
-sources: [the-code-databricks-coding-benchmark-2026-07-10, databricks-benchmarking-coding-agents-2026-07, the-code-eval-data-moat-2026-07-13, ainews-devin-fusion-router-moat-2026-07-14, arkadium-game-lab-small-model-economics-2026-07-19, zawinskis-law-multiagents-2026-08-08, ainews-stripe-openrouter-2026-08-17, glean-model-routing-2026-08-18, ainews-poolside-nvidia-2026-08-21, scaledown-homepage-2026-10, every-how-to-get-most-out-of-jev-2026-09-23, ainews-jev-judge-clm-critique-2026-09-25, ainews-decision-models-product-category-2026-10-10, every-agent-token-efficiency-2026-10-07, cognition-local-fusion-2026-09-11, vals-router-index-2026-11-03, sakana-code-release-2026-12-27]
+sources: [the-code-databricks-coding-benchmark-2026-07-10, databricks-benchmarking-coding-agents-2026-07, the-code-eval-data-moat-2026-07-13, ainews-devin-fusion-router-moat-2026-07-14, arkadium-game-lab-small-model-economics-2026-07-19, zawinskis-law-multiagents-2026-08-08, ainews-stripe-openrouter-2026-08-17, glean-model-routing-2026-08-18, ainews-poolside-nvidia-2026-08-21, scaledown-homepage-2026-10, every-how-to-get-most-out-of-jev-2026-09-23, ainews-jev-judge-clm-critique-2026-09-25, ainews-decision-models-product-category-2026-10-10, every-agent-token-efficiency-2026-10-07, cognition-local-fusion-2026-09-11, vals-router-index-2026-11-03, sakana-code-release-2026-12-27, artificialanlys-2118534967387185476-2026-11-06, valsai-2113745049393787288-2026-10-23, vals-inference-provider-index-2026-11-07, ainews-openhands-micro1-2026-12-23, aa-endpoint-accuracy-methodology-2026-11-06]
 ---
 
 # Routing as infrastructure: evidence from practice
@@ -18,6 +18,12 @@ Case studies on model routing built as infrastructure rather than a per-call cho
 - **Eval data, not the router, is the moat.** With several frontier models shipping in the same month, picking the right one for a task has become its own problem, and routing itself has commoditized — OpenRouter, Azure, and generic open-source routers all offer one. What none of them supply is the eval data that tells a router what "good" looks like for a specific workload: Not Diamond trains custom routers from a customer's own uploaded, scored examples, and the same approach powers OpenRouter's "Auto" mode. Cognition's Devin Fusion is a concrete instance of the mechanism working: running on Fable 5, it can beat Opus 4.8 on cost per task not because Fable is cheaper, but because stronger delegation and judgment mean fewer wasted actions — in 81% of sampled Fable-led runs, the lead model never makes a code edit itself (per AINews, relaying an independent coding-agent index analysis). Cognition's September Fusion data adds the sidekick side: replacing a small sidekick at $0.20 per million tokens with SWE-2 at $0.75 (+275%) under the same lead cut cost per FrontierCode task 2% and raised the score from 62.0 to 63.4, because a stronger sidekick needs fewer review and correction rounds; earlier, swapping Opus 4.8 for Fable 5 as lead cut session cost 9% despite twice the token price. Cognition's rule: evaluate model-harness pairs on price per task, not per token.
 - **Packaged routers lose to a single good model.** Vals AI's Router Index ran six routers at their default settings (OpenRouter Auto Router, Fireworks Nexus Auto with two pools, Ramp Router, the OpenRouter-hosted Jev Router, Sakana Fugu Max) through the Vals Index's roughly 1,250 agentic finance, coding, law and tax tasks. Every router was beaten on both score and cost by at least one single model: the best, Nexus Auto with Sol, scored 60.0% at $1.25 per task against [DeepSeek V4.1 Flash](../models/deepseek-v4-1-flash.md) alone at 61.3% for $0.66. Choosing the best model from each router's own pool in hindsight, within its budget, would have added 8–27 points, so the headroom exists but the products miss it. Vals points to two causes: routers ran models at lower reasoning effort, which hurt most on coding, and Ramp's router gave the final submit step to the cheaper GPT-6 Luna in 131 of 198 Terminal-Bench attempts, which passed 25% of the time against 46% for the stronger model. The narrow cascades under "Decision models for the yes/no steps" below are a different case: one fixed question, a calibrated confidence threshold, and escalation only below it.
 - **Sakana Fugu Max v2 (2026-12-23, own numbers):** a model router behind [Sakana Code](../tools/sakana-code.md) reports 85% on DeepSWE at $0.56 against Gemini 4 Carbon's 79.6% at $6.15, and 72.2% on Terminal-Bench 4.0 at $1.53.
+
+### Hosted endpoints differ for the same open model
+
+- **Accuracy (Artificial Analysis, 100+ serverless endpoints):** nearly 1 in 4 score below a self-hosted reference of the official weights.
+- **Domain gaps (Vals):** overall accuracy was mostly within error, but Kimi K3 scored 60.6% on legal through Baseten against 75.8% on Moonshot's own API, and MiniMax M3 23 points lower through Fireworks than first-party.
+- **Cost and speed:** up to 1.3x cost difference in Vals' test; across 28 DeepSeek V4.1 Flash endpoints about 10x latency and 34x cost spread (as reported).
 
 ### Enterprise routing at scale
 
@@ -40,6 +46,7 @@ Case studies on model routing built as infrastructure rather than a per-call cho
 
 - [2026-12-23] Added Sakana’s Fugu Max v2 router figures.
 - [2026-11-29] Page created, split out of [Cost-aware routing: evidence from practice](cost-aware-routing-evidence.md)'s "Routing as infrastructure" section.
+- [2026-11-07] Added endpoint accuracy, domain gaps and cost spread across providers
 - [2026-11-03] Added Vals AI's Router Index: all six routers tested lose on both score and cost to at least one single model; hindsight selection within budget would add 8–27 points.
 - [2026-10-19] Added ScaleDown as an example of task-specific small models sold as a commodity API (classify, extract, summarize, compress at $0.05 per million input tokens).
 - [2026-10-17] Added decision models (Jev and rivals) as the cheap tier for yes/no agent steps, with a confidence-based escalation result and LangChain's 64% cost cut.
@@ -72,3 +79,8 @@ Case studies on model routing built as infrastructure rather than a per-call cho
 - [Cognition — Introducing Fusion in Devin Desktop & CLI](../sources/articles/cognition-local-fusion-2026-09-11.md)
 - [Vals AI — Vals Router Index](../sources/articles/vals-router-index-2026-11-03.md)
 - [Sakana AI — Sakana Code](../sources/articles/sakana-code-release-2026-12-27.md)
+- [Artificial Analysis — Endpoint Accuracy Index v1.1](../sources/tweets/artificialanlys-2118534967387185476-2026-11-06.md)
+- [Vals thread on the inference provider index](../sources/tweets/valsai-2113745049393787288-2026-10-23.md)
+- [Vals — Inference Provider Index](../sources/articles/vals-inference-provider-index-2026-11-07.md)
+- [Latent Space AINews — endpoint spread and eval news](../sources/newsletters/ainews-openhands-micro1-2026-12-23.md)
+- [Artificial Analysis — Endpoint Accuracy Index methodology](../sources/articles/aa-endpoint-accuracy-methodology-2026-11-06.md)

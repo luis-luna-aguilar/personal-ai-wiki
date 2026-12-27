@@ -15,7 +15,7 @@ METR's report on a high-access evaluation inside Anthropic (12 August to 29 Octo
 
 ## Influenced pages
 
-- [AGI timeline claims](../../trends/agi-timeline-claims.md) — outside measurement of ~2x acceleration at Anthropic
+- [AI acceleration of AI research](../../trends/ai-rd-acceleration.md) — outside measurement of ~2x acceleration at Anthropic
 - [AI governance and policy](../../trends/ai-governance-and-policy.md) — third-party acceleration reporting and the limits redaction puts on it
 
 ## Key claims extracted

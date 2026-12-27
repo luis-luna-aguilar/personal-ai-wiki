@@ -3,8 +3,8 @@ title: AI in mathematics
 type: trend
 domains: [science]
 tags: []
-as_of: 2026-10-15
-sources: [openai-erdos-unit-distance-2026-05, anthropic-riemann-hypothesis-2026-08-11, ainews-navier-stokes-2026-09-09, openai-sharing-ai-progress-in-mathematics-2026-10-06, ainews-openai-722-math-manuscripts-2026-10-07, ainews-openai-math-release-pushback-2026-10-08, cognitioncom-blog-factoring-rsa-260]
+as_of: 2026-11-21
+sources: [openai-erdos-unit-distance-2026-05, anthropic-riemann-hypothesis-2026-08-11, ainews-navier-stokes-2026-09-09, openai-sharing-ai-progress-in-mathematics-2026-10-06, ainews-openai-722-math-manuscripts-2026-10-07, ainews-openai-math-release-pushback-2026-10-08, cognitioncom-blog-factoring-rsa-260, alpoge-riemann-remark-2026-11-20, lean-riemann-verification-2026-11-21]
 ---
 
 # AI in mathematics
@@ -18,6 +18,10 @@ Split out from [AI in Science](ai-in-science.md) because pure-mathematics result
 - **OpenAI disproves the Erdős planar unit-distance conjecture (2026-05-20):** an internal OpenAI general-purpose reasoning model — explicitly not a math-specialized or scaffolded system — disproved the planar unit-distance conjecture Paul Erdős posed in 1946, producing an infinite family of constructions beating the long-assumed "square grid" upper bound (later refined by Princeton's Will Sawin to δ = 0.014). The proof was checked by external mathematicians (Noga Alon, Tim Gowers, Arul Shankar, Jacob Tsimerman), who co-authored a companion paper; Gowers called it "a milestone in AI mathematics... I would have recommended acceptance without any hesitation" for the Annals of Mathematics. OpenAI frames it as the first time AI has autonomously solved a prominent open problem central to a subfield of mathematics, while explicitly cautioning that "expertise becomes more valuable, not less" since humans still choose problems and interpret results. OpenAI discloses no model name, version, run duration, or cost — the "<32 hours / <$1,000 / GPT-5.6" figures that circulated in secondary coverage are unverified speculation, not an OpenAI claim.
 - **Anthropic reports a Riemann Hypothesis bound improvement (2026-08-11):** an unreleased internal research Claude variant, tasked with the Riemann Hypothesis, did not solve the conjecture but improved a longstanding lower bound — the proven share of non-trivial zeta-function zeros known to lie on the critical line rose from 41.6% to 67.2% — reached via large-scale retries and exploration over roughly 31M output tokens rather than a single clean derivation. Engineers and outside commentators (including mathematician @jdlichtman) characterized it as theorem-search progress, not conjecture resolution, and it is not yet independently verified by outside mathematicians the way the Erdős result was.
 - **OpenAI publishes 722 manuscripts from an unreleased model (2026-10-06):** a GitHub repository of results in 372 families, from about 4,000 attempted research problems at roughly three hours of ChatGPT Pro compute each, with Lean formalizations for many proofs. Highlights cited by commentators include a "quasi-Riemann hypothesis", integer multiplication faster than n log n, and a 3D elastic inverse problem open since 1994; about 20% are disproofs or counterexamples. Within two days three papers were withdrawn and 14 revised, and the Association for Human Mathematics urged mathematicians to stop working with OpenAI. OpenAI then pledged $5M to a Simons Foundation initiative to help mathematicians examine AI-produced results.
+
+### Claimed proofs of major problems
+
+The November and December claims (Riemann and Generalized Riemann Hypothesis, VP ≠ VNP, matrix multiplication exponent, BSD rank) are on [AI-claimed proofs of major open problems](ai-math-claimed-proofs.md). The August Riemann bound below was superseded by the 2026-11-20 full-proof claim.
 
 ### Verification and formalization
 
@@ -38,6 +42,7 @@ The Erdős and Riemann results share a pattern worth watching: both come from *g
 ## Recent changes
 
 - [2026-11-23] Verification and formalization (Tao's "proof indigestion", Anthropic's Fermat's Last Theorem formalization, dedicated math tooling) split out to a new page, [AI math verification](ai-math-verification.md), at the user's request.
+- [2026-11-21] Full Riemann Hypothesis proof claim and later claims tracked on a new page, AI-claimed proofs of major open problems
 - [2026-10-15] OpenAI adds $5M for a Simons Foundation initiative to help mathematicians examine and build on AI-produced results, including its 722-manuscript release.
 - [2026-10-06] OpenAI releases 722 math manuscripts from an unreleased internal model (about 3 hours of ChatGPT Pro compute per result); within two days 3 were withdrawn and 14 revised, and the Association for Human Mathematics urged mathematicians to stop working with OpenAI.
 - [2026-09-09] A Cognition Devin swarm rebuilt CADO-NFS for GPUs and factored RSA-260 (about 15.6 days wall time) and 2^1277−1 (C385, an SNFS record per Cognition); first computational-number-theory case on the page.
@@ -56,3 +61,5 @@ The Erdős and Riemann results share a pattern worth watching: both come from *g
 - [AINews — OpenAI releases 722 math manuscripts](../sources/newsletters/ainews-openai-722-math-manuscripts-2026-10-07.md)
 - [AINews — pushback on OpenAI's math release](../sources/newsletters/ainews-openai-math-release-pushback-2026-10-08.md)
 - [Cognition — Factoring RSA-260](../sources/articles/cognitioncom-blog-factoring-rsa-260.md)
+- [Levent Alpöge — Remark on the Riemann Hypothesis proof](../sources/papers/alpoge-riemann-remark-2026-11-20.md)
+- [Lean FRO and Mathlib Initiative — Lean verification of the Riemann Hypothesis](../sources/articles/lean-riemann-verification-2026-11-21.md)

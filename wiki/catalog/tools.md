@@ -126,7 +126,7 @@ Tools and products built on top of models. One page per tool.
 - [tools/gemini](../tools/gemini.md) — Gemini umbrella page covering Google's assistant surfaces, enterprise agent platform, artifact generation, computer use, and managed-agent API primitives; Gemini 4 lineup (Carbon, Argon, Neon, Hydrogen) and Antigravity Orchestrator; Gemini Helium, Gemini Live and Transcribe; AI Ultra in outside coding agents, Jules wind-down *(as_of: 2026-12-21)*
 - [tools/gemini-enterprise-agent-platform](../tools/gemini-enterprise-agent-platform.md) — Google's enterprise agent platform (replaces Vertex AI) and Gemini API managed agents *(as_of: 2026-07-08)*
 - [tools/glean](../tools/glean.md) — enterprise AI co-worker platform; three-tier model routing, Waldo pre-model filtering layer, ~4x cost-efficiency claim vs Claude Cowork *(as_of: 2026-08-18)*
-- [tools/meta-muse](../tools/meta-muse.md) — Meta's consumer personal AI agent, launched 2026-09-08; Connect added voice/video, Muse Mail, Mac computer use and 1,500+ connectors; moving to Muse Wonder; isolated-VM/Sentinel security; pays via Stripe Link Agent Wallet *(as_of: 2026-11-20)*
+- [tools/meta-muse](../tools/meta-muse.md) — Meta's consumer personal AI agent, launched 2026-09-08; Connect added voice/video, Muse Mail, Mac computer use and 1,500+ connectors; moving to Muse Wonder; isolated-VM/Sentinel security; pays via Stripe Link Agent Wallet *(as_of: 2026-12-17)*
 - [tools/microsoft-copilot](../tools/microsoft-copilot.md) — Microsoft's assistant surface across Microsoft 365; one Copilot app (Home, Code, Autopilot) since September 2026, with named, persistent Autopilot agents in the org chart; full Office apps inside Copilot and Copilot Workspaces since Ignite (November 2026) *(as_of: 2026-12-04)*
 - [tools/siri-ai](../tools/siri-ai.md) — Apple's Siri acting inside apps through App Intents (developer preview) *(as_of: 2026-11-08)*
 
@@ -159,10 +159,10 @@ Tools and products built on top of models. One page per tool.
 
 - [tools/dream-machine](../tools/dream-machine.md) — Luma's generative-video surface for creation and editing workflows *(as_of: 2026-04-22)*
 - [tools/flux-3](../tools/flux-3.md) — Black Forest Labs image and video family: FLUX 3 Image Klein (open), 3.1 Image and Video, mimic robotics acquisition *(as_of: 2026-12-10)*
-- [tools/runway](../tools/runway.md) — generative-video company moving from editing (Aleph 2.0) into real-time world models (GWM Worlds 2, interface world model) and robotics simulation (GWM Robotics) *(as_of: 2026-09-25)*
+- [tools/runway](../tools/runway.md) — generative-video company moving from editing (Aleph 2.0) into real-time world models (GWM Worlds 2, interface world model) and robotics simulation (GWM Robotics) *(as_of: 2026-11-18)*
 - [tools/seedance-2-5](../tools/seedance-2-5.md) — ByteDance Seed's multimodal audio-video generation product, current version (successor to Seedance 2.0); animates faces in ElevenLabs' Chimera template *(as_of: 2026-10-21)*
 - [tools/muse-video](../tools/muse-video.md) — Meta Muse Video 2 and Muse Image 2: 30 s clips, per-second API price *(as_of: 2026-12-17)*
-- [tools/seedance-2-6](../tools/seedance-2-6.md) — ByteDance video model in flagship and Flash versions; follows Seedance 2.5 *(as_of: 2026-12-19)*
+- [tools/seedance-2-6](../tools/seedance-2-6.md) — ByteDance video model in flagship and Flash versions; follows Seedance 2.5 *(as_of: 2026-12-23)*
 
 ### Legal ai
 

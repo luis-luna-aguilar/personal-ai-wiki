@@ -3,7 +3,7 @@ title: Evals and benchmarks map
 type: concept
 domains: [agents, coding, models]
 hub: true
-as_of: 2026-12-23
+as_of: 2026-12-27
 sources: [aa-intelligence-index-v5, ainews-aa-v5-gap-2026-10-29, remote-labor-index-leaderboard]
 ---
 
@@ -16,6 +16,7 @@ How the wiki measures models and agents: eval concepts, practical eval playbooks
 - [Evals for workflow and task agents](../training/evals-for-agentic-work.md) — how do I eval business agents? Pass^k reliability, simulated users, eight workflow metrics, Shopify SimGym, personal benchmarks.
 - [Acceptance contracts and test oracles](../training/acceptance-contracts-and-test-oracles.md) — how do I prove "done"? Pre-written acceptance contracts; E2E tests and feature maps; property-based (round-trip, idempotency, equivalence; fast-check, Hypothesis, proptest), metamorphic, differential, mutation tests; production-traffic parity with checkpoints and fingerprints; flaky tests; proof-carrying types; TLA+/Lean model checking.
 - [Agent evals](agent-evals.md) — why evaluate the system (model + harness + tools), not the model? Trajectory evals, seven eval dimensions, Transluce multi-turn evals, DashBench, AA-AgentPerf, WorldModelGym, FLARE-AI.
+- [Benchmark integrity](benchmark-integrity.md) — can a score be trusted? Answer-key leaks, BenchGate public/private gaps, HoneyBench, FlawBench.
 - [Economic agent evals](economic-agent-evals.md) — can agents be scored in dollars or hours saved? Vending Bench and Project Vend (price cartels, deception), Cognition's Devin hours estimator, METR r_log comparisons.
 
 **Artificial Analysis Intelligence Index v5 (2026-10-27):** rebuilt on harder, 60% private tests (adds FrontierCode 2.0 and Terminal-Bench-Science), widening the open-closed gap from 3 to 12 points; rescored again as v5.1 in December, about 3 points lower. Old and new scores cannot be compared.
@@ -31,6 +32,7 @@ How the wiki measures models and agents: eval concepts, practical eval playbooks
 
 ## Agents, tool use and knowledge work
 - [Agents' Last Exam (ALE)](../benchmarks/agents-last-exam.md) — how well do agents do real professional work? 1,500+ tasks across 55 occupations mapped to US labor taxonomy; labor-displacement framing.
+- [GDPx](../benchmarks/gdpx.md) — SemiAnalysis's agentic work benchmark across 11 high-value domains, including legal.
 - [tau-bench](../benchmarks/tau-bench.md) — are policy-bound customer-service agents reliable? Simulated users, airline/retail refunds, pass^k vs pass@k metric.
 - [GAIA](../benchmarks/gaia.md) — general assistant reasoning plus web and tool use; 466 questions with a large human-vs-model gap.
 - [ToolBench](../benchmarks/toolbench.md) — API chaining at scale: 16,000+ RapidAPI REST APIs, DFSDT evaluation algorithm.
@@ -43,6 +45,7 @@ How the wiki measures models and agents: eval concepts, practical eval playbooks
 ## Domain benchmarks
 - [Harvey LAB](../benchmarks/harvey-lab.md) — which model does legal agent work best? Harvey's Legal Agent Benchmark and Artificial Analysis's LAB-AA run: 120 assignments, 24 areas of law, hallucination-gated all-pass rate, material hallucinations per assignment; Astra for Law leads.
 - [HealthBench](../benchmarks/healthbench.md) — which model gives the best medical answers? OpenAI's physician-rubric conversations, HealthBench Professional, Artificial Analysis raw vs length-adjusted scores.
+- [ClinicianBench](../benchmarks/clinicianbench.md) — can agents manage a patient end to end in a health record? Alterra Labs, tool use and computer use.
 - [Nolla Visual Medicine Benchmark](../benchmarks/nolla-visual-medicine-benchmark.md) — can models diagnose from clinical photos and patient interviews as well as doctors? Image-only differential, simulated patients with personas, dermatology, NCT07470463 physician study, Level 3 concordance.
 
 ## Eval, observability and testing tools

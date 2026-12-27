@@ -11,7 +11,7 @@ as_of: 2026-12-27
 How agents are built and run: the harness around the model, loop and multi-agent patterns, context handling, runtimes, protocols, and the tools that package them. Start here for "how do I build or improve an agent?" questions. For which agent products lead, use [State of Agents](../state-of/agents.md) and [State of Coding](../state-of/coding.md); for memory, knowledge bases and company brains, use the [Knowledge architectures](knowledge-architectures.md) hub; for how models work inside, use the [Model research map](model-research-map.md).
 
 ## Harness design and improvement
-- [Harness (agent)](harness.md) — what wraps a model to make an agent: tools, control layer, permissions, live-run recovery, Effective Feedback Compute, Lilian Weng's harness-engineering essay.
+- [Harness (agent)](harness.md) — what wraps a model to make an agent: tools, control layer, permissions, live-run recovery, Effective Feedback Compute, Lilian Weng's harness-engineering essay. [Design rules](harness-design-principles.md).
 - [Harness vs model](harness-vs-model.md) — does the harness or the model move scores more? SWE-bench Pro harness spread, harness adapters, Harvey/Baseten RLM, whatmodel.sh, model-harness fit.
 - [Harness-model co-evolution](harness-model-co-evolution.md) — will models absorb the harness? Train → absorb → shed cycle, Hugging Face multi-harness RL proxy.
 - [Harness cost](harness-cost.md) — what does the harness do to the bill? HarnessTax paper and Arena study, Claude Code vs Pi, Baseten, system-prompt sizes.

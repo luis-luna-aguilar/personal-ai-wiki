@@ -3,8 +3,8 @@ title: Harness (agent)
 type: concept
 domains: [agents]
 tags: [agentic]
-as_of: 2026-09-09
-sources: [agentic-thinking-lin, langchain-better-harness, openai-agents-sdk-evolution, notion-token-town, ainews-openclaw-2026-04-18, garrytan-confusion-protocol, matt-pocock-ddd-adr, harness-engineering-patterns, claude-code-leak-architecture, harness-engineering-early-april, skills-and-plugin-packaging-late-march, harness-engineering-march, harness-debate-march, shopify-latent-space-april-2026, agent-infrastructure-harness-2026-05-01, mattpocock-dictionary-of-ai-coding, model-harness-fit-2026-05-13, gas-city-software-factory-2026-05, cloudflare-glasswing-2026-05, loopcraft-june-2026, aiewf-loops-debate-2026-07-03, autoresearch-agent-recipes-2026-07, claude-tag-slack-agent-2026-06, gray-swan-ai-security-2026-06, effective-feedback-compute-harness-2026-05, code-as-agent-harness-paper, aiewf-2026-five-trends-latentspace, zawinskis-law-multiagents-2026-08-08, flue-2-react-for-agents-2026-08-15, ainews-poolside-nvidia-2026-08-21, engineering-team-cost-of-codex-2026-08-19, ainews-openai-agi-bar-2026-08-28, ainews-openai-shuts-off-cursor-2026-08-29, primeintellect-prime-agent-2026-08-05, ainews-fal-h3-max-live-2026-09-01, ainews-muse-spark-13-2026-09-03, every-folder-is-the-agent-2026-09-04, ainews-navier-stokes-2026-09-09]
+as_of: 2026-11-25
+sources: [agentic-thinking-lin, langchain-better-harness, openai-agents-sdk-evolution, notion-token-town, ainews-openclaw-2026-04-18, garrytan-confusion-protocol, matt-pocock-ddd-adr, harness-engineering-patterns, claude-code-leak-architecture, harness-engineering-early-april, skills-and-plugin-packaging-late-march, harness-engineering-march, harness-debate-march, shopify-latent-space-april-2026, agent-infrastructure-harness-2026-05-01, mattpocock-dictionary-of-ai-coding, model-harness-fit-2026-05-13, gas-city-software-factory-2026-05, cloudflare-glasswing-2026-05, loopcraft-june-2026, aiewf-loops-debate-2026-07-03, autoresearch-agent-recipes-2026-07, claude-tag-slack-agent-2026-06, gray-swan-ai-security-2026-06, effective-feedback-compute-harness-2026-05, code-as-agent-harness-paper, aiewf-2026-five-trends-latentspace, zawinskis-law-multiagents-2026-08-08, flue-2-react-for-agents-2026-08-15, ainews-poolside-nvidia-2026-08-21, engineering-team-cost-of-codex-2026-08-19, ainews-openai-agi-bar-2026-08-28, ainews-openai-shuts-off-cursor-2026-08-29, primeintellect-prime-agent-2026-08-05, ainews-fal-h3-max-live-2026-09-01, ainews-muse-spark-13-2026-09-03, every-folder-is-the-agent-2026-09-04, ainews-navier-stokes-2026-09-09, latent-p-ainews-riemann-hypothesis-proved-twice-independentl-2026-11-21, 2026-11-25-latent-news-gemini-4-neon-marks-gdm-s-full-return-as-a-frontier-lab, harnesses-compositional-generalizers-2026-11-20, a1zhang-2123774098241147225-2026-11-20, dair-ai-2125230967833190632-2026-11-24]
 ---
 
 # Harness (agent)
@@ -44,20 +44,9 @@ Operating patterns built on a harness (ambiguity gates, scoped context, failure-
 - **Layered memory** keeps durable knowledge, topic files, and live-session context separate instead of forcing everything into one rolling transcript.
 - **Repo-state awareness** gives the agent current branch, recent commits, and file-level state so it acts on the real workspace instead of a stale abstract summary.
 
-### Reliability, review, security, and measurement
+### Reliability and design principles
 
-- **Permission boundaries** stay explicit. Good harnesses make it legible when the agent is allowed to act, when it must ask, and where risky execution is isolated.
-- **Cache-efficient subagent parallelism** lets worker agents inherit enough shared context to be useful without rebuilding the full setup cost every time.
-- **Critique loops and multi-model review** over flat parallel dispatch: a generator, a separate critic model, and a redo pass beat equivalent compute spent on parallel independent agents (Shopify, at scale; slower but more reliable where correctness is checkable). Sending the same code to Claude, Codex, and Kimi in parallel finds different bugs than running one model three times, at higher parallel token spend.
-- **CI/CD as part of the harness boundary**: at high agent throughput (e.g. 30% MoM PR growth), deployment and verification become the bottleneck, so harness design must cover the downstream pipeline, not only the generation loop.
-- **Measure effective feedback, not only activity.** Token counts, tool counts, and trace length are weak proxies; Effective Feedback Compute argues the useful signal is whether the harness gives the model actionable feedback that improves the next step.
-- **Security boundary as harness boundary.** Tool-using agents read untrusted content, hold private context, and take actions, so a production harness must define identity, permissions, data-exfiltration boundaries, guardrails, red-team tests, and audit trails as part of the architecture — see [Prompt injection](prompt-injection.md).
-
-### Design principles
-
-- **Model neutrality by design.** Make the model a configurable parameter, not a hardcoded dependency: routing, context packaging, and evaluation live in the harness layer, not in model-specific prompt tricks. The evaluation layer can be decoupled too; see [Agent improvement loop](agent-improvement-loop.md) for LangSmith Engine. See [Agent Labs vs Model Labs](agent-labs-vs-model-labs.md) for the moat argument.
-- **Code as the operational substrate, not just output.** A May 2026 survey ("Code as Agent Harness," arXiv:2605.18747) frames code as the shared medium connecting agent reasoning, acting, and environment modeling, not merely the agent's output. It organizes harness design in three layers: the code interface linking reasoning/action/environment; harness mechanisms (planning, memory, tool use, feedback-driven control); and scaling to multi-agent settings, where shared code artifacts support coordination, review, and verification.
-- **Runtime, fleet, and distribution concerns** (managed-agent platforms, isolates vs containers, LLM proxies, enterprise MCP auth, agent-friendly CLIs, cookbooks and plugin packaging) are on [Agent runtime platforms](agent-runtime-platforms.md).
+Permission boundaries, critique loops, feedback measurement, the security boundary and model neutrality are on [harness design principles](harness-design-principles.md).
 
 ### Self-modifying and recursive harnesses
 
@@ -79,8 +68,13 @@ Context-editing research lives on [Context editing](context-editing.md) and skil
 - The term has no single agreed definition across the field. Some sources use it narrowly (just the prompt + tool config); others include the full execution environment and orchestration layer.
 - This page reflects the broader definition, consistent with [Lin's essay](../sources/articles/agentic-thinking-lin.md) and [LangChain's Better-Harness](../sources/tweets/langchain-better-harness.md) framing.
 
+## Harnesses help models reach longer tasks
+
+An MIT CSAIL paper argues that sub-agents, context offloading and programmatic tool calls keep each model call close to what it was trained on: RL on short tasks then generalizes to tasks 2-64x longer, and training individual calls on synthetic tasks improved Qwen3.8-27B by 26.9% on long-context work (as reported).
+
 ## Recent changes
 
+- [2026-11-25] Added MIT CSAIL result on harness-driven generalisation to longer tasks
 - [2026-10-19] Moved JIT-Agent and Prime Agent to [Automated harness optimization](automated-harness-optimization.md); model-harness fit and model-specific profiles to [Harness vs model](harness-vs-model.md); the OpenAI Agents SDK example, deployment-manifest implementations, and org-embedded identity to [Agent runtime platforms](agent-runtime-platforms.md); CommerceAgentBench to [Agent evals](agent-evals.md).
 - [2026-10-19] Split runtime, fleet, and distribution material (tooling/fleet and managed-platform subsections, Cloudflare isolates, cloud-resident agents, late-March packaging) out to [Agent runtime platforms](agent-runtime-platforms.md); moved the skill-wiki and context-editing research to [Agent memory](agent-memory.md), Skill Lift, T3 Code's instruction-file result, and the Retrieval-Invoked Actual-Use Effect to [Agent skill methodology](../training/agent-skill-methodology.md), and the Harvey + Baseten harness-swap numbers, openJiuwen's fixed-model result, and FSM trace induction to [Harness vs model](harness-vs-model.md); trimmed "Why it matters", gave the Claude Platform GA fact a body home on Agent runtime platforms, and folded LangChain's deepagents primitives into the deployment-manifest bullet.
 - [2026-10-19] Split the self-modifying harness bullet (Headlong, exo), "Harness continual learning", and the HarnessDev finding out to [Automated harness optimization](automated-harness-optimization.md), which also takes the new Harness² material.
@@ -90,7 +84,6 @@ Context-editing research lives on [Context editing](context-editing.md) and skil
 - [2026-08-29] Added Google's skill-wiki ablation result (wiki carries most of the gain; skills transfer cross-model-family), T3 Code's agents.md/claude.md fine-tuning result, Google's AGY harness patterns, and the cloud-resident-agent shift (Claude Code `/resume`, Kimi Code Remote Control, OpenAI appshots, Ollama-hosted GLM-5.3-Flash backend); also added JIT-Agent, FSM trace induction, Hermes Agent's real-Chrome-profile browsing, Claude Managed Agents + Vercel Chat SDK cookbook, and CommerceAgentBench.
 - [2026-08-25] Added NVIDIA's Skill Lift metric, two self-modifying agent harnesses (Headlong, exo), a single-harness-standardization position paper, and Anthropic's enterprise-managed MCP connector auth.
 - [2026-08-21] Added DeepSeek Harness (DSH)/Cordis and TrueFoundry's open-source TrueForge as new harness-as-competitive-layer examples; Claude Platform reaches GA for computer use, browser tool, Skills API, and Files API, plus an AG-UI adapter; added harness continual learning (guarded harness evolution) as a new harness-research finding; added OpenAI's Joe Gershenson on harnesses simplifying as models improve, and a solo builder's specialist-Codex-agent-roster example.
-- [2026-08-15] Flue 2 (Fred Schott, Astro creator) launched as a second concrete "harness is foundational, not a feature" framework alongside eve — React-style Agent Hooks that let an agent re-render its own tools/state on every turn.
 
 ## Related
 
@@ -143,3 +136,8 @@ Context-editing research lives on [Context editing](context-editing.md) and skil
 - [AINews — OpenAI to reach AGI bar by end-2026](../sources/newsletters/ainews-openai-agi-bar-2026-08-28.md)
 - [AINews — OpenAI shuts off Cursor](../sources/newsletters/ainews-openai-shuts-off-cursor-2026-08-29.md)
 - [Prime Intellect — Introducing Prime Agent](../sources/tweets/primeintellect-prime-agent-2026-08-05.md)
+- [Latent Space AINews — time horizons and Riemann coverage](../sources/newsletters/latent-p-ainews-riemann-hypothesis-proved-twice-independentl-2026-11-21.md)
+- [Latent Space AINews — Gemini 4 Neon and harness generalization](../sources/newsletters/2026-11-25-latent-news-gemini-4-neon-marks-gdm-s-full-return-as-a-frontier-lab.md)
+- [Language model harnesses can be compositional generalizers (paper)](../sources/papers/harnesses-compositional-generalizers-2026-11-20.md)
+- [Alex Zhang on harness generalization](../sources/tweets/a1zhang-2123774098241147225-2026-11-20.md)
+- [DAIR.AI on harness generalization](../sources/tweets/dair-ai-2125230967833190632-2026-11-24.md)

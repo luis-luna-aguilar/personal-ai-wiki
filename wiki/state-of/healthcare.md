@@ -3,7 +3,7 @@ title: State of Healthcare
 type: state-of
 domains: [healthcare]
 tags: []
-as_of: 2026-12-03
+as_of: 2026-12-16
 sources: [legacy-ai-tools-roadmap-xlsx, dragon-copilot-launch, hippocratic-ai-homepage, tempus-homepage, zocdoc-zo, open-evidence-homepage, konko-kora-homepage, elevenlabs-scribe, 2026-06-16-metalearn-mystery-fatigue-ai, midjourney-medical-scanner-2026-06, ai-healthcare-triage-doctronic-2026-05, mistral-document-ai, bfl-flux-3-2026-07-24, ainews-spacexai-grok-46-and-grok-bot-2026-08-13, lion-ai-meddecider-27b, maziyarpanahi-openmed, artificial-analysis-healthbench-2026-11, ainews-healthbench-leaderboards-2026-10-21, nolla-visual-medicine-benchmark, openai-chatgpt-for-healthcare-2026-11-16, openai-computer-use-healthcare-2026-11-16, medgemma-2-launch, ainews-mai-transcribe-medgemma-2026-12-04]
 ---
 
@@ -23,6 +23,10 @@ Current state of AI in healthcare — clinical documentation, medical knowledge 
 
 - [AI-assisted healthcare triage](../use-cases/ai-assisted-healthcare-triage.md) — prescription-renewal and patient-side self-triage workflows where AI does first-pass recommendation or question generation while clinicians retain final judgment *(as of 2026-05-31)*
 - **Google ResidencyRL** — RL-trained Gemini 3.5 Flash over 49,870 simulated telehealth encounters; diagnostic accuracy under adversarial conditions rose from 81% to 88%, missed red flags down 31%; known only via a secondary summary thread, no primary Google writeup yet *(as of 2026-08-13)*
+
+### Clinical agent benchmarks
+
+- [ClinicianBench](../benchmarks/clinicianbench.md) — GPT-6.3 Astra leads at 47% with tools *(as of 2026-12-16)*
 
 ### Healthcare AI
 
@@ -63,6 +67,7 @@ AI products specialized for extracting, structuring, querying, or reasoning over
 
 ## Recent changes
 
+- [2026-12-16] Added ClinicianBench.
 - [2026-12-03] Added MedGemma 2 open medical models.
 - [2026-11-25] Added the Nolla Visual Medicine Benchmark, the first image-diagnosis benchmark and the first with a physician comparison: Gemini 4 Argon leads photos, Claude Fable 5.2 leads simulated interviews, and specialists inside their own field reportedly still win.
 - [2026-11-24] Added HealthBench, the first medical-knowledge benchmark on the dashboard: Sonnet 5.5 leads the general set and Fable 5.2 the clinician set on Artificial Analysis' length-adjusted scores, and the length adjustment alone moves Opus 5.5 from first to mid-table.
@@ -72,7 +77,6 @@ AI products specialized for extracting, structuring, querying, or reasoning over
 - [2026-08-13] Added Google's ResidencyRL — RL training over simulated telehealth encounters lifted diagnostic accuracy under adversarial conditions from 81% to 88% (secondary source; no primary writeup).
 - [2026-07-22] Health in ChatGPT rolled out in the U.S. — connects Apple Health and medical records, with encryption and training/ad-targeting exclusions for connected health data.
 - [2026-06-18] Midjourney Medical Scanner added as a speculative imaging-infrastructure signal with strong validation and regulatory caveats.
-- [2026-06-16] Added "Patient-side AI" subcategory — frontier models documented to match/exceed PCP visits for ambiguous symptoms (Amy Deng, MetaLearn)
 
 ## Sources
 

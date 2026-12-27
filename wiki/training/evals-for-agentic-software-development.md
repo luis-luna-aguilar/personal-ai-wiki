@@ -1,8 +1,8 @@
 ---
 title: Evals for agentic software development
 type: training
-as_of: 2026-10-19
-sources: [agents-evals-deep-research, qa-tooling-for-software-agents-deep-research, cost-aware-agent-evaluation-2026-04-28, opus-4-7-tokenizer-economics-2026-04-30, agentic-security-tooling-2026-05-13, ai-code-review-eval-integrity-2026-06, dashbench-code-review-understanding-2026-07, crabbox-remote-execution-2026-07, cognition-async-agents-testing-2026-05, lavaee-verification-pyramid-2026-10, tester-army-e2e, spotify-quality-at-higher-velocity-2026-09]
+as_of: 2026-11-09
+sources: [agents-evals-deep-research, qa-tooling-for-software-agents-deep-research, cost-aware-agent-evaluation-2026-04-28, opus-4-7-tokenizer-economics-2026-04-30, agentic-security-tooling-2026-05-13, ai-code-review-eval-integrity-2026-06, dashbench-code-review-understanding-2026-07, crabbox-remote-execution-2026-07, cognition-async-agents-testing-2026-05, lavaee-verification-pyramid-2026-10, tester-army-e2e, spotify-quality-at-higher-velocity-2026-09, limestonehq-2119808229236699466-2026-11-09]
 ---
 
 # Evals for agentic software development
@@ -162,8 +162,13 @@ Write the user scenario in plain steps before the agent starts (log in → open 
 - What is the right threshold for promoting a coding agent from shadow mode to autonomous mode? The research report suggests pass^k thresholds (e.g., 95% over 100 consecutive traces) but these specific numbers are report-normalized and should be calibrated per organization.
 - How do you maintain eval suite coverage when the agent's task distribution shifts over time?
 
+## Check instruction files against the code
+
+In a study of Claude Code and Codex on 40 projects (320 runs), agents followed an outdated CLAUDE.md or AGENTS.md over the code in 90.1% of choices; Codex's rewrites to match the file then failed tests in most cases. One user-level sentence giving existing code precedence moved code-following from 4.2% to 91.4%. Audit instruction files for stale rules and ask agents to report mismatches.
+
 ## Recent changes
 
+- [2026-11-09] Added evidence that stale instruction files override the code
 - [2026-10-20] Split the acceptance contract, expected-value, test-diff-first, and test-integrity guidance and the "Oracles agents can't game" section (with its two entries, 2026-10-14 and 2026-10-19) out to [Acceptance contracts and test oracles](acceptance-contracts-and-test-oracles.md); Lavaee's multi-judge scoring and scenario-driven browser and performance checks (2026-10-14) stay here.
 - [2026-10-19] Added TesterArmy e2e to browser self-verification: agent steps mixed with deterministic assertions, with verified steps replayed without model calls.
 - [2026-10-19] Moved code-review judge calibration (rubrics, reference answers, human audits) to [AI PR and code review](../workflows/ai-pr-code-review.md), folded the AI code review pointer into a renamed "LLM judges as eval scorers" section, and condensed Current guidance where it restated later sections.
@@ -188,3 +193,4 @@ Write the user scenario in plain steps before the agent starts (log in → open 
 - [Agents Write the Code. Your System Has to Prove It. — Alex Lavaee](../sources/tweets/lavaee-verification-pyramid-2026-10.md)
 - [tester-army/e2e GitHub repository](../sources/repos/tester-army-e2e.md)
 - [Spotify Engineering — AI Changed How Spotify Builds](../sources/articles/spotify-quality-at-higher-velocity-2026-09.md)
+- [Limestone Digital thread on stale instruction files (Xu and Wu study)](../sources/tweets/limestonehq-2119808229236699466-2026-11-09.md)

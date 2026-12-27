@@ -4,7 +4,7 @@ type: trend
 domains: [agents, coding]
 tags: [agentic]
 as_of: 2026-12-23
-sources: [ai-adoption-is-management, ramp-ai-adoption-playbook, mckinsey-agentic-org, stanford-labor-june-2026, anthropic-81k-economics, ainews-fable5-june-2026, anthropic-employment-report-2026-10, karpathy-capability-funnel-2026-10-11, every-fde-openings-trueup-2026-11-13, anthropic-working-with-ai-2026-11, adecco-global-workforce-of-the-future-2026, remote-labor-index-leaderboard]
+sources: [ai-adoption-is-management, ramp-ai-adoption-playbook, mckinsey-agentic-org, stanford-labor-june-2026, anthropic-81k-economics, ainews-fable5-june-2026, anthropic-employment-report-2026-10, karpathy-capability-funnel-2026-10-11, every-fde-openings-trueup-2026-11-13, anthropic-working-with-ai-2026-11, adecco-global-workforce-of-the-future-2026, remote-labor-index-leaderboard, deepmind-economics-of-intelligence-2026-10-29, alexolegimas-2115822019518370172-2026-10-29]
 ---
 
 # AI labor-market effects
@@ -46,6 +46,10 @@ What adoption, productivity, and hiring data say about AI's effect on work: how 
 
 McKinsey Global Institute's ten-year US forecast (about 11 million workers changing occupation) is on [AI workforce reallocation to 2035](ai-workforce-reallocation-2035.md).
 
+## A model of the transition (Google DeepMind)
+
+"The Economics of Intelligence" argues economic change depends on agents coordinating, not only on capability, and defines four regimes: minimal AGI, supercompetent AI, supercooperative AI and superintelligence. In the model, crossing the supercooperative threshold causes abrupt jumps in firm concentration, employment and wages. It is theory, not measurement.
+
 ## Related
 
 - [AI workforce reallocation to 2035](ai-workforce-reallocation-2035.md) — the ten-year US forecast
@@ -60,11 +64,11 @@ McKinsey Global Institute's ten-year US forecast (about 11 million workers chang
 - [2026-11-25] Added Anthropic's 58-company customer interviews: two-thirds hiring less, two positions eliminated by automation, nine companies cutting (largely offshore) contractors.
 - [2026-11-19] Added the Adecco Group's 40,500-worker survey: 74% use AI agents at work, AI training participation down to 67%, 96% vs 29% willingness to adapt with and without involvement in work redesign.
 - [2026-11-13] Added TrueUp role data: front-end −51%, iOS −46%, forward-deployed engineer openings 4.6x over a year.
+- [2026-10-29] Added DeepMind economic model of four AGI regimes
 - [2026-10-19] Page created, split out of [Agents reshape organizations](agents-reshape-organizations.md)'s "Adoption, labor, and economic evidence" subsection, which had grown into its own topic.
 - [2026-10-19] Added Anthropic's internal employment report: junior technical hiring share 27% → 9%, within-person productivity gains from coding-agent adoption with no measured quality drop.
 - [2026-10-11] Added Karpathy's capability funnel: ~75% barely touched LLMs, ~20% casual free-tier, ~0.2% professional frontier-agent users, ~5,000 with internal access.
 - [2026-06-16] Stanford 25,000-firm study: AI-exposed early-career workers (22-25) declining 3.8%/yr since 2022; junior software devs and customer service hardest hit; hollow pipeline concern is now data-backed
-- [2026-06-10] Added ALE benchmark: 1,500+ tasks, 55 occupations, 300+ domain experts; top agents 2.6% on hardest tier — measurement of the gap between benchmark coding performance and real occupational task performance
 
 ## Sources
 
@@ -80,3 +84,5 @@ McKinsey Global Institute's ten-year US forecast (about 11 million workers chang
 - [Anthropic — Working with AI (58-company customer interviews)](../sources/articles/anthropic-working-with-ai-2026-11.md)
 - [The Adecco Group — Global Workforce of the Future 2026](../sources/articles/adecco-global-workforce-of-the-future-2026.md)
 - [Scale — Remote Labor Index leaderboard](../sources/articles/remote-labor-index-leaderboard.md)
+- [Google DeepMind Institute — The Economics of Intelligence](../sources/articles/deepmind-economics-of-intelligence-2026-10-29.md)
+- [Alex Imas on The Economics of Intelligence](../sources/tweets/alexolegimas-2115822019518370172-2026-10-29.md)

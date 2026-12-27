@@ -16,7 +16,11 @@ Recap used for decision and Mistral items.
 
 - [Decision models](../../concepts/decision-models.md)
 - [Mistral 5 (Flash and Nano previews)](../../models/mistral-5.md)
+- [AI developer supply chain attacks](../../trends/ai-developer-supply-chain-attacks.md) — malicious model files and weight-edited agent malware
+- [AI in Biology](../../trends/ai-in-biology.md) — Claude Conjectures catalog
 
 ## Key claims extracted
 
 - Salesforce Koa Decisions debuted first on the Decision Index v2.1 at 81.
+- Researchers disclosed breaking Cloudflare Workers tenant isolation and accessing customer memory.
+- The funnel ran from 2.3 million leads to 270 manually curated conjectures, about 0.012%.

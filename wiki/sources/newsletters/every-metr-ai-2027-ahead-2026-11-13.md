@@ -14,7 +14,7 @@ A news item in Every's "Your Attention Is AI's New Bottleneck" issue summarising
 
 ## Influenced pages
 
-- [AGI timeline claims](../../trends/agi-timeline-claims.md) — AI 2027 authors' "five months ahead" reading
+- [AI acceleration of AI research](../../trends/ai-rd-acceleration.md) — AI 2027 authors' "five months ahead" reading
 
 ## Key claims extracted
 

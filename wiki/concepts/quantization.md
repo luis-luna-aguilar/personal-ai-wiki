@@ -3,7 +3,7 @@ title: Quantization
 type: concept
 domains: [models]
 as_of: 2026-11-13
-sources: [ngrok-quantization, local-offline-agents-2026-04-29, gpt-56-raising-concerns-2026-07-15, llama-cpp-v1]
+sources: [ngrok-quantization, local-offline-agents-2026-04-29, gpt-56-raising-concerns-2026-07-15, llama-cpp-v1, artificialanlys-2118534967387185476-2026-11-06]
 ---
 
 # Quantization
@@ -48,9 +48,14 @@ A July 2026 example pushes past standard INT4: PrismML compressed Alibaba's Qwen
 
 `llama.cpp`, the engine behind most local model tools, and `ggml` reached version 1.0: a stable API (35 deprecated functions removed), 150+ model architectures, text-to-speech in the server and a new chat UI. Hugging Face announced Llama desktop apps built on it. SGLang also reached 1.0.
 
+## Hosted endpoints may not serve the reference model
+
+Providers trade accuracy for speed and cost by quantizing, custom kernels and output caps; Artificial Analysis finds nearly 1 in 4 serverless endpoints below the reference. See [routing infrastructure evidence](../training/routing-infrastructure-evidence.md).
+
 ## Recent changes
 
 - [2026-11-13] llama.cpp and ggml 1.0.
+- [2026-11-06] Added endpoint accuracy measurements for hosted open models
 - [2026-07-15] PrismML ships Bonsai 27B, a sub-2-bit quantization of Qwen 3.6 27B claimed to run on an iPhone 17 Pro at 90% of original performance.
 
 ## Sources
@@ -59,3 +64,4 @@ A July 2026 example pushes past standard INT4: PrismML compressed Alibaba's Qwen
 - [Local and offline agents become more credible](../sources/newsletters/local-offline-agents-2026-04-29.md)
 - [The Code — GPT-5.6 is raising concerns (PrismML Bonsai 27B)](../sources/newsletters/gpt-56-raising-concerns-2026-07-15.md)
 - [Hugging Face — llama.cpp 1.0](../sources/articles/llama-cpp-v1.md)
+- [Artificial Analysis — Endpoint Accuracy Index v1.1](../sources/tweets/artificialanlys-2118534967387185476-2026-11-06.md)

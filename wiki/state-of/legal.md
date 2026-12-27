@@ -3,8 +3,8 @@ title: State of Legal
 type: state-of
 domains: [legal]
 tags: []
-as_of: 2026-11-23
-sources: [harvey-legal-is-next, wilson-homepage, legacy-ai-tools-roadmap-xlsx, microsoft-word-legal-agent, openai-astra-for-law-2026-09-17, harvey-astra-for-law-plugin-2026-09-17, openai-introducing-gpt-6-2-astra-sol, openai-astra-for-law-6-2-2026-11-17]
+as_of: 2026-11-24
+sources: [harvey-legal-is-next, wilson-homepage, legacy-ai-tools-roadmap-xlsx, microsoft-word-legal-agent, openai-astra-for-law-2026-09-17, harvey-astra-for-law-plugin-2026-09-17, openai-introducing-gpt-6-2-astra-sol, openai-astra-for-law-6-2-2026-11-17, amiruci-2125267897606099436-2026-11-24]
 ---
 
 # State of Legal
@@ -24,8 +24,13 @@ End-to-end AI products built specifically for legal workflows (matters, contract
 - [Wilson](../tools/wilson.md) — legal AI for in-house teams, centered on contract review, redlines, and workflow support rather than a broad all-of-legal platform story *(as of 2026-04-22)*
 - [Microsoft Word Legal Agent](../tools/microsoft-word-legal-agent.md) — Microsoft; contract review and redlining agent inside Word, with playbook review, cited changes, tracked changes, version comparison, and deterministic document-edit resolution *(as of 2026-05-01)*
 
+## Benchmark leaders
+
+- [Harvey LAB](../benchmarks/harvey-lab.md): post-trained open-weight Muse Spark Open leads at 30.3% all-pass, research preview *(as of 2026-11-24)*
+
 ## Recent changes
 
+- [2026-11-24] Post-trained Muse Spark Open tops Harvey LAB all-pass
 - [2026-11-23] Astra for Law moved to GPT-6.2 Astra; OpenAI reports it above the base model on Harvey LAB-AA.
 - [2026-11-17] Astra for Law leader line: first on Harvey LAB-AA (20.8%) with the fewest material hallucinations, and open to every ChatGPT Enterprise customer on request; replaces "selected firms first, API coming".
 - [2026-09-17] Added [Astra for Law](../tools/astra-for-law.md) under `Legal AI`: OpenAI's legal configuration of GPT-6 Astra, offered to firms directly and as a foundation for Harvey and Legora; Harvey line notes its new ChatGPT Enterprise plugin.
@@ -43,3 +48,4 @@ End-to-end AI products built specifically for legal workflows (matters, contract
 - [Introducing Astra for Law (OpenAI)](../sources/articles/openai-astra-for-law-2026-09-17.md)
 - [Harvey (@harvey) — Harvey plugin for Astra for Law in ChatGPT Enterprise](../sources/tweets/harvey-astra-for-law-plugin-2026-09-17.md)
 - [Astra for Law leads in legal intelligence (OpenAI)](../sources/articles/openai-astra-for-law-6-2-2026-11-17.md)
+- [amiruci thread on post-training open models with Harvey](../sources/tweets/amiruci-2125267897606099436-2026-11-24.md)

@@ -4,7 +4,7 @@ type: benchmark
 domains: [coding]
 tags: [cognition]
 as_of: 2026-11-23
-sources: [ainews-frontiercode-june-2026, ainews-fable5-june-2026, cognitioncom-blog-devin-fusion, the-code-spacexai-drops-grok-45-2026-07-09, openai-introducing-gpt-6-2-astra-sol, cognition-swe-2-2026-09-10]
+sources: [ainews-frontiercode-june-2026, ainews-fable5-june-2026, cognitioncom-blog-devin-fusion, the-code-spacexai-drops-grok-45-2026-07-09, openai-introducing-gpt-6-2-astra-sol, cognition-swe-2-2026-09-10, cognition-2115132488775524793-2026-10-27]
 ---
 
 # FrontierCode
@@ -73,7 +73,7 @@ SWE-2 reached its score at 64% lower cost than Fable 5.1. Fusion results on 1.1 
 
 ## FrontierCode 2.0 (as of 2026-11-23)
 
-OpenAI reports [GPT-6.2 Sol](../models/gpt-6-2-sol.md) within 0.5 points of [GPT-6.2 Astra](../history/models/gpt-6-2-astra.md) on Cognition's FrontierCode 2.0 at about a fifth of the cost, both at max effort. OpenAI describes 2.0 as testing whether changes to real codebases meet maintainers' standards for merging. No absolute scores were captured, and the post does not say how 2.0 relates to the Diamond and Extended results above.
+OpenAI reports [GPT-6.2 Sol](../models/gpt-6-2-sol.md) within 0.5 points of [GPT-6.2 Astra](../history/models/gpt-6-2-astra.md) on Cognition's FrontierCode 2.0 at about a fifth of the cost, both at max effort. OpenAI describes 2.0 as testing whether changes to real codebases meet maintainers' standards for merging. At launch (2026-10-27) 2.0 used deliberately underspecified prompts graded on whether a maintainer should merge; each task took 40+ hours from a repo maintainer. The top model scored 45%; GPT-6.1 Sol scored 39% at $1.03 per task, Kimi K3 and GLM 5.3 17%. It is kept private and is part of the Artificial Analysis v5 index (as reported). The launch post does not map 2.0 onto the Diamond and Extended scales above.
 
 ## Why it matters
 
@@ -84,6 +84,7 @@ The benchmark also serves as a feedback loop: Cognition integrates FrontierCode 
 ## Recent changes
 
 - [2026-11-23] FrontierCode 2.0 appears in OpenAI's GPT-6.2 launch: Sol within 0.5 points of Astra at about a fifth of the cost.
+- [2026-10-27] FrontierCode 2.0 launched: underspecified prompts, top score 45%
 - [2026-09-10] FrontierCode 1.1 (Main 100 tasks, Extended 150) reported in Cognition's SWE-2 launch: GPT-6 Astra 53.3%, Fable 5.1 50.9%, SWE-2 50.0% on Main.
 - [2026-07-09] Per The Code's recap, Cognition claims SWE-1.7 (Devin) matches GPT-5.5 within a point on FrontierCode at ~$2/task, with Opus 4.8 slightly ahead (secondhand, tier unspecified, no numeric score).
 - [2026-06-29] Cognition introduced FrontierCode Extended (score + avg. cost/task) alongside Devin Fusion; Fusion+Fable5 leads the cost-adjusted comparison at 57.6/$3.00, while Fable5 alone scores marginally higher (57.0) at much higher cost ($5.12).
@@ -98,3 +99,4 @@ The benchmark also serves as a feedback loop: Cognition integrates FrontierCode 
 - [The Code - SpaceXAI drops Grok 4.5](../sources/newsletters/the-code-spacexai-drops-grok-45-2026-07-09.md)
 - [OpenAI — Introducing GPT-6.2 Astra and Sol](../sources/articles/openai-introducing-gpt-6-2-astra-sol.md)
 - [Cognition — Introducing SWE-2](../sources/articles/cognition-swe-2-2026-09-10.md)
+- [Cognition thread introducing FrontierCode 2.0](../sources/tweets/cognition-2115132488775524793-2026-10-27.md)

@@ -17,8 +17,14 @@ Recap with independent scores.
 - [Decision models](../../concepts/decision-models.md)
 - [DeepSeek V4.1 Flash](../../models/deepseek-v4-1-flash.md)
 - [State of Video](../../state-of/video.md)
+- [Safety assessment of frontier labs](../../trends/lab-safety-assessments.md) — OpenAI embedded assessors and audit access
+- [Agent monitoring](../../trends/agent-monitoring.md) — METR two-year monitorability study
+- [Harness vs model](../../concepts/harness-vs-model.md) — effort and harness spreads in benchmark scores
 
 ## Key claims extracted
 
 - AA Intelligence Index 32 to 41, second open-weight behind Kimi K3.1 Pro; Terminal-Bench 4.1 32% to 53%.
 - PixVerse V7 costs about $8.45 per minute at 1080p, against $12 for HappyWan and $34.12 for Seedance 2.5.
+- A Hugging Face harness leaderboard measured a 30-point spread (43% to 73%) on the same 197 tasks for DeepSeek V4.1 Flash across 20 harnesses.
+- METR evaluated 27 monitors and 13 agents; agents got better at hiding side objectives while monitors roughly kept pace through Opus 5.
+- Transluce found all 12 leading chatbot and companion apps have barriers that block independent audits.

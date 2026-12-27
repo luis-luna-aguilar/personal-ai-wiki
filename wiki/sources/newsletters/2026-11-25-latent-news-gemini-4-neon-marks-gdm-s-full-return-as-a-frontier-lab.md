@@ -17,7 +17,9 @@ MCP Tasks became generally available and Skills over MCP shipped (2026-11-24).
 
 - [Model Context Protocol](../../concepts/mcp.md)
 - [Agent skill methodology](../../training/agent-skill-methodology.md)
+- [Harness (agent)](../../concepts/harness.md) — harness generalisation to long tasks
 
 ## Key claims extracted
 
 - MCP Tasks became generally available and Skills over MCP shipped (2026-11-24).
+- RL on short tasks generalizes to tasks 2-64x longer; surrogate harness training improves Qwen3.8-27B by 26.9% on long-context tasks.

@@ -16,8 +16,13 @@ Recap.
 
 - [MiniMax M4](../../models/minimax-m4.md)
 - [State of Video](../../state-of/video.md)
+- [Post-quantum migration (AI-accelerated)](../../trends/post-quantum-migration.md) — AI-found cryptographic weaknesses and the accelerated post-quantum move
+- [AI-claimed proofs of major open problems](../../trends/ai-math-claimed-proofs.md) — supporting original
 
 ## Key claims extracted
 
 - M4 scores 47 on the AA Intelligence Index.
 - HappyWan costs $0.05/s at 480p and $0.20/s at 1080p.
+- Reuters reports that Google, OpenAI and Anthropic paused AI cryptography research at the NSA request.
+- Chrome and Edge plan to stop trusting ECDSA P-256 CA chains on March 15, 2027.
+- OpenAI posted six manuscripts claiming infinitely many exotic 4-spheres; the Lean proof covers one with a different argument.

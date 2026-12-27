@@ -18,6 +18,7 @@ Daily recap; used for the security-model and open-weight items.
 - [Open-weight momentum broadens](../../trends/open-weight-momentum-broadens.md)
 - [Seedance 2.6](../../tools/seedance-2-6.md)
 - [State of Video](../../state-of/video.md)
+- [Routing as infrastructure: evidence from practice](../../training/routing-infrastructure-evidence.md) — provider endpoint accuracy, cost and latency spread
 
 ## Key claims extracted
 
@@ -25,3 +26,4 @@ Daily recap; used for the security-model and open-weight items.
 - Artificial Analysis puts Amazon Ergo at 35 and Kimi K3.1 Pro at 43 on index v5.1.
 - Dreamina Seedance 2.6 took #2 on Arena text-to-video, image-to-video and video edit.
 - Dreamina Seedance 2.6 took #2 on Arena text-to-video, image-to-video and video edit.
+- Across 28 DeepSeek V4.1 Flash endpoints latency varies about 10x and cost about 34x.

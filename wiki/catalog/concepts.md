@@ -17,11 +17,11 @@ Ideas and techniques.
 ### Agent design (map: agent-design-map)
 
 - [concepts/a2a](../concepts/a2a.md) — Google protocol for communication and delegation between agents across systems *(as_of: 2026-11-13)*
-- [concepts/agent-answer-engine-optimization](../concepts/agent-answer-engine-optimization.md) — self-serving bias in which tools frontier models recommend, and source-citation behavior differences between labs *(as_of: 2026-09-07)*
+- [concepts/agent-answer-engine-optimization](../concepts/agent-answer-engine-optimization.md) — self-serving bias in which tools frontier models recommend, and source-citation behavior differences between labs *(as_of: 2026-12-24)*
 - [concepts/agent-execution-runtimes](../concepts/agent-execution-runtimes.md) — where agents execute: managed-agent platform primitives, isolates vs containers, bring-your-own-harness microVM runtimes (DigitalOcean), model-lab agent APIs (OpenAI Agents API, Responses background mode, 12-hour cache retention), open vs managed cost (TrueForge, DSH), harness/compute separation, nested agent runs on user-owned VMs (Cua), durable and cloud-native harnesses (Pi Durable, Mecatl) *(as_of: 2026-11-24)*
-- [concepts/agent-improvement-loop](../concepts/agent-improvement-loop.md) — workflow for improving AI agents through traces, evals, autoresearch loops (Cline/Kimi K3 harness run; model-weight and AI-research loops split to concepts/autoresearch-over-models), trace-to-memory feedback, eval-suite hygiene, and production feedback *(as_of: 2026-11-13)*
+- [concepts/agent-improvement-loop](../concepts/agent-improvement-loop.md) — workflow for improving AI agents through traces, evals, autoresearch loops (Cline/Kimi K3 harness run; model-weight and AI-research loops split to concepts/autoresearch-over-models), trace-to-memory feedback, eval-suite hygiene, and production feedback *(as_of: 2026-12-18)*
 - [concepts/agent-labs-vs-model-labs](../concepts/agent-labs-vs-model-labs.md) — Sarah Guo's competitive framing: Agent Labs win on untrainable workflow integration; Model Labs compete on trainable capability *(as_of: 2026-07-02)*
-- [concepts/agent-local-search](../concepts/agent-local-search.md) — local ranked or indexed code and file search for coding agents (sgrep, XERJ, ColGrep-Agent-2B); exact search for names, ranked search for intent *(as_of: 2026-10-13)*
+- [concepts/agent-local-search](../concepts/agent-local-search.md) — local ranked or indexed code and file search for coding agents (sgrep, XERJ, ColGrep-Agent-2B); exact search for names, ranked search for intent *(as_of: 2026-11-13)*
 - [concepts/agent-readable-web](../concepts/agent-readable-web.md) — web and SaaS surfaces designed for machine-readable agent access, including metered agent access for data, APIs, pages, and tools *(as_of: 2026-11-25)*
 - [concepts/agent-runtime-platforms](../concepts/agent-runtime-platforms.md) — infrastructure around the harness: LLM-proxy fleet control, enterprise MCP auth, deployment manifests, org-embedded agent identity, agent-friendly CLIs, plugin/cookbook distribution, cloud-resident agents and local/cloud handoff; execution layer split to agent-execution-runtimes *(as_of: 2026-09-30)*
 - [concepts/agentic-thinking](../concepts/agentic-thinking.md) — proposed successor to reasoning thinking; models that reason in order to act *(as_of: 2026-04-10)*
@@ -33,7 +33,7 @@ Ideas and techniques.
 - [concepts/harness-evolution-research](../concepts/harness-evolution-research.md) — research systems that evolve a fixed model's harness without labels or offline against held-out tasks: label-free Harness², OO-Harness specialized subclasses plus router, Agent S4 evolved computer-use interfaces, guarded evolution, HarnessDev vs human-engineered harnesses *(as_of: 2026-10-20)*
 - [concepts/harness-model-co-evolution](../concepts/harness-model-co-evolution.md) — whether models absorb the harness over time: the train→absorb→shed cycle and its "attention interface" thesis, Hugging Face's multi-harness RL proxy, Alex Zhang's same-loop dissent and Arena's HarnessTax cost gap *(as_of: 2026-10-06)*
 - [concepts/harness-vs-model](../concepts/harness-vs-model.md) — how much of a benchmark score comes from harness choice rather than the model, with SWE-bench Pro/Composio/Harvey RLM/openJiuwen numbers, bash vs typed tool catalogs (Microsoft), OpenAI's computer-use model/harness split, Periodic Labs' same-model 3.8× science harness, whatmodel.sh's lab-vs-independent score gap, and model-harness fit; the co-evolution debate split out *(as_of: 2026-12-23)*
-- [concepts/harness](../concepts/harness.md) — scaffolding around an acting model: prompts, tools, recipes, orchestration, environment, evals, controls, security boundaries, design principles, self-modifying harnesses, and live-run recovery; runtime/platform layer split to agent-runtime-platforms *(as_of: 2026-09-09)*
+- [concepts/harness](../concepts/harness.md) — scaffolding around an acting model: prompts, tools, recipes, orchestration, environment, evals, controls, security boundaries, design principles, self-modifying harnesses, and live-run recovery; runtime/platform layer split to agent-runtime-platforms *(as_of: 2026-11-25)*
 - [concepts/mcp](../concepts/mcp.md) — open protocol for exposing tools, resources, prompts, and compressed SaaS product surfaces to AI hosts and agents *(as_of: 2026-12-08)*
 - [concepts/model-hardware-standard](../concepts/model-hardware-standard.md) — Anthropic's shared specification for AI agents to discover and safely operate programmable lab and factory devices (standard driver, safety-limit reference file, MCP/CLI/code control); research preview with HHMI Janelia, open-source after safety evaluations *(as_of: 2026-08-27)*
 - [concepts/multiplayer-ai](../concepts/multiplayer-ai.md) — teams working with the same AI agents in shared sessions and shared learnings, instead of siloed private chats; five-principle rubric plus implementation considerations, and design lessons from a shared company agent (thread etiquette, connection slots, permissions in code) *(as_of: 2026-12-15)*
@@ -43,7 +43,7 @@ Ideas and techniques.
 
 ### Knowledge and memory (hub: knowledge-architectures)
 
-- [concepts/agent-memory](../concepts/agent-memory.md) — long-term agent memory as a lifecycle system for extraction, dedupe, reconciliation, scoping, retrieval, and stale-fact handling; Cognition's Agent Memory Repo and Devin Dreaming; cross-harness memory (Beacon); Anthropic's memory evals (salience by model generation, purpose-not-rules prompting, dreaming as correction); in-loop context editing split out to concepts/context-editing *(as_of: 2026-11-24)*
+- [concepts/agent-memory](../concepts/agent-memory.md) — long-term agent memory as a lifecycle system for extraction, dedupe, reconciliation, scoping, retrieval, and stale-fact handling; Cognition's Agent Memory Repo and Devin Dreaming; cross-harness memory (Beacon); Anthropic's memory evals (salience by model generation, purpose-not-rules prompting, dreaming as correction); in-loop context editing split out to concepts/context-editing *(as_of: 2026-12-15)*
 - [concepts/company-brain](../concepts/company-brain.md) — per-organization agent system for persistent context, tools, and institutional memory; Lovable, Cloudflare OS, Cerebras, Airbnb Everest, Amp's shared threads, and a 9-implementation survey converge on the same four-function architecture; LangChain's knowledge factory (agent flags plus a curator agent) shows how it is kept current *(as_of: 2026-11-21)*
 - [concepts/knowledge-architectures](../concepts/knowledge-architectures.md) — hub for the knowledge / memory / company-brain / ontology cluster: three-axis matrix and one canonical page per cell; source terms are mapped on the [term map](../concepts/knowledge-term-map.md) *(as_of: 2026-12-10)*
 - [concepts/knowledge-layer](../concepts/knowledge-layer.md) — compiled, maintained context layer between raw sources and agents; also called LLM wiki, second brain (personal scope); operating-rules side kept current by ContextOps; dreamed wikis plus search beat search alone (Anthropic) *(as_of: 2026-12-10)*
@@ -54,8 +54,8 @@ Ideas and techniques.
 
 ### Evals (map: evals-and-benchmarks-map)
 
-- [concepts/agent-evals](../concepts/agent-evals.md) — taxonomy of agent evaluation categories, trajectory-vs-result evaluation, historical replay, infrastructure evals, and cost/variance tracking *(as_of: 2026-09-01)*
-- [concepts/economic-agent-evals](../concepts/economic-agent-evals.md) — dollar-denominated (Vending Bench) and human-hours-equivalent (Cognition/Devin) agent eval methods *(as_of: 2026-07-14)*
+- [concepts/agent-evals](../concepts/agent-evals.md) — taxonomy of agent evaluation categories, trajectory-vs-result evaluation, historical replay, infrastructure evals, and cost/variance tracking *(as_of: 2026-12-04)*
+- [concepts/economic-agent-evals](../concepts/economic-agent-evals.md) — dollar-denominated (Vending Bench) and human-hours-equivalent (Cognition/Devin) agent eval methods *(as_of: 2026-12-08)*
 
 ### Model research (map: model-research-map)
 
@@ -72,3 +72,6 @@ Ideas and techniques.
 ### Security (see state-of/cybersecurity)
 
 - [concepts/slopsquatting](../concepts/slopsquatting.md) — supply-chain attack via LLM-hallucinated package names; 19.7% hallucination rate (USENIX 2025) *(as_of: 2026-04-22)*
+- [concepts/benchmark-integrity](../concepts/benchmark-integrity.md) — leaked answers, broken tasks and reward hacking in agent benchmarks *(as_of: 2026-12-19)*
+- [concepts/harness-design-principles](../concepts/harness-design-principles.md) — harness reliability, security boundary, critique loops, model neutrality *(as_of: 2026-05-21)*
+- [concepts/verifiable-inference](../concepts/verifiable-inference.md) — cryptographic proof of which model served a request *(as_of: 2026-12-17)*

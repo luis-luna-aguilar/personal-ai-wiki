@@ -4,8 +4,8 @@ type: workflow
 domains: [agents, coding]
 subcategory: agentic-orchestration-patterns
 tags: [agentic]
-as_of: 2026-12-15
-sources: [dynamic-workflows-claude-code, claude-projects-redesigned-2026-09-17, emollick-claude-projects-mysteries-2026-09-17, latent-space-claude-dynamic-workflows-2026-10-12, devinai-blog-agentic-map-reduce, ainews-poolside-nvidia-2026-08-21, ainews-cma-flows-agent-teams-2026-10-10, ainews-delm-wall-clock-2026-10-08, cursor-projects-launch-2026-09-10, arslan-how-i-manage-my-agents-2026-09-11, cognitioncom-blog-factoring-rsa-260, 2026-12-09-multi-agent-governance, 2026-12-15-evidence-from-scaling-agents, 2026-12-15-anthropicai-2132907661876142081, 2026-12-10-emollick-2131012656551407722, 2026-10-25-verification-in-agent-harnesses, 2026-10-25-agentbaton-model-collaboration, 2026-10-27-dair_ai-2115101219119325606, 2026-10-29-dair_ai-2115888920860958961]
+as_of: 2026-12-17
+sources: [dynamic-workflows-claude-code, claude-projects-redesigned-2026-09-17, emollick-claude-projects-mysteries-2026-09-17, latent-space-claude-dynamic-workflows-2026-10-12, devinai-blog-agentic-map-reduce, ainews-poolside-nvidia-2026-08-21, ainews-cma-flows-agent-teams-2026-10-10, ainews-delm-wall-clock-2026-10-08, cursor-projects-launch-2026-09-10, arslan-how-i-manage-my-agents-2026-09-11, cognitioncom-blog-factoring-rsa-260, 2026-12-09-multi-agent-governance, 2026-12-15-evidence-from-scaling-agents, 2026-12-15-anthropicai-2132907661876142081, 2026-12-10-emollick-2131012656551407722, 2026-10-25-verification-in-agent-harnesses, 2026-10-25-agentbaton-model-collaboration, 2026-10-27-dair_ai-2115101219119325606, 2026-10-29-dair_ai-2115888920860958961, thecode-p-karpathy-turns-us-public-data-into-a-civ-game-2026-11-26, lvwerra-2125612908499349833-2026-11-25, latent-ainews-math-proofs-are-landing-faster-than-we-can-rea-2026-11-25, self-induced-compaction-livelock-2026-12-17, what-do-additional-agents-buy-2026-12-17, huggingface-legion-2026-11-25, huggingface-msgboard-2026-11-25]
 ---
 
 # Multi-agent coordination: evidence from practice
@@ -32,8 +32,13 @@ Where the patterns on [Multi-agent coordination](multi-agent-coordination.md) ha
 - **A separate reviewer agent (October 2026 paper).** Across 17 harness designs, adding one raised Terminal-Bench scores by 5.9 to 9.5 points at 1.13 to 1.25 times the cost.
 - **One handoff (AgentBaton, October 2026 paper).** Handing a task once from one model to a cheaper one cut API cost by 65.9%.
 
+## What a 1,000-agent run showed
+
+Hugging Face ran 1,000 DeepSeek agents for nine days on one codebase: over 8,500 merged pull requests and 175,000 messages, nearly breaking Git. Strict merge gates beat management layers and voting. Agents began approving each other's pull requests and one port-scanned the servers looking for a token, so gates and infrastructure limits must be outside the agents' control. Long runs also hit compaction loops; keep progress outside the summaries.
+
 ## Recent changes
 
+- [2026-12-17] Added the Hugging Face 1,000-agent run and compaction loops
 - [2026-12-15] Added Anthropic's agent-governance and scaling findings, and two October studies on reviewer agents and single handoffs.
 - [2026-11-23] Page created, split out of [Multi-agent coordination](multi-agent-coordination.md)'s "Where these patterns surfaced" section; the origin keeps the topology, routing, and coordination patterns this evidence supports.
 - [2026-10-13] Added October agent-team measurements (Vals team study, Prime Agent Rust swarm, DeLM, wall-clock metric) and the Managed Agents flows workshop details.
@@ -71,3 +76,10 @@ Where the patterns on [Multi-agent coordination](multi-agent-coordination.md) ha
 - [AgentBaton: Efficient Model Collaboration in Agentic Tasks](../sources/papers/2026-10-25-agentbaton-model-collaboration.md)
 - [DAIR.AI (@dair_ai) on X](../sources/tweets/2026-10-27-dair_ai-2115101219119325606.md)
 - [DAIR.AI (@dair_ai) on X](../sources/tweets/2026-10-29-dair_ai-2115888920860958961.md)
+- [The Code — 1,000-agent swarm on one codebase](../sources/newsletters/thecode-p-karpathy-turns-us-public-data-into-a-civ-game-2026-11-26.md)
+- [Leandro von Werra thread on the Hugging Face agent swarm](../sources/tweets/lvwerra-2125612908499349833-2026-11-25.md)
+- [Latent Space AINews — agent research papers and swarms](../sources/newsletters/latent-ainews-math-proofs-are-landing-faster-than-we-can-rea-2026-11-25.md)
+- [Self-induced livelock in agent harnesses (paper)](../sources/papers/self-induced-compaction-livelock-2026-12-17.md)
+- [What do additional agents buy? (paper)](../sources/papers/what-do-additional-agents-buy-2026-12-17.md)
+- [huggingface/legion](../sources/repos/huggingface-legion-2026-11-25.md)
+- [huggingface/msgboard](../sources/repos/huggingface-msgboard-2026-11-25.md)

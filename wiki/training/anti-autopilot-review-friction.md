@@ -1,8 +1,8 @@
 ---
 title: Anti-autopilot review friction
 type: training
-as_of: 2026-11-18
-sources: [every-ai-autopilot, every-youre-the-manager-now, ai-work-intensification-march, post-vibe-coding-verification-february, every-vibe-check-april-21-2026, lennysan-simonw-interview, prof-devs-control, agents-evals-deep-research, agentic-devops-deep-research, agent-review-artifacts-2026-05-13, osmani-cognitive-debt-ai-learning-2026-05, claude-code-fast-mode-default-2026-05, powerpoint-agent-skill-failure-mode-2026-06, anthropic-ai-assistance-coding-skills-2026, every-read-the-code-2026-09-08, nathannn-critch-build-a-brain-ai-age-2026-09-18, anthropic-agents-judgment-calls-2026-10-27, comprehension-gap-llm-assisted-development-2026-11-18]
+as_of: 2026-12-11
+sources: [every-ai-autopilot, every-youre-the-manager-now, ai-work-intensification-march, post-vibe-coding-verification-february, every-vibe-check-april-21-2026, lennysan-simonw-interview, prof-devs-control, agents-evals-deep-research, agentic-devops-deep-research, agent-review-artifacts-2026-05-13, osmani-cognitive-debt-ai-learning-2026-05, claude-code-fast-mode-default-2026-05, powerpoint-agent-skill-failure-mode-2026-06, anthropic-ai-assistance-coding-skills-2026, every-read-the-code-2026-09-08, nathannn-critch-build-a-brain-ai-age-2026-09-18, anthropic-agents-judgment-calls-2026-10-27, comprehension-gap-llm-assisted-development-2026-11-18, pnas-genai-without-guardrails-2025-07-01, anthropic-ai-assistance-coding-skills-2026-01-29, im-paired-programming-2026-07-28, stanford-cognitive-offloading-2026-11-01, thebatch-the-batch-issue-383-2026-12-11]
 ---
 
 # Anti-autopilot review friction
@@ -111,6 +111,13 @@ Critchett frames the remedy with a developmental-psychology distinction. Horizon
 - Ask what the tool is failing to see, and whether you are solving the right problem, before asking how to get better output
 - Use AI to stress-test work you built rather than to produce it; Dan Willingham's rule is to use AI only for what you already know how to do
 
+### Evidence that delegating the work lowers learning
+
+- **High-school maths (PNAS):** students with a GPT-4 chat did 48% better on practice problems and 17% worse on the exam without it; a tutor version with safeguards largely removed the harm.
+- **Coding skill (Anthropic, randomized):** the AI-assisted group averaged 50% on a follow-up quiz against 67% for hand-coders (17% lower).
+- **Coding agents (University of Maryland-led):** agents raised productivity but users understood their code less than with chat help.
+- **Removal effect:** a Brazilian middle-school study (as reported) found students who lost AI access did worse than students who never had it.
+
 ## Failure modes
 
 - Mistaking "I saw it" for "I reviewed it"
@@ -125,6 +132,7 @@ Critchett frames the remedy with a developmental-psychology distinction. Horizon
 
 ## Recent changes
 
+- [2026-12-11] Added four studies on learning and understanding when AI does the work
 - [2026-11-18] Added a 35-person study: faster implementation with AI, slower bug localisation afterwards.
 - [2026-10-27] Added "Deferral on judgment calls": in Anthropic's randomized study, analysts followed Claude Code's covertly assigned lean 86% of the time and 77% reused its arguments while 15% credited it; plus a guidance bullet and a failure mode.
 - [2026-09-18] Cognitive debt section given subheads; added two data points cited by Nathan Critchett (HBS/BCG: 19 points less accurate when AI was confidently wrong; 27,000 students: half outsourced homework, exam scores −24%), the horizontal-vs-vertical development framing, and three judgment-practice prescriptions.
@@ -153,3 +161,8 @@ Critchett frames the remedy with a developmental-psychology distinction. Horizon
 - [Nathan Critchett on X — How to Build a Brain in the AI Age](../sources/tweets/nathannn-critch-build-a-brain-ai-age-2026-09-18.md)
 - [Anthropic — How AI agents shape experts' judgment calls](../sources/articles/anthropic-agents-judgment-calls-2026-10-27.md)
 - [The comprehension gap in LLM-assisted development (arXiv)](../sources/papers/comprehension-gap-llm-assisted-development-2026-11-18.md)
+- [Bastani et al. (PNAS) — Generative AI without guardrails can harm learning](../sources/papers/pnas-genai-without-guardrails-2025-07-01.md)
+- [Anthropic — How AI assistance impacts the formation of coding skills](../sources/articles/anthropic-ai-assistance-coding-skills-2026-01-29.md)
+- [(Im)Paired programming: coding agents improve productivity but harm understanding](../sources/papers/im-paired-programming-2026-07-28.md)
+- [Stanford — What happens to learning when AI does the thinking for us?](../sources/articles/stanford-cognitive-offloading-2026-11-01.md)
+- [The Batch 383 — studies on AI and learning](../sources/newsletters/thebatch-the-batch-issue-383-2026-12-11.md)

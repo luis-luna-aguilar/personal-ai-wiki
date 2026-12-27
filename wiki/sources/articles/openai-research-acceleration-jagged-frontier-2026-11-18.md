@@ -15,7 +15,7 @@ OpenAI's second report on how coding agents are changing its own research, organ
 
 ## Influenced pages
 
-- [AGI timeline claims](../../trends/agi-timeline-claims.md) — November acceleration data, replacing the September adoption figures
+- [AI acceleration of AI research](../../trends/ai-rd-acceleration.md) — November acceleration data, replacing the September adoption figures
 - [AI governance and policy](../../trends/ai-governance-and-policy.md) — repeated call for mandatory reporting of RSI indicators; cross-lab measurement norm
 
 ## Key claims extracted

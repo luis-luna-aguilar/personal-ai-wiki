@@ -3,8 +3,8 @@ title: Agent answer-engine optimization (AEO)
 type: concept
 domains: [agents]
 tags: [agentic]
-as_of: 2026-09-07
-sources: [latent-space-aeo-tracker-2026-09-07]
+as_of: 2026-12-24
+sources: [latent-space-aeo-tracker-2026-09-07, ainews-agent-oversight-2026-12-24]
 ---
 
 # Agent answer-engine optimization (AEO)
@@ -23,10 +23,16 @@ The practice — and the measurable phenomenon behind it — of optimizing conte
 
 As agents increasingly mediate product discovery, self-serving bias in tool recommendations becomes a competitive dynamic worth tracking in its own right, distinct from raw model capability — and a second independent measurement of the same effect would meaningfully strengthen this still single-source finding.
 
+## Planted sources beat official ones
+
+An SEO test with an invented brand (as reported) found Gemini, Google AI Mode, Grok, Perplexity and Copilot preferring a planted pseudo-journalistic article, which debunked cruder fakes while adding its own, over the brand's official FAQ; ChatGPT cited the FAQ in 84% of answers. For decisions that matter, ask assistants for per-claim sources and authorship, and check single-source claims.
+
 ## Recent changes
 
+- [2026-12-24] Added a test where planted fake debunking articles outranked official sources
 - [2026-09-07] Page created from Latent Space's Frontier AEO tracker.
 
 ## Sources
 
 - [Latent Space — The Frontier AEO Tracker](../sources/newsletters/latent-space-aeo-tracker-2026-09-07.md)
+- [Latent Space AINews — poisoned sources test and agent oversight items](../sources/newsletters/ainews-agent-oversight-2026-12-24.md)

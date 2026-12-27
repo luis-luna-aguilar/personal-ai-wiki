@@ -3,8 +3,8 @@ title: Agent improvement loop
 type: concept
 domains: [agents]
 tags: [agentic]
-as_of: 2026-11-13
-sources: [trace-agent-improvement-loop, langchain-better-harness, cursor-bugbot-learning, self-improving-skills, agents-evals-deep-research, langchain-interrupt-may-2026, autoresearch-agent-recipes-2026-07, agent-memory-systems-layer-2026-06, ainews-eating-finance-aie-nyc-2026-07-29, palantir-autoresearch-fine-tuning-ontology-2026-10-24, latent-space-socher-recursive-2026-09-14, ainews-recursive-flint-2026-10-22, weight-space-programming-takehi-2026-11, cmpnd-dspy-wsp-2026-11-13]
+as_of: 2026-12-18
+sources: [trace-agent-improvement-loop, langchain-better-harness, cursor-bugbot-learning, self-improving-skills, agents-evals-deep-research, langchain-interrupt-may-2026, autoresearch-agent-recipes-2026-07, agent-memory-systems-layer-2026-06, ainews-eating-finance-aie-nyc-2026-07-29, palantir-autoresearch-fine-tuning-ontology-2026-10-24, latent-space-socher-recursive-2026-09-14, ainews-recursive-flint-2026-10-22, weight-space-programming-takehi-2026-11, cmpnd-dspy-wsp-2026-11-13, mlexpert-2026-10-15, google-model-specializer-2026-12-18]
 ---
 
 # Agent improvement loop
@@ -86,6 +86,11 @@ An eval suite that is not actively maintained will betray you. If you run the sa
 
 **The meta-rule:** treat the eval suite as a product, not a one-time artifact — it has a maintenance burden, it goes stale, and it needs active curation to stay useful.
 
+## Agents that specialise models
+
+- **Google Model Specializer** (experimental) tunes models on experts' data: it improved 76% of runs across five tasks (+11.7 points on open-weight, +7.5 on API models), and workflow gates plus an auditor agent cut failures from 14.7% to 5.3% in simulated tests.
+- **MLExpert** (paper): training a model on ML engineering work took it from 37.9% to 72.7% on MLE-Bench Lite, level with Kimi K3 and GLM-5.3 and behind GPT-5.6 Sol (77.3%).
+
 ## Caveats
 
 - This is a conceptual guide from LangChain, not an independent market survey.
@@ -94,6 +99,7 @@ An eval suite that is not actively maintained will betray you. If you run the sa
 
 ## Recent changes
 
+- [2026-12-18] Added Model Specializer and MLExpert
 - [2026-11-29] Split: the autoresearch-over-weights section (Palantir AutoResearch loop, weight-space programming, Recursive and Flint) moved to [Autoresearch over models and AI research](autoresearch-over-models.md), with its three Recent-changes entries; a pointer remains.
 - [2026-10-19] Split the harness-optimization sections (Better-Harness, self-improving skills) out to [Automated harness optimization](automated-harness-optimization.md), which also takes the new Harness² material.
 - [2026-07-29] Added a cross-product autoresearch example: Kimi K3 recursively improved Cline's own harness over 17 hours, Terminal-Bench 77.5%→88.8%, cost $79→$49.8
@@ -131,3 +137,5 @@ An eval suite that is not actively maintained will betray you. If you run the sa
 - [AINews — Flint launch and local serving (2026-10-22)](../sources/newsletters/ainews-recursive-flint-2026-10-22.md)
 - [Sparks of Weight-Space Programming — Takehi, Teoh, Zhang, Khattab](../sources/articles/weight-space-programming-takehi-2026-11.md)
 - [Cmpnd — Weight-Space Programming with DSPy](../sources/articles/cmpnd-dspy-wsp-2026-11-13.md)
+- [MLExpert: autonomous machine learning engineering (paper)](../sources/papers/mlexpert-2026-10-15.md)
+- [Google Research — Model Specializer](../sources/articles/google-model-specializer-2026-12-18.md)

@@ -7,3 +7,7 @@
 ## Archived from current page on 2026-12-27
 
 - [2026-05-31] Doctronic prescription-renewal pilot and patient-side AI self-triage added as healthcare workflow signals.
+
+## Archived from current page on 2026-12-27
+
+- [2026-06-16] Added "Patient-side AI" subcategory — frontier models documented to match/exceed PCP visits for ambiguous symptoms (Amy Deng, MetaLearn)

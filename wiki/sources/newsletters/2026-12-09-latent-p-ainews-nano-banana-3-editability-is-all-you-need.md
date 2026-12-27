@@ -16,7 +16,11 @@ Nano Banana 3 returns 2D segmentation, metric depth and 3D surface normals and t
 ## Influenced pages
 
 - [Nano Banana 3](../../models/nano-banana-3.md)
+- [Post-quantum migration (AI-accelerated)](../../trends/post-quantum-migration.md) — AI-found cryptographic weaknesses and the accelerated post-quantum move
+- [Chain-of-thought monitorability](../../trends/cot-monitorability.md) — looped models in production
 
 ## Key claims extracted
 
 - Nano Banana 3 returns 2D segmentation, metric depth and 3D surface normals and takes up to 14 reference images per request, per the recap.
+- The NYT reportedly says Anthropic models found a weakness in a weaker elliptic-curve variant in October and OpenAI largely replicated it in November, with no quantum computer required.
+- Inkling 2 Mini runs its middle 12 of 24 layers three times; GLM-5.4 loops 28 of 78 layers twice.

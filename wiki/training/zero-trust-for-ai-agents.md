@@ -3,7 +3,7 @@ title: Zero Trust for AI agents
 type: training
 domains: [cybersecurity, agents]
 tags: [agentic]
-as_of: 2026-12-08
+as_of: 2026-12-09
 sources: [anthropic-zero-trust-for-ai-agents-guide, 2026-12-08-workload-authorization-grant, 2026-12-08-claudedevs-2130359349377986909]
 ---
 
@@ -38,6 +38,8 @@ The guide follows OWASP's list of agent threats. Each row names the attack in pl
 | Memory poisoning | Instructions planted in an agent's long-term memory steer the current and every future session | Session and user isolation, integrity checks on retrieval, retention limits, versioned memory |
 | RAG poisoning | Bad data in the document store an agent searches, from poisoned sources, uploads or over-trusted pipelines | Source attribution and integrity checks, shorter retention for unverified content |
 | Shared-context poisoning and memory drift | In multi-tenant systems a new session inherits poisoned context; summaries or peer feedback slowly shift stored knowledge until behavior changes, with no single malicious step | Drift detection on behavioral baselines, quarantine and rollback of memory |
+
+**Poisoned pretraining data:** a tiny share of poisoned documents can plant a code-execution backdoor that survives safety training, so treat the model itself as untrusted and limit what it can execute. See [training-data attacks](../trends/training-data-attacks-and-defences.md).
 
 ## Three maturity tiers
 

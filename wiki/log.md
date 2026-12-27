@@ -860,3 +860,23 @@ grep "^- \[" wiki/log.md | tail -20
 - [2026-12-27] **ingest** | self-driving | 0 pages updated, 1 created
 - [2026-12-27] **lint** | refactor trends/physical-ai-deployment | robot models moved to trends/robot-foundation-models, driving to trends/self-driving
 - [2026-12-27] **lint** | refactor trends/trends-map | physical AI and use-case lines moved to trends/physical-ai-and-use-cases-map
+- [2026-12-27] **ingest** | Frontier lab safety assessments, containment breaks and monitoring | 9 pages updated, 1 created
+- [2026-12-27] **ingest** | Pretraining data, training-data attacks and defences | 8 pages updated, 1 created
+- [2026-12-27] **ingest** | AI vulnerability discovery and post-quantum migration | 6 pages updated, 1 created
+- [2026-12-27] **ingest** | AI acceleration of AI research and pacing metrics | 5 pages updated, 1 created
+- [2026-12-27] **ingest** | Benchmark integrity and new benchmarks | 7 pages updated, 3 created
+- [2026-12-27] **ingest** | Learning and skill effects of AI delegation | 2 pages updated, 0 created
+- [2026-12-27] **ingest** | Formal verification | 2 pages updated, 0 created
+- [2026-12-27] **ingest** | AI mathematics claims and large formalizations | 4 pages updated, 1 created
+- [2026-12-27] **ingest** | Observed model misbehaviour and oversight | 6 pages updated, 1 created
+- [2026-12-27] **ingest** | Agent memory, search engine poisoning and supply chain | 5 pages updated, 0 created
+- [2026-12-27] **ingest** | Sandbox governance and harness research | 6 pages updated, 1 created
+- [2026-12-27] **ingest** | Cost, effort, endpoint and routing evidence | 5 pages updated, 0 created
+- [2026-12-27] **ingest** | Multi-agent and economic agent evidence | 5 pages updated, 0 created
+- [2026-12-27] **ingest** | AI in science, biology and genomics | 5 pages updated, 1 created
+- [2026-12-27] **ingest** | Model tuning, legal, verifiable inference, local models and economics | 9 pages updated, 1 created
+- [2026-12-27] **lint** | refactor trends/ai-in-biology | protein models, genomic language models and virtual cells moved to trends/ai-genomics-and-protein-design
+- [2026-12-27] **lint** | refactor trends/agent-safety-and-alignment-research | training-data attacks and defences moved to trends/training-data-attacks-and-defences
+- [2026-12-27] **lint** | refactor trends/agi-timeline-claims | measured acceleration moved to trends/ai-rd-acceleration
+- [2026-12-27] **lint** | refactor concepts/harness | reliability and design principles moved to concepts/harness-design-principles
+- [2026-12-27] **lint** | refactor workflows/multi-agent-coordination | 1,000-agent run moved to workflows/multi-agent-coordination-evidence

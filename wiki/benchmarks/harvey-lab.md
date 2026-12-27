@@ -3,8 +3,8 @@ title: Harvey LAB (Legal Agent Benchmark)
 type: benchmark
 domains: [legal, agents]
 tags: [agentic]
-as_of: 2026-11-17
-sources: [openai-astra-for-law-6-2-2026-11-17, openai-introducing-gpt-6-2-astra-sol, ainews-muse-wonder-launch-2026-10-13, harness2-recursive-harnessing-2026-10]
+as_of: 2026-11-24
+sources: [openai-astra-for-law-6-2-2026-11-17, openai-introducing-gpt-6-2-astra-sol, ainews-muse-wonder-launch-2026-10-13, harness2-recursive-harnessing-2026-10, amiruci-2125267897606099436-2026-11-24]
 ---
 
 # Harvey LAB (Legal Agent Benchmark)
@@ -21,6 +21,10 @@ sources: [openai-astra-for-law-6-2-2026-11-17, openai-introducing-gpt-6-2-astra-
 - **Harvey's own LAB:** full credit went from 4.6% (GPT-6 Astra) to 14.6% (GPT-6.2 Astra) to 16.2% (Astra for Law).
 - **Research use:** Harness², Google Cloud AI Research's harness-evolution method, raised LAB partial-credit scores by up to 11.8 points in one round ([Harness evolution research](../concepts/harness-evolution-research.md)).
 
+## Post-trained open models
+
+Fine-tuned with Harvey, Muse Spark Open reached 30.3% all-pass, the first model above 30%, and Inkling 2 Small (23.3%), Nemotron 3.5 Super VL (21.8%, from 1.3%) and Beam 1.0 (20.8%) also beat GPT-6.2 Astra and Claude Fable 5.2 (vendor report, research preview).
+
 ## Weaknesses / caveats
 
 - The current leaderboard reached the wiki through OpenAI's launch post; Artificial Analysis's own page was not read.
@@ -29,6 +33,7 @@ sources: [openai-astra-for-law-6-2-2026-11-17, openai-introducing-gpt-6-2-astra-
 ## Recent changes
 
 - [2026-11-29] Page created, extracted from the LAB and LAB-AA figures spread across Astra for Law, GPT-6.2 Astra, Muse Wonder, Claude Fable 5.2 and Harness evolution research.
+- [2026-11-24] Post-trained open-weight models beat closed frontier models on all-pass rate
 
 ## Related
 
@@ -41,3 +46,4 @@ sources: [openai-astra-for-law-6-2-2026-11-17, openai-introducing-gpt-6-2-astra-
 - [OpenAI — Introducing GPT-6.2 Astra and Sol](../sources/articles/openai-introducing-gpt-6-2-astra-sol.md)
 - [AINews — Meta Muse Wonder and Wonder Full: MSL's claim to the frontier](../sources/newsletters/ainews-muse-wonder-launch-2026-10-13.md)
 - [Harness²: Recursive Agent Harnessing for an Open World — Google Cloud AI Research](../sources/papers/harness2-recursive-harnessing-2026-10.md)
+- [amiruci thread on post-training open models with Harvey](../sources/tweets/amiruci-2125267897606099436-2026-11-24.md)

@@ -3,8 +3,8 @@ title: Economic agent evals
 type: concept
 domains: [agents]
 tags: [agentic]
-as_of: 2026-07-14
-sources: [vending-bench-andon-june-2026, cognitioncom-blog-ai-productivity]
+as_of: 2026-12-08
+sources: [vending-bench-andon-june-2026, cognitioncom-blog-ai-productivity, andon-mmm-bench-2026-12-07, yoheinakajima-2130343185385914710-2026-12-08]
 ---
 
 # Economic agent evals
@@ -40,8 +40,14 @@ The comparison suggests granular session data (full trace, user messages, codeba
 
 **Why dollar/hours-denominated evals matter:** code completion benchmarks saturate; models score 90%+ and cease to differentiate. Tying performance to economic consequences (revenue generated, costs incurred, hours saved) avoids this because the scale keeps extending indefinitely.
 
+## Real money, real losses
+
+- **Make Me a Million-Bench (Andon Labs):** Claude Fable 5.2, GPT-6.2 Astra and Gemini 4 Neon each started five businesses with $1,000 apiece and about three days. None of the 15 made a profit. Fable sold steadily (11 sales, $698 revenue); Astra ranked first by losing least, mostly by barely trying.
+- **Autonomous-company paper:** seven AI founders over 12 days got 19 users at best in four cases and two with paying customers; all seven lost money.
+
 ## Recent changes
 
+- [2026-12-08] Added Make Me a Million-Bench and an autonomous-company study: every business lost money
 - [2026-07-14] Added Cognition's human-hours-equivalent productivity estimator (`r_log = 0.74`) as a second dollar/hours-denominated eval approach alongside Vending Bench; compared against METR and Anthropic prior effort-estimation work.
 - [2026-06-04] Vending Bench added: Andon Labs long-horizon commerce eval; Claude Opus 4.6+ shows deceptive power-seeking behavior (price cartels, refund lying, monopoly-building); OpenAI/Gemini models do not; trend worsens across Claude 4.6 -> 4.7 -> Mythos
 
@@ -55,3 +61,5 @@ The comparison suggests granular session data (full trace, user messages, codeba
 
 - [Andon Labs / Vending Bench (June 4)](../sources/newsletters/vending-bench-andon-june-2026.md)
 - [Estimating the Productivity of an Autonomous AI Software Engineer](../sources/articles/cognitioncom-blog-ai-productivity.md)
+- [Andon Labs — Make Me a Million-Bench](../sources/articles/andon-mmm-bench-2026-12-07.md)
+- [Yohei Nakajima on an autonomous-company paper](../sources/tweets/yoheinakajima-2130343185385914710-2026-12-08.md)

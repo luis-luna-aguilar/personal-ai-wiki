@@ -14,7 +14,7 @@ domains: [science]
 Short episode notes with Eric Nguyen (Evo, Evo 2; now Radical Numerics) on genomic language models and biosecurity.
 
 ## Influenced pages
-- [AI in Biology](../../trends/ai-in-biology.md) — new genomic language models and biosecurity section
+- [AI genomics, protein design and virtual cells](../../trends/ai-genomics-and-protein-design.md) — new genomic language models and biosecurity section
 
 ## Key claims extracted
 - Evo-family models were used by an Arc/Stanford team to generate whole phage genomes synthesized into functional viruses

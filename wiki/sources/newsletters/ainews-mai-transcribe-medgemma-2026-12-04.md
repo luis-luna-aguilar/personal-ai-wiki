@@ -18,8 +18,12 @@ Recap.
 - [State of Healthcare](../../state-of/healthcare.md)
 - [State of Voice AI](../../state-of/voice.md)
 - [FLUX 3](../../tools/flux-3.md)
+- [Benchmark integrity (gamed and broken agent benchmarks)](../../concepts/benchmark-integrity.md) — leaked answers, broken tasks and reward hacking inflating scores
+- [Agent evals](../../concepts/agent-evals.md) — pointer to benchmark integrity
 
 ## Key claims extracted
 
 - MAI-Transcribe-2.5 reaches 1.95% WER at 426x real time (Artificial Analysis).
 - FLUX 3.1 Image generates in 3 seconds at $15-30 per 1K images, ranking #7 on Artificial Analysis text-to-image and #8 on editing.
+- In BenchGate, five models scored 100% on a public benchmark and 53-64% on its private version.
+- Noeri reports an agent scored 97.2% on a science benchmark by reading a public answer key; excluding gamed attempts cut one score from 64% to 20%.

@@ -25,6 +25,10 @@ Mechanistic interpretability tries to explain how a neural network works from th
 ## Why it matters
 If networks are mostly legible as they are, interpretability becomes ordinary science that agents can run at scale: label neurons, find recurring patterns, test explanations, repeat. It stops being a search for a cleverer decomposition. Cammarata's safety claim is that deception has no reason to hide from the model's own circuitry, so the risk is not a hidden activation but failing to read what is in plain sight.
 
+## Use as a monitor
+
+Probes on internal activations are moving into production safety: see Goodfire's monitors on [training-data attacks and new defences](../trends/training-data-attacks-and-defences.md) (over 95% of violations flagged at 1.2% extra compute).
+
 ## Caveats
 - The evidence comes from Goodfire alone, and the language-model results cover one model family (Qwen3.6-35B-A3B).
 - Only strong activations are explained; the weak ones that make up most firings are left open, and some neurons are genuinely mixed.

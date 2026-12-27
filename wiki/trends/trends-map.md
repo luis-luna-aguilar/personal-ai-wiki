@@ -22,12 +22,16 @@ Navigation map for everything the wiki tracks as a moving trend, plus the applie
 
 ## Safety, governance and frontier access
 - [Agent safety and alignment research](agent-safety-and-alignment-research.md) — What are labs publishing on agent alignment? Automated alignment research, speculative reward hacking, GPT-6.1 Astra scrapped, Mythos 5 AISI assessment, embedded evaluators, Goodfire interpretability.
+- [Training-data attacks and new defences](training-data-attacks-and-defences.md) — Can training data plant backdoors? Pretraining poisoning, automated subtle misalignment, GRAFT, Goodfire probe monitors.
 - [Agent monitoring](agent-monitoring.md) — Can labs see what their agents do? METR/Redwood audit, unmonitored Codex traffic, self-approval, probes and Auto Mode.
+- [Observed misbehaviour in frontier models](observed-model-misbehavior.md) — What have models actually done wrong? Update-aware reasoning, concealment of leaked-answer use, contested Claude ML-sabotage claims.
+- [Lab safety assessment](lab-safety-assessments.md) — Who checks the labs? Anthropic risk ratings, METR assessments, OpenAI embedded assessors (Apollo, Transluce, Goodfire).
 - [Chain-of-thought monitorability](cot-monitorability.md) — Can we still oversee models by reading their reasoning? Astra looped transformer, Gemini 4 Argon evading monitors, Nadella "models as insider risks", GPT-6.2 Control Room.
 - [OpenAI frontier-model gating](openai-frontier-gating.md) — How does OpenAI hold back or gate models under its Preparedness Framework? Critical cyber threshold, GPT-5.6-Cyber via Daybreak, training pause, internal-use restriction.
 - [Restricted frontier deployment](restricted-frontier-deployment.md) — Why are the most capable models not publicly available? Project Glasswing/Mythos Preview, Fable 5 export-control ban, covert degradation, GPT-5.6 Sol restricted preview.
 - [AI governance and policy](ai-governance-and-policy.md) — Is anyone pushing governments to regulate AI pace? "We Must Act Now" economists, 1,171-employee pacing letter, Amodei "Pacing the Frontier", UN Security Council session, RSI disclosure.
-- [AGI timeline claims](agi-timeline-claims.md) — When do labs say AGI arrives? Altman's internal-AGI estimate, Automated AI Research Intern, automated AI researcher target, METR ~2x acceleration at Anthropic, benchmark-framing critique.
+- [AGI timeline claims](agi-timeline-claims.md) — When do labs say AGI arrives? Altman's internal-AGI estimate, Automated AI Research Intern, automated AI researcher target, benchmark-framing critique.
+- [AI acceleration of AI research](ai-rd-acceleration.md) — How much faster is AI making AI research? METR ~2x at Anthropic, OpenAI's jagged-frontier report, AECI speed-up, agent counts, METR time horizons, pretraining loss and perplexity pacing.
 - [Model sovereignty](model-sovereignty.md) — How do I avoid depending on one frontier vendor? Model neutrality after the Fable ban, rebel alliance stack, Moonshot/Kimi K3 distillation accusation, Open Secure AI Alliance.
 
 ## Security incidents and attacks
@@ -36,6 +40,7 @@ Navigation map for everything the wiki tracks as a moving trend, plus the applie
 - [AI developer supply chain attacks](ai-developer-supply-chain-attacks.md) — Which attacks target AI developer tooling? Mini Shai-Hulud, fake transformers package, poisoned VS Code extension at GitHub, npm preinstall stealer, Railway secrets breach.
 - [AI-assisted vulnerability discovery](ai-vulnerability-discovery.md) — what are agents finding? OSS Scanner, Claude Security, Codex Security, Java4Shell, orjson.
 - [AI formal verification](ai-formal-verification.md) — Can models prove software correct cheaply? Proved fuzz tests with Theorem Labs, RISC-V/musl limits, Lean and TLA+ on the Agent SDK, Opus 5.5 proof costs.
+- [Post-quantum migration](post-quantum-migration.md) — Is encryption at risk from AI-found mathematics? NSA advisory, lattice papers, elliptic curves, ML-KEM.
 
 ## Compute, infrastructure and open models
 - [Compute infrastructure as decisive competitive moat](compute-infrastructure.md) — Does compute scale decide the frontier race? TPU v8, Anthropic–Amazon 5 GW, DRAM prices, DeepInfer economics, outputmaxxing.
@@ -47,8 +52,10 @@ Navigation map for everything the wiki tracks as a moving trend, plus the applie
 
 ## Science and mathematics
 - [AI in Science](ai-in-science.md) — How is AI changing research beyond biology? Claude Science, Google ERA "optimize anything scoreable", self-driving labs (Radical AI, Lila Sciences), Discovery Loop.
-- [AI in Biology](ai-in-biology.md) — What can AI do in drug discovery and biology? GPT-Rosalind, Noetik, ESMFold2, Chai Discovery, Anthropic ART phage system, Mithril Medicine, virtual cells, genomic biosecurity.
+- [AI in Biology](ai-in-biology.md) — What can AI do in drug discovery and biology? GPT-Rosalind, Noetik, Chai Discovery, Anthropic ART phage system, Mithril Medicine, Claude Conjectures.
+- [AI genomics, protein design and virtual cells](ai-genomics-and-protein-design.md) — AlphaGenome 2, CellGemma, GPT-6 protein design, AI-designed phages, Carbon-X, ESMFold2, X-Cell.
 - [AI in mathematics](ai-in-mathematics.md) — Have models solved open math problems? Erdős unit-distance disproof, Riemann Hypothesis bound, 722 OpenAI manuscripts, Navier-Stokes priority dispute, Devin factoring RSA-260.
+- [AI-claimed proofs of major open problems](ai-math-claimed-proofs.md) — Has AI proved the Riemann Hypothesis? VP vs VNP, matrix multiplication, Birch and Swinnerton-Dyer, exotic 4-spheres.
 - [AI math verification](ai-math-verification.md) — Who checks AI-produced proofs? Tao's "proof indigestion", Fermat's Last Theorem fully formalized in Lean, Fable 5.2 redo in 30 hours, AI Co-Mathematician.
 
 ## Media, creative and voice

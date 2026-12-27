@@ -4,8 +4,8 @@ type: workflow
 domains: [agents, coding]
 subcategory: agentic-orchestration-patterns
 tags: [agentic]
-as_of: 2026-11-18
-sources: [googlecloudtech-adk-2-orchestration-patterns, devinai-blog-agentic-map-reduce, cognitioncom-blog-devin-fusion, every-claude-dynamic-workflows-reliability-2026-06, cursor-agent-swarm-economics-2026-09-07, mahax-graph-engineering-2026-07-29, cognition-agent-memory-repo-2026-10, shannholmberg-hermes-agent-operator-2026-05-18, latent-space-claude-dynamic-workflows-2026-10-12, ainews-cma-flows-agent-teams-2026-10-10, devin-dynamic-workflows-docs-2026-10, vercel-board-launch-2026-11-18, claude-fold-subagents-single-loop-2026-10, arslan-how-i-manage-my-agents-2026-09-11, cursor-projects-launch-2026-09-10]
+as_of: 2026-12-19
+sources: [googlecloudtech-adk-2-orchestration-patterns, devinai-blog-agentic-map-reduce, cognitioncom-blog-devin-fusion, every-claude-dynamic-workflows-reliability-2026-06, cursor-agent-swarm-economics-2026-09-07, mahax-graph-engineering-2026-07-29, cognition-agent-memory-repo-2026-10, shannholmberg-hermes-agent-operator-2026-05-18, latent-space-claude-dynamic-workflows-2026-10-12, ainews-cma-flows-agent-teams-2026-10-10, devin-dynamic-workflows-docs-2026-10, vercel-board-launch-2026-11-18, claude-fold-subagents-single-loop-2026-10, arslan-how-i-manage-my-agents-2026-09-11, cursor-projects-launch-2026-09-10, ainews-gemini-helium-gpt-live-1-2-2026-12-19]
 ---
 
 # Multi-agent coordination
@@ -45,6 +45,7 @@ Shipped instances (Claude Code dynamic workflows, Claude Code Projects, the Mana
 
 ## Recent changes
 
+- [2026-11-26] Added a 1,000-agent run, recorded on the coordination evidence page
 - [2026-11-23] Split: "Where these patterns surfaced" (shipped instances, studies, and agent-team measurements) moved to [Multi-agent coordination: evidence from practice](multi-agent-coordination-evidence.md).
 - [2026-11-18] Added the shared-task-board pattern (leased claims, task dependencies, event watchers, sync with Slack and GitHub) with Vercel Board as its first packaged instance.
 - [2026-10-24] Added "fold before you split": Anthropic Applied AI's case for folding subagents back into one loop, with the conditions for keeping them.
@@ -54,7 +55,6 @@ Shipped instances (Claude Code dynamic workflows, Claude Code Projects, the Mana
 - [2026-09-11] Added the coordinator-hub-with-state-in-git pattern (plan lifecycle folders, event-woken coordinators, git inbox files between coordinators) from a Cursor engineer's Projects workflow.
 - [2026-09-09] Page created, split out of [Agentic orchestration patterns](agentic-orchestration-patterns.md)'s flat pattern list: hybrid graph orchestration, coordinator-specialist routing, the single-agent-first escalation threshold, narrow-scope parallel agents (Glasswing), model-pool routing, mayor + polecats, Agentic MapReduce, the sidekick multi-model harness, scripted subagent orchestration, agent-swarm coordination failure modes, and the Field Guide pattern. Also carried the 1,902-run multi-agent communication-topology study over from [Harness (agent)](../concepts/harness.md) (now on the evidence page), whose own "harness-level forgetting" finding from the same paper stays there.
 - [2026-09-07] Added Cursor's agent-swarm coordination failure modes (split-brain, planner contention, merge conflicts, megafiles, ossification) and fixes, and the Field Guide self-authored-context pattern.
-- [2026-07-29] Expanded Hybrid graph orchestration into three patterns — graph vocabulary and the fake-edge test, the diamond paired with a named checker-node primitive, and a static-vs-dynamic graph selection heuristic — generalizing shapes already covered above under Agentic MapReduce and Glasswing. *Source: Mahax X Article on graph engineering with Claude*
 
 ## Related
 
@@ -84,3 +84,4 @@ Shipped instances (Claude Code dynamic workflows, Claude Code Projects, the Mana
 - [Claude — Building agents: When to fold subagents into your main agent loop](../sources/articles/claude-fold-subagents-single-loop-2026-10.md)
 - [Fatih Arslan — How I manage my agents](../sources/articles/arslan-how-i-manage-my-agents-2026-09-11.md)
 - [Cursor — Introducing Projects](../sources/articles/cursor-projects-launch-2026-09-10.md)
+- [Latent Space AINews — FlawBench and agent harness papers](../sources/newsletters/ainews-gemini-helium-gpt-live-1-2-2026-12-19.md)

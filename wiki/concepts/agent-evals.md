@@ -3,8 +3,8 @@ title: Agent evals
 type: concept
 domains: [agents]
 tags: [agentic]
-as_of: 2026-09-01
-sources: [agents-evals-deep-research, cost-aware-agent-evaluation-2026-04-28, ainews-not-much-happened-2026-07-02, autoresearch-agent-recipes-2026-07, ai-code-review-eval-integrity-2026-06, dashbench-code-review-understanding-2026-07, effective-feedback-compute-harness-2026-05, every-after-automation-2026-05, ainews-fal-h3-max-live-2026-09-01, ainews-openai-shuts-off-cursor-2026-08-29]
+as_of: 2026-12-04
+sources: [agents-evals-deep-research, cost-aware-agent-evaluation-2026-04-28, ainews-not-much-happened-2026-07-02, autoresearch-agent-recipes-2026-07, ai-code-review-eval-integrity-2026-06, dashbench-code-review-understanding-2026-07, effective-feedback-compute-harness-2026-05, every-after-automation-2026-05, ainews-fal-h3-max-live-2026-09-01, ainews-openai-shuts-off-cursor-2026-08-29, epoch-review-agents-last-exam-2026-10-18, ainews-mai-transcribe-medgemma-2026-12-04, latent-p-ainews-anthropic-s1-2026-10-27, yacinelearning-2114711779511022038-2026-10-26]
 ---
 
 # Agent evals
@@ -68,6 +68,12 @@ The pattern: evals are no longer only pass/fail task scores. They are becoming o
 
 Dan Shipper's "chart psychosis" critique (Every, May 2026) argues a benchmark score measures performance inside the frame its prompt sets, not the model in general; the full argument now lives on [AGI timeline claims](../trends/agi-timeline-claims.md). It complements the benchmark-leakage caveat below: leakage is a benchmark failing to measure what it claims to measure; frame-relativity is a benchmark validly measuring a moving target that keeps being redefined as it saturates.
 
+## Integrity and time horizons
+
+Scores are often inflated by leaked answers and broken tasks: see [benchmark integrity](benchmark-integrity.md). METR's task time horizons are on [AI acceleration of AI research](../trends/ai-rd-acceleration.md).
+
+On ARC-AGI-3's public set, Prime Intellect's agent harness reportedly reached 95.5% with Opus 5; public-set scores say less than private ones.
+
 ## Caveats
 
 - The five-category taxonomy here is a synthesis of common practice, not a single canonical industry standard.
@@ -86,6 +92,8 @@ Dan Shipper's "chart psychosis" critique (Every, May 2026) argues a benchmark sc
 
 ## Recent changes
 
+- [2026-12-04] Pointed to the new benchmark integrity page and METR time horizons
+- [2026-10-27] Noted Prime agent 95.5% on ARC-AGI-3 public set
 - [2026-10-19] Added CommerceAgentBench as an outcome-checking task benchmark, moved from [Harness (agent)](harness.md).
 - [2026-10-19] Split: the "chart psychosis" benchmark-framing critique moved to [AGI timeline claims](../trends/agi-timeline-claims.md); a one-paragraph pointer remains.
 - [2026-09-01] Added multi-turn behavioral evals: Transluce's 77-model-variant mental-health-crisis eval, framed by researchers as a template for long-horizon, user/environment-simulating agent evals.
@@ -107,3 +115,7 @@ Dan Shipper's "chart psychosis" critique (Every, May 2026) argues a benchmark sc
 - [After Automation — Dan Shipper (Every)](../sources/articles/every-after-automation-2026-05.md)
 - [AINews — Fal's H3 Max Live breaks the infinite videogen barrier](../sources/newsletters/ainews-fal-h3-max-live-2026-09-01.md)
 - [[AINews] OpenAI shuts off Cursor](../sources/newsletters/ainews-openai-shuts-off-cursor-2026-08-29.md)
+- [Epoch AI — Agents' Last Exam v1.1 benchmark review](../sources/articles/epoch-review-agents-last-exam-2026-10-18.md)
+- [Latent Space AINews — BenchGate and reward hacking on a science benchmark](../sources/newsletters/ainews-mai-transcribe-medgemma-2026-12-04.md)
+- [Latent Space AINews — Anthropic S-1 and agent research](../sources/newsletters/latent-p-ainews-anthropic-s1-2026-10-27.md)
+- [yacinelearning on the Prime agent harness](../sources/tweets/yacinelearning-2114711779511022038-2026-10-26.md)

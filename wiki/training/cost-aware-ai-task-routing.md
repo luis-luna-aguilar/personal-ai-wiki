@@ -3,8 +3,8 @@ title: Cost-aware AI task routing
 type: training
 domains: [agents, models]
 tags: [agentic]
-as_of: 2026-12-09
-sources: [task-routing-cost-discipline-2026-05-13, thinking-machines-financial-expert-judgment-2026-07-02, superhuman-bridgewater-thinking-machines-2026-07-02, local-ai-infrastructure-2026-06, token-tightening-ai-finops-2026-06, efficiencymaxxing-model-routing-2026-07, fable-unknowns-routing-2026-07, ubereng-software-factory-2026-08-28, ainews-2026-04-23, every-33-questions-executives-2026-08-28, claudedev-spending-your-effort-2026-09-25, claude-platform-linked-billing-2026-11-17, anthropic-claude-fable-mythos-5-2, reasoning-effort-economics-2026-10, every-burn-more-tokens-2026-09-17, ainews-databricks-astra-sub-budget-2026-09-17, which-claude-model-to-build-with-2026-11-09, artificialanlys-2120672485167497335-2026-11-12, zachlloydtweets-2115443494374539635-2026-10-28, harnesstax-2026-12-04, mulletiq-fable-5-2-usage-limits-2026-11-14, 2026-11-17-ollama-2122531964154712541, 2026-11-18-semianalysis_-2122853999506260021, 2026-10-30-arena-2116186548588929328, 2026-11-18-openaidevs-2123188195202617408]
+as_of: 2026-12-19
+sources: [task-routing-cost-discipline-2026-05-13, thinking-machines-financial-expert-judgment-2026-07-02, superhuman-bridgewater-thinking-machines-2026-07-02, local-ai-infrastructure-2026-06, token-tightening-ai-finops-2026-06, efficiencymaxxing-model-routing-2026-07, fable-unknowns-routing-2026-07, ubereng-software-factory-2026-08-28, ainews-2026-04-23, every-33-questions-executives-2026-08-28, claudedev-spending-your-effort-2026-09-25, claude-platform-linked-billing-2026-11-17, anthropic-claude-fable-mythos-5-2, reasoning-effort-economics-2026-10, every-burn-more-tokens-2026-09-17, ainews-databricks-astra-sub-budget-2026-09-17, which-claude-model-to-build-with-2026-11-09, artificialanlys-2120672485167497335-2026-11-12, zachlloydtweets-2115443494374539635-2026-10-28, harnesstax-2026-12-04, mulletiq-fable-5-2-usage-limits-2026-11-14, 2026-11-17-ollama-2122531964154712541, 2026-11-18-semianalysis_-2122853999506260021, 2026-10-30-arena-2116186548588929328, 2026-11-18-openaidevs-2123188195202617408, vals-reasoning-effort-2026-11-03, valsai-2113745049393787288-2026-10-23, artificialanlys-2118534967387185476-2026-11-06, ainews-gemini-helium-gpt-live-1-2-2026-12-19, latent-ainews-math-proofs-are-landing-faster-than-we-can-rea-2026-11-25, mosaic-tokenizer-tax-2026-09-29, thebatch-the-batch-issue-381-2026-11-27, valsai-2117767921946775844-2026-11-03, delegent-2026-11-24, dair-ai-2125596877966213596-2026-11-25, computewise-2026-11-23, dair-ai-2125393287314104619-2026-11-25]
 ---
 
 # Cost-aware AI task routing
@@ -34,6 +34,18 @@ AI cost discipline is moving from token counting to routing work to the cheapest
 Named model and harness comparisons (Bridgewater and Thinking Machines, Spiral, OpenAI's stale-experiment audit, Anthropic's Haiku 5.5 tier split and effort analysis), routing built as infrastructure (eval data as the moat, Databricks, Arkadium, OpenRouter and Glean, AT&T, ScaleDown, decision models, the Every Agent), and cost-variance cases (Every's Sol spike, cost-normalized benchmarks, Cursor's agent swarm, Uber, Opus 5.5 and GPT-6.1 Sol per-task cost, Vals AI's agent-team study) now live on [Cost-aware routing: evidence from practice](cost-aware-routing-evidence.md).
 
 - **Caching dominates agent cost.** SemiAnalysis: 1.8% of requests going uncached made up about 15% of spend; Arena (26K sessions): without caching, agent tasks cost 3.6 times more. Check that nothing changing, such as a timestamp, sits in the system prompt.
+
+### Effort, endpoint and delegation
+
+- **Turn effort down first (Vals):** on the lowest setting GPT-6 Astra kept 88% of its score at 18% of the cost and Grok 4.7 kept 86% at 16%; other models save less, so measure your own.
+- **The endpoint is part of the model choice:** check accuracy, not only price; see [routing infrastructure evidence](routing-infrastructure-evidence.md).
+- **Delegate routine subtasks:** handing them to a local model cut frontier cost 59-67% (Delegent, as reported).
+
+### Language changes the bill
+
+A CLEAR study of 204 language-script pairs found the same content can cost up to 17x more tokens in the worst-served languages (one sentence: 13 tokens in English, 78 in Amharic on GPT-5). Measure token counts in your users' languages before choosing a model; the September 2026 figures have since been updated by the authors.
+
+**Agents also waste GPUs:** in the ComputeWise benchmark, unaided research agents spent only 52% of GPU time on work needed for the answer.
 
 ## AI FinOps controls
 
@@ -69,12 +81,14 @@ AI cost discipline is becoming an operating function, not just a prompt-writing 
 
 ## Recent changes
 
+- [2026-11-25] Added reasoning-effort results, endpoint choice and local delegation
 - [2026-11-23] Split the three evidence groups (model and harness selection wins, routing as infrastructure, cost variance and budgeting tradeoffs) out to [Cost-aware routing: evidence from practice](cost-aware-routing-evidence.md); this page keeps the guidance, AI FinOps controls, and failure modes.
 - [2026-11-18] Added cache-miss cost figures.
 - [2026-11-17] Added a FinOps control for third-party tool spend: Anthropic's linked billing replaces shared API keys with an organization link, per-platform monthly spend limits, and spend visible per platform; the customer's own IP allowlists, encryption keys, and retention settings do not apply to those requests.
 - [2026-11-16] Added model-before-effort, plan-strong/execute-cheap, harness cost and subscription-meter guidance.
 - [2026-10-25] Added escalate-on-checked-failure ("laddering") to the effort control and a max-effort failure mode, from a study showing higher effort loses tasks lower effort solved.
 - [2026-10-19] Merged the "Cost and model routing" proven-patterns group from [Company-wide AI enablement](company-wide-ai-enablement.md): tasteful tokenmaxxing (depth over breadth), route by task novelty, and token allocation as governance (folded into AI FinOps controls); its efficiencymaxxing bullet duplicated this page's Current guidance and was not repeated.
+- [2026-09-29] Added tokenizer cost differences across languages
 - [2026-09-25] Added Anthropic's per-task effort rule of thumb (low for in-the-loop sketching, medium for most feature work, high for verification-heavy work, max for fully autonomous hard problems) to the middle-tier FinOps control.
 - [2026-09-17] Added two FinOps controls (refill alerts plus three post-run questions; a premium-tier sub-budget, from Databricks' +60% coding spend) and the uncapped-swarm failure mode.
 
@@ -118,3 +132,15 @@ AI cost discipline is becoming an operating function, not just a prompt-writing 
 - [SemiAnalysis (@SemiAnalysis_) on X](../sources/tweets/2026-11-18-semianalysis_-2122853999506260021.md)
 - [Arena.ai (@arena) on X](../sources/tweets/2026-10-30-arena-2116186548588929328.md)
 - [OpenAI Developers (@OpenAIDevs) on X](../sources/tweets/2026-11-18-openaidevs-2123188195202617408.md)
+- [Vals — How much does reasoning effort matter?](../sources/articles/vals-reasoning-effort-2026-11-03.md)
+- [Vals thread on the inference provider index](../sources/tweets/valsai-2113745049393787288-2026-10-23.md)
+- [Artificial Analysis — Endpoint Accuracy Index v1.1](../sources/tweets/artificialanlys-2118534967387185476-2026-11-06.md)
+- [Latent Space AINews — FlawBench and agent harness papers](../sources/newsletters/ainews-gemini-helium-gpt-live-1-2-2026-12-19.md)
+- [Latent Space AINews — agent research papers and swarms](../sources/newsletters/latent-ainews-math-proofs-are-landing-faster-than-we-can-rea-2026-11-25.md)
+- [CLEAR — The tokenizer tax](../sources/articles/mosaic-tokenizer-tax-2026-09-29.md)
+- [The Batch 381 — tokenizer efficiency across languages](../sources/newsletters/thebatch-the-batch-issue-381-2026-11-27.md)
+- [Vals thread on reasoning effort](../sources/tweets/valsai-2117767921946775844-2026-11-03.md)
+- [Delegent: a cost-reducing multi-agent harness (paper)](../sources/papers/delegent-2026-11-24.md)
+- [DAIR.AI on Delegent](../sources/tweets/dair-ai-2125596877966213596-2026-11-25.md)
+- [ComputeWise: GPU waste by AI research agents (paper)](../sources/papers/computewise-2026-11-23.md)
+- [DAIR.AI on ComputeWise](../sources/tweets/dair-ai-2125393287314104619-2026-11-25.md)

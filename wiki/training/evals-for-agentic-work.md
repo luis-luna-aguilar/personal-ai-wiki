@@ -1,8 +1,8 @@
 ---
 title: Evals for workflow and task agents
 type: training
-as_of: 2026-11-11
-sources: [agents-evals-deep-research, every-benchmarks-dont-know-your-job-2026-08-25, leeknowlton-verifiable-work-2026-10-17, every-copilot-seat-in-org-chart-2026-09-25, every-personal-ai-benchmark-2026-09-21, every-evals-go-mainstream-2026-09-24, paper-instruments-ultramarine-1-flash-2026-10-14, claude-api-build-eval-hillclimb, every-whats-left-for-humans-overfitting-2026-11-11]
+as_of: 2026-11-22
+sources: [agents-evals-deep-research, every-benchmarks-dont-know-your-job-2026-08-25, leeknowlton-verifiable-work-2026-10-17, every-copilot-seat-in-org-chart-2026-09-25, every-personal-ai-benchmark-2026-09-21, every-evals-go-mainstream-2026-09-24, paper-instruments-ultramarine-1-flash-2026-10-14, claude-api-build-eval-hillclimb, every-whats-left-for-humans-overfitting-2026-11-11, hamel-decision-model-evals-2026-10-20, thecode-p-how-devs-are-using-decision-models-2026-11-22]
 ---
 
 # Evals for workflow and task agents
@@ -142,8 +142,13 @@ Read the checks a model writes the way you would read a draft: they can overfit.
 - What is the right pass^k threshold before a workflow agent is deployed to real users? The answer depends on the stakes of the task and acceptable error rates per interaction volume.
 - How do you evaluate emergent multi-agent behavior when a workflow agent hands off to another agent?
 
+### Test a cheap judge before trusting it
+
+Label 100 or so real conversations pass or fail, pick one failure type, set minimum precision and recall first, then compare judges. In Hamel Husain's test on 98 conversations only three of six [decision models](../concepts/decision-models.md) cleared 80% on both.
+
 ## Recent changes
 
+- [2026-11-22] Added how to qualify a decision model as judge
 - [2026-11-11] Added an overfitting caveat to personal benchmarks: model-written checks can encode the wrong rule (Mike Taylor's front-facing-cat example).
 - [2026-10-26] Added Anthropic's checks for an eval you can hill-climb (production-like tasks, scores rising with model and effort, headroom, low variance), plus case sampling, grader validation, and a support-ticket cost hill-climb (held-out 78.6% → 90.5% at ~1/5 the cost).
 - [2026-10-17] Framed LLM-as-judge as the gate on delegation: a judge proven with evals turns maybe-verifiable work into delegable work (Lee Knowlton).
@@ -163,3 +168,5 @@ Read the checks a model writes the way you would read a draft: they can overfit.
 - [Paper Instruments — Ultramarine 1 Flash: Scaling Non-Verifiable RL](../sources/articles/paper-instruments-ultramarine-1-flash-2026-10-14.md)
 - [Anthropic — Automating eval design and hillclimbing with Claude](../sources/articles/claude-api-build-eval-hillclimb.md)
 - [Every — What's Left for Humans After Automation (personal-benchmark overfitting)](../sources/newsletters/every-whats-left-for-humans-overfitting-2026-11-11.md)
+- [Hamel Husain — Should you use decision models as judges?](../sources/articles/hamel-decision-model-evals-2026-10-20.md)
+- [The Code — How devs are using decision models](../sources/newsletters/thecode-p-how-devs-are-using-decision-models-2026-11-22.md)

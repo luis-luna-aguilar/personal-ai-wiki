@@ -16,3 +16,7 @@
 ## Archived from current page on 2026-12-27
 
 - [2026-10-22] Anthropic and Theorem used Claude to formally verify 239 OSS-Fuzz entry points across 123 libraries (no crash on any input up to 64 MB, RISC-V builds), finding bugs fuzzers miss; one-line pointer under AI-assisted vulnerability detection, detail on the new [AI formal verification](../../trends/ai-formal-verification.md) page.
+
+## Archived from current page on 2026-12-27
+
+- [2026-10-28] Fairwind Program extended to Gemini 4 Carbon (defenders first, SEC-bench Pro 88.2%) and, from 2026-11-18, a cyber variant of Gemini 4 Neon.

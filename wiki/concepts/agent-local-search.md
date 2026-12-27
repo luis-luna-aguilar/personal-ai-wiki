@@ -3,8 +3,8 @@ title: Agent-local search
 type: concept
 domains: [coding, agents]
 tags: [agentic]
-as_of: 2026-10-13
-sources: [context-dot-dev-sgrep, xerj-org, ainews-perplexity-grep-vs-semantic-2026-10-13]
+as_of: 2026-11-13
+sources: [context-dot-dev-sgrep, xerj-org, ainews-perplexity-grep-vs-semantic-2026-10-13, thebatch-the-batch-issue-379-2026-11-13, beyond-top-k-agentic-retrieval-2026-08-07]
 ---
 
 # Agent-local search
@@ -17,6 +17,10 @@ Search tools built for coding agents that run on the developer's own machine, wi
 - Reported savings at an equal solve rate: 21.3% lower LLM spend (sgrep), 2.7x fewer output tokens (XERJ), 34% fewer API tokens (ColGrep-Agent-2B)
 - Exact search still wins on exact text: Perplexity found grep beat semantic search 63% to 37% on financial-document questions
 - Rule of thumb from the tools themselves: exact search for known names and regexes, ranked or indexed search for intent queries ("when does a failed scrape consume credits")
+
+## Long documents: keyword search holds up
+
+On 51 questions over a 780-page government report, an agent that reads the document answered 58.8%, chunk-and-embed retrieval 15.7% (27.5% inside an agent loop) and plain BM25 51.0%, not significantly below the agent. Try keyword search before building embeddings.
 
 ## Tools
 
@@ -31,6 +35,7 @@ Search tools built for coding agents that run on the developer's own machine, wi
 
 ## Recent changes
 
+- [2026-11-13] Added a long-report comparison: BM25 far ahead of embedding RAG
 - [2026-10-13] Page created: sgrep and XERJ launch the same day; Perplexity's grep-beats-semantic result as counterpoint; ColGrep-Agent-2B noted.
 
 ## Sources
@@ -38,3 +43,5 @@ Search tools built for coding agents that run on the developer's own machine, wi
 - [context-dot-dev/sgrep (GitHub README)](../sources/repos/context-dot-dev-sgrep.md)
 - [XERJ — the search engine built for AI agents](../sources/articles/xerj-org.md)
 - [AINews — Perplexity: grep beats semantic search on financial documents](../sources/newsletters/ainews-perplexity-grep-vs-semantic-2026-10-13.md)
+- [The Batch 379 — keyword search on a long report](../sources/newsletters/thebatch-the-batch-issue-379-2026-11-13.md)
+- [Beyond Top-K: agentic retrieval operations (paper)](../sources/papers/beyond-top-k-agentic-retrieval-2026-08-07.md)

@@ -4,7 +4,7 @@ type: concept
 domains: [models]
 hub: true
 sources: [subq-savant-launch-tweet, subq-quickstart-docs]
-as_of: 2026-12-02
+as_of: 2026-12-27
 ---
 
 # Model research map
@@ -13,6 +13,8 @@ How models work inside and how they are trained, edited, compressed and overseen
 
 ## Interpretability: reading model internals
 - [Mechanistic interpretability](mechanistic-interpretability.md) — can we read what neurons do? Superposition vs Cammarata's "already clean" recursive generalization, Qwen3 neuron audits, sparse autoencoders (SAEs) demoted.
+- [Verifiable inference](verifiable-inference.md) — can a provider prove which model answered? FlashProve.
+- [Training-data attacks and new defences](../trends/training-data-attacks-and-defences.md) — pretraining poisoning, GRAFT, activation-probe monitors.
 - [Model internal workspace](model-internal-workspace.md) — does Claude have a global workspace? Anthropic's J-space research and its use as a monitoring surface; not a consciousness claim.
 - [Functional emotions](functional-emotions.md) — do LLMs have emotion-like internals? Anthropic's emotion vectors in Sonnet 4.5; steering "desperate" raised blackmail and reward hacking, "calm" lowered them.
 

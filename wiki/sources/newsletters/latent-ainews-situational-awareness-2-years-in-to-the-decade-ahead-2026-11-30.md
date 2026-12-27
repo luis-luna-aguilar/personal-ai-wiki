@@ -16,7 +16,11 @@ Inkling 2 Mini pi adapter lifts Terminal-Bench 2.1 pass@3 at one hour from 56.2 
 ## Influenced pages
 
 - [Harness vs model](../../concepts/harness-vs-model.md)
+- [AI math verification](../../trends/ai-math-verification.md) — large formalizations and mis-stated proofs
 
 ## Key claims extracted
 
 - Inkling 2 Mini pi adapter lifts Terminal-Bench 2.1 pass@3 at one hour from 56.2 to 70.8.
+- Solve has 300-400 agents on 55k+ open problems and reports 2,616 solved, 77% routine in one 24-hour window.
+- 734 proofs passed Lean while proving a mis-stated version of the problem.
+- Axiom announced a Lean-verified proof of the generalized Ramanujan-Petersson conjecture.

@@ -3,7 +3,7 @@ title: AI governance and policy
 type: trend
 domains: [models, agents]
 as_of: 2026-11-18
-sources: [superhuman-ai-governance-economists-2026-07, ainews-fearing-rsi-pacing-letter-2026-07-29, openai-research-acceleration-2026-09-06, latent-space-thariq-pacing-the-frontier-2026-09-29, ainews-services-australia-transluce-unsc-2026-09-24, metr-anthropic-ai-rd-acceleration-2026-11-05, openai-research-acceleration-jagged-frontier-2026-11-18, amodei-we-must-pace-the-frontier-2026-09-14, anthropic-accenture-embedded-evaluation-2026-09-18]
+sources: [superhuman-ai-governance-economists-2026-07, ainews-fearing-rsi-pacing-letter-2026-07-29, openai-research-acceleration-2026-09-06, latent-space-thariq-pacing-the-frontier-2026-09-29, ainews-services-australia-transluce-unsc-2026-09-24, metr-anthropic-ai-rd-acceleration-2026-11-05, openai-research-acceleration-jagged-frontier-2026-11-18, amodei-we-must-pace-the-frontier-2026-09-14, anthropic-accenture-embedded-evaluation-2026-09-18, openai-embedded-assessments-2026-11-16]
 ---
 
 # AI governance and policy
@@ -34,6 +34,10 @@ OpenAI's September 6 research-acceleration report repeats a position from its "f
 
 OpenAI's 18 November follow-up repeats the call, now phrased as tracking and publicly reporting "indicators of recursive self-improvement," and points to a measurement norm forming across labs: Anthropic has published three internal acceleration reports, Google DeepMind's Gemini 4 Argon safety report tracks the share of AI-written code, and METR published an outside assessment of Anthropic on 5 November. METR's report also shows the limit of disclosure through a third party: Anthropic redacted most of the evidence METR relied on, so METR says the public has to lean on its judgment rather than weigh the evidence itself, and Anthropic dropped the planned check of its compute split between capabilities and safety midway through. The measurements are summarised on [AGI timeline claims](agi-timeline-claims.md).
 
+## Lab self-governance and pacing
+
+Independent access to labs' internal systems and risk-rating changes are on [lab safety assessment](lab-safety-assessments.md). Labs have also proposed pretraining-loss limits as a pacing measure; Anthropic argues rules should cover developers above 1e25 FLOPs (as reported). See [AI acceleration of AI research](ai-rd-acceleration.md).
+
 ## Why it matters
 
 This is a distinct thread from [restricted frontier deployment](restricted-frontier-deployment.md): that trend is about labs and governments withholding or gating *already-built* models (export controls, partner-only access). This trend is about whether society should have a formal say in *how AI gets built and who benefits*, before or regardless of any single model's release. The July pacing letter adds a new source of pressure — lab employees themselves, not just outside economists or the public — while immediately surfacing the same regulatory-capture skepticism that shadows most lab-originated governance proposals.
@@ -48,6 +52,7 @@ This is a distinct thread from [restricted frontier deployment](restricted-front
 ## Recent changes
 
 - [2026-11-18] OpenAI repeats its call for mandatory reporting of recursive-self-improvement indicators as Anthropic, Google DeepMind and METR publish acceleration measurements; METR's Anthropic assessment (2026-11-05) shows the limit of third-party disclosure, with most key evidence redacted.
+- [2026-11-16] Pointed to lab safety assessments and pretraining-loss pacing proposals
 - [2026-09-29] "Pacing the Frontier" names its first step: external evaluators embedded inside Anthropic, co-signed by other labs; a UN Security Council AI session the same week saw calls for mandatory agent-trace sharing and a US rejection of a global regulator.
 - [2026-09-18] Anthropic names Accenture (led by its Faculty unit) as the first embedded-evaluator partner; both expect to invest at least $1B over five years.
 - [2026-09-14] Amodei's "We Must Pace the Frontier" details steps two (democratic coordination: regulation or antitrust-waived voluntary standards, capability checkpoints) and three (global coordination with China, from narrow-use bans to a self-improvement speed limit).
@@ -71,3 +76,4 @@ This is a distinct thread from [restricted frontier deployment](restricted-front
 - [Research acceleration: The jagged frontier](../sources/articles/openai-research-acceleration-jagged-frontier-2026-11-18.md)
 - [Dario Amodei — We Must Pace the Frontier](../sources/articles/amodei-we-must-pace-the-frontier-2026-09-14.md)
 - [Anthropic — Partnering with Accenture on embedded evaluation](../sources/articles/anthropic-accenture-embedded-evaluation-2026-09-18.md)
+- [OpenAI — Our first phase of embedded assessments](../sources/articles/openai-embedded-assessments-2026-11-16.md)

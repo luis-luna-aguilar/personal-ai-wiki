@@ -4,7 +4,7 @@ type: concept
 domains: [agents]
 tags: [agentic]
 as_of: 2026-12-23
-sources: [langchain-better-harness, anthropic-riemann-hypothesis-2026-08-11, ainews-openai-agi-bar-2026-08-28, ainews-muse-spark-13-2026-09-03, ainews-navier-stokes-2026-09-09, model-harness-fit-2026-05-13, weinstein-computer-use-180-degrees-2026-09-30, periodic-labs-neon-xrd-2026-09-15, whatmodelsh-lab-vs-independent-2026-11-24, ainews-agent-oversight-2026-12-24, harnesstax-2026-12-04, artificialanlys-2125069725977968935-2026-11-24, hf-harness-adapters-2026-11-20, qwen3-8-27b-pi-adapted-card-2026-12-27, inkling-2-mini-pi-adapted-card-2026-12-27, clementdelangue-2127438618348146891-2026-11-30, latent-ainews-situational-awareness-2-years-in-to-the-decade-ahead-2026-11-30]
+sources: [langchain-better-harness, anthropic-riemann-hypothesis-2026-08-11, ainews-openai-agi-bar-2026-08-28, ainews-muse-spark-13-2026-09-03, ainews-navier-stokes-2026-09-09, model-harness-fit-2026-05-13, weinstein-computer-use-180-degrees-2026-09-30, periodic-labs-neon-xrd-2026-09-15, whatmodelsh-lab-vs-independent-2026-11-24, ainews-agent-oversight-2026-12-24, harnesstax-2026-12-04, artificialanlys-2125069725977968935-2026-11-24, hf-harness-adapters-2026-11-20, qwen3-8-27b-pi-adapted-card-2026-12-27, inkling-2-mini-pi-adapted-card-2026-12-27, clementdelangue-2127438618348146891-2026-11-30, latent-ainews-situational-awareness-2-years-in-to-the-decade-ahead-2026-11-30, artificialanlys-2132666233858539805-2026-12-15, ainews-deepseek-1214-aa-2026-12-16, ainews-kimi-science-2026-12-15, ainews-gemini-helium-gpt-live-1-2-2026-12-19]
 ---
 
 # Harness vs model
@@ -49,6 +49,14 @@ Practitioners are increasingly using a consistent vocabulary for these parts: **
 - **Model-harness fit.** Coding-agent performance depends on how well the surrounding harness matches the model's preferred edit format, action space, tool-call style, and failure recovery patterns. A strong model can underperform in a mismatched harness.
 - **Model-specific harness profiles.** LangChain Deep Agents coverage suggests that Qwen, Kimi, DeepSeek, and frontier closed models can require different prompts, tools, and memory layouts. A cheaper model can become viable when the harness matches its operating style.
 
+## How much effort and harness move a score
+
+- **Effort:** one model's Artificial Analysis index score can vary 29 points from lowest to highest reasoning effort (Claude Sonnet 5.5: 26 to 55), more than many gaps between models. Compare models only at stated effort.
+- **Harness:** a Hugging Face leaderboard found DeepSeek V4.1 Flash ranging 43-73% across 20 harnesses on the same 197 tasks. Vals instead found scores within error but cost changing sharply (GPT-6.2 Sol $1.33 a task on Pi, $3.18 on OpenCode). Both as reported.
+- **Routing:** Perplexity reports a strong model delegating to a cheaper one beats routers over the same pair by about 12 points at under half the cost (as reported).
+
+**One agent or many:** at equal compute on strong models (Sonnet 5, Gemini 3.8 Flash), an optimized single agent matched or beat multi-agent systems at up to 3x lower cost; multi-agent wins were limited to weaker models (arXiv 2612.28759, as reported).
+
 ## Why it matters
 
 Benchmark numbers that don't separate model from harness understate how much of a score swing came from scaffolding rather than the underlying weights.
@@ -56,6 +64,8 @@ Benchmark numbers that don't separate model from harness understate how much of 
 ## Recent changes
 
 - [2026-12-23] Prime Intellect: same weights, higher score at a third of the cost in its own harness.
+- [2026-12-19] Added single-agent versus multi-agent result
+- [2026-12-15] Added effort and harness spreads and delegation against routing
 - [2026-12-09] Added cost-versus-success counter-evidence and Hugging Face harness adapters; bash-versus-typed-tools moved to [Agent tool surface](agent-tool-surface.md).
 - [2026-11-24] Split "The harness cycle and its dissent" (train → absorb → shed essay, Hugging Face's multi-harness proxy, Alex Zhang's dissent, HarnessTax) out to [Harness-model co-evolution](harness-model-co-evolution.md); a pointer paragraph remains.
 - [2026-11-24] Added whatmodel.sh's lab-vs-independent comparison: across 619 matched pairs the lab's score is higher 64% of the time when they differ, with the largest gaps on setup-sensitive tests (SWE-bench Verified, MBPP, about +9 points).
@@ -63,8 +73,6 @@ Benchmark numbers that don't separate model from harness understate how much of 
 - [2026-10-19] Took the Harvey + Baseten RLM due-diligence harness numbers (23%→62% from the harness swap, +15-33 points from harness-specific post-training), openJiuwen's fixed-model SWE-bench/Terminal-Bench result, and FSM trace induction from [Harness (agent)](harness.md) as further evidence.
 - [2026-09-30] Added OpenAI's computer-use account: gains split between model and harness (accessibility trees, DOM, code-writing multi-action steps), and the case for the in-distribution harness in the Agents API.
 - [2026-09-17] Added tool-surface evidence (Microsoft: bash alone beats typed tool catalogs on enterprise-work benchmarks with fewer tokens; a component study: predefined tools help only bash-weak models).
-- [2026-09-15] Added Periodic Labs' same-model comparison: its scientific harness beat Claude Code with standard XRD tools by 3.8× on X-ray diffraction analysis at similar cost (Claude Opus 5 in both).
-- [2026-09-09] Page created, split out of [Harness (agent)](harness.md)'s "Harness vs model" and "The model/harness co-evolution theory" sections, which formed one coherent argument about how much of a benchmark score comes from harness rather than model.
 
 ## Related
 
@@ -92,3 +100,7 @@ Benchmark numbers that don't separate model from harness understate how much of 
 - [harness-hub/Inkling-2-Mini-pi-adapted](../sources/repos/inkling-2-mini-pi-adapted-card-2026-12-27.md)
 - [Clem Delangue on X — harness adapters](../sources/tweets/clementdelangue-2127438618348146891-2026-11-30.md)
 - [AINews — 30 November 2026 recap](../sources/newsletters/latent-ainews-situational-awareness-2-years-in-to-the-decade-ahead-2026-11-30.md)
+- [Artificial Analysis on reasoning effort](../sources/tweets/artificialanlys-2132666233858539805-2026-12-15.md)
+- [Latent Space AINews — harness leaderboard, monitorability and audit access](../sources/newsletters/ainews-deepseek-1214-aa-2026-12-16.md)
+- [Latent Space AINews — harness, safety and verification releases](../sources/newsletters/ainews-kimi-science-2026-12-15.md)
+- [Latent Space AINews — FlawBench and agent harness papers](../sources/newsletters/ainews-gemini-helium-gpt-live-1-2-2026-12-19.md)

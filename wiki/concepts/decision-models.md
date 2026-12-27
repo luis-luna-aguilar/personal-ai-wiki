@@ -5,7 +5,7 @@ domains: [models, agents]
 subcategory: decision-model
 tags: []
 as_of: 2026-12-17
-sources: [latent-space-jev-diogo-almeida-2026-09-21, every-how-to-get-most-out-of-jev-2026-09-23, jackyk02-clm-contrastive-language-model-2026-09-23, ainews-jev-judge-clm-critique-2026-09-25, latent-space-openai-decisions-api-2026-09-30, cloudflare-clef-decision-models-2026-10-02, ainews-decisions-api-beta-vals-jev-2026-10-07, ainews-decision-models-product-category-2026-10-10, ainews-aa-decision-index-2026-10-14, ainews-liquid-d1-ultra-pplx-decider-2026-10-17, hume-audio-decision-model-api-2026-11-08, trycua-cua-repo-2026-11, ainews-cua-s1-forms-2026-09-19, vals-claimbench-2026-11-20, cmpnd-dspy-wsp-2026-11-13, gemini-decisions-api-launch, gemini-decision-2-launch, nemotron-3-5-decision, aa-decision-index-v2-1, ainews-koa-mistral-5-2026-12-18, ainews-deepseek-1214-aa-2026-12-16, 2026-12-27-decision-models-tool-gating-review, 2026-12-27-openai-decisions-api, 2026-12-27-decision-models-review-hard-tier-summary, 2026-11-13-rasbt-2121320349837263230, 2026-11-13-aravsrinivas-2121294189388616070, 2026-11-14-latent-p-ainews-the-no-ai-slop-manifesto]
+sources: [latent-space-jev-diogo-almeida-2026-09-21, every-how-to-get-most-out-of-jev-2026-09-23, jackyk02-clm-contrastive-language-model-2026-09-23, ainews-jev-judge-clm-critique-2026-09-25, latent-space-openai-decisions-api-2026-09-30, cloudflare-clef-decision-models-2026-10-02, ainews-decisions-api-beta-vals-jev-2026-10-07, ainews-decision-models-product-category-2026-10-10, ainews-aa-decision-index-2026-10-14, ainews-liquid-d1-ultra-pplx-decider-2026-10-17, hume-audio-decision-model-api-2026-11-08, trycua-cua-repo-2026-11, ainews-cua-s1-forms-2026-09-19, vals-claimbench-2026-11-20, cmpnd-dspy-wsp-2026-11-13, gemini-decisions-api-launch, gemini-decision-2-launch, nemotron-3-5-decision, aa-decision-index-v2-1, ainews-koa-mistral-5-2026-12-18, ainews-deepseek-1214-aa-2026-12-16, 2026-12-27-decision-models-tool-gating-review, 2026-12-27-openai-decisions-api, 2026-12-27-decision-models-review-hard-tier-summary, 2026-11-13-rasbt-2121320349837263230, 2026-11-13-aravsrinivas-2121294189388616070, 2026-11-14-latent-p-ainews-the-no-ai-slop-manifesto, hamel-decision-model-evals-2026-10-20, thecode-p-how-devs-are-using-decision-models-2026-11-22]
 ---
 
 # Decision models
@@ -28,6 +28,8 @@ System One models (TypeSafe's term; Cua says "System 1"), Constrained Decoding M
 - **Do not use one as the only guard.** A public review of tool-call gating (December 2026) found that on the hard tier, 58 hijacked calls, the miss rate was 13.8% for Gemini Decision 1, 20.7% for Clef and 43.1% for Jev. Cost per million decisions: $37 Gemini, $23 Jev, $91 Clef.
 - **Adoption.** More than a dozen vendors shipped one between late September and mid-November; Vercel reports 26% of requests route through them. OpenAI's Decisions API is generally available, with up to 400 questions per call.
 
+**As agent judges (Hamel Husain, six models):** on 98 real conversations only three were reliable enough to catch the agent's mistakes, with the bar at 80% precision and recall. Label your own traces and test before adopting one.
+
 ## How to use one
 
 Every's rule: if a person could make the call in under 10 seconds, send it to a decision model; slower calls go to an LLM. Break a fuzzy question ("is this urgent?") into separate yes/no checks ("did a person write it?", "is someone waiting on me?", "does ignoring it cost me?"), weight them in code, and test them on a sample you have already judged before running the full set. Almeida gives the same advice for production systems: ask many small independent questions rather than one compound instruction.
@@ -46,6 +48,7 @@ Every's rule: if a person could make the call in under 10 seconds, send it to a 
 
 - [2026-12-17] Google, NVIDIA and Salesforce decision models added; the AA index leader changed to Salesforce Koa (81), with Gemini Decision 2 at 79.
 - [2026-12-10] Added the tool-gating miss rates and adoption figures; OpenAI Decisions API generally available.
+- [2026-11-22] Added a six-model test as agent judges: three reliable enough
 - [2026-11-20] Added Vals AI's ClaimBench: a Decider V1.3 → Haiku 5.5 cascade checks 10-K claims at 99.85% accuracy for $0.10 per 1,000, against $1.19 for Haiku alone.
 - [2026-11-13] Cmpnd's `dspy-wsp` added: direct weight edits improved all five open decision models it tested by 1.9–16.1 points for about $5–10 each.
 - [2026-11-08] Hume AI's Audio Decision Model added to the rival list as the first audio-native decision model.
@@ -81,3 +84,5 @@ Every's rule: if a person could make the call in under 10 seconds, send it to a 
 - [Sebastian Raschka (@rasbt) on X](../sources/tweets/2026-11-13-rasbt-2121320349837263230.md)
 - [Aravind Srinivas (@AravSrinivas) on X](../sources/tweets/2026-11-13-aravsrinivas-2121294189388616070.md)
 - [(AINews) The No AI Slop Manifesto](../sources/newsletters/2026-11-14-latent-p-ainews-the-no-ai-slop-manifesto.md)
+- [Hamel Husain — Should you use decision models as judges?](../sources/articles/hamel-decision-model-evals-2026-10-20.md)
+- [The Code — How devs are using decision models](../sources/newsletters/thecode-p-how-devs-are-using-decision-models-2026-11-22.md)

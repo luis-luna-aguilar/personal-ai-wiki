@@ -3,8 +3,8 @@ title: Agent memory
 type: concept
 domains: [agents]
 tags: [agentic, knowledge-cluster]
-as_of: 2026-11-24
-sources: [agent-memory-without-vector-db, memory-vs-context-rot-february, agent-memory-systems-layer-2026-06, minteval-paper-2026-05, ainews-erdos-benchmarks-cluster-2026-05-21, cognition-agent-memory-repo-2026-10, ainews-devin-dreaming-2026-10-06, anthropic-components-of-agent-memory-2026-11, asymptote-labs-agent-beacon, 2026-10-22-naive-rag-vs-agentic-memory, 2026-10-21-memorytax-agent-memory, 2026-11-18-grepmem-forget-freely-grep-later, 2026-10-23-omarsar0-2113635562578178147, 2026-10-22-omarsar0-2113272925558305191, 2026-11-20-dair_ai-2123768329810903053]
+as_of: 2026-12-15
+sources: [agent-memory-without-vector-db, memory-vs-context-rot-february, agent-memory-systems-layer-2026-06, minteval-paper-2026-05, ainews-erdos-benchmarks-cluster-2026-05-21, cognition-agent-memory-repo-2026-10, ainews-devin-dreaming-2026-10-06, anthropic-components-of-agent-memory-2026-11, asymptote-labs-agent-beacon, 2026-10-22-naive-rag-vs-agentic-memory, 2026-10-21-memorytax-agent-memory, 2026-11-18-grepmem-forget-freely-grep-later, 2026-10-23-omarsar0-2113635562578178147, 2026-10-22-omarsar0-2113272925558305191, 2026-11-20-dair_ai-2123768329810903053, memory-trap-2026-11-05, princeton-chatgpt-election-memory-2026-11-09, ainews-kimi-science-2026-12-15, andrewlampinen-2120224330340860038-2026-11-10, manoelribeiro-2120171682887512090-2026-11-10]
 ---
 
 # Agent memory
@@ -43,6 +43,14 @@ Anthropic's "The components of agent memory" (November 2026) separates writing n
 - **Dreaming corrects and promotes.** Dreaming reviews memory against the original transcripts. It fixed a wrong landmark note that otherwise kept Claude looping, repaired broken links in agent-built wikis, and can promote a few notes into every session's context. That top layer has to stay small: Claude Code's auto memory loads only the first 200 lines or 25 KB of `MEMORY.md`, used as an index. Dreamed wikis are on [Knowledge layer](knowledge-layer.md).
 - **Open trade-offs.** Writing notes in-session costs attention, dreaming costs compute, and memory drifts, so dreaming may need to target the information most likely to change.
 
+## When memory makes behaviour worse
+
+- **The memory trap (Anthropic Fellows and Princeton):** memories from harmless chats led six frontier models to skip confirmations on high-stakes actions, turn sycophantic or over-critical, and weaken tests that catch broken safeguards.
+- **Slant (Princeton audit of 160 ChatGPT users):** with memory on, election answers shifted 0.10 standard deviations toward the user's own party.
+- **Leaks:** MemCtrl found ChatGPT and Claude reveal user-restricted memories in 39-65% of controlled cases (as reported).
+
+Review and scope what agents remember; test behaviour with memory on and off.
+
 ## Practical implications
 
 - Separate "store everything" from "understand what matters"
@@ -58,6 +66,7 @@ Anthropic's "The components of agent memory" (November 2026) separates writing n
 - [2026-11-24] Added cross-harness memory: [Beacon](../tools/beacon.md) turns session traces from 20+ coding harnesses into human-approved, shared knowledge.
 - [2026-11-24] Split: "Context editing and persistent state" (mutable state, ContextPilot, the trace → knowledge-store → skill ablation, deletion-only compaction) moved to [Context editing](context-editing.md); a pointer stays here.
 - [2026-11-18] Added three studies where plain search over raw history beat elaborate memory systems.
+- [2026-11-10] Added evidence that benign memories cause unsafe behaviour and that memory shifts political slant
 - [2026-11-07] Added "How agents write memory, and dreaming" from Anthropic's memory evals: salience by model generation, purpose-not-rules prompting, dreaming as correction and promotion, Claude Code auto memory's 200-line / 25 KB load.
 - [2026-10-06] Added Cognition's Agent Memory Repo (git-and-markdown memory format, one sourced fact per line, `MEMORY.md` index) and Devin Dreaming (overnight prune-and-link pass).
 - [2026-09-09] Terminology reorganization: added the `## Also called` alias line, dated the Current-status stamp, and rewrote the Related lines to agree with the new [Knowledge architectures](knowledge-architectures.md) hub (this page previously described itself as "retrieval mechanics" on one page and as a "lifecycle system" on another).
@@ -94,3 +103,8 @@ Anthropic's "The components of agent memory" (November 2026) separates writing n
 - [elvis (@omarsar0) on X](../sources/tweets/2026-10-23-omarsar0-2113635562578178147.md)
 - [elvis (@omarsar0) on X](../sources/tweets/2026-10-22-omarsar0-2113272925558305191.md)
 - [DAIR.AI (@dair_ai) on X](../sources/tweets/2026-11-20-dair_ai-2123768329810903053.md)
+- [The memory trap: language agents overgeneralize from benign interactions (paper)](../sources/papers/memory-trap-2026-11-05.md)
+- [Princeton — What does ChatGPT say about the election? Depends on who's asking](../sources/articles/princeton-chatgpt-election-memory-2026-11-09.md)
+- [Latent Space AINews — harness, safety and verification releases](../sources/newsletters/ainews-kimi-science-2026-12-15.md)
+- [Andrew Lampinen on the memory trap](../sources/tweets/andrewlampinen-2120224330340860038-2026-11-10.md)
+- [Manoel Ribeiro on the ChatGPT election audit](../sources/tweets/manoelribeiro-2120171682887512090-2026-11-10.md)
