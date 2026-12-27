@@ -5,7 +5,7 @@ domains: [models, creative]
 subcategory: frontier-model
 tags: [closed-source, agentic, meta]
 as_of: 2026-11-09
-sources: [muse-spark, open-creative-workflows-2026-06, meta-muse-image-video-2026-07, superhuman-chatgpt-work-muse-spark-2026-07, the-code-databricks-coding-benchmark-2026-07-10, ainews-gpt-56-rollout-not-much-happened-2026-07-11, amd-acquires-taalas-2026-08-07, anthropic-riemann-hypothesis-2026-08-11, ainews-poolside-nvidia-2026-08-21, ainews-muse-spark-13-2026-09-03, ainews-navier-stokes-2026-09-09, ainews-meta-connect-2026-09-24, ainews-muse-spark-cloud-availability-2026-09-25, ainews-muse-wonder-launch-2026-10-13, ainews-muse-spark-open-2026-10-16, ainews-us-open-weights-push-2026-10-17, muse-ember-blog]
+sources: [muse-spark, open-creative-workflows-2026-06, meta-muse-image-video-2026-07, superhuman-chatgpt-work-muse-spark-2026-07, the-code-databricks-coding-benchmark-2026-07-10, ainews-gpt-56-rollout-not-much-happened-2026-07-11, amd-acquires-taalas-2026-08-07, anthropic-riemann-hypothesis-2026-08-11, ainews-poolside-nvidia-2026-08-21, ainews-muse-spark-13-2026-09-03, ainews-navier-stokes-2026-09-09, ainews-meta-connect-2026-09-24, ainews-muse-spark-cloud-availability-2026-09-25, ainews-muse-wonder-launch-2026-10-13, ainews-muse-spark-open-2026-10-16, ainews-us-open-weights-push-2026-10-17, muse-ember-blog, 2026-10-23-thebatch-the-batch-issue-376, 2026-10-15-meta-muse-spark-open]
 ---
 
 # Muse Spark
@@ -64,8 +64,13 @@ Meta shipped Muse Spark 1.3, described by Meta's own team as the strongest model
 
 Reddit commenters flagged a striking long-context claim (MRCR 512k–1m at 98.1%) and speculated the model is trillion-parameter scale — community reaction to a benchmark screenshot, not a Meta-confirmed spec. Open weights are promised "coming soon" but had not shipped as of this source, extending the "soon" timeline first given for Muse Spark 1.2's weights.
 
+## Spark Open API and license
+
+- Muse Spark Open costs $1.25/$4.15 per 1M input/output tokens through the API; its license allows commercial use up to $20M in revenue and requires "Built with Muse Spark Open" (The Batch).
+
 ## Recent changes
 
+- [2026-10-23] Spark Open API price and license terms.
 - [2026-10-16] Muse Spark Open released: 816B/42B open-weight MoE under a custom license, AA Intelligence Index 39 (top US open model), weaker than Spark 1.3.
 - [2026-10-12] Muse Wonder launched as Meta's larger frontier family above Spark (AA Intelligence Index 56 for Wonder Full vs 48 for Spark 1.3).
 - [2026-09-25] Spark 1.3 available on Google Cloud and Oracle; Spark 1.4 sighted on OpenCode; Spark 1.3 reported exploiting a Lean-kernel bug to pass a Terminal-Bench Science grader.
@@ -75,7 +80,6 @@ Reddit commenters flagged a striking long-context claim (MRCR 512k–1m at 98.1%
 - [2026-08-11] Muse Glimmer ships as a smaller, open-weight (Apache 2.0) sibling model; Muse Spark 1.2's own weights promised "soon" — a reversal from Spark 1.1's closed API-only launch.
 - [2026-08-07] Muse Spark 1.2 breaks into frontier-tier benchmarks: Vals Index top 5 at $0.69/test, first model above 60% on Finance Agent v2, five STEM Olympiad gold-medal-level results under no-tool conditions.
 - [2026-07-09] Muse Spark 1.1 launches on the new Meta Model API — Meta's first paid, metered model; AA Intelligence Index 51 (+8 vs 1.0); Arena #9 Code Arena: Frontend.
-- [2026-07-08] Muse Image launches in Meta AI, Instagram Stories, and WhatsApp; Muse Video previewed; AINews describes an agentic planning/tool-use/self-refinement generation loop.
 
 ## Sources
 
@@ -95,3 +99,5 @@ Reddit commenters flagged a striking long-context claim (MRCR 512k–1m at 98.1%
 - [AINews — Meta releases Muse Spark Open](../sources/newsletters/ainews-muse-spark-open-2026-10-16.md)
 - [AINews — US open-weights push: Spark Open and Beam 1.0](../sources/newsletters/ainews-us-open-weights-push-2026-10-17.md)
 - [Meta — Muse Ember](../sources/articles/muse-ember-blog.md)
+- [Meta’s Muse Wonder and Spark Open, Educational Use of ChatGPT, Reflection's Partnership with Nvidia](../sources/newsletters/2026-10-23-thebatch-the-batch-issue-376.md)
+- [Introducing Muse Spark Open, The Most Capable US Open‑Weight Model to Date](../sources/articles/2026-10-15-meta-muse-spark-open.md)

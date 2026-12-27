@@ -19,6 +19,7 @@ Recap.
 - [Post-quantum migration (AI-accelerated)](../../trends/post-quantum-migration.md) — AI-found cryptographic weaknesses and the accelerated post-quantum move
 - [AI-claimed proofs of major open problems](../../trends/ai-math-claimed-proofs.md) — supporting original
 - [AI governance and policy](../../trends/ai-governance-and-policy.md)
+- [Reflection Beam](../../models/reflection-beam.md)
 
 ## Key claims extracted
 
@@ -29,3 +30,4 @@ Recap.
 - OpenAI posted six manuscripts claiming infinitely many exotic 4-spheres; the Lean proof covers one with a different argument.
 - California ASSURE Act would require embedded safety auditors; a Keep Human Control of AI Act was also introduced
 - The Information reports a federal review office delayed the release of GPT 6.2 Astra and Sol by about a week
+- Reflection Beam 2 pretraining is complete: 839B total, 39B active, 30.7T tokens.

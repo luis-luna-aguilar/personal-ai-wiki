@@ -2,8 +2,8 @@
 title: Quantization
 type: concept
 domains: [models]
-as_of: 2026-11-13
-sources: [ngrok-quantization, local-offline-agents-2026-04-29, gpt-56-raising-concerns-2026-07-15, llama-cpp-v1, artificialanlys-2118534967387185476-2026-11-06]
+as_of: 2026-12-17
+sources: [ngrok-quantization, local-offline-agents-2026-04-29, gpt-56-raising-concerns-2026-07-15, llama-cpp-v1, artificialanlys-2118534967387185476-2026-11-06, 2026-11-24-prismml-bonsai-2-5-27b, 2026-11-27-thecode-cloudflare-adds-no-cost-email-sending-and-search-for-agents, 2026-12-06-loyal-6gb, 2026-12-17-github-oguzeldereli-ttf-ternary, 2026-12-17-thecode-p-this-27b-model-runs-on-an-apple-watch]
 ---
 
 # Quantization
@@ -52,8 +52,14 @@ A July 2026 example pushes past standard INT4: PrismML compressed Alibaba's Qwen
 
 Providers trade accuracy for speed and cost by quantizing, custom kernels and output caps; Artificial Analysis finds nearly 1 in 4 serverless endpoints below the reference. See [routing infrastructure evidence](../training/routing-infrastructure-evidence.md).
 
+## Ternary weights
+
+- Ternary compression stores almost every weight as -1, 0 or +1. PrismML's **Ternary Bonsai 2.5 27B** (from Qwen3.8 27B, 2026-11-24) fits in 5.9 GB for offline coding agents, slightly behind the full model by PrismML's own benchmarks.
+- **Loyal 6GB** is a separate 27B ternary model (6.16 GB); its founder ran it on an Apple Watch. **ttf-ternary** is open tooling that trains ternary weights without full-precision master weights (a 23B model on one 16 GB GPU).
+
 ## Recent changes
 
+- [2026-12-17] Added 27B ternary models and ternary training tooling.
 - [2026-11-13] llama.cpp and ggml 1.0.
 - [2026-11-06] Added endpoint accuracy measurements for hosted open models
 - [2026-07-15] PrismML ships Bonsai 27B, a sub-2-bit quantization of Qwen 3.6 27B claimed to run on an iPhone 17 Pro at 90% of original performance.
@@ -65,3 +71,8 @@ Providers trade accuracy for speed and cost by quantizing, custom kernels and ou
 - [The Code — GPT-5.6 is raising concerns (PrismML Bonsai 27B)](../sources/newsletters/gpt-56-raising-concerns-2026-07-15.md)
 - [Hugging Face — llama.cpp 1.0](../sources/articles/llama-cpp-v1.md)
 - [Artificial Analysis — Endpoint Accuracy Index v1.1](../sources/tweets/artificialanlys-2118534967387185476-2026-11-06.md)
+- [Introducing Ternary Bonsai 2.5 27B: Powering Agentic Coding and Private Knowledge Work](../sources/articles/2026-11-24-prismml-bonsai-2-5-27b.md)
+- [Cloudflare adds no-cost email sending and search for agents](../sources/newsletters/2026-11-27-thecode-cloudflare-adds-no-cost-email-sending-and-search-for-agents.md)
+- [Loyal 6GB](../sources/articles/2026-12-06-loyal-6gb.md)
+- [ttf-ternary](../sources/repos/2026-12-17-github-oguzeldereli-ttf-ternary.md)
+- [This 27B model runs on an Apple Watch](../sources/newsletters/2026-12-17-thecode-p-this-27b-model-runs-on-an-apple-watch.md)

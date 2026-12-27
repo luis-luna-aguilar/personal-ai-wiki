@@ -4,7 +4,7 @@ type: trend
 domains: [agents]
 tags: [agentic]
 as_of: 2026-12-16
-sources: [ainews-gpt-56-price-cut-2026-07-31, latent-space-dyna-robotics-2026-10-13, latent-space-runway-worldprompt-2026-09-25, ainews-amd-buys-world-labs-2026-09-29, 2026-12-16-pi-1, 2026-12-16-far-1-manipulation, undated-amazon-far-ora-readme, 2026-11-10-gemini-robotics-2-5, 2026-10-13-gemini-4-argon-for-robotics, 2026-11-10-gr00t-2, 2026-11-10-drjimfan-2120186651741655428, 2026-11-11-praxis-1-available, 2026-07-29-turbovla, 2026-11-24-robocurve-2125028977194786857, 2026-10-07-roboquest, 2026-11-25-aa-robotics-sim, 2026-11-23-robouniverse-10k-abstract, ainews-kimi-science-2026-12-15]
+sources: [ainews-gpt-56-price-cut-2026-07-31, latent-space-dyna-robotics-2026-10-13, latent-space-runway-worldprompt-2026-09-25, ainews-amd-buys-world-labs-2026-09-29, 2026-12-16-pi-1, 2026-12-16-far-1-manipulation, undated-amazon-far-ora-readme, 2026-11-10-gemini-robotics-2-5, 2026-10-13-gemini-4-argon-for-robotics, 2026-11-10-gr00t-2, 2026-11-10-drjimfan-2120186651741655428, 2026-11-11-praxis-1-available, 2026-07-29-turbovla, 2026-11-24-robocurve-2125028977194786857, 2026-10-07-roboquest, 2026-11-25-aa-robotics-sim, 2026-11-23-robouniverse-10k-abstract, ainews-kimi-science-2026-12-15, latent-ainews-situational-awareness-2-years-in-to-the-decade-ahead-2026-11-30]
 ---
 
 # Robot foundation models
@@ -52,9 +52,14 @@ Results are mixed, and depend heavily on the test and the harness:
 - [Physical AI deployment curve](physical-ai-deployment.md)
 - [LeWorldModel](../concepts/leworldmodel.md) - world-model research relevant to simulation and embodied-agent planning.
 
+## Current signal
+
+- **Embo Cortex** (late November): a 35B dense humanoid-control model (newsletter report).
+
 ## Recent changes
 
 - [2026-12-16] π1 and FAR-1 Manipulation released.
+- [2026-11-30] Embo Cortex humanoid-control model added.
 - [2026-11-25] Chat-model controller tests: AA-Robotics-Sim; Robocurve retires RoboDojo (2026-11-24).
 - [2026-11-11] Praxis-1 open weights; GR00T 2 and Gemini Robotics 2.5 a day earlier.
 - [2026-09-29] AMD acquired World Labs for $8.2B (Atlas new-view prediction, SceniX robotics simulation); Runway's GWM Robotics fine-tunes a general video model per embodiment.
@@ -80,3 +85,4 @@ Results are mixed, and depend heavily on the test and the harness:
 - [Can language models drive a humanoid robot? Introducing AA-Robotics-Sim v0.1](../sources/articles/2026-11-25-aa-robotics-sim.md)
 - [RoboUniverse-10K: Toward the Scaling Era of Agentic Robotics via Real-to-Sim Environments](../sources/papers/2026-11-23-robouniverse-10k-abstract.md)
 - [AINews — 15 December 2026 recap](../sources/newsletters/ainews-kimi-science-2026-12-15.md)
+- [(AINews) Situational Awareness: 2 years in to "The Decade Ahead\](../sources/newsletters/latent-ainews-situational-awareness-2-years-in-to-the-decade-ahead-2026-11-30.md)

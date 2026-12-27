@@ -27,3 +27,4 @@ Hume AI's product page for its Audio Decisions API, an audio-native decision mod
 - Demo: 25,642 files scanned at 180 ms each. Hume cites 1B client hours processed and 10M+ human judgments.
 - Uses: voice-model evaluation and training-data mining, failure and escalation triage, decision layer in voice agents.
 - Access by request ("Request API Access"); no pricing shown.
+- The page cites 10M+ human judgments, 0.82 average over 10 benchmarks and 70.7% agreement with a rater panel.

@@ -18,8 +18,11 @@ MCP Tasks became generally available and Skills over MCP shipped (2026-11-24).
 - [Model Context Protocol](../../concepts/mcp.md)
 - [Agent skill methodology](../../training/agent-skill-methodology.md)
 - [Harness (agent)](../../concepts/harness.md) — harness generalisation to long tasks
+- [Retrieval and document-parsing models](../../concepts/retrieval-and-document-models.md)
+- [State of Open-weight and Local Models](../../state-of/open-models.md)
 
 ## Key claims extracted
 
 - MCP Tasks became generally available and Skills over MCP shipped (2026-11-24).
 - RL on short tasks generalizes to tasks 2-64x longer; surrogate harness training improves Qwen3.8-27B by 26.9% on long-context tasks.
+- SenseNova-Loop-9B runs 24 of 32 layers twice and beats Qwen3.8-27B on GAIA (69.90 vs 66.99).

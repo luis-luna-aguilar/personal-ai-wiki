@@ -23,6 +23,8 @@ Muse Video 2 generates 4-30 s 720p clips with synchronized audio and up to 20 re
 - [AI formal verification](../../trends/ai-formal-verification.md) — machine-checked proofs for Signal, OpenSSL and C code
 - [Cline](../../tools/cline.md)
 - [AI governance and policy](../../trends/ai-governance-and-policy.md)
+- [Decision models](../../concepts/decision-models.md)
+- [State of Open-weight and Local Models](../../state-of/open-models.md)
 
 ## Key claims extracted
 
@@ -34,3 +36,4 @@ Muse Video 2 generates 4-30 s 720p clips with synchronized audio and up to 20 re
 - Replit acquired Cline for about $110M (as reported by The Information); Cline remains Apache 2.0, hosted services wind down and credits are usable until Jan 15, 2027
 - Four US state attorneys general sued AI labs seeking to pause new model training until safety is demonstrated
 - More than 1,700 researchers signed an open letter urging Congress to reject the TRACE Act (H.R. 11301)
+- Perplexity released Hydra 1 Flash and Guardian 1.

@@ -15,6 +15,8 @@ Users spent more on Google models than on Anthropic models on one day, the first
 
 ## Influenced pages
 - [OpenRouter](../../tools/openrouter.md)
+- [Gemini 4 Neon](../../models/gemini-4-neon.md)
 
 ## Key claims extracted
 - Users spent more on Google models than on Anthropic models on one day, the first time in 2026
+- The day before 2026-11-30, OpenRouter users spent more on Google than on Anthropic models for the first time in 2026.

@@ -19,7 +19,9 @@ Amazon, Microsoft and Perplexity added shared surfaces for people and agents.
 - [Microsoft Copilot](../../tools/microsoft-copilot.md)
 - [Perplexity Computer](../../tools/perplexity-computer.md)
 - [State of Agents](../../state-of/agents.md)
+- [GPT-6.2 Astra](../../history/models/gpt-6-2-astra.md)
 
 ## Key claims extracted
 
 - Amazon, Microsoft and Perplexity added shared surfaces for people and agents.
+- GPT-6.2 ranks #2 on the Artificial Analysis Intelligence Index, with many early reviews negative.

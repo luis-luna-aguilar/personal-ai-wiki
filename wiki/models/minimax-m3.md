@@ -5,7 +5,7 @@ domains: [models, coding]
 subcategory: coding-model
 tags: [minimax, agentic]
 as_of: 2026-12-03
-sources: [ainews-cosmos-nemotron-june-2026, ainews-june-05-2026, ainews-deepseek-v4-1-flash-1017-2026-10-20, minimax-m4-tweet]
+sources: [ainews-cosmos-nemotron-june-2026, ainews-june-05-2026, ainews-deepseek-v4-1-flash-1017-2026-10-20, minimax-m4-tweet, 2026-10-23-huggingface-minimaxai-minimax-m3-1-flash, 2026-10-23-vllm-2026-10-23-minimax-m31-flash, 2026-10-23-minimax__ai-2113436864904610008, 2026-10-23-vllm_project-2113451250264240545, 2026-10-23-latent-p-ainews-black-october, 2026-10-24-latent-p-ainews-kimi-31]
 ---
 
 # MiniMax M3
@@ -31,6 +31,7 @@ MiniMax's cheaper, faster sibling, revealed as the stealth model "Space Bunny" t
 - **MiniMax's figures:** DeepSWE 74%, Automation-Bench 62%, BabyVision 91%.
 - **Artificial Analysis:** Intelligence Index 42 (level with GLM-5.3-Flash, behind [DeepSeek V4.1 Flash](deepseek-v4-1-flash.md)'s 45) at about $0.22 per task; HLE 48%, AA-Omniscience accuracy 56%, but a **93% hallucination rate** because it attempts nearly every question.
 - **Arenas:** #12 open in Code Arena WebDev (1588, +106 over M3); #26 on Design Arena frontend.
+- **Weights published (2026-10-23):** 428B total / 23B active, 1M context, text, image and video input; NVFP4 experts shrink the checkpoint to 250.1 GB. MiniMax claims 73.7% on DeepSWE v1.1 and 82.2 on CyberGym.
 
 ## Strengths
 
@@ -48,6 +49,7 @@ MiniMax's cheaper, faster sibling, revealed as the stealth model "Space Bunny" t
 ## Recent changes
 
 - [2026-12-03] MiniMax M4 launched as the successor.
+- [2026-10-23] M3.1 Flash weights published.
 - [2026-10-20] M3.1 Flash launched (formerly stealth "Space Bunny"): $0.15/$0.60, AA Intelligence Index 42 with a 93% hallucination rate; weights due 23 October.
 - [2026-06-02] Launched; initial benchmarks; weights not disclosed at launch despite open-weight claim
 
@@ -57,3 +59,9 @@ MiniMax's cheaper, faster sibling, revealed as the stealth model "Space Bunny" t
 - [AINews — June 5 (PostTrainBench placement)](../sources/newsletters/ainews-june-05-2026.md)
 - [AINews — DeepSeek V4.1 Flash 1017, MiniMax M3.1 Flash, Mercury 3 (20 October 2026)](../sources/newsletters/ainews-deepseek-v4-1-flash-1017-2026-10-20.md)
 - [MiniMax — M4 launch](../sources/tweets/minimax-m4-tweet.md)
+- [MiniMaxAI/MiniMax-M3.1-Flash](../sources/repos/2026-10-23-huggingface-minimaxai-minimax-m3-1-flash.md)
+- [vLLM Delivers Day-0 Support for MiniMax-M3.1-Flash](../sources/articles/2026-10-23-vllm-2026-10-23-minimax-m31-flash.md)
+- [MiniMax (official) (@MiniMax__AI) on X](../sources/tweets/2026-10-23-minimax__ai-2113436864904610008.md)
+- [vLLM (@vllm_project) on X](../sources/tweets/2026-10-23-vllm_project-2113451250264240545.md)
+- [(AINews) Black October](../sources/newsletters/2026-10-23-latent-p-ainews-black-october.md)
+- [(AINews) Kimi 3.1 Pro 104BA-2.8T: Fable-5.1-Class Open Weights narrows Closed-AI lead to 1 month... and Pro Highspeed API with 2-3× speed](../sources/newsletters/2026-10-24-latent-p-ainews-kimi-31.md)

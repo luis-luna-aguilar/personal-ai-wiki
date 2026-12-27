@@ -1,0 +1,24 @@
+---
+title: "[AINews] Mercor $750m Series D at $20B valuation, $3B run rate"
+type: source
+source_type: newsletter
+source_file: raw/newsletters/2026-11-11-latent-p-ainews-mercor-750m-series-d-at-20b-valuation-3b-run-rate.md
+url: https://latent.space/p/ainews-mercor-750m-series-d-at-20b-valuation-3b-run-rate/
+published: 2026-11-11
+ingested: 2026-12-27
+domains: [models]
+---
+
+# [AINews] Mercor $750m Series D at $20B valuation, $3B run rate
+
+Apple/Claris is reportedly developing Harbor for local model serving.
+
+## Influenced pages
+
+- [Local and server inference](../../concepts/local-and-server-inference.md)
+- [Gemini 4 Carbon](../../models/gemini-4-carbon.md)
+- [Claude Fable 5.2 / Mythos 5.2](../../models/claude-fable-5-2.md)
+
+## Key claims extracted
+
+- Apple/Claris is reportedly developing Harbor for local model serving.

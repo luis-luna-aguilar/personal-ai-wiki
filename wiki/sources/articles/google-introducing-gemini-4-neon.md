@@ -27,3 +27,4 @@ Launch post for Gemini 4 Neon, the midweight Gemini 4 model, positioned between 
 - Google reports #1 on AA Coding Agent Index (58.6); Terminal-Bench 4.1 65.2%; FrontierCode 2.0 46.2% at high
 - SEC-bench Pro 90.5%; cyber variant rolling out to Fairwind defenders
 - 32% lower cost per task than Carbon at high; Glean: matches or beats Carbon at 3x speed and 60% of cost
+- Neon is priced at $3/$15 per million tokens ($0.15 cached) with a 1M context.

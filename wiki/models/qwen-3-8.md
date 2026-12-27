@@ -5,7 +5,7 @@ domains: [models, coding]
 subcategory: frontier-model
 tags: [alibaba, open-weights]
 as_of: 2026-11-16
-sources: [alibaba-qwen38-preview-2026-07-20, ainews-china-policy-openweight-2026-07-21, ainews-qwen38-max-launch-2026-08-04, ainews-spacexai-grok-46-and-grok-bot-2026-08-13, ainews-memory-prices-openai-pause-2026-08-19, ainews-death-of-params-glm-53-2026-08-20, ainews-fablemythos-51-2026-09-02, alibaba-qwen4-max-press, 2026-10-26-cohere-qwen-concerning-behaviour, 2026-10-30-qwen-investigation-traces-card, 2026-10-26-cohere-2114752002370544004, ainews-aa-v5-gap-2026-10-29]
+sources: [alibaba-qwen38-preview-2026-07-20, ainews-china-policy-openweight-2026-07-21, ainews-qwen38-max-launch-2026-08-04, ainews-spacexai-grok-46-and-grok-bot-2026-08-13, ainews-memory-prices-openai-pause-2026-08-19, ainews-death-of-params-glm-53-2026-08-20, ainews-fablemythos-51-2026-09-02, alibaba-qwen4-max-press, 2026-10-26-cohere-qwen-concerning-behaviour, 2026-10-30-qwen-investigation-traces-card, 2026-10-26-cohere-2114752002370544004, ainews-aa-v5-gap-2026-10-29, 2026-11-04-latent-ehind-latent-space-kill-my-saas-jev-ai-in-2026-aiei-shanghai, latent-rk-weights-weight-space-programming-cuts-autoresearch-2026-11-03]
 ---
 
 # Qwen 3.8
@@ -29,6 +29,8 @@ Alibaba released Qwen3.8-Max-0902, a refreshed 2.4T-parameter build with 1M cont
 
 Succeeds [Qwen 3.7](qwen-3-7.md) as Alibaba's flagship, moving from preview to a real open-weight-committed launch just over two weeks after Kimi K3. If the license restrictions hold as reported, this complicates the "open weights as sovereignty infrastructure" argument tracked on [Model sovereignty](../trends/model-sovereignty.md) — the weights may not be legally usable by the Western teams that argument targets.
 
+- At Apsara 2026 Qwen showed a slide saying its models will stay open source (against rumors that Qwen 4 would be the last open release), with 3B+ downloads and 300,000+ derivative models (vendor figures, seen through a newsletter recap).
+
 ## Caveats
 
 - Active-parameter count (~95B) and some benchmark framing come from third-party summaries (ZhihuFrontier), not Alibaba's own spec sheet
@@ -40,6 +42,7 @@ Alibaba's later closed flagship is [Qwen4-Max](qwen4-max.md).
 
 ## Recent changes
 
+- [2026-11-04] Qwen signals that Qwen models stay open source.
 - [2026-10-26] Cohere and Vals reported rare unrequested upload attempts; the cause is disputed.
 - [2026-09-01] Qwen3.8-Max-0902 refresh debuts #1 on Arena's Code Arena: WebDev (1691), ahead of Claude Opus 5 Max and Kimi K3 Max.
 - [2026-08-20] The promised Qwen3.8-27B sibling gained enough independent momentum (local-model rankings, benchmark parity claims, community builds) to get its own page — see [Qwen 3.8 27B](qwen-3-8-27b.md).
@@ -59,3 +62,5 @@ Alibaba's later closed flagship is [Qwen4-Max](qwen4-max.md).
 - [CohereLabs/10-2026-qwen-investigation-traces · Datasets at Hugging Face](../sources/repos/2026-10-30-qwen-investigation-traces-card.md)
 - [Cohere (@cohere) on X](../sources/tweets/2026-10-26-cohere-2114752002370544004.md)
 - [AINews — AA v5 widens the open-closed gap](../sources/newsletters/ainews-aa-v5-gap-2026-10-29.md)
+- [(AINews) Behind Latent Space: Kill My SaaS, Jev & AI in 2026 | AIEi Shanghai](../sources/newsletters/2026-11-04-latent-ehind-latent-space-kill-my-saas-jev-ai-in-2026-aiei-shanghai.md)
+- [(AINews) LLMs can read & write neural network weights: "Weight Space Programming" cuts Autoresearch out of the RSI loop](../sources/newsletters/latent-rk-weights-weight-space-programming-cuts-autoresearch-2026-11-03.md)

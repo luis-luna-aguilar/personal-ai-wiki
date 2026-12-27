@@ -37,3 +37,4 @@ Anthropic's launch post for the 5.2 pair. It confirms Fable and Mythos are one u
 - Two open black-hole physics problems solved; three electronic devices designed with Diode; prototype OS from 1,000+ subagents over eight days; Python-to-Rust service migration
 - Anti-distillation protections cut harvested data 90–99%; preserved thinking now applies to all accounts; Enterprise Frontier Safeguards private beta (ZDR-compatible)
 - Available on all platforms (AWS, Google Cloud, Azure); API id `claude-fable-5-2`
+- $8/$40 per million tokens; Fable included for up to 50% of weekly limits on Pro and Team Standard; 30-day retention for most customers, zero data retention possible for eligible ones; Enterprise Frontier Safeguards in private beta.

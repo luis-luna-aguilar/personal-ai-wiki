@@ -16,7 +16,12 @@ Latent Space AINews — CFSG formalization and FrontierCode 2.0 (published 2026-
 ## Influenced pages
 
 - [AI math verification](../../trends/ai-math-verification.md) — large formalizations and mis-stated proofs
+- [State of Open-weight and Local Models](../../state-of/open-models.md)
+- [Retrieval and document-parsing models](../../concepts/retrieval-and-document-models.md)
+- [Local and server inference](../../concepts/local-and-server-inference.md)
+- [GPT-6.1 Terra](../../models/gpt-6-1-terra.md)
 
 ## Key claims extracted
 
 - Axiom announced a Lean formalization of the Classification of Finite Simple Groups: about 50M lines by an agent swarm in 24 days.
+- A user reports running Qwen3.8-Flash-Next Gyro at about 30 tok/s generation with 8GB VRAM and 32GB RAM.

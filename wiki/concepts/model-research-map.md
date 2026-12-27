@@ -33,6 +33,11 @@ How models work inside and how they are trained, edited, compressed and overseen
 - [Quantization](quantization.md) — how to shrink a model to run locally: INT4/INT8 trade-offs, GGUF, GPTQ, AWQ, PrismML Ternary and 1-bit Bonsai.
 - **Non-transformer long context** (no page yet): Subquadratic's SubQ Savant offers a 4M-token context at $0.10/$0.50 per 1M tokens; RULER 92.6% at 4M and DeepSWE 66.4% are the seller's own numbers ([source](../sources/tweets/subq-savant-launch-tweet.md), [docs](../sources/articles/subq-quickstart-docs.md), 2026-12-02).
 
+## Building, serving and using open models
+- [Open pretraining and model-building](open-model-training.md) — how are open base models built now? Olmicro, the next Olmo, Marin Mochi, INTELLECT-5-mini trained by agents, Model Factory, Sakana Sawara, Axion 1.0.
+- [Local and server inference](local-and-server-inference.md) — how to run and serve open models: 8GB VRAM and 64GB setups, Gyro, Unsloth, vLLM 0.33/0.34, Vera Rubin, ThunderAgent, DSpine, NVFP4, Pluralis, MacBook Pro M6, Opera, Harbor.
+- [Retrieval and document-parsing models](retrieval-and-document-models.md) — which small models do embeddings and OCR? Clipstral, EmbeddingGemma 2, Jina v5.1-omni, Racine, OCRia-1, MiniCPM-OCR, Chandra 2.6, Indra OCR.
+
 ## World models
 - [LeWorldModel](leworldmodel.md) — LeCun's JEPA world model trained end-to-end from pixels: SIGReg against representation collapse, 15M parameters, Push-T results, 48x faster planning.
 

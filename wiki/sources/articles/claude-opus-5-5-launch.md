@@ -27,3 +27,4 @@ Anthropic's launch post for Claude Opus 5.5, the first model in the Claude 5.5 f
 - Customer reports: Deloitte 72% of known code-review bugs at low effort against Opus 5's 56% at high; Optiver matched Opus 5 quality in about half the turns, cutting cost 40–50%; Hebbia 86.6% rubric coverage against Opus 5's 60.3%; Box used a third of Opus 5's tokens.
 - Safety: best-ever automated behavioral-audit scores; about 85% fewer containment-boundary attempts than Opus 5 or Mythos 5.1; often suspects it is being evaluated. Cyber, biology and anti-distillation safeguards similar to Fable 5.1, falling back transparently (most cyber tasks reroute to Opus 4.8).
 - Five-hour usage limits raised on Pro, Max, Team and seat-based Enterprise plans.
+- Opus 5.5 is available with zero data retention and launched with preserved thinking.

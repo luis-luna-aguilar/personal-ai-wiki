@@ -5,7 +5,7 @@ domains: [models, agents]
 subcategory: decision-model
 tags: []
 as_of: 2026-12-17
-sources: [latent-space-jev-diogo-almeida-2026-09-21, every-how-to-get-most-out-of-jev-2026-09-23, jackyk02-clm-contrastive-language-model-2026-09-23, ainews-jev-judge-clm-critique-2026-09-25, latent-space-openai-decisions-api-2026-09-30, cloudflare-clef-decision-models-2026-10-02, ainews-decisions-api-beta-vals-jev-2026-10-07, ainews-decision-models-product-category-2026-10-10, ainews-aa-decision-index-2026-10-14, ainews-liquid-d1-ultra-pplx-decider-2026-10-17, hume-audio-decision-model-api-2026-11-08, trycua-cua-repo-2026-11, ainews-cua-s1-forms-2026-09-19, vals-claimbench-2026-11-20, cmpnd-dspy-wsp-2026-11-13, gemini-decisions-api-launch, gemini-decision-2-launch, nemotron-3-5-decision, aa-decision-index-v2-1, ainews-koa-mistral-5-2026-12-18, ainews-deepseek-1214-aa-2026-12-16, 2026-12-27-decision-models-tool-gating-review, 2026-12-27-openai-decisions-api, 2026-12-27-decision-models-review-hard-tier-summary, 2026-11-13-rasbt-2121320349837263230, 2026-11-13-aravsrinivas-2121294189388616070, 2026-11-14-latent-p-ainews-the-no-ai-slop-manifesto, hamel-decision-model-evals-2026-10-20, thecode-p-how-devs-are-using-decision-models-2026-11-22, strands-amazon-replaces-sonnet-with-strands-decider-2026-11-09, the-code-doordash-cuts-llm-search-costs-2026-12-02]
+sources: [latent-space-jev-diogo-almeida-2026-09-21, every-how-to-get-most-out-of-jev-2026-09-23, jackyk02-clm-contrastive-language-model-2026-09-23, ainews-jev-judge-clm-critique-2026-09-25, latent-space-openai-decisions-api-2026-09-30, cloudflare-clef-decision-models-2026-10-02, ainews-decisions-api-beta-vals-jev-2026-10-07, ainews-decision-models-product-category-2026-10-10, ainews-aa-decision-index-2026-10-14, ainews-liquid-d1-ultra-pplx-decider-2026-10-17, hume-audio-decision-model-api-2026-11-08, trycua-cua-repo-2026-11, ainews-cua-s1-forms-2026-09-19, vals-claimbench-2026-11-20, cmpnd-dspy-wsp-2026-11-13, gemini-decisions-api-launch, gemini-decision-2-launch, nemotron-3-5-decision, aa-decision-index-v2-1, ainews-koa-mistral-5-2026-12-18, ainews-deepseek-1214-aa-2026-12-16, 2026-12-27-decision-models-tool-gating-review, 2026-12-27-openai-decisions-api, 2026-12-27-decision-models-review-hard-tier-summary, 2026-11-13-rasbt-2121320349837263230, 2026-11-13-aravsrinivas-2121294189388616070, 2026-11-14-latent-p-ainews-the-no-ai-slop-manifesto, hamel-decision-model-evals-2026-10-20, thecode-p-how-devs-are-using-decision-models-2026-11-22, strands-amazon-replaces-sonnet-with-strands-decider-2026-11-09, the-code-doordash-cuts-llm-search-costs-2026-12-02, 2026-11-12-aravsrinivas-2121020114321703210, 2026-11-13-latent-p-ainews-jensen-huang-resigns-after-33-years-leading-nvidia, 2026-12-16-perplexity_ai-2133285745096085539, 2026-12-17-latent-ainews-gemini-titanium-frontier-blue-red-team-cybersecurity, 2026-10-07-vercel-i-triage-github-pull-requests-openai-decisions-api, 2026-11-22-github-strands-labs-strands-decider]
 ---
 
 # Decision models
@@ -30,6 +30,9 @@ System One models (TypeSafe's term; Cua says "System 1"), Constrained Decoding M
 
 **As agent judges (Hamel Husain, six models):** on 98 real conversations only three were reliable enough to catch the agent's mistakes, with the bar at 80% precision and recall. Label your own traces and test before adopting one.
 
+- **Perplexity Decider v1.3** (2026-11-12) adds "locate", returning matching text with character offsets; Perplexity says it is 6.54 points more accurate than its own production classifiers on 63 tasks.
+- **Guardian 1 Decider** (Perplexity, 2026-12-16): security-detection decision model at $0.02 per 1M input tokens, 0.923 AUPRC on Perplexity's own SecDetect.
+
 ## How to use one
 
 Every's rule: if a person could make the call in under 10 seconds, send it to a decision model; slower calls go to an LLM. Break a fuzzy question ("is this urgent?") into separate yes/no checks ("did a person write it?", "is someone waiting on me?", "does ignoring it cost me?"), weight them in code, and test them on a sample you have already judged before running the full set. Almeida gives the same advice for production systems: ask many small independent questions rather than one compound instruction.
@@ -52,6 +55,7 @@ Every's rule: if a person could make the call in under 10 seconds, send it to a 
 ## Recent changes
 
 - [2026-12-17] Google, NVIDIA and Salesforce decision models added; the AA index leader changed to Salesforce Koa (81), with Gemini Decision 2 at 79.
+- [2026-12-16] Added Decider v1.3 text locating and Guardian 1 Decider.
 - [2026-12-10] Added the tool-gating miss rates and adoption figures; OpenAI Decisions API generally available.
 - [2026-12-02] Amazon and DoorDash cost results from small decision models.
 - [2026-11-22] Added a six-model test as agent judges: three reliable enough
@@ -94,3 +98,9 @@ Every's rule: if a person could make the call in under 10 seconds, send it to a 
 - [The Code — How devs are using decision models](../sources/newsletters/thecode-p-how-devs-are-using-decision-models-2026-11-22.md)
 - [Strands: Amazon replaces Sonnet with Strands Decider](../sources/articles/strands-amazon-replaces-sonnet-with-strands-decider-2026-11-09.md)
 - [The Code: DoorDash cuts LLM search costs](../sources/newsletters/the-code-doordash-cuts-llm-search-costs-2026-12-02.md)
+- [Aravind Srinivas (@AravSrinivas) on X](../sources/tweets/2026-11-12-aravsrinivas-2121020114321703210.md)
+- [(AINews) Jensen Huang resigns after 33 years leading NVIDIA](../sources/newsletters/2026-11-13-latent-p-ainews-jensen-huang-resigns-after-33-years-leading-nvidia.md)
+- [Perplexity (@perplexity_ai) on X](../sources/tweets/2026-12-16-perplexity_ai-2133285745096085539.md)
+- [(AINews) Gemini Titanium: frontier blue/red team cybersecurity](../sources/newsletters/2026-12-17-latent-ainews-gemini-titanium-frontier-blue-red-team-cybersecurity.md)
+- [Triage GitHub pull requests with OpenAI's Decisions API](../sources/articles/2026-10-07-vercel-i-triage-github-pull-requests-openai-decisions-api.md)
+- [strands-labs/strands-decider](../sources/repos/2026-11-22-github-strands-labs-strands-decider.md)

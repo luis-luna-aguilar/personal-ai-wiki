@@ -20,3 +20,4 @@ PAN 2 is a 29B-parameter world model that simulates outcomes as video of up to 2
 ## Key claims extracted
 
 - PAN 2 is a 29B-parameter world model that simulates outcomes as video of up to 20 seconds; Apache 2.0.
+- PAN 2 is released under Apache 2.0.

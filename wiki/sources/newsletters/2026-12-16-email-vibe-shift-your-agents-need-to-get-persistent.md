@@ -16,9 +16,11 @@ Do the job once with the agent, then save it as a skill; share corrections as 'W
 
 - [Agent skill methodology](../../training/agent-skill-methodology.md)
 - [Long-running agent swarms](../../workflows/long-running-agent-swarms.md)
+- [Jev](../../models/jev.md)
 
 ## Key claims extracted
 
 - Do the job once with the agent, then save it as a skill; share corrections as 'When ___, do ___' rules.
 - Skills distilled from traces raised scores (Recursa 30% to 55%; Zep +4.5 to 18.8 points).
 - Unsteered long persistent runs produced about half as much new material in their second half.
+- Every's team found Jev could handle tasks they had sent to Fable for a fraction of the cost and time.

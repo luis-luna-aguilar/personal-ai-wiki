@@ -4,7 +4,7 @@ type: trend
 domains: [models]
 tags: [open-weights]
 as_of: 2026-12-12
-sources: [h-r-11301-the-trace-act-bill-text-2026-12-09, open-letter-defending-open-models-2026-12-12, safe-ai-act-discussion-draft-2026-12-01, house-china-committee-and-homeland-security-report-on-prc-models-2026-11-20, bloomberg-deepseek-may-stop-open-sourcing-all-models-2026-12-03, teortaxestex-on-the-deepseek-ai-systemic-risk-management-policy-2026-12-03, latent-p-ainews-template-substack-style-c0d3c3f9f64c1b07-2026-12-12, 2026-12-17-latent-ainews-gemini-titanium-frontier-blue-red-team-cybersecurity]
+sources: [h-r-11301-the-trace-act-bill-text-2026-12-09, open-letter-defending-open-models-2026-12-12, safe-ai-act-discussion-draft-2026-12-01, house-china-committee-and-homeland-security-report-on-prc-models-2026-11-20, bloomberg-deepseek-may-stop-open-sourcing-all-models-2026-12-03, teortaxestex-on-the-deepseek-ai-systemic-risk-management-policy-2026-12-03, latent-p-ainews-template-substack-style-c0d3c3f9f64c1b07-2026-12-12, 2026-12-17-latent-ainews-gemini-titanium-frontier-blue-red-team-cybersecurity, 2026-11-03-github-p-e-w-heretic, latent-rk-weights-weight-space-programming-cuts-autoresearch-2026-11-03]
 ---
 
 # Restrictions on open-weight models
@@ -12,6 +12,8 @@ sources: [h-r-11301-the-trace-act-bill-text-2026-12-09, open-letter-defending-op
 The trend: from late 2026 open weights face pressure from two sides, lawmakers proposing to gate the release or download of models, and labs holding back or delaying weights themselves. The adoption side of the story is on [Open-weight momentum broadens](open-weight-momentum-broadens.md).
 
 ## Current status (as of 2026-12-22)
+
+- **Safety removal is cheap:** Heretic 2.0, an open tool for training-free modification of open-weight models (by default it removes refusals), runs in an afternoon on a gaming PC.
 
 ### Legislative proposals in the US
 
@@ -36,6 +38,7 @@ Teams that plan on self-hosting an open model should not assume weights arrive a
 ## Recent changes
 
 - [2026-12-12] Page created.
+- [2026-11-03] Heretic 2.0 removes open models' refusals without training.
 
 ## Sources
 - [H.R. 11301, the TRACE Act (bill text)](../sources/articles/h-r-11301-the-trace-act-bill-text-2026-12-09.md)
@@ -46,3 +49,5 @@ Teams that plan on self-hosting an open model should not assume weights arrive a
 - [@teortaxesTex on the DeepSeek AI Systemic Risk Management Policy](../sources/tweets/teortaxestex-on-the-deepseek-ai-systemic-risk-management-policy-2026-12-03.md)
 - [Latent Space AINews — Anthropic capability index and forecast](../sources/newsletters/latent-p-ainews-template-substack-style-c0d3c3f9f64c1b07-2026-12-12.md)
 - [[AINews] Gemini Titanium: frontier blue/red team cybersecurity](../sources/newsletters/2026-12-17-latent-ainews-gemini-titanium-frontier-blue-red-team-cybersecurity.md)
+- [THIS REPOSITORY HAS BEEN ARCHIVED. See https://github.com/p-e-w/heretic/issues/601 for more information.](../sources/repos/2026-11-03-github-p-e-w-heretic.md)
+- [(AINews) LLMs can read & write neural network weights: "Weight Space Programming" cuts Autoresearch out of the RSI loop](../sources/newsletters/latent-rk-weights-weight-space-programming-cuts-autoresearch-2026-11-03.md)

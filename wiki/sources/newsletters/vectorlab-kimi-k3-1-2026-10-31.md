@@ -16,7 +16,9 @@ Issue with a skeptical read on K3.1 Pro.
 
 - [Kimi K3.1 Pro and K3.2 Flash](../../models/kimi-k3-1-pro.md)
 - [Liquid LFM3](../../models/liquid-lfm3.md)
+- [GPT-6.1 Terra](../../models/gpt-6-1-terra.md)
 
 ## Key claims extracted
 
 - K3.1 Pro is weaker than GPT-6.1 Sol at about 3x the cost per task.
+- GPT-6.1 Terra is half the price of Sol and only a bit worse; low effort is about Luna level, max just behind Sol.

@@ -15,6 +15,9 @@ Google's Philipp Schindler said growth in AI Mode queries had an impact because 
 
 ## Influenced pages
 - [LLMs as commercial discovery channel](../../trends/llm-as-discovery-channel.md)
+- [Nemotron 3.5 Lightning](../../models/nemotron-35-lightning.md)
+- [Local and server inference](../../concepts/local-and-server-inference.md)
 
 ## Key claims extracted
 - Google's Philipp Schindler said growth in AI Mode queries had an impact because of lower monetization
+- Nemotron 3.5 Super is 120B/12B active at 51.78% on SWE-bench Pro, beating Nemotron 3 Ultra.

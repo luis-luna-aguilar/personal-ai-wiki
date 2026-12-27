@@ -145,3 +145,7 @@
 
 - [2026-10-26] GPT-6.1 Terra added to Small / fast models: $1/$5, half GPT-5.6 Terra's price, pitched for computer use and writing; not refreshed in the GPT-6.2 release.
 - [2026-11-08] Hume's Audio Decision Model added to Decision models, the first one that answers questions from audio directly; Hume reports it ahead of Gemini 3.8 Flash and Qwen3.8-Omni-Flash on 10 audio benchmarks.
+
+## Archived from current page on 2026-12-27
+
+- [2026-11-09] Claude Fable 5.2 / Mythos 5.2 replace Fable 5.1 / Mythos 5.1 in Frontier models: $8/$40 (was $10/$50), up to 30% faster output, and Anthropic confirms Fable and Mythos are one model with different safeguards. Every's testers rate it the best model for long unattended builds but slow and costly.

@@ -19,6 +19,9 @@ Launch coverage with Artificial Analysis measurements.
 - [State of Models](../../state-of/models.md)
 - [AI governance and policy](../../trends/ai-governance-and-policy.md)
 - [AI infrastructure consolidation](../../trends/ai-infrastructure-consolidation.md)
+- [State of Voice AI](../../state-of/voice.md)
+- [State of Video](../../state-of/video.md)
+- [Retrieval and document-parsing models](../../concepts/retrieval-and-document-models.md)
 
 ## Key claims extracted
 
@@ -26,3 +29,4 @@ Launch coverage with Artificial Analysis measurements.
 - Opus 5.6 max leads Terminal-Bench 4.1 at 73%.
 - China's NPC Standing Committee scheduled a December 28-31 review of its draft AI law; SpaceXSI joined the Frontier Model Forum
 - Senators urged the DOJ to scrutinize the $13B NVIDIA and Hugging Face deal
+- Voxtral Mini TTS 3.1 is #3 on the AA Provider Voice arena at $13/M characters; Martel, SubQ Savant 1.5, Jina Embeddings v5.1-omni and Seed TTS 3.0 were released.

@@ -39,7 +39,7 @@ Middle layer between this index and the pages (`hub: true`): every content page 
 
 - [concepts/agent-design-map](concepts/agent-design-map.md) — how agents are built and run: harness, loops, multi-agent patterns, context and memory, runtimes, protocols, routing, agent tooling *(as_of: 2026-12-27)*
 - [concepts/evals-and-benchmarks-map](concepts/evals-and-benchmarks-map.md) — measuring models and agents: eval concepts and playbooks, eval/testing tools, all benchmarks by coding, agents, computer use, domain *(as_of: 2026-12-27)*
-- [concepts/model-research-map](concepts/model-research-map.md) — model research: interpretability, chain-of-thought oversight and safety, RL and weight editing, quantization, world models *(as_of: 2026-12-27)*
+- [concepts/model-research-map](concepts/model-research-map.md) — model research: interpretability, chain-of-thought oversight and safety, RL and weight editing, quantization, open pretraining, local and server inference, retrieval and OCR models, world models *(as_of: 2026-12-27)*
 - [trends/trends-map](trends/trends-map.md) — all trend, use-case and robotics pages by theme: economy, safety and governance, security incidents, compute and open models, science, media and voice, physical AI (through its companion map) *(as_of: 2026-12-27)*
 - [trends/compute-and-open-models-map](trends/compute-and-open-models-map.md) — compute economics and supply, chips and export controls, open-weight models, consolidation *(as_of: 2026-12-27)*
 - [trends/physical-ai-and-use-cases-map](trends/physical-ai-and-use-cases-map.md) — robots, self-driving, robotics companies, applied use cases *(as_of: 2026-12-27)*
@@ -71,7 +71,7 @@ One line per page, split by type. Open the one that matches the question.
 - [catalog/models](catalog/models.md) — every model: frontier, open-weight, coding, decision (typed yes/no and pick-one), image generation, small and utility models
 - [catalog/tools](catalog/tools.md) — every product: agent frameworks and orchestration, coding agents and workspaces, voice, DevOps, sandboxes, evals, computer use, knowledge platforms, video, design, legal, healthcare, enterprise-system change, security
 - [catalog/benchmarks-and-workflows](catalog/benchmarks-and-workflows.md) — benchmarks (SWE-bench, Terminal-Bench, OSWorld, HealthBench, Harvey LAB and others) and workflows: agent loops, multi-agent coordination, software factory, PR code review, advisor/executor, discounted async (Flex) API processing, Claude Code practices
-- [catalog/concepts](catalog/concepts.md) — ideas and techniques: agent design, knowledge and memory, evals, model research, security
+- [catalog/concepts](catalog/concepts.md) — ideas and techniques: agent design, knowledge and memory, evals, model research, open pretraining, local and server inference, retrieval and OCR models, security
 - [catalog/trends](catalog/trends.md) — what is changing: work and the economy, safety and governance, security incidents, compute and open models, science, media and voice, physical AI; also use cases and robotics
 - [catalog/training](catalog/training.md) — guidance for people: company rollout, engineering teams, everyday chat users, delegating to agents, evals and review, cost and routing, hiring
 
@@ -90,7 +90,7 @@ See `wiki/sources/` — source summaries are not indexed here. Use `grep` or Glo
 - tools: 141
 - benchmarks: 19
 - workflows: 16
-- concepts: 53
+- concepts: 56
 - trends: 49
 - training: 28
 - use-cases: 5

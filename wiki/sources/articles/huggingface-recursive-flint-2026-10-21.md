@@ -27,3 +27,4 @@ Recursive's Hugging Face model card for Flint, its open-weight MoE for coding ag
 - Trained from scratch through pretraining, mid-training, SFT and RL
 - Recommended: temperature 1.0, top-p 0.95, top-k 20, at least 32,768 output tokens for hard problems
 - Apache 2.0; hosted API terms are separate
+- Flint: Apache 2.0, 39.8B total, ~2.5B active, 262,144 context; 74.2% SWE-bench Verified, 54.9% Terminal-Bench 2.1.

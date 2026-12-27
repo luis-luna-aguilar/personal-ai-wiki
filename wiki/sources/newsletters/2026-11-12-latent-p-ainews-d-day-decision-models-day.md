@@ -1,0 +1,25 @@
+---
+title: "[AINews] D-Day (Decision Models Day)"
+type: source
+source_type: newsletter
+source_file: raw/newsletters/2026-11-12-latent-p-ainews-d-day-decision-models-day.md
+url: https://latent.space/p/ainews-d-day-decision-models-day/
+published: 2026-11-12
+ingested: 2026-12-27
+domains: [models]
+---
+
+# [AINews] D-Day (Decision Models Day)
+
+MiniMax-M3.1-Flash on Rubin NVL72 reaches 10.2x total tok/s per chip versus GB300.
+
+## Influenced pages
+
+- [State of Open-weight and Local Models](../../state-of/open-models.md)
+- [Local and server inference](../../concepts/local-and-server-inference.md)
+- [Gemini 4 Carbon](../../models/gemini-4-carbon.md)
+- [Claude Fable 5.2 / Mythos 5.2](../../models/claude-fable-5-2.md)
+
+## Key claims extracted
+
+- MiniMax-M3.1-Flash on Rubin NVL72 reaches 10.2x total tok/s per chip versus GB300.

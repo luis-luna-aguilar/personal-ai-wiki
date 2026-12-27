@@ -17,7 +17,10 @@ Artificial Analysis put Flare and Sunburst at #1 and #2 in text-to-image and edi
 
 - [GPT-Image-2.6 (ChatGPT Images 2.6)](../../models/gpt-image-2-6.md)
 - [State of Creative](../../state-of/creative.md)
+- [GPT-5.6 Sol](../../history/models/gpt-5-6-sol.md)
+- [State of Open-weight and Local Models](../../state-of/open-models.md)
 
 ## Key claims extracted
 
 - Artificial Analysis put Flare and Sunburst at #1 and #2 in text-to-image and editing; Flare's median time fell from about 55 s to about 30 s, Sunburst takes about 2 min 15 s.
+- OpenAI will deprecate GPT-5.6 Sol Ultra Fast (SemiAnalysis).

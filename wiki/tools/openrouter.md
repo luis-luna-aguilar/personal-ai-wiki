@@ -5,7 +5,7 @@ domains: [agents]
 subcategory: agent-orchestration
 tags: [closed-source, agentic]
 as_of: 2026-11-30
-sources: [ainews-stripe-openrouter-2026-08-17, a16z-on-openrouter-token-volume-and-open-weight-share-2026-10-24, databricks-ai-index-numbers-yuchen-jin-2026-11-16, openrouter-google-passes-anthropic-in-daily-spend-2026-11-30, openrouter-terms-of-service-2026-08-31]
+sources: [ainews-stripe-openrouter-2026-08-17, a16z-on-openrouter-token-volume-and-open-weight-share-2026-10-24, databricks-ai-index-numbers-yuchen-jin-2026-11-16, openrouter-google-passes-anthropic-in-daily-spend-2026-11-30, openrouter-terms-of-service-2026-08-31, 2026-11-30-_philschmid-2127396858398159095, 2026-11-16-huggingface-openrouter, 2026-11-16-huggingface-2122393775314264519, ainews-hy4-flash-pricing-2026-11-17, 2026-11-18-openrouter-google-gemini-4-neon, latent-ainews-situational-awareness-2-years-in-to-the-decade-ahead-2026-11-30]
 ---
 
 # OpenRouter
@@ -19,6 +19,7 @@ OpenRouter is a model-routing and aggregation API: a single integration point th
 - Volume: 250 trillion tokens/month routed, up 5x from 50 trillion in February 2026
 - "Auto" mode routes requests to a model automatically; underlying router-training approach is comparable to Not Diamond's customer-specific trained routers (see [Cost-aware routing evidence](../training/cost-aware-routing-evidence.md))
 - Used in practice as a multi-model integration layer (e.g. Spiral routes prose through Sonnet 4.6, a top-edit pass through Gemini 2.5 Flash, and file summaries through a smaller OpenAI model, all via OpenRouter) for both cost and provider-outage resilience
+- **Hugging Face (2026-11-16):** Hugging Face Inference Providers now routes language-model requests through OpenRouter, with the same token and endpoint; it supports the Chat Completions, Responses and Messages APIs.
 
 ## Why it matters
 
@@ -35,9 +36,11 @@ A striking monetization outcome for a layer that mostly takes a routing markup â
 - Databricks' Unity Gateway, a separate sample of over 10,000 enterprises, shows open-source token share rising from 7.3% to 30.9% in 3.5 months, with 71% of active enterprises using two or more providers since July.
 - On 2026-11-29 users spent more on Google's models than Anthropic's, the first time in 2026.
 - Terms allow screening inputs for child sexual abuse material; see [data use and opt-outs](../training/ai-data-use-and-opt-outs.md).
+- Gemini 4 Neon reached 3.15T tokens in a week, up 524%, twelve days after launch (2026-11-30).
 
 ## Recent changes
 
+- [2026-11-30] Gemini 4 Neon reaches 3.15T weekly tokens; Hugging Face Inference Providers routes through OpenRouter (2026-11-16).
 - [2026-11-30] Traffic data: 6T to 165T weekly tokens, open-weight share about 72%.
 - [2026-08-17] Page created: Stripe's reported $7B acquisition of OpenRouter, on ~$140M ARR and 250T tokens/month routed (up from 50T in February).
 
@@ -48,3 +51,9 @@ A striking monetization outcome for a layer that mostly takes a routing markup â
 - [Databricks AI Index numbers (Yuchen Jin)](../sources/tweets/databricks-ai-index-numbers-yuchen-jin-2026-11-16.md)
 - [OpenRouter: Google passes Anthropic in daily spend](../sources/tweets/openrouter-google-passes-anthropic-in-daily-spend-2026-11-30.md)
 - [OpenRouter terms of service](../sources/articles/openrouter-terms-of-service-2026-08-31.md)
+- [Philipp Schmid (@_philschmid) on X](../sources/tweets/2026-11-30-_philschmid-2127396858398159095.md)
+- [Hugging Face and OpenRouter join forces to make open-weight models easy to run](../sources/articles/2026-11-16-huggingface-openrouter.md)
+- [Hugging Face (@huggingface) on X](../sources/tweets/2026-11-16-huggingface-2122393775314264519.md)
+- [(AINews) Perplexity hits a $1B revenue run rate, up 4x in 2026](../sources/newsletters/ainews-hy4-flash-pricing-2026-11-17.md)
+- [Gemini 4 Neon - API Pricing & Benchmarks](../sources/articles/2026-11-18-openrouter-google-gemini-4-neon.md)
+- [(AINews) Situational Awareness: 2 years in to "The Decade Ahead\](../sources/newsletters/latent-ainews-situational-awareness-2-years-in-to-the-decade-ahead-2026-11-30.md)

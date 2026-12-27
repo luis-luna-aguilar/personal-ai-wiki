@@ -4,8 +4,8 @@ type: model
 domains: [models]
 subcategory: decision-model
 tags: [closed-source]
-as_of: 2026-11-24
-sources: [latent-space-jev-diogo-almeida-2026-09-21, every-how-to-get-most-out-of-jev-2026-09-23, ainews-jev-judge-clm-critique-2026-09-25, cloudflare-clef-decision-models-2026-10-02, ainews-decisions-api-beta-vals-jev-2026-10-07, ainews-decision-models-product-category-2026-10-10, ainews-aa-decision-index-2026-10-14, ainews-liquid-d1-ultra-pplx-decider-2026-10-17, tamaratran-fast-jev-compaction, typesafe-docs-images-2026-11-24, typesafe-docs-use-case-map-2026-11-23]
+as_of: 2026-12-16
+sources: [latent-space-jev-diogo-almeida-2026-09-21, every-how-to-get-most-out-of-jev-2026-09-23, ainews-jev-judge-clm-critique-2026-09-25, cloudflare-clef-decision-models-2026-10-02, ainews-decisions-api-beta-vals-jev-2026-10-07, ainews-decision-models-product-category-2026-10-10, ainews-aa-decision-index-2026-10-14, ainews-liquid-d1-ultra-pplx-decider-2026-10-17, tamaratran-fast-jev-compaction, typesafe-docs-images-2026-11-24, typesafe-docs-use-case-map-2026-11-23, 2026-12-16-email-vibe-shift-your-agents-need-to-get-persistent]
 ---
 
 # Jev
@@ -26,6 +26,7 @@ TypeSafe's API-only decision model, released 2026-09-15 and marketed as a "Syste
 - Vals: matched GPT-6 Astra's 97.5% on claim verification at about 1/500th the cost; ranked last on LegalBench.
 - Cloudflare's own table: Jev leads Clef on When2Call and BRIGHT but trails on most other rows, at 524 ms median latency against Clef's 209 ms.
 - A small-embedding-plus-logistic-regression baseline beat it on Banking77 (93.3% vs 83.2%).
+- Every's team found Jev could take over tasks it had been sending to Claude Fable, at a fraction of the cost and time; no figures were given (2026-12-16).
 
 ## Weaknesses / caveats
 
@@ -35,6 +36,7 @@ TypeSafe's API-only decision model, released 2026-09-15 and marketed as a "Syste
 
 ## Recent changes
 
+- [2026-12-16] Every's comparison with Claude Fable.
 - [2026-11-24] TypeSafe's docs now document experimental image input on Jev 1.13 and 1.14 and a new Box question type (Jev 1.14) that locates a target in an image; the "no image input" caveat is replaced.
 - [2026-10-26] Used as the keep-or-drop engine in [fast-jev-compaction](../tools/fast-jev-compaction.md), a Claude Code plugin that prunes stale tool calls and results instead of summarizing context; it calls `jev-latest` and splits requests to stay under Jev's 32K request limit.
 - [2026-10-17] Page created: launch (2026-09-15), pricing, independent results, and its fall to second on Artificial Analysis's Decision Index.
@@ -52,3 +54,4 @@ TypeSafe's API-only decision model, released 2026-09-15 and marketed as a "Syste
 - [tamaratran/fast-jev-compaction (GitHub)](../sources/repos/tamaratran-fast-jev-compaction.md)
 - [TypeSafe docs — Images](../sources/articles/typesafe-docs-images-2026-11-24.md)
 - [TypeSafe docs — Use cases](../sources/articles/typesafe-docs-use-case-map-2026-11-23.md)
+- [Vibe Shift: Your Agents Need to Get Persistent](../sources/newsletters/2026-12-16-email-vibe-shift-your-agents-need-to-get-persistent.md)

@@ -4,8 +4,8 @@ type: model
 domains: [models, coding, agents]
 subcategory: frontier-model
 tags: [meta, closed-source, frontier, agentic]
-as_of: 2026-10-20
-sources: [ainews-muse-wonder-launch-2026-10-13, ainews-muse-wonder-reception-2026-10-14, ainews-muse-wonder-agent-arena-2026-10-15, ainews-muse-wonder-code-arena-prometheus-2026-10-20]
+as_of: 2026-10-23
+sources: [ainews-muse-wonder-launch-2026-10-13, ainews-muse-wonder-reception-2026-10-14, ainews-muse-wonder-agent-arena-2026-10-15, ainews-muse-wonder-code-arena-prometheus-2026-10-20, 2026-10-23-thebatch-the-batch-issue-376, 2026-10-12-meta-muse-wonder, 2026-10-12-meta-muse-wonder-model-card]
 ---
 
 # Muse Wonder
@@ -20,6 +20,7 @@ Meta Superintelligence Labs' second model family, launched 2026-10-12 about 14 m
 - **Artificial Analysis:** Intelligence Index 56 (Full) and 52 (Wonder), up from Spark 1.3's 48; Opus 5.5 leads at 58. Terminal-Bench 4.0 33% → 57%; Full is top three on 6 of 10 index evals. Coding Agents Index in Muse Code: 68 (Full), tying Claude Code + Sonnet 5.5 and above Opus 5.5 (66). Wonder costs $4.52 per index task, driven by input tokens
 - **Other evals:** Vals Index #5 (Full), ahead of every OpenAI model; Agent Arena #12 at $1.13 per task; Code Arena WebDev #6 (Full Max, 1726), making Meta the #3 lab there
 - **Meta's own table:** SWE-Marathon 57.5% (Opus 5.5 46.3%), DeepSWE 79.0% (Opus 74.2%), [Harvey LAB](../benchmarks/harvey-lab.md) 13.1 (Astra 8.6), MemoryBench 85.5 (Opus 81.5)
+- **Wonder Full subscription:** $50 per month (newsletter report).
 
 ## Reception
 
@@ -34,6 +35,7 @@ Theo ranked Full alongside Opus 5.5 and above GPT-6.1 Sol, praising its prose an
 
 ## Recent changes
 
+- [2026-10-23] Wonder Full is $50 per month.
 - [2026-10-20] Wonder Full (Max) debuts #6 in Code Arena WebDev; Meta discloses Prometheus training-cluster goodput.
 - [2026-10-15] Agent Arena #12 at $1.13 per task.
 - [2026-10-12] Launched: Wonder and Wonder Full; AA Intelligence Index 56/52; Coding Agents Index 68 in Muse Code; Vals Index #5.
@@ -44,3 +46,6 @@ Theo ranked Full alongside Opus 5.5 and above GPT-6.1 Sol, praising its prose an
 - [AINews — Muse Wonder positioning and reception](../sources/newsletters/ainews-muse-wonder-reception-2026-10-14.md)
 - [AINews — Muse Wonder in Agent Arena](../sources/newsletters/ainews-muse-wonder-agent-arena-2026-10-15.md)
 - [AINews — Muse Wonder in Code Arena; Prometheus cluster](../sources/newsletters/ainews-muse-wonder-code-arena-prometheus-2026-10-20.md)
+- [Meta’s Muse Wonder and Spark Open, Educational Use of ChatGPT, Reflection's Partnership with Nvidia](../sources/newsletters/2026-10-23-thebatch-the-batch-issue-376.md)
+- [Muse Wonder: A Frontier Model For Personal & Professional AI Agents](../sources/articles/2026-10-12-meta-muse-wonder.md)
+- [https://research.meta.ai/static/muse-wonder-model-card](../sources/articles/2026-10-12-meta-muse-wonder-model-card.md)

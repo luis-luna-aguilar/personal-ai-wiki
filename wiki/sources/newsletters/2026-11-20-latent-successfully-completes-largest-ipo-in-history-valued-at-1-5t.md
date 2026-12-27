@@ -15,7 +15,11 @@ The security notes of the 2026-11-20 issue: an OpenRouter disclosure of a Prime 
 ## Influenced pages
 
 - [AI developer supply chain attacks](../../trends/ai-developer-supply-chain-attacks.md)
+- [State of Open-weight and Local Models](../../state-of/open-models.md)
+- [GPT-6.2 Sol](../../models/gpt-6-2-sol.md)
 
 ## Key claims extracted
 
 - Prime Intellect compromise disclosed by OpenRouter; European Commission reported hacked via ARTEX.
+- PAN 2 (Apache 2.0, with weights and code) and Apple Depth Pro 2 were released.
+- GPT-6.2 Astra Max scores 1338 on Arena's Coding Index (#3) at $4.75 per task.

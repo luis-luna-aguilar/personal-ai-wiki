@@ -16,7 +16,13 @@ Latent Space AINews — Anthropic S-1 and agent research (published 2026-10-27).
 ## Influenced pages
 
 - [Agent evals](../../concepts/agent-evals.md) — ARC-AGI-3 public score
+- [State of Open-weight and Local Models](../../state-of/open-models.md)
+- [Local and server inference](../../concepts/local-and-server-inference.md)
+- [Recursive Flint](../../models/recursive-flint.md)
+- [GPT-6.1 Terra](../../models/gpt-6-1-terra.md)
 
 ## Key claims extracted
 
 - Prime agent reaches 95.5% on the ARC-AGI-3 public set with Opus 5 (reported).
+- Nanbeige4.3-33B is dense, Apache 2.0, 512K context.
+- An independent M4 Pro test of Flint: 50/52 tasks, matching Qwen3.6-35B-A3B, 2.8 s vs 10.1 s median latency, 122.6 tok/s.

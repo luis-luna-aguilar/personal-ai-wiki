@@ -20,3 +20,4 @@ Official prompting guide.
 ## Key claims extracted
 
 - Remove old harness rules that slow the model or make it overly cautious; tune effort; control early stops, approvals and subagents.
+- Prompting guidance for Claude Fable 5.2.

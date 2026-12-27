@@ -895,3 +895,10 @@ grep "^- \[" wiki/log.md | tail -20
 - [2026-12-27] **ingest** | office connectors, role bundles and government access | 3 pages updated, 0 created
 - [2026-12-27] **ingest** | tooling deals, Cline, Supabase, Databricks, Cognition, research labs | 8 pages updated, 2 created
 - [2026-12-27] **lint** | refactor trends/ai-governance-and-policy, ai-labor-market-effects, compute-infrastructure, trends-map, training/company-wide-ai-enablement | lab pacing to frontier-pacing; adoption and productivity data to ai-adoption-and-productivity; memory pricing to compute-supply-constraints; compute map lines to compute-and-open-models-map; spend failure modes to ai-spend-controls
+- [2026-12-27] **ingest** | open pretraining and agent-run training | 0 pages updated, 1 created
+- [2026-12-27] **ingest** | local and server inference | 0 pages updated, 1 created
+- [2026-12-27] **ingest** | retrieval and document-parsing models | 0 pages updated, 1 created
+- [2026-12-27] **ingest** | other open-weight releases | 1 pages updated, 0 created
+- [2026-12-27] **ingest** | decision, voice, video and utility models | 4 pages updated, 0 created
+- [2026-12-27] **ingest** | frontier and mid-tier model updates (Fable 5.2, GPT-6.x, Gemini 4, Muse, Beam, M3.1, Flint, Nemotron) | 16 pages updated, 0 created
+- [2026-12-27] **ingest** | policy, infrastructure and safety notes (Model Spec, TPU 8, Heretic, ternary) | 6 pages updated, 0 created

@@ -27,3 +27,4 @@ Koray Kavukcuoglu's launch post for Gemini 4 Carbon, Google's strongest model, a
 - SEC-bench Pro 88.2%, ExploitGym 54.8%, CWE-bench 71.0%; more than 2x Argon's secure-code success rate
 - Introductory price $2/$10, cached input 95% off
 - 0.0% successful cheating on Terminal-Bench 4.0; about 80% fewer high-severity misalignment alerts; 0.0% Gray Swan IPI attack success
+- Carbon was first released to cyber defenders through the Fairwind Program.

@@ -5,7 +5,7 @@ domains: [models, coding]
 subcategory: frontier-model
 tags: [anthropic, closed-source]
 as_of: 2026-11-09
-sources: [claude-opus-5-5-launch, ainews-claude-opus-5-5-launch-2026-09-23, ainews-opus-5-5-coding-agent-index-2026-09-24, ainews-opus-5-5-simplebench-effort-2026-09-25, every-vibe-check-opus-5-5-2026-09-22, every-recap-opus-5-5-verdict-2026-09-27, bcherny-formal-verification-agent-sdk-2026-09-22, anthropic-formal-verification-2026-10-22, anthropic-claude-fable-mythos-5-2]
+sources: [claude-opus-5-5-launch, ainews-claude-opus-5-5-launch-2026-09-23, ainews-opus-5-5-coding-agent-index-2026-09-24, ainews-opus-5-5-simplebench-effort-2026-09-25, every-vibe-check-opus-5-5-2026-09-22, every-recap-opus-5-5-verdict-2026-09-27, bcherny-formal-verification-agent-sdk-2026-09-22, anthropic-formal-verification-2026-10-22, anthropic-claude-fable-mythos-5-2, 2026-10-27-latent-p-opus55]
 ---
 
 > **Archived 2026-12-27.** Replaced by [Claude Opus 5.6](../../models/claude-opus-5-6.md): same price, higher scores, much lower cost per task.
@@ -36,6 +36,10 @@ Anthropic's current flagship and the first model in the Claude 5.5 family, launc
 - Strong at visual work built from code: users shared videos, animations and Blender scenes generated entirely from code, including a one-shot ~80-minute Claude Code run that produced an animated explainer for about $20 of Opus usage.
 - Formal methods for non-specialists: Claude Code lead Boris Cherny used it to model the Claude Agent SDK in Lean and TLA+, and a couple of prompts yielded 16 PRs fixing bugs and race conditions. A formal-methods author replied that earlier models were poor at proposing system properties; Cherny says Opus 5.5 feels much better. On Anthropic's 36 small verification tasks built from OSS-Fuzz code, Opus 5.5 proves half of them with about 40% fewer tokens than Opus 5. See [Acceptance contracts and test oracles](../../training/acceptance-contracts-and-test-oracles.md).
 
+## Later notes
+
+- Anthropic shipped a new API compaction feature alongside required preserved-thinking blocks (podcast interview, 2026-10-27), and unlike Fable it has no data-retention requirement: Opus 5.5 is available with zero data retention.
+
 ## Recent changes
 
 - [2026-11-09] [Claude Fable 5.2](../../models/claude-fable-5-2.md) launched a step above Opus 5.5 on most of Anthropic's evals, but Anthropic still recommends starting most coding and knowledge work on Opus 5.5. On FrontierCode 2.0, Fable 5.2 at High effort scored about level with Opus 5.5 at Max for roughly half the cost per task.
@@ -55,3 +59,4 @@ Anthropic's current flagship and the first model in the Claude 5.5 family, launc
 - [Boris Cherny — formally verifying the Claude Agent SDK with Lean and Opus 5.5](../../sources/tweets/bcherny-formal-verification-agent-sdk-2026-09-22.md)
 - [Anthropic — LLMs are making formal software verification feasible at a much larger scale](../../sources/articles/anthropic-formal-verification-2026-10-22.md)
 - [Anthropic — Introducing Claude Fable 5.2 and Claude Mythos 5.2](../../sources/articles/anthropic-claude-fable-mythos-5-2.md)
+- [How Anthropic ships Claude with Claude: Separating the Brain from the Hands](../../sources/newsletters/2026-10-27-latent-p-opus55.md)

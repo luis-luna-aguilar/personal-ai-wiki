@@ -4,8 +4,8 @@ type: model
 domains: [models, agents, coding, cybersecurity]
 subcategory: frontier-model
 tags: [openai, agentic, closed-source]
-as_of: 2026-11-23
-sources: [openai-introducing-gpt-6-2-astra-sol, every-vibe-check-gpt-6-2-2026-11-17, every-gpt-6-2-reception-recap-2026-11-22, openai-astra-for-law-6-2-2026-11-17, openai-chatgpt-for-healthcare-2026-11-16]
+as_of: 2026-12-19
+sources: [openai-introducing-gpt-6-2-astra-sol, every-vibe-check-gpt-6-2-2026-11-17, every-gpt-6-2-reception-recap-2026-11-22, openai-astra-for-law-6-2-2026-11-17, openai-chatgpt-for-healthcare-2026-11-16, 2026-11-27-thecode-cloudflare-adds-no-cost-email-sending-and-search-for-agents, latent-l-is-better-and-20-600-cheaper-but-has-mixed-reviews-2026-11-18, 2026-11-17-openai-gpt-6-2-astra-sol-gpt-6-2-astra-sol-pdf, 2026-11-18-superhuman-p-tuesday-trifecta-3-ai-giants-ship-upgrades-on-the-same-day, 2026-11-21-vectorlab-news-gpt-6-2-is-a-flop, 2026-12-04-thebatch-the-batch-issue-382, 2026-12-19-vectorlab-news-gpt-6-3-astra]
 ---
 
 > **Archived 2026-12-27.** Replaced by [GPT-6.3 Astra](../../models/gpt-6-3-astra.md): same price, higher scores, native audio and video, more included usage.
@@ -50,6 +50,14 @@ Every's Vibe Check (seven testers, two-plus weeks) is the first outside read, an
 - Defender access lags behind the public tiers: OpenAI's Daybreak program still serves GPT-6-generation models, and 6.2 is only promised.
 - OpenAI's comparisons name [Claude Fable 5.2](../../models/claude-fable-5-2.md) and [Gemini 4 Carbon](../../models/gemini-4-carbon.md).
 
+## Later notes
+
+- 2026-11-27: a billing fix made Astra limits burn 40% faster, with one banked reset for Go, Plus, Pro and Business (newsletter report).
+- Artificial Analysis: 62 on the Intelligence Index, behind Claude Fable 5.2 at 65; early reviews strongly mixed (2026-11-18).
+- Vals RSI-Index: 29.01%, up from 27.07%, where 50% is the human reference. The system card rates Astra High for AI self-improvement; Sol does not reach High.
+- It ranked second on the Artificial Analysis Intelligence Index at release.
+- Within 3 points of Claude Fable 5.2 on the AA index at 15% of its cost per task (The Batch). A Vector Lab review found very literal instruction following and hard-to-read writing but strong code review and systems programming, and some users returned to GPT-6.1 Sol.
+
 ## Recent changes
 
 - [2026-11-23] Launched with GPT-6.2 Sol, superseding GPT-6 Astra: $8/$40; OpenAI reports new highs on Agents' Last Exam and Terminal-Bench-Science and a GDPval v2 lead. First OpenAI model released at High for AI Self-improvement.
@@ -64,3 +72,10 @@ Every's Vibe Check (seven testers, two-plus weeks) is the first outside read, an
 - [Every — GPT-6.2 ratings and live re-test (recap, 2026-11-22)](../../sources/newsletters/every-gpt-6-2-reception-recap-2026-11-22.md)
 - [Astra for Law leads in legal intelligence (OpenAI)](../../sources/articles/openai-astra-for-law-6-2-2026-11-17.md)
 - [OpenAI — More ways to move care forward with ChatGPT for Healthcare](../../sources/articles/openai-chatgpt-for-healthcare-2026-11-16.md)
+- [Cloudflare adds no-cost email sending and search for agents](../../sources/newsletters/2026-11-27-thecode-cloudflare-adds-no-cost-email-sending-and-search-for-agents.md)
+- [(AINews) GPT-6.2 Astra, the #2 Frontier Model is better and 20%-600% cheaper, but has mixed reviews; 6.2 Sol likely main workhorse](../../sources/newsletters/latent-l-is-better-and-20-600-cheaper-but-has-mixed-reviews-2026-11-18.md)
+- [https://deploymentsafety.openai.com/gpt-6-2-astra-sol/gpt-6-2-astra-sol.pdf](../../sources/papers/2026-11-17-openai-gpt-6-2-astra-sol-gpt-6-2-astra-sol-pdf.md)
+- [Tuesday Trifecta: 3 AI giants ship upgrades on the same day](../../sources/newsletters/2026-11-18-superhuman-p-tuesday-trifecta-3-ai-giants-ship-upgrades-on-the-same-day.md)
+- [GPT 6.2 is a Flop - Vector Lab](../../sources/newsletters/2026-11-21-vectorlab-news-gpt-6-2-is-a-flop.md)
+- [Building Agent Harnesses, Proving the Riemann Hypothesis, GPT-6.2 Astra, Java Security Holes, Video Model Physics](../../sources/newsletters/2026-12-04-thebatch-the-batch-issue-382.md)
+- [GPT 6.3 Astra - Vector Lab](../../sources/newsletters/2026-12-19-vectorlab-news-gpt-6-3-astra.md)

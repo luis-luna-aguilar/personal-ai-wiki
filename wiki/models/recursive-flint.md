@@ -4,8 +4,8 @@ type: model
 domains: [models, coding]
 subcategory: coding-model
 tags: [open-weights]
-as_of: 2026-10-21
-sources: [huggingface-recursive-flint-2026-10-21, ainews-recursive-flint-2026-10-22, latent-space-socher-recursive-2026-09-14]
+as_of: 2026-11-24
+sources: [huggingface-recursive-flint-2026-10-21, ainews-recursive-flint-2026-10-22, latent-space-socher-recursive-2026-09-14, latent-p-ainews-anthropic-s1-2026-10-27, 2026-10-23-recursive-introducing-recursive-flint]
 ---
 
 # Recursive Flint
@@ -28,9 +28,11 @@ Trained from scratch in under four months. Recursive says the Eureka Machine, wh
 - No independent benchmark results yet; comparison scores on the model card mix Recursive-measured and developer-reported numbers.
 - r/LocalLlama read it as the "35B-A3B"-class model people wanted, but arriving after [Qwen 3.8 27B](qwen-3-8-27b.md) made it less of a surprise.
 - Long reasoning can exhaust the output budget; Recursive recommends at least 32K output tokens for hard problems.
+- An independent M4 Pro test matched Qwen3.6-35B-A3B on 50 of 52 tasks at 122.6 tok/s, with much lower median latency; other users report weak agentic performance (newsletter, 2026-10-27).
 
 ## Recent changes
 
+- [2026-10-27] Independent M4 Pro test added.
 - [2026-10-21] Released on Hugging Face (Apache 2.0) with day-zero vLLM, SGLang and OpenRouter support.
 
 ## Sources
@@ -38,3 +40,5 @@ Trained from scratch in under four months. Recursive says the Eureka Machine, wh
 - [RecursiveSI/flint model card — Hugging Face](../sources/articles/huggingface-recursive-flint-2026-10-21.md)
 - [AINews — Flint launch and local serving (2026-10-22)](../sources/newsletters/ainews-recursive-flint-2026-10-22.md)
 - [Latent Space — Richard Socher on AI for AI research](../sources/newsletters/latent-space-socher-recursive-2026-09-14.md)
+- [(AINews) Anthropic files for $2T IPO in 2 weeks: 1400% growth rate, 48% of revenue through cloud partners, 85% margin, $1B op profit in Q2, $134B cash in bank and $10B lifetime burn](../sources/newsletters/latent-p-ainews-anthropic-s1-2026-10-27.md)
+- [Introducing Flint](../sources/articles/2026-10-23-recursive-introducing-recursive-flint.md)

@@ -15,7 +15,9 @@ Recap.
 ## Influenced pages
 
 - [Tencent Hy4 and Hy4 Flash](../../models/tencent-hy4.md)
+- [OpenRouter](../../tools/openrouter.md)
 
 ## Key claims extracted
 
 - Hy4 Flash costs $0.07/$0.281 per 1M tokens ($0.003 cached).
+- Hugging Face Inference Providers now runs on OpenRouter with the same endpoint and token.

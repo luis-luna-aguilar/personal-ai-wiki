@@ -16,7 +16,14 @@ Latent Space AINews — GDPx and DNA model releases (published 2026-11-03).
 ## Influenced pages
 
 - [GDPx](../../benchmarks/gdpx.md) — SemiAnalysis agentic benchmark
+- [DeepSeek V4.1 Flash](../../models/deepseek-v4-1-flash.md)
+- [Qwen 3.8](../../models/qwen-3-8.md)
+- [Open pretraining and model-building](../../concepts/open-model-training.md)
+- [Restrictions on open-weight models](../../trends/open-weight-restrictions.md)
+- [Gemini 4 Carbon](../../models/gemini-4-carbon.md)
 
 ## Key claims extracted
 
 - GDPx covers 206 agentic tasks across 11 economically valuable domains.
+- DeepSeek V4.1F-1017 scores 159 on the Epoch Capabilities Index, equal to GPT-5.5.
+- Covers Gemini 4 Carbon's benchmark results, including 10.9% against Opus 5.5's 12% on a new SemiAnalysis benchmark.

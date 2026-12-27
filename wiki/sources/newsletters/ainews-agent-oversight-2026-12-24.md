@@ -20,6 +20,8 @@ Daily recap; used for serving, harness and open-model figures.
 - [Agent answer-engine optimization (AEO)](../../concepts/agent-answer-engine-optimization.md) — poisoned-source test of AI search
 - [AI math verification](../../trends/ai-math-verification.md) — large formalizations and mis-stated proofs
 - [OpenAI frontier-model gating](../../trends/openai-frontier-gating.md) — supporting original
+- [State of Open-weight and Local Models](../../state-of/open-models.md)
+- [State of Voice AI](../../state-of/voice.md)
 
 ## Key claims extracted
 
@@ -30,3 +32,4 @@ Daily recap; used for serving, harness and open-model figures.
 - David Jordan and Anthropic collaborators formalized 421 proofs in quantum topology.
 - Google Research reached 95% top-1 (19/20) on NMR structure elucidation, against 50% for Gemini 4 Argon alone.
 - OpenAI paused research with agent fleets of one model for 40 days to test whether monitors could detect concerning behaviour spread across agents.
+- NVIDIA released Nemotron-Labs Dory2.0 4B; NeuTTS Mini is an on-device voice model.

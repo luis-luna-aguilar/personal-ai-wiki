@@ -4,7 +4,7 @@ type: state-of
 domains: [voice]
 tags: []
 as_of: 2026-12-24
-sources: [eleven-v3, hume-evi-3, elevenlabs-scribe, voice-becomes-agent-interface, legacy-ai-tools-roadmap-xlsx, gpt-realtime-2-2026-05-08, thinking-machines-interaction-2026-05-12, cartesia-voice-june-2026, gpt-live-launch-2026-07, eleven-realtime-2026-10-20, xai-grok-voice-3-2026-10-14, spacexsi-grok-voice-3-2026-10-14, microsoft-mai-transcribe-2-streaming-2026-10-01, fishaudio-drama-3-2026-10-13, ainews-heygen-voice-whistle-2026-10-10, ainews-eleven-v4-turbo-2026-10-06, ainews-fish-drama-3-2026-10-14, ainews-grok-voice-3-results-2026-10-15, ainews-gpt-live-1-1-2026-10-16, elevenlabs-eleven-v4, block-dessa-2026-10-28, hume-audio-decision-model-api-2026-11-08, cartesia-managed-agents-2026-10-29, mistral-voxtral-3-2026-10-22, ainews-voxtral-3-pocket-tts-2026-10-21, ainews-grok-voice-transcribe-2-2026-09-19, gemini-live-duplex-1-launch, gemini-4-live-translate-launch, ainews-phonic-1-2026-10-30, openai-gpt-live-1-2, openai-gpt-live-1-2-model-page, inkling-interaction-launch, gemini-transcribe-1-launch, cohere-transcribe-2, mai-transcribe-2-5, ainews-mai-transcribe-medgemma-2026-12-04, batch-384-2026-12-18, 2026-12-17-muse-realtime-voice, 2026-12-14-fish-audio-realtime1-mini, ainews-kimi-science-2026-12-15, undated-kitten-tts-2-model-card, undated-ming-3-0-tts-model-card, 2026-10-28-assemblyai-tts-1, undated-inworld-voice-isolator-model-card, 2026-11-18-inworld-2123120546908926300, 2026-11-12-liquidcodec, 2026-12-17-eleven-lipsync, 2026-12-24-openaidevs-2135893530501685493, 2026-12-23-openai-sound-system-card]
+sources: [eleven-v3, hume-evi-3, elevenlabs-scribe, voice-becomes-agent-interface, legacy-ai-tools-roadmap-xlsx, gpt-realtime-2-2026-05-08, thinking-machines-interaction-2026-05-12, cartesia-voice-june-2026, gpt-live-launch-2026-07, eleven-realtime-2026-10-20, xai-grok-voice-3-2026-10-14, spacexsi-grok-voice-3-2026-10-14, microsoft-mai-transcribe-2-streaming-2026-10-01, fishaudio-drama-3-2026-10-13, ainews-heygen-voice-whistle-2026-10-10, ainews-eleven-v4-turbo-2026-10-06, ainews-fish-drama-3-2026-10-14, ainews-grok-voice-3-results-2026-10-15, ainews-gpt-live-1-1-2026-10-16, elevenlabs-eleven-v4, block-dessa-2026-10-28, hume-audio-decision-model-api-2026-11-08, cartesia-managed-agents-2026-10-29, mistral-voxtral-3-2026-10-22, ainews-voxtral-3-pocket-tts-2026-10-21, ainews-grok-voice-transcribe-2-2026-09-19, gemini-live-duplex-1-launch, gemini-4-live-translate-launch, ainews-phonic-1-2026-10-30, openai-gpt-live-1-2, openai-gpt-live-1-2-model-page, inkling-interaction-launch, gemini-transcribe-1-launch, cohere-transcribe-2, mai-transcribe-2-5, ainews-mai-transcribe-medgemma-2026-12-04, batch-384-2026-12-18, 2026-12-17-muse-realtime-voice, 2026-12-14-fish-audio-realtime1-mini, ainews-kimi-science-2026-12-15, undated-kitten-tts-2-model-card, undated-ming-3-0-tts-model-card, 2026-10-28-assemblyai-tts-1, undated-inworld-voice-isolator-model-card, 2026-11-18-inworld-2123120546908926300, 2026-11-12-liquidcodec, 2026-12-17-eleven-lipsync, 2026-12-24-openaidevs-2135893530501685493, 2026-12-23-openai-sound-system-card, 2026-10-28-huggingface-nvidia-nvidia-nemotron-3-5-transcribe-30b-a4b, 2026-10-28-nvidiaai-2115462300241141882, ainews-aa-v5-gap-2026-10-29, 2026-11-12-huggingface-salesforce-sovereign-intelligence-sov-transcribe-1, 2026-11-12-artificialanlys-2120917242439409788, 2026-11-13-latent-p-ainews-jensen-huang-resigns-after-33-years-leading-nvidia, 2026-11-16-bland-speech-to-speech, 2026-11-16-superhuman-p-160-000-supporters-call-for-jensen-huang-to-be-reinstated, 2026-12-01-bland-oatmeal-1, 2026-12-11-thecode-p-your-glasses-can-prompt-for-you, 2026-11-30-artificialanlys-2127484869722931646, 2026-11-30-alibaba_qwen-2127335657353969688, latent-ainews-situational-awareness-2-years-in-to-the-decade-ahead-2026-11-30, ainews-claude-opus-sonnet-5-6-2026-12-22, 2026-12-22-zyphra-our-work-zonos3-small, 2026-12-22-huggingface-zyphra-zonos3-small, 2026-12-22-zyphraai-2135482871704134108, ainews-openhands-micro1-2026-12-23, 2026-12-23-github-neuphonic-neutts, ainews-agent-oversight-2026-12-24, 2026-12-23-sakana-j-tts, 2026-12-23-arxiv-2611-37197, 2026-12-23-sakanaailabs-2135876859233714330]
 ---
 
 # State of Voice AI
@@ -37,6 +37,7 @@ Streaming AI systems that process live speech, audio, and sometimes screen/video
 - [Dessa](../tools/dessa.md) — Block; research-stage full-duplex speech-to-speech model trained only on human speech (no text, no pretrained models); runs locally on a MacBook Pro M4 Max; safety-researcher early access only *(as of 2026-10-28)*
 - [Muse Realtime Voice](../tools/meta-muse.md): Meta; keeps talking while a text model or your agent works; AA 87 at $1.41/hr (Ember backend) *(as of 2026-12-17)*
 - **Fish Audio Realtime1-Mini**: open-weight full-duplex core; AA 84.9 (#5 of 23), $1.20/hr hosted *(as of 2026-12-14)*
+- **Bland Tofu-1**: full-duplex speech-to-speech model for noisy, multi-speaker calls that can also produce background sound; research preview by request. Bland claims 92% of listeners could not tell it was AI *(as of 2026-11-16)*
 
 ### Voice models
 
@@ -53,6 +54,13 @@ AI products centered on expressive text-to-speech, speech-to-speech conversation
 - **Kitten TTS 2**: 1.7B; runs small and clones a voice from 5-30 s of audio *(as of 2026-11-19)*
 - **Ming-3.0-tts-0.5B**: dense 0.5B multilingual TTS with zero-shot cloning, MIT licence *(as of 2026-11-19)*
 - **AssemblyAI-TTS-1**: voice-agent TTS, $15 per 1M characters, streaming in 90 ms *(as of 2026-10-28)*
+- **Bland Oatmeal-1**: plays simulated callers, including interruptions, to test voice agents *(as of 2026-12-01)*
+- **Qwen audio TTS-Plus**: #1 in both Artificial Analysis speech arenas at $27.59 per 1M characters; Qwen also released Qwen-Audio-3.1-Live *(as of 2026-11-30)*
+- **Voxtral Mini TTS 3.1**: Mistral's update, #3 on AA's Provider Voice arena at $13 per 1M characters, the cheapest of the top five *(as of 2026-12-21)*
+- **Seed TTS 3.0** (ByteDance): #3 in English and #1 in Mandarin, Portuguese, German and Arabic on AA Controlled Voice *(as of 2026-12-21)*
+- **ZONOS3-Small** (Zyphra): Apache 2.0 audio MoE, 61B / 3.9B active, for TTS, transcription and audio questions *(as of 2026-12-22)*
+- **NeuTTS Mini 1** (Neuphonic): 80MB on-device model in nine languages, runs without a GPU; vendor reports #1 on the Open TTS Leaderboard *(as of 2026-12-22)*
+- **Sakana Japanese TTS**: open weights for reading written Japanese aloud, with the SpeechFreq-Yomi pronunciation benchmark *(as of 2026-12-23)*
 
 ### Speech to text
 
@@ -66,6 +74,8 @@ Products focused primarily on transcription, speech recognition, and converting 
 - **Gemini Transcribe 1** — Google; 8-hour files in one pass, 93 languages, speaker labels, 1,000 custom terms; AA WER 2.18% batch (live variant 2.58%, #3) *(as of 2026-12-10)*
 - **Cohere Transcribe 2** — top open model to host yourself; Apache 2.0, 2B and 450M Nano, 14 languages, 4.39% English WER *(as of 2026-12-07)*
 - [MAI-Transcribe-2.5](../models/mai-transcribe-voice.md) — Microsoft; $0.10/hr, reported 1.95% WER *(as of 2026-12-04)*
+- **Nemotron 3.5 Transcribe** (NVIDIA): open 30B MoE, ~4B active; 40 languages, speaker labels and translation; 5.33% WER, #1 open on the Open ASR English leaderboard, and reported 2.8% AA-WER, tied #1 among open models *(as of 2026-10-28)*
+- **SOV-Transcribe-1** (Salesforce): open weights; 2.3% AA-WER on 2026-11-12, #1 open then and #7 of 44 overall *(as of 2026-11-12)*
 
 ### Audio understanding / decision models
 
@@ -83,6 +93,7 @@ Models that listen to audio and return a judgment about it (how speech sounds, w
 ## Recent changes
 
 - [2026-12-24] ChatGPT and Codex add stereo sound generation.
+- [2026-12-23] Added recent speech-to-text, voice and audio releases.
 - [2026-12-18] Google takes the speech-to-speech lead with Gemini Live Duplex 1 and Live 1; Grok Voice no longer leads (Phonic-1 had passed it on 2026-10-30). GPT-Live-1.2 adds live video.
 - [2026-12-17] Muse Realtime Voice, Eleven Lipsync; open-weight Fish Audio Realtime1-Mini (2026-12-14).
 - [2026-12-10] Speech to text: Gemini Transcribe 1, Cohere Transcribe 2 (top open model) and MAI-Transcribe-2.5 added.
@@ -91,7 +102,6 @@ Models that listen to audio and return a judgment about it (how speech sounds, w
 - [2026-10-28] Added Dessa (Block) to real-time voice / interaction: first full-duplex conversation model trained only on human speech; research access only.
 - [2026-10-26] Eleven v4 and v4 Turbo replace Eleven v3 under Voice models; the v3 page moved to history.
 - [2026-10-20] ElevenLabs launches Eleven Realtime v1 Mini and v1 Max, speech-to-speech models with an OpenAI-compatible Realtime API.
-- [2026-10-16] October refresh: Grok Voice 3.0 ranks #1 on AA's Speech-to-Speech Index (86.9), ahead of GPT-Live-1 (83.2), which gets a 1.1 update; MAI-Transcribe-2-Streaming leads streaming STT accuracy; new TTS lines for MAI-Voice-2.1, HeyGen Voice (controlled-voice arena #1), and open-weight Fish Audio Drama 3; Eleven v4 Turbo tops the provider-voice arena.
 
 ## Sources
 
@@ -134,3 +144,26 @@ Models that listen to audio and return a judgment about it (how speech sounds, w
 - [Introducing Eleven Lipsync, Our First Lip Sync Model](../sources/articles/2026-12-17-eleven-lipsync.md)
 - [OpenAI Developers (@OpenAIDevs) on X](../sources/tweets/2026-12-24-openaidevs-2135893530501685493.md)
 - [Sound System Card - OpenAI Deployment Safety Hub](../sources/articles/2026-12-23-openai-sound-system-card.md)
+- [NVIDIA-Nemotron-3.5-Transcribe-30B-A4B](../sources/repos/2026-10-28-huggingface-nvidia-nvidia-nemotron-3-5-transcribe-30b-a4b.md)
+- [NVIDIA AI (@NVIDIAAI) on X](../sources/tweets/2026-10-28-nvidiaai-2115462300241141882.md)
+- [(AINews) Gemini 4 Carbon tops leaderboards, launches for cyber defenders](../sources/newsletters/ainews-aa-v5-gap-2026-10-29.md)
+- [SOV-Transcribe-1](../sources/repos/2026-11-12-huggingface-salesforce-sovereign-intelligence-sov-transcribe-1.md)
+- [Artificial Analysis (@ArtificialAnlys) on X](../sources/tweets/2026-11-12-artificialanlys-2120917242439409788.md)
+- [(AINews) Jensen Huang resigns after 33 years leading NVIDIA](../sources/newsletters/2026-11-13-latent-p-ainews-jensen-huang-resigns-after-33-years-leading-nvidia.md)
+- [Tofu-1: speech-to-speech, built for high-stakes calls](../sources/articles/2026-11-16-bland-speech-to-speech.md)
+- [160,000+ supporters call for Jensen Huang to be reinstated](../sources/newsletters/2026-11-16-superhuman-p-160-000-supporters-call-for-jensen-huang-to-be-reinstated.md)
+- [Oatmeal-1: toward an audio-world model](../sources/articles/2026-12-01-bland-oatmeal-1.md)
+- [Your glasses can prompt for you](../sources/newsletters/2026-12-11-thecode-p-your-glasses-can-prompt-for-you.md)
+- [Artificial Analysis (@ArtificialAnlys) on X](../sources/tweets/2026-11-30-artificialanlys-2127484869722931646.md)
+- [Qwen (@Alibaba_Qwen) on X](../sources/tweets/2026-11-30-alibaba_qwen-2127335657353969688.md)
+- [(AINews) Situational Awareness: 2 years in to "The Decade Ahead\](../sources/newsletters/latent-ainews-situational-awareness-2-years-in-to-the-decade-ahead-2026-11-30.md)
+- [(AINews) Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy](../sources/newsletters/ainews-claude-opus-sonnet-5-6-2026-12-22.md)
+- [ZONOS3-Small](../sources/articles/2026-12-22-zyphra-our-work-zonos3-small.md)
+- [ZONOS3-Small](../sources/repos/2026-12-22-huggingface-zyphra-zonos3-small.md)
+- [Zyphra (@ZyphraAI) on X](../sources/tweets/2026-12-22-zyphraai-2135482871704134108.md)
+- [(AINews) The $100M market for your company's data](../sources/newsletters/ainews-openhands-micro1-2026-12-23.md)
+- [NeuTTS](../sources/repos/2026-12-23-github-neuphonic-neutts.md)
+- [(AINews) Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines](../sources/newsletters/ainews-agent-oversight-2026-12-24.md)
+- [話し言葉で学んだ TTS は、書き言葉を読み間違える](../sources/articles/2026-12-23-sakana-j-tts.md)
+- [arXiv 2611.37197](../sources/papers/2026-12-23-arxiv-2611-37197.md)
+- [Sakana AI (@SakanaAILabs) on X](../sources/tweets/2026-12-23-sakanaailabs-2135876859233714330.md)

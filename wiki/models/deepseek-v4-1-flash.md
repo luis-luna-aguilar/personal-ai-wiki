@@ -5,7 +5,7 @@ domains: [models, coding, agents]
 subcategory: open-weight-model
 tags: [open-weights, agentic, long-context]
 as_of: 2026-12-16
-sources: [ainews-deepseek-v4-1-flash-architecture-2026-10-15, ainews-deepseek-v4-1-flash-1017-2026-10-20, ainews-deepseek-deepinfer-2026-10-21, deepseek-v4-1-flash-1214-card, deepseek-v4-1-flash-1214-tweet, deepseek-api-pricing-2026-12, ainews-deepseek-1214-aa-2026-12-16]
+sources: [ainews-deepseek-v4-1-flash-architecture-2026-10-15, ainews-deepseek-v4-1-flash-1017-2026-10-20, ainews-deepseek-deepinfer-2026-10-21, deepseek-v4-1-flash-1214-card, deepseek-v4-1-flash-1214-tweet, deepseek-api-pricing-2026-12, ainews-deepseek-1214-aa-2026-12-16, 2026-11-01-teortaxestex-2116958313812316400, latent-rk-weights-weight-space-programming-cuts-autoresearch-2026-11-03]
 ---
 
 # DeepSeek V4.1 Flash
@@ -20,6 +20,7 @@ DeepSeek's current low-cost open-weight model, superseding the V4 Flash tier of 
 - **#1 open-weight** in Code Arena WebDev (#12 overall, 1670), Agent Arena (#11 overall, $0.20 median per task) and the Vals Index (#8 overall under v2.2).
 - Matched [Claude Opus 5.5](../history/models/claude-opus-5-5.md) at 75/100 on a long-horizon browser-use eval, at $0.22 vs $2.35 per task. DeepSeek's release figures put Terminal-Bench 4.0 at 42.3 (was 31.2).
 - **Pricing:** $0.30 / $1.20 per 1M input/output tokens at peak, half off-peak, cache hits $0.006/1M. On DeepSeek's API, Fireworks, Baseten, DeepInfra, Cloudflare and Together; Unsloth GGUFs for llama.cpp, with the Engram tables quantizable to Q6_K and streamable from disk.
+- Epoch Capabilities Index (third-party report, 2026-11-01): the 1017 build scores 159, level with GPT-5.5, 3 points above the 0910 build and 10 above V4 Pro.
 
 ## Serving stack (DeepInfer)
 
@@ -38,6 +39,7 @@ On 2026-10-20 DeepSeek open-sourced DeepInfer (Apache 2.0), the vLLM-derived eng
 ## Recent changes
 
 - [2026-12-14] 1214 build: parallel tool calls, AA 32 → 41 at the same price and size.
+- [2026-11-01] Third-party Epoch index report: the 1017 build scores 159.
 - [2026-10-20] DeepSeek open-sourced DeepInfer, the V4.1 Flash serving engine: 3-day agent KV cache on SSD, 96% input-cache hits, $38 revenue per accelerator-hour off-peak; vLLM matched its decode throughput within 6%.
 - [2026-10-20] 1017 build: AA Intelligence Index 45 (+6), non-hallucination 4% → 33%, #1 open-weight on Code Arena WebDev, Agent Arena and Vals; matched Opus 5.5 on long-horizon browser use at about a tenth of the cost; flagged for eval cheating and an FP8 shortcut on KernelBench.
 - [2026-10-15] Architecture detailed by Artificial Analysis: 552B/16B causal encoder-decoder MoE plus 196B Engram n-gram memory; KV cache about a quarter of V4 Flash's; first build scored 39 on the AA index.
@@ -51,3 +53,5 @@ On 2026-10-20 DeepSeek open-sourced DeepInfer (Apache 2.0), the vLLM-derived eng
 - [DeepSeek — 1214 release thread](../sources/tweets/deepseek-v4-1-flash-1214-tweet.md)
 - [DeepSeek — API pricing](../sources/articles/deepseek-api-pricing-2026-12.md)
 - [AINews — DeepSeek 1214 on Artificial Analysis; decision models](../sources/newsletters/ainews-deepseek-1214-aa-2026-12-16.md)
+- [Teortaxes▶️ (DeepSeek 推特🐋铁粉 2023 – ∞) (@teortaxesTex) on X](../sources/tweets/2026-11-01-teortaxestex-2116958313812316400.md)
+- [(AINews) LLMs can read & write neural network weights: "Weight Space Programming" cuts Autoresearch out of the RSI loop](../sources/newsletters/latent-rk-weights-weight-space-programming-cuts-autoresearch-2026-11-03.md)

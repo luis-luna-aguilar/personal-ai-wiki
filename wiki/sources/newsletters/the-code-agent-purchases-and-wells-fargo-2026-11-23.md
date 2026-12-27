@@ -15,6 +15,8 @@ From Nov. 24, Wells Fargo holds customers responsible for the actions of their a
 
 ## Influenced pages
 - [Agentic commerce](../../trends/agentic-commerce.md)
+- [Gemini 4 Neon](../../models/gemini-4-neon.md)
 
 ## Key claims extracted
 - From Nov. 24, Wells Fargo holds customers responsible for the actions of their agents
+- Coverage of Gemini 4 Neon.

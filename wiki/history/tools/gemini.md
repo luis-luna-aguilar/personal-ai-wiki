@@ -35,3 +35,7 @@
 - [2026-10-28] Gemini 4 Carbon announced as Google's strongest model; Fairwind defenders first, at Argon's $2/$10 introductory price.
 - [2026-10-13] Gemini 4 Argon GA across the API, app, AI Mode, AI Studio and Antigravity; Antigravity coding interface coming to the macOS app; 40+ connected apps.
 - [2026-08-26] Gemini 3.5 Transcribe launched: multi-speaker intent detection, 85+ languages auto-detected, custom vocabulary adaptation for specialized jargon; available via the Gemini API in Google AI Studio and Gemini Enterprise.
+
+## Archived from current page on 2026-12-27
+
+- [2026-10-29] Jules coding agent winding down into Antigravity.

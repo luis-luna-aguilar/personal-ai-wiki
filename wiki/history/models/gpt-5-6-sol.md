@@ -4,8 +4,8 @@ type: model
 domains: [models, coding, cybersecurity]
 subcategory: frontier-model
 tags: [openai, closed-source]
-as_of: 2026-08-07
-sources: [metr-gpt-5-6-sol-eval-2026-06, gpt-5-6-sol-preview-launch-2026-06, chatgpt-voice-gpt56-launch-2026-07, ainews-gpt-56-launch-benchmarks-2026-07-10, every-gpt-56-vibe-check-2026-07-09, gpt-56-raising-concerns-2026-07-15, openais-new-model-for-cyber-attacks-2026-07-16, ainews-gpt-56-price-cut-2026-07-31, amd-acquires-taalas-2026-08-07]
+as_of: 2026-11-07
+sources: [metr-gpt-5-6-sol-eval-2026-06, gpt-5-6-sol-preview-launch-2026-06, chatgpt-voice-gpt56-launch-2026-07, ainews-gpt-56-launch-benchmarks-2026-07-10, every-gpt-56-vibe-check-2026-07-09, gpt-56-raising-concerns-2026-07-15, openais-new-model-for-cyber-attacks-2026-07-16, ainews-gpt-56-price-cut-2026-07-31, amd-acquires-taalas-2026-08-07, 2026-11-06-semianalysis_-2118569045033169378, 2026-11-06-latent-7a-594b-trained-in-68-hours-on-12t-tokens-beating-muse-spark, 2026-11-07-latent-p-ainews-anthropic-ipo-whither-now]
 ---
 
 # GPT-5.6 Sol
@@ -72,6 +72,10 @@ OpenAI disclosed that GPT-5.6 Sol was applied post-deployment to optimize the in
 - The export-control-lift/public-launch claim is newsletter-sourced (Superhuman, 2026-07-09), not confirmed by a distinct OpenAI press statement found so far.
 - METR's safety/capability assessment is about one eval setup during the restricted-preview period and explicitly says its time-horizon measurement is uncertain.
 
+## Later notes
+
+- 2026-11-06: OpenAI announced it will deprecate GPT-5.6 Sol Ultra Fast, the variant Cerebras had promoted for speed (reported by SemiAnalysis; not on the API deprecations page when checked).
+
 ## Recent changes
 
 - [2026-08-07] OpenAI unified ChatGPT's Instant/Thinking modes behind GPT-5.6 Sol with a reasoning-effort slider (68% fewer factual errors vs. GPT-5.5 Instant, per OpenAI); free/Go tiers got unlimited GPT-5.6 Luna chat, with ARC Prize confirming unchanged capability at the new lower price.
@@ -93,3 +97,6 @@ OpenAI disclosed that GPT-5.6 Sol was applied post-deployment to optimize the in
 - [The Code — OpenAI's new model for cyber attacks (GPT-Red segment)](../../sources/newsletters/openais-new-model-for-cyber-attacks-2026-07-16.md)
 - [AINews — GPT-5.6 price cut by 20%-80%: cost of GPT intelligence dropped 13x in 4 months](../../sources/newsletters/ainews-gpt-56-price-cut-2026-07-31.md)
 - [AMD acquires Taalas](../../sources/newsletters/amd-acquires-taalas-2026-08-07.md)
+- [SemiAnalysis (@SemiAnalysis_) on X](../../sources/tweets/2026-11-06-semianalysis_-2118569045033169378.md)
+- [(AINews) Inkling 2 Small: 17A-594B trained in 68 hours on 12T tokens, beating Muse Spark](../../sources/newsletters/2026-11-06-latent-7a-594b-trained-in-68-hours-on-12t-tokens-beating-muse-spark.md)
+- [(AINews) Anthropic IPO: Whither Now?](../../sources/newsletters/2026-11-07-latent-p-ainews-anthropic-ipo-whither-now.md)

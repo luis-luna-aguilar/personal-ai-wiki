@@ -21,3 +21,4 @@ The Code — How devs are using decision models (published 2026-11-22).
 ## Key claims extracted
 
 - On 98 real conversations only three of six decision models were reliable enough to catch the agent's mistakes.
+- There are now more than a dozen decision models to choose from.
