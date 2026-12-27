@@ -4,7 +4,7 @@ type: trend
 domains: [models]
 tags: [anthropic, openai]
 as_of: 2026-12-03
-sources: [openai-economics-june-2026, anthropic-s1-filing-2026-10-26, every-anthropic-s1-2-trillion-2026-10-26, every-six-month-shelf-life-2026-10-28, every-anthropic-ipo-opens-2026-11-19, anthropic-ipo-close-2026-11-20, latent-space-sf-compute-order-book-2026-10-20, cnbc-openai-funding-round-led-by-uae-investors-2026-10-22, techcrunch-brockman-on-ipo-readiness-2026-11-05, ainews-argon-removed-agy-2026-12-02, superhuman-december-3-2026-12-03]
+sources: [openai-economics-june-2026, anthropic-s1-filing-2026-10-26, every-anthropic-s1-2-trillion-2026-10-26, every-six-month-shelf-life-2026-10-28, every-anthropic-ipo-opens-2026-11-19, anthropic-ipo-close-2026-11-20, latent-space-sf-compute-order-book-2026-10-20, cnbc-openai-funding-round-led-by-uae-investors-2026-10-22, techcrunch-brockman-on-ipo-readiness-2026-11-05, ainews-argon-removed-agy-2026-12-02, superhuman-december-3-2026-12-03, 2026-10-29-artificialanlys-2115848471244886081, 2026-10-29-new-global-ai-computing-capacity-is-doubling-every-9-months, 2026-11-18-ai-inference-capacity-grew-4-6-in-one-year]
 ---
 
 # Compute economics: lab accounts and GPU markets
@@ -39,6 +39,7 @@ GPU time is starting to trade like a commodity, and the grid-like framing on [Co
 - **Inference versus rental gap:** by Conrad's numbers a B300 earns about $40/hr selling inference at full use (about $25 at 50%) but rents for $5–6/hr; one of the two prices has to move.
 - **Index risk:** cash-settled compute indices built on thin data can be manipulated, as LIBOR was.
 - **Neutrality:** Conrad argues no chip maker, cloud or large inference business can run a trusted exchange, because it could move the forward price; SF Compute owns no hardware for that reason.
+- **Progress and supply** (2026-11): Artificial Analysis's Progress Index has the frontier rising about 65–70 points a year with open weights about 4 months behind. Epoch puts AI chip compute sales growth at about 2.5x a year since 2024, down from about 6x in 2023, while agent-workload inference capacity sold grew 4.6x in the year to Q2 2026 against 2.6x for peak 8-bit compute.
 
 ## Funding and burn at OpenAI (as of 2026-12-03)
 
@@ -55,6 +56,7 @@ GPU time is starting to trade like a commodity, and the grid-like framing on [Co
 - [2026-11-29] Page created, split out of [Compute infrastructure](compute-infrastructure.md)'s "Lab and subscription economics" and "Compute markets" sections.
 - [2026-11-23] Lab and subscription economics section (June 2026: OpenAI FY2025 financials, SemiAnalysis subscriber compute costs, Scale "6% Report", Oracle) moved to [Compute infrastructure](compute-infrastructure.md) from [State of Models](../state-of/models.md).
 - [2026-11-20] Added Anthropic's S-1 and IPO under Lab and subscription economics: revenue and customer concentration, six-month model shelf life, 85% reported vs ~45% all-in gross margin, compute contracts rising to ~$155B/yr by 2028 against $131.7B cash; IPO closed with ~$91.6B to Anthropic plus $26B from seven compute suppliers.
+- [2026-11-18] Added the Progress Index and Epoch's chip-sales and inference-capacity growth.
 - [2026-10-20] Added a Compute markets section: SF Compute's physically settled GPU order book, a B300 earning ~$40/hr on inference against $5–6/hr rental, and the index-manipulation and neutrality arguments.
 
 ## Sources
@@ -70,3 +72,6 @@ GPU time is starting to trade like a commodity, and the grid-like framing on [Co
 - [TechCrunch: Brockman on IPO readiness](../sources/articles/techcrunch-brockman-on-ipo-readiness-2026-11-05.md)
 - [AINews — Amazon Ergo; Argon leaves Antigravity](../sources/newsletters/ainews-argon-removed-agy-2026-12-02.md)
 - [Superhuman, December 3](../sources/newsletters/superhuman-december-3-2026-12-03.md)
+- [Artificial Analysis (@ArtificialAnlys) on X](../sources/tweets/2026-10-29-artificialanlys-2115848471244886081.md)
+- [New global AI computing capacity is doubling every 9 months](../sources/articles/2026-10-29-new-global-ai-computing-capacity-is-doubling-every-9-months.md)
+- [AI inference capacity grew 4.6× in one year](../sources/articles/2026-11-18-ai-inference-capacity-grew-4-6-in-one-year.md)

@@ -20,6 +20,7 @@ The capture (rendered through a logged-in browser after a headless fetch hit a J
 - [GPT-6.2 Sol](../../models/gpt-6-2-sol.md) — new page: pricing, Ultrafast, FrontierCode 2.0, GDPval v2, LifeVal
 - [State of Models](../../state-of/models.md) — both OpenAI leader lines replaced
 - [State of Cybersecurity](../../state-of/cybersecurity.md) — GPT-6.2 offensive-capability line, Daybreak lineup
+- [AI cyber capabilities](../../trends/ai-cyber-capabilities.md) — content moved from state-of/cybersecurity
 - [OpenAI frontier-model gating](../../trends/openai-frontier-gating.md) — Critical-threshold models shipped publicly with safeguards; defender channel lags
 - [Chain-of-thought monitorability](../../trends/cot-monitorability.md) — Control Room and reasoning-and-action monitoring
 - [Astra for Law](../../tools/astra-for-law.md) — now on GPT-6.2 Astra; Harvey LAB-AA

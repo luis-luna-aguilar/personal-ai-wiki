@@ -3,7 +3,7 @@ title: AI governance and policy
 type: trend
 domains: [models, agents]
 as_of: 2026-12-16
-sources: [superhuman-ai-governance-economists-2026-07, openai-research-acceleration-2026-09-06, ainews-services-australia-transluce-unsc-2026-09-24, metr-anthropic-ai-rd-acceleration-2026-11-05, openai-research-acceleration-jagged-frontier-2026-11-18, openai-embedded-assessments-2026-11-16, npr-states-sue-ai-labs-over-safety-2026-12-16, 2026-12-17-latent-ainews-gemini-titanium-frontier-blue-red-team-cybersecurity, paris-call-for-ai-safety-and-security-2026-11-09, ainews-minimax-m4-aa-2026-12-08, ainews-claude-opus-sonnet-5-6-2026-12-22, axios-nsa-asks-ai-labs-to-slow-down-on-encryption-math-2026-12-06, nsa-says-it-is-not-slowing-down-ai-2026-12-08, senator-booker-on-recursive-self-improvement-2026-11-22, 2026-10-29-openai-updated-model-spec, 2026-10-29-openai-2026-10-29-html, 2026-10-29-jeffrsebo-2115881529691820261, 2026-10-29-w01fe-2115852555762929732]
+sources: [superhuman-ai-governance-economists-2026-07, openai-research-acceleration-2026-09-06, ainews-services-australia-transluce-unsc-2026-09-24, metr-anthropic-ai-rd-acceleration-2026-11-05, openai-research-acceleration-jagged-frontier-2026-11-18, openai-embedded-assessments-2026-11-16, npr-states-sue-ai-labs-over-safety-2026-12-16, 2026-12-17-latent-ainews-gemini-titanium-frontier-blue-red-team-cybersecurity, paris-call-for-ai-safety-and-security-2026-11-09, ainews-minimax-m4-aa-2026-12-08, ainews-claude-opus-sonnet-5-6-2026-12-22, axios-nsa-asks-ai-labs-to-slow-down-on-encryption-math-2026-12-06, nsa-says-it-is-not-slowing-down-ai-2026-12-08, senator-booker-on-recursive-self-improvement-2026-11-22, 2026-10-29-openai-updated-model-spec, 2026-10-29-openai-2026-10-29-html, 2026-10-29-jeffrsebo-2115881529691820261, 2026-10-29-w01fe-2115852555762929732, 2026-10-27-the-uneven-rise-of-ai-generated-web-content, 2026-11-17-superhuman-p-ask-maps-gets-more-helpful-ahead-of-the-holidays]
 ---
 
 # AI governance and policy
@@ -45,6 +45,10 @@ This is a distinct thread from [restricted frontier deployment](restricted-front
 
 Axios reported (2026-12-06) that Anthropic, OpenAI and to a lesser extent Google told the NSA and the Center for AI Standards and Innovation of faster-than-expected progress on mathematics relevant to encryption, that the administration asked them to pause that work, and that the NSA now scrutinizes and sometimes slows unreleased models. The NSA said (2026-12-08) it "is not slowing down advances in technology"; Reuters, citing two unnamed sources, says it asked the three to pause and that Google stopped in November while Anthropic has been on hold since October. Separately, The Information reports a federal review office delayed the November release of GPT-6.2 Astra and Sol by about a week. See [Post-quantum migration](post-quantum-migration.md).
 
+## AI text on the web (as of 2026-10-27)
+
+A study of more than 5 million crawlable pages found the share containing AI-generated text rose to nearly 25% by August 2026, unevenly across languages and domains. Graphite separately estimates that AI wrote 50% of new internet articles as of May (second-hand).
+
 ## Current status
 
 - **OpenAI Model Spec update (2026-10-29):** the guidance is reorganized around five values (faithfulness to human intent, harm minimization, honesty and transparency, human agency, care), adds guidance on context, oversight and agency for more autonomous work, retires most style rules, and now covers animal welfare.
@@ -54,6 +58,7 @@ Axios reported (2026-12-06) that Anthropic, OpenAI and to a lesser extent Google
 - [2026-12-16] Added the four-state lawsuit, the Paris Call, new US bills and the NSA pause reports; moved lab pacing to [Frontier pacing](frontier-pacing.md).
 - [2026-11-18] OpenAI repeats its call for mandatory reporting of recursive-self-improvement indicators as Anthropic, Google DeepMind and METR publish acceleration measurements; METR's Anthropic assessment (2026-11-05) shows the limit of third-party disclosure, with most key evidence redacted.
 - [2026-10-29] OpenAI updates its Model Spec around five values and adds animal welfare.
+- [2026-10-27] Added measurements of AI-generated web content.
 - [2026-09-06] OpenAI's research-acceleration report reiterates its "frontier policy blueprint" position that it and other companies should be required to publicly track progress toward recursive self-improvement (RSI) — an explicit mandatory-disclosure ask from a lab itself, aligning with the 89%-of-surveyed-public support for mandated safety-testing disclosure already tracked above.
 - [2026-07-14] Initial page: 200+ economists' "We Must Act Now" statement and the Verasight survey on public appetite for AI regulation
 
@@ -82,3 +87,5 @@ Axios reported (2026-12-06) that Anthropic, OpenAI and to a lesser extent Google
 - [OpenAI Model Spec](../sources/articles/2026-10-29-openai-2026-10-29-html.md)
 - [Jeff Sebo (@jeffrsebo) on X](../sources/tweets/2026-10-29-jeffrsebo-2115881529691820261.md)
 - [Jason Wolfe (@w01fe) on X](../sources/tweets/2026-10-29-w01fe-2115852555762929732.md)
+- [The uneven rise of AI-generated web content](../sources/papers/2026-10-27-the-uneven-rise-of-ai-generated-web-content.md)
+- [Ask Maps gets more helpful ahead of the holidays](../sources/newsletters/2026-11-17-superhuman-p-ask-maps-gets-more-helpful-ahead-of-the-holidays.md)

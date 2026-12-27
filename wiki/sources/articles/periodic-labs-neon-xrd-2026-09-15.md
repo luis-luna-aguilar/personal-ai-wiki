@@ -14,7 +14,7 @@ domains: [science]
 Periodic Labs' research post introducing Periodic Neon, published with the company announcement "Building Labs that Learn" (https://periodic.com/news/building-labs-that-learn). Periodic runs high-throughput materials labs in Menlo Park and trains AI on their output. Neon post-trains Kimi K2.6, a 1T-parameter open-weight model, with scientific midtraining and RL on Periodic's own powder X-ray diffraction (XRD) data, to identify which crystal phases a synthesis produced. Neon is deployed in Periodic's labs. The publication date is taken from Liam Fedus's launch thread (15 September 2026); the posts show none.
 
 ## Influenced pages
-- [AI in Science](../../trends/ai-in-science.md) — Periodic Labs paragraph under Self-driving labs
+- [Self-driving labs](../../trends/self-driving-labs.md) — content moved from trends/ai-in-science
 - [State of Science](../../state-of/science.md) — Periodic Labs leader line under Self-driving labs
 - [Harness vs model](../../concepts/harness-vs-model.md) — same-model 3.8× harness comparison
 

@@ -24,3 +24,7 @@
 
 - [2026-09-16] Claude Design moved into Claude conversations as Anthropic merged chat and Cowork, launching Claude Docs and Claude Slides beside it (all beta on paid plans).
 - [2026-09-16] QuiverAI released [Arrow 2](../../models/arrow-2.md) and Arrow 2 Telos, vector-graphics models that output editable SVGs, with a rebuilt app and a developer API platform.
+
+## Archived from current page on 2026-12-27
+
+- [2026-10-20] Suno opened Speech (beta), billed as the first audio model that generates voice and music together as one track.

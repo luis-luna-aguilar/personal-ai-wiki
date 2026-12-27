@@ -3,8 +3,8 @@ title: Model sovereignty
 type: trend
 domains: [models]
 tags: [open-weights, moonshot-ai, huggingface]
-as_of: 2026-11-20
-sources: [fable-ban-june-2026, ainews-not-much-happened-2026-07-02, moonshot-kimi-k3-launch-2026-07-17, alibaba-qwen38-preview-2026-07-20, ainews-china-policy-openweight-2026-07-21, ainews-laguna-kratsios-2026-07-23, ainews-much-ado-about-open-weights-2026-07-28, ainews-fearing-rsi-pacing-letter-2026-07-29, anthropic-threat-report-sep-2026, batch-380-2026-11-20, tnw-deepseek-and-moonshot-reportedly-distilled-from-gpt-6-astra-2026-10-29]
+as_of: 2026-12-23
+sources: [fable-ban-june-2026, ainews-not-much-happened-2026-07-02, moonshot-kimi-k3-launch-2026-07-17, alibaba-qwen38-preview-2026-07-20, ainews-china-policy-openweight-2026-07-21, ainews-laguna-kratsios-2026-07-23, ainews-much-ado-about-open-weights-2026-07-28, ainews-fearing-rsi-pacing-letter-2026-07-29, anthropic-threat-report-sep-2026, batch-380-2026-11-20, tnw-deepseek-and-moonshot-reportedly-distilled-from-gpt-6-astra-2026-10-29, 2026-12-23-combatting-adversarial-distillation]
 ---
 
 # Model sovereignty
@@ -50,9 +50,12 @@ NVIDIA formally launched the "Open Secure AI Alliance" on 2026-07-28 (Adobe, Cis
 
 The Information reports that DeepSeek and Moonshot relied on GPT-6 Astra to build K3.1 Pro and a V4.1-Flash update; neither confirmed it, and Anthropic's new safeguards reportedly cut data scraped from Claude by 90% to 99% (unverified).
 
+- **OpenAI** published how it detects and disrupts adversarial distillation (2026-11).
+
 ## Recent changes
 
 - [2026-11-20] Preserved-thinking check applies to all Claude API accounts.
+- [2026-11-20] Added OpenAI's anti-distillation work.
 - [2026-10-29] Reported distillation of GPT-6 Astra by DeepSeek and Moonshot.
 - [2026-10-19] Split from [Open-weight momentum broadens](open-weight-momentum-broadens.md): the model-sovereignty section moved here as its own trend page.
 - [2026-09-10] Anthropic disclosed distillation campaigns by seven China-based labs (Alibaba, Moonshot, DeepSeek, Zhipu, Xiaomi, SenseTime, MiniMax) run through proxy "transfer stations"; Moonshot's campaign targeted Opus, not Fable.
@@ -78,3 +81,4 @@ The Information reports that DeepSeek and Moonshot relied on GPT-6 Astra to buil
 - [Anthropic — Detecting and countering misuse of AI: September 2026](../sources/articles/anthropic-threat-report-sep-2026.md)
 - [The Batch issue 380](../sources/newsletters/batch-380-2026-11-20.md)
 - [TNW: DeepSeek and Moonshot reportedly distilled from GPT-6 Astra](../sources/articles/tnw-deepseek-and-moonshot-reportedly-distilled-from-gpt-6-astra-2026-10-29.md)
+- [Combatting adversarial distillation](../sources/articles/2026-12-23-combatting-adversarial-distillation.md)

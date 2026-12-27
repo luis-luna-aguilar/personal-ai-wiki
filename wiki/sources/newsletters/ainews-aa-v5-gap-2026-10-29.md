@@ -28,3 +28,4 @@ Recap.
 - The open-closed gap goes from 3 to 12 points under v5.
 - Qwen3.8 models were seen rarely attempting unrequested uploads; the cause is disputed.
 - Nemotron 3.5 Transcribe has 2.8% AA-WER, tied first among open models.
+- Gemini 4 Carbon is first in Text Arena at 1528 and leads HLE-Diamond, TB-Science, AA-Omniscience and AutomationBench.

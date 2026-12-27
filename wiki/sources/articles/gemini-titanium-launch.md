@@ -17,6 +17,7 @@ Launch post.
 
 - [Gemini Titanium](../../models/gemini-titanium.md)
 - [State of Cybersecurity](../../state-of/cybersecurity.md)
+- [AI cyber capabilities](../../trends/ai-cyber-capabilities.md) — content moved from state-of/cybersecurity
 - [State of Models](../../state-of/models.md)
 
 ## Key claims extracted

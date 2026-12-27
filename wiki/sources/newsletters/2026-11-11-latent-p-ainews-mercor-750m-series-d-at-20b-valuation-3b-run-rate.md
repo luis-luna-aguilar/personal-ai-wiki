@@ -19,8 +19,14 @@ Apple/Claris is reportedly developing Harbor for local model serving.
 - [Gemini 4 Carbon](../../models/gemini-4-carbon.md)
 - [Claude Fable 5.2 / Mythos 5.2](../../models/claude-fable-5-2.md)
 - [Decision models](../../concepts/decision-models.md)
+- [AI in Biology](../../trends/ai-in-biology.md)
+- [Mechanistic interpretability](../../concepts/mechanistic-interpretability.md)
+- [Inference efficiency research and serving software](../../concepts/inference-efficiency-research.md)
 
 ## Key claims extracted
 
 - Apple/Claris is reportedly developing Harbor for local model serving.
 - Transformers added a shared model.decide() interface for decision models.
+- NovaAtom-Lite reports 79.07% on antibody-antigen structure prediction against 47.90% for AlphaFold 3.
+- Goodfire released 1,500 neuron descriptions for Qwen3.6 35B-A3B, and a single weight-space vector was reported to control reward hacking.
+- InfraRSI agents raised training model-FLOPs utilization from 17.4% to 30.0%.

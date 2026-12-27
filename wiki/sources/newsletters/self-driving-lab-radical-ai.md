@@ -13,7 +13,7 @@ domains: [science]
 Latent Space Science podcast newsletter on Radical AI's self-driving lab architecture for materials science. Interview with Joseph Krause (founder).
 
 ## Influenced pages
-- [AI in Science](../../trends/ai-in-science.md) — self-driving labs section added
+- [Self-driving labs](../../trends/self-driving-labs.md) — content moved from trends/ai-in-science
 - [State of Science](../../state-of/science.md) — Self-driving labs subcategory added
 
 ## Key claims extracted

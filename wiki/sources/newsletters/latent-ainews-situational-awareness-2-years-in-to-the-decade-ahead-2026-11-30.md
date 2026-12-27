@@ -22,6 +22,7 @@ Inkling 2 Mini pi adapter lifts Terminal-Bench 2.1 pass@3 at one hour from 56.2 
 - [State of Voice AI](../../state-of/voice.md)
 - [Robot foundation models](../../trends/robot-foundation-models.md)
 - [OpenRouter](../../tools/openrouter.md)
+- [Inference efficiency research and serving software](../../concepts/inference-efficiency-research.md)
 
 ## Key claims extracted
 
@@ -32,3 +33,4 @@ Inkling 2 Mini pi adapter lifts Terminal-Bench 2.1 pass@3 at one hour from 56.2 
 - A Nov 19 BIS rule bars TSMC and Samsung from making 16nm chips and below for Chinese designers without a license
 - Gemini 4 Neon usage on OpenRouter grew 524% in a week to 3.15T tokens; users spent more on Google than Anthropic models for the first time in 2026.
 - Embo Cortex is a 35B dense humanoid-control model; Alibaba TTS ranks first in both speech arenas.
+- AsmEvo reports a 1.35x mean and 3.88x peak speedup on KernelBench.

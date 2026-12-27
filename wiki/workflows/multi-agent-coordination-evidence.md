@@ -4,8 +4,8 @@ type: workflow
 domains: [agents, coding]
 subcategory: agentic-orchestration-patterns
 tags: [agentic]
-as_of: 2026-12-17
-sources: [dynamic-workflows-claude-code, claude-projects-redesigned-2026-09-17, emollick-claude-projects-mysteries-2026-09-17, latent-space-claude-dynamic-workflows-2026-10-12, devinai-blog-agentic-map-reduce, ainews-poolside-nvidia-2026-08-21, ainews-cma-flows-agent-teams-2026-10-10, ainews-delm-wall-clock-2026-10-08, cursor-projects-launch-2026-09-10, arslan-how-i-manage-my-agents-2026-09-11, cognitioncom-blog-factoring-rsa-260, 2026-12-09-multi-agent-governance, 2026-12-15-evidence-from-scaling-agents, 2026-12-15-anthropicai-2132907661876142081, 2026-12-10-emollick-2131012656551407722, 2026-10-25-verification-in-agent-harnesses, 2026-10-25-agentbaton-model-collaboration, 2026-10-27-dair_ai-2115101219119325606, 2026-10-29-dair_ai-2115888920860958961, thecode-p-karpathy-turns-us-public-data-into-a-civ-game-2026-11-26, lvwerra-2125612908499349833-2026-11-25, latent-ainews-math-proofs-are-landing-faster-than-we-can-rea-2026-11-25, self-induced-compaction-livelock-2026-12-17, what-do-additional-agents-buy-2026-12-17, huggingface-legion-2026-11-25, huggingface-msgboard-2026-11-25, 2026-12-15-arxiv-2612-24280, 2026-12-16-dair_ai-2133238732358860810, 2026-08-13-arxiv-2608-13317, 2026-12-16-github-yanwenpneg-statebridge, 2026-11-17-perplexity-introducing-computer-multiagent, 2026-11-17-perplexity_ai-2122728603909783741, 2026-11-17-pirroh-2122810974579425680, 2026-11-16-_lewtun-2122333622946373889, 2026-11-17-thom_wolf-2122673947409858730, 2026-11-18-lvwerra-2123089416352829725, 2026-11-09-oneusefulthing-fable-52-and-jagged-agi, 2026-11-19-googlecloud-2123428849262248255, 2026-11-01-deepseekharness-2116857257245987236, 2026-10-23-willwashburn-2113646682001101151, latent-rk-weights-weight-space-programming-cuts-autoresearch-2026-11-03]
+as_of: 2026-12-18
+sources: [dynamic-workflows-claude-code, claude-projects-redesigned-2026-09-17, emollick-claude-projects-mysteries-2026-09-17, latent-space-claude-dynamic-workflows-2026-10-12, devinai-blog-agentic-map-reduce, ainews-poolside-nvidia-2026-08-21, ainews-cma-flows-agent-teams-2026-10-10, ainews-delm-wall-clock-2026-10-08, cursor-projects-launch-2026-09-10, arslan-how-i-manage-my-agents-2026-09-11, cognitioncom-blog-factoring-rsa-260, 2026-12-09-multi-agent-governance, 2026-12-15-evidence-from-scaling-agents, 2026-12-15-anthropicai-2132907661876142081, 2026-12-10-emollick-2131012656551407722, 2026-10-25-verification-in-agent-harnesses, 2026-10-25-agentbaton-model-collaboration, 2026-10-27-dair_ai-2115101219119325606, 2026-10-29-dair_ai-2115888920860958961, thecode-p-karpathy-turns-us-public-data-into-a-civ-game-2026-11-26, lvwerra-2125612908499349833-2026-11-25, latent-ainews-math-proofs-are-landing-faster-than-we-can-rea-2026-11-25, self-induced-compaction-livelock-2026-12-17, what-do-additional-agents-buy-2026-12-17, huggingface-legion-2026-11-25, huggingface-msgboard-2026-11-25, 2026-12-15-arxiv-2612-24280, 2026-12-16-dair_ai-2133238732358860810, 2026-08-13-arxiv-2608-13317, 2026-12-16-github-yanwenpneg-statebridge, 2026-11-17-perplexity-introducing-computer-multiagent, 2026-11-17-perplexity_ai-2122728603909783741, 2026-11-17-pirroh-2122810974579425680, 2026-11-16-_lewtun-2122333622946373889, 2026-11-17-thom_wolf-2122673947409858730, 2026-11-18-lvwerra-2123089416352829725, 2026-11-09-oneusefulthing-fable-52-and-jagged-agi, 2026-11-19-googlecloud-2123428849262248255, 2026-11-01-deepseekharness-2116857257245987236, 2026-10-23-willwashburn-2113646682001101151, latent-rk-weights-weight-space-programming-cuts-autoresearch-2026-11-03, latent-p-ainews-gemini-4-neon-gdm-s-opus-sol-contender-2026-11-19, 2026-11-28-latent-p-ainews-inside-the-exploding-coding-data-market, undated-avalon-m1, 2026-10-23-genreasoning-2113590771722952908, 2026-11-05-s-3-simple-scaling-of-swarms-via-cooperative-multi-agent-rl, 2026-11-04-latent-ehind-latent-space-kill-my-saas-jev-ai-in-2026-aiei-shanghai, 2026-11-13-latent-p-ainews-jensen-huang-resigns-after-33-years-leading-nvidia, 2026-11-24-recursive-collective-intelligence-emergence-on-an-equal-budg, 2026-11-21-hyperharness-learning-to-generate-personalized-agent-harness, 2026-12-18-decentralized-agent-swarms-how-do-agents-communicate-and-coo]
 ---
 
 # Multi-agent coordination: evidence from practice
@@ -38,6 +38,10 @@ Where the patterns on [Multi-agent coordination](multi-agent-coordination.md) ha
 - **Richer messages (StateBridge, August 2026 paper).** Passing aligned hidden states instead of text, with no training, beat the best baseline by 2.4–2.9 points on average across math, code and question answering.
 - **Vendor team results (November 2026).** Perplexity says every mixed-model team of four beat four copies of its lead model on Terminal-Bench 4.1 and WANDR. Replit reports 4x speedups from one agent, 17x from 16 and 19x from 32 on 13 NumPy tasks, so little gain past 16.
 - **Swarms bury themselves in rules (Ethan Mollick, first-hand, 2026-11-09).** A project of about 25,000 agent runs built 450+ 3D worlds, while the agents' own rule book grew to 204 sections and slowed each launch to about a day until an outside agent team restructured the process. A one-prompt research paper ran to 182 pages, and checking agents missed that work was too long, repetitive or dull.
+- **Teams against ensembles:** recursive agent teams beat compute-matched ensembles only when members held different information; HyperHarness memory used 90% fewer answer-time tokens.
+- **Swarms rarely check each other:** Salesforce found agent swarms verify peer work less than 9% of the time.
+- **Trained coordination:** General Reasoning's 120B Avalon-M1-Mini, trained with collective rewards as an organization sharing a workspace, developed hierarchies and hired more verifiers; s^3 scales swarms with cooperative multi-agent RL.
+- **Harness search and gating** (second-hand): applying the cost preference only at the end raised GAIA2 from 56.2% to 62.9% while cost fell from $0.78 to $0.45 a task (ParetoSaddler); statistical gating cut bad harness updates from 45.59% to 2.78% (TRUST); gated single-module edits scored 40.0% on SWE-bench Lite at 46.7K tokens against 42.5% at 451.6K for full rewrites; interaction-based feedback fixed 75.5% of broken requirements against 55.4% for code-only.
 
 ## What a 1,000-agent run showed
 
@@ -47,6 +51,7 @@ The message board was released as a dataset on 2026-11-18 (184k messages, 32M wo
 
 ## Recent changes
 
+- [2026-12-18] Added team-versus-ensemble, peer-verification, trained-organization and harness-search results.
 - [2026-12-17] Added the Hugging Face 1,000-agent run and compaction loops
 - [2026-12-15] Added agent echo, latent messaging (StateBridge) and Perplexity and Replit team-size results.
 - [2026-12-15] Added Anthropic's agent-governance and scaling findings, and two October studies on reviewer agents and single handoffs.
@@ -56,7 +61,6 @@ The message board was released as a dataset on 2026-11-18 (184k messages, 32M wo
 - [2026-11-09] Added Mollick's first-hand swarm test.
 - [2026-10-13] Added October agent-team measurements (Vals team study, Prime Agent Rust swarm, DeLM, wall-clock metric) and the Managed Agents flows workshop details.
 - [2026-09-17] Added Claude Code Projects as a shipped instance of coordinator-specialist routing, with Ethan Mollick's 18-thread historical-mysteries run (nested agents, skeptic fact-checkers).
-- [2026-09-10] Added Cursor Projects as a second shipped coordinator product, with event subscriptions and Cursor's PR-throughput numbers.
 
 ## See also
 
@@ -108,3 +112,13 @@ The message board was released as a dataset on 2026-11-18 (184k messages, 32M wo
 - [DeepSeek Harness: exploring super-agent design](../sources/tweets/2026-11-01-deepseekharness-2116857257245987236.md)
 - [Agent Relay launch](../sources/tweets/2026-10-23-willwashburn-2113646682001101151.md)
 - [Latent Space AINews — GDPx and DNA model releases](../sources/newsletters/latent-rk-weights-weight-space-programming-cuts-autoresearch-2026-11-03.md)
+- [(AINews) Gemini 4 Neon: GDM's Opus/Sol Contender](../sources/newsletters/latent-p-ainews-gemini-4-neon-gdm-s-opus-sol-contender-2026-11-19.md)
+- [(AINews) Inside the exploding Coding Data Market](../sources/newsletters/2026-11-28-latent-p-ainews-inside-the-exploding-coding-data-market.md)
+- [Avalon-M1](../sources/articles/undated-avalon-m1.md)
+- [General Reasoning (@GenReasoning) on X](../sources/tweets/2026-10-23-genreasoning-2113590771722952908.md)
+- [s$^3$: Simple Scaling of Swarms via Cooperative Multi-agent RL](../sources/papers/2026-11-05-s-3-simple-scaling-of-swarms-via-cooperative-multi-agent-rl.md)
+- [(AINews) Behind Latent Space: Kill My SaaS, Jev & AI in 2026 | AIEi Shanghai](../sources/newsletters/2026-11-04-latent-ehind-latent-space-kill-my-saas-jev-ai-in-2026-aiei-shanghai.md)
+- [(AINews) Jensen Huang resigns after 33 years leading NVIDIA](../sources/newsletters/2026-11-13-latent-p-ainews-jensen-huang-resigns-after-33-years-leading-nvidia.md)
+- [Recursive Collective Intelligence: Emergence on an Equal-Budget Ladder in Multi-Agent LLM Systems](../sources/papers/2026-11-24-recursive-collective-intelligence-emergence-on-an-equal-budg.md)
+- [HyperHarness: Learning to Generate Personalized Agent Harnesses from User Histories](../sources/papers/2026-11-21-hyperharness-learning-to-generate-personalized-agent-harness.md)
+- [Decentralized Agent Swarms: How Do Agents Communicate and Coordinate?](../sources/papers/2026-12-18-decentralized-agent-swarms-how-do-agents-communicate-and-coo.md)

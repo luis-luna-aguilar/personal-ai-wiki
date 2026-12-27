@@ -14,7 +14,7 @@ domains: [agents, models]
 Anthropic's announcement of its first embedded-evaluation partner, the first step of the pacing plan in Dario Amodei's "We Must Pace the Frontier". Faculty, Accenture's specialist AI business, will evaluate and red-team Anthropic's models, run alignment assessments and test safeguards, with employee-like access. Publication date taken from Anthropic's announcement post on X (18 September 2026).
 
 ## Influenced pages
-- [Agent safety and alignment research](../../trends/agent-safety-and-alignment-research.md) — third-party evaluation bullet
+- [Safety evaluation and incident reporting](../../trends/ai-safety-evaluation.md) — content moved from trends/agent-safety-and-alignment-research
 - [Frontier pacing: labs slowing their own development](../../trends/frontier-pacing.md) — first embedded-evaluator partner named
 
 ## Key claims extracted

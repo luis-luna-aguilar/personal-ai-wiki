@@ -18,6 +18,7 @@ Citation note: the raw file was captured through the Substack redirect link in A
 ## Influenced pages
 - [Claude Mythos Preview](../../models/claude-mythos-preview.md) — added the 10,000+ figure and bumped as_of
 - [State of Cybersecurity](../../state-of/cybersecurity.md) — updated the Claude Mythos Preview leader line
+- [AI cyber capabilities](../../trends/ai-cyber-capabilities.md) — content moved from state-of/cybersecurity
 
 ## Key claims extracted
 - Project Glasswing launched approximately one month before this post (consistent with the wiki's 2026-04-22 launch record)

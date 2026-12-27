@@ -4,7 +4,7 @@ type: trend
 domains: [models]
 tags: [anthropic]
 as_of: 2026-11-14
-sources: [ainews-2026-04-21, runtime-improvements-improve-agent-economics, google-cloud-next-2026, ainews-2026-04-25, ai-earnings-capex-2026-04-30, inference-inflection-agent-runtime-2026-04-30, parallel-web-agent-apis-2026-04-30, persistent-cloud-computers-agents-2026-05-01, stripe-agent-native-commerce-fraud-2026-04-29, ainews-not-much-happened-2026-07-02, local-ai-infrastructure-2026-06, outputmaxxing-amp-compute-utilization-2026-06, railway-agent-native-cloud-2026-05-20, daytona-giving-agents-computers-2026-05-21, modal-agent-experience-2026-07-08, ainews-new-ai-infra-unicorns-2026-05-22, amd-acquires-taalas-2026-08-07, ainews-memory-prices-openai-pause-2026-08-19, anthropic-s1-filing-2026-10-26, ainews-deepseek-deepinfer-2026-10-21, ainews-inference-systems-2026-10-22, modular-the-max-license-2026-10-22, chris-lattner-on-max-source-availability-2026-10-23, 2026-11-09-blog-global-network-tpu-8i-max-and-8tx, 2026-11-13-sundarpichai-2121338095664808238, 2026-11-10-thecode-p-anthropic-s-new-claude-duo-codes-at-half-the-cost, 2026-11-14-latent-p-ainews-the-no-ai-slop-manifesto]
+sources: [ainews-2026-04-21, runtime-improvements-improve-agent-economics, google-cloud-next-2026, ainews-2026-04-25, ai-earnings-capex-2026-04-30, inference-inflection-agent-runtime-2026-04-30, parallel-web-agent-apis-2026-04-30, persistent-cloud-computers-agents-2026-05-01, stripe-agent-native-commerce-fraud-2026-04-29, ainews-not-much-happened-2026-07-02, local-ai-infrastructure-2026-06, outputmaxxing-amp-compute-utilization-2026-06, railway-agent-native-cloud-2026-05-20, daytona-giving-agents-computers-2026-05-21, modal-agent-experience-2026-07-08, ainews-new-ai-infra-unicorns-2026-05-22, amd-acquires-taalas-2026-08-07, ainews-memory-prices-openai-pause-2026-08-19, anthropic-s1-filing-2026-10-26, ainews-deepseek-deepinfer-2026-10-21, ainews-inference-systems-2026-10-22, modular-the-max-license-2026-10-22, chris-lattner-on-max-source-availability-2026-10-23, 2026-11-09-blog-global-network-tpu-8i-max-and-8tx, 2026-11-13-sundarpichai-2121338095664808238, 2026-11-10-thecode-p-anthropic-s-new-claude-duo-codes-at-half-the-cost, 2026-11-14-latent-p-ainews-the-no-ai-slop-manifesto, latent-space-ainews-october-31-2026-10-31, 2026-10-30-sundarpichai-2116214866444943853]
 ---
 
 # Compute infrastructure as decisive competitive moat
@@ -64,6 +64,10 @@ What frontier compute costs the labs that buy it (OpenAI's leaked FY2025 financi
 
 Modular's MAX inference engine source is now available under a simplified, royalty-free MAX License (source available, not an open-source licence); the Mojo compiler was open sourced in August.
 
+## Compute in orbit (as of 2026-10-30)
+
+Google's Project Suncatcher prototype satellite booted a TPU and returned its first model response (Gemma, four TPUs); two satellites are to test distributed computing in 2027.
+
 ## Related
 
 - [Compute economics](compute-economics.md) — what compute costs the labs and how it trades: OpenAI financials, subscriber compute costs, Anthropic's S-1, SF Compute
@@ -74,6 +78,7 @@ Modular's MAX inference engine source is now available under a simplified, royal
 
 - [2026-11-29] Split: the Lab and subscription economics section (June 2026 OpenAI financials, subscriber compute costs, Scale "6% Report", Oracle, and the Anthropic S-1/IPO subsection) and the Compute markets section (SF Compute) moved to [Compute economics](compute-economics.md), with their three Recent-changes entries; a pointer remains.
 - [2026-11-09] Google adds two TPU 8 systems and native PyTorch support.
+- [2026-10-30] Added Project Suncatcher's first in-orbit TPU response.
 - [2026-10-22] MAX source available under a royalty-free MAX License.
 - [2026-10-22] Added open inference serving: DeepSeek's DeepInfer ($38 revenue per accelerator-hour, 96% cache hits, commentators' 74–87% accelerator-only margins), vLLM's within-6% decode match, Google's TorchTPU and EAGLE-4 speculative decoding.
 - [2026-08-19] DRAM/memory prices reportedly up to ~10x their lowest-ever level, with 2027 production capacity largely pre-committed by hyperscalers; Cerebras announces CS-4, roughly doubling per-wafer inference throughput over WSE-3 (4,400+ tok/s/user on GPT-OSS-120B, claimed up to 30x faster than GPUs).
@@ -81,7 +86,6 @@ Modular's MAX inference engine source is now available under a simplified, royal
 - [2026-07-08] Agent-execution-layer analog spun off into a dedicated page: [Agent-native compute infrastructure](agent-native-compute.md) covers Daytona/Modal/Railway sandbox economics, RL/eval workload shapes, and the infra funding wave (Exa, Turbopuffer, Hark, Modal).
 - [2026-07-02] Added inference-systems counterforce: DSpark/vLLM, TwoTower, WebGPU Gemma, and kernel-level work show competition moving below model weights into runtime speed and serving economics.
 - [2026-06-30] Added hybrid local/cloud routing as a compute-control counterforce for private, low-latency, repeated, or cheaper tasks.
-- [2026-06-18] Added outputmaxxing / compute-utilization framing from AMP: the frontier compute bottleneck includes MFU, scheduling, power, and grid-like coordination, not only GPU count.
 
 ## Sources
 
@@ -112,3 +116,5 @@ Modular's MAX inference engine source is now available under a simplified, royal
 - [Sundar Pichai (@sundarpichai) on X](../sources/tweets/2026-11-13-sundarpichai-2121338095664808238.md)
 - [Anthropic’s new Claude duo codes at half the cost](../sources/newsletters/2026-11-10-thecode-p-anthropic-s-new-claude-duo-codes-at-half-the-cost.md)
 - [(AINews) The No AI Slop Manifesto](../sources/newsletters/2026-11-14-latent-p-ainews-the-no-ai-slop-manifesto.md)
+- [(AINews) Google admits AI Mode hurts Search revenue; -15% $500B drop worst since 2004 IPO. AI Bear Market coming?](../sources/newsletters/latent-space-ainews-october-31-2026-10-31.md)
+- [Sundar Pichai (@sundarpichai) on X](../sources/tweets/2026-10-30-sundarpichai-2116214866444943853.md)

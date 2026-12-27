@@ -17,6 +17,7 @@ AINews' Twitter-recap coverage of the GPT-5.6 family launch: three tiers (Sol/Te
 - [GPT-5.6 Sol](../../history/models/gpt-5-6-sol.md) — independent benchmark placements and caveats
 - [State of Models](../../state-of/models.md) — refreshed leader line
 - [State of Cybersecurity](../../state-of/cybersecurity.md) — AI Safety Institute jailbreak finding added to the offensive-capability line
+- [AI cyber capabilities](../../trends/ai-cyber-capabilities.md) — content moved from state-of/cybersecurity
 
 ## Key claims extracted
 - Artificial Analysis: Sol (max) scores 59 on the Intelligence Index (1pt below Claude Fable 5 max) at ~1/3 Fable's cost per task; Terra/Luna score 55/51 at ~50%/~80% lower cost than Sol

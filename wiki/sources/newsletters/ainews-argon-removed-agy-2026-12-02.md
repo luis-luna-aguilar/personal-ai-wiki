@@ -13,6 +13,7 @@ domains: [models]
 Recap used for Ergo and Antigravity.
 
 ## Influenced pages
+- [AI chips and serving hardware](../../trends/ai-chips-and-serving-hardware.md)
 
 - [Gemini](../../tools/gemini.md)
 - [Compute economics: lab accounts and GPU markets](../../trends/compute-economics.md)

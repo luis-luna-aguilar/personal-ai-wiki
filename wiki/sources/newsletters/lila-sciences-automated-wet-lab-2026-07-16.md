@@ -14,7 +14,7 @@ Latent Space's podcast summary with Lila Sciences' CTO Andy Beam and CSO Rafa G�
 
 ## Influenced pages
 
-- [AI in Science](../../trends/ai-in-science.md) — new self-driving-lab data point alongside Radical AI
+- [Self-driving labs](../../trends/self-driving-labs.md) — content moved from trends/ai-in-science
 
 ## Key claims extracted
 

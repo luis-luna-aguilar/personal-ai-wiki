@@ -25,6 +25,7 @@ Muse Video 2 generates 4-30 s 720p clips with synchronized audio and up to 20 re
 - [AI governance and policy](../../trends/ai-governance-and-policy.md)
 - [Decision models](../../concepts/decision-models.md)
 - [State of Open-weight and Local Models](../../state-of/open-models.md)
+- [AI chips and serving hardware](../../trends/ai-chips-and-serving-hardware.md)
 
 ## Key claims extracted
 
@@ -37,3 +38,4 @@ Muse Video 2 generates 4-30 s 720p clips with synchronized audio and up to 20 re
 - Four US state attorneys general sued AI labs seeking to pause new model training until safety is demonstrated
 - More than 1,700 researchers signed an open letter urging Congress to reject the TRACE Act (H.R. 11301)
 - Perplexity released Hydra 1 Flash and Guardian 1.
+- SemiAnalysis found OpenAI Codex cloud sandboxes spend 76% of runtime idle.

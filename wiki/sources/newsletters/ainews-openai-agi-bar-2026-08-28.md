@@ -25,7 +25,7 @@ AINews digest covering OpenAI's Astra/AGI timeline claims (Pachocki, Altman), Mi
 - [Harness vs model](../../concepts/harness-vs-model.md) — FSM induction from agent traces (moved from Harness (agent))
 - [Claude Managed Agents](../../tools/claude-managed-agents.md) — Vercel Chat SDK cookbook
 - [Hermes Agent](../../tools/hermes-agent.md) — real-Chrome-profile browsing
-- [Agent safety and alignment research](../../trends/agent-safety-and-alignment-research.md) — cyber-defense coalition, double-blind evals pilot, incident analysis continuing
+- [Safety evaluation and incident reporting](../../trends/ai-safety-evaluation.md) — content moved from trends/agent-safety-and-alignment-research
 
 ## Key claims extracted
 

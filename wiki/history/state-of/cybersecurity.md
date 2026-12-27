@@ -26,3 +26,7 @@
 - [2026-11-09] Claude Fable 5.2 / Mythos 5.2 replace the Fable 5 line under offensive capabilities: Mythos 5.2 finds 10.2% more vulnerabilities than Opus 5.5 on Anthropic's CVE Rediscovery eval and now powers Claude Security; Fable 5.2 makes about 60% fewer unnecessary cyber blocks than 5.1.
 - [2026-10-30] Added safeagents, Hugging Face's pre-execution tool-call proxy.
 - [2026-10-23] Added the Brotli remote code execution flaw and the eMudhra weak certificate keys.
+
+## Archived from current page on 2026-12-27
+
+- [2026-11-23] GPT-6.2 Astra and Sol replace the pre-launch GPT-6 Astra line: both meet OpenAI's Critical cyber threshold and shipped publicly with tighter safeguards, while Daybreak still serves GPT-6-generation models.

@@ -16,7 +16,7 @@ Anthropic's announcement of a research preview of the Model Hardware Standard (M
 ## Influenced pages
 - [Model Hardware Standard](../../concepts/model-hardware-standard.md) — new concept page: definition, mechanism, partners, limits
 - [Physical AI deployment curve](../../trends/physical-ai-deployment.md) — short current-status bullet and What-to-watch note linking the MHS page
-- [AI in Science](../../trends/ai-in-science.md) — short self-driving-labs mention of MHS as shared instrument plumbing
+- [Self-driving labs](../../trends/self-driving-labs.md) — content moved from trends/ai-in-science
 - [Claude app](../../tools/claude-app.md) — Claude for Manufacturing bullet's MHS clause links the MHS page
 
 ## Key claims extracted

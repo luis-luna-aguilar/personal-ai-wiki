@@ -21,7 +21,7 @@ The Model Hardware Standard (MHS) is Anthropic's shared specification for AI age
 
 ## Why it matters
 
-Anthropic says integration drops from weeks or months to hours or minutes. If that holds, the cost of wiring a [self-driving lab](../trends/ai-in-science.md) or a factory cell for agents falls sharply, and the open question for [physical AI](../trends/physical-ai-deployment.md) shifts from plumbing to validation and safety.
+Anthropic says integration drops from weeks or months to hours or minutes. If that holds, the cost of wiring a [self-driving lab](../trends/self-driving-labs.md) or a factory cell for agents falls sharply, and the open question for [physical AI](../trends/physical-ai-deployment.md) shifts from plumbing to validation and safety.
 
 ## Related
 

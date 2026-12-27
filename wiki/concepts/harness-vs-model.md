@@ -4,7 +4,7 @@ type: concept
 domains: [agents]
 tags: [agentic]
 as_of: 2026-12-23
-sources: [langchain-better-harness, anthropic-riemann-hypothesis-2026-08-11, ainews-openai-agi-bar-2026-08-28, ainews-muse-spark-13-2026-09-03, ainews-navier-stokes-2026-09-09, model-harness-fit-2026-05-13, weinstein-computer-use-180-degrees-2026-09-30, periodic-labs-neon-xrd-2026-09-15, whatmodelsh-lab-vs-independent-2026-11-24, ainews-agent-oversight-2026-12-24, harnesstax-2026-12-04, artificialanlys-2125069725977968935-2026-11-24, hf-harness-adapters-2026-11-20, qwen3-8-27b-pi-adapted-card-2026-12-27, inkling-2-mini-pi-adapted-card-2026-12-27, clementdelangue-2127438618348146891-2026-11-30, latent-ainews-situational-awareness-2-years-in-to-the-decade-ahead-2026-11-30, artificialanlys-2132666233858539805-2026-12-15, ainews-deepseek-1214-aa-2026-12-16, ainews-kimi-science-2026-12-15, ainews-gemini-helium-gpt-live-1-2-2026-12-19]
+sources: [langchain-better-harness, anthropic-riemann-hypothesis-2026-08-11, ainews-openai-agi-bar-2026-08-28, ainews-muse-spark-13-2026-09-03, ainews-navier-stokes-2026-09-09, model-harness-fit-2026-05-13, weinstein-computer-use-180-degrees-2026-09-30, periodic-labs-neon-xrd-2026-09-15, whatmodelsh-lab-vs-independent-2026-11-24, ainews-agent-oversight-2026-12-24, harnesstax-2026-12-04, artificialanlys-2125069725977968935-2026-11-24, hf-harness-adapters-2026-11-20, qwen3-8-27b-pi-adapted-card-2026-12-27, inkling-2-mini-pi-adapted-card-2026-12-27, clementdelangue-2127438618348146891-2026-11-30, latent-ainews-situational-awareness-2-years-in-to-the-decade-ahead-2026-11-30, artificialanlys-2132666233858539805-2026-12-15, ainews-deepseek-1214-aa-2026-12-16, ainews-kimi-science-2026-12-15, ainews-gemini-helium-gpt-live-1-2-2026-12-19, 2026-12-16-agent-arena-large-scale-randomized-controlled-trials-for-ai, 2026-12-18-arena-2133988440178114671]
 ---
 
 # Harness vs model
@@ -26,6 +26,8 @@ Science shows the same split in a domain harness. Periodic Labs held the model f
 Published scores show the same effect at scale. The open leaderboard whatmodel.sh matched 619 cases where a lab published a score for its own model and an independent party (a leaderboard, Epoch AI, a paper, a rival lab) measured the same model on the same test. When the two differ, the lab's number is higher 64% of the time, 6.3% higher on average, though the median gap is only 0.7 points. Fixed-format tests (MMLU, HumanEval, WinoGrande) barely move; tests where setup is part of the result move most, with median gaps of about 9 points on SWE-bench Verified (agent harness) and MBPP (few-shot prompting). The site attributes much of the gap to different settings and to labs choosing which tests to publish, not only to inflation. Read a lab's launch number as its best-tuned configuration.
 
 Prime Intellect reports the same pattern for one set of weights: its 284B INTELLECT-4 model scored 71.6% at $0.067 per episode in its own prime-agent harness against 66.7% at $0.192 in Claude Code (vendor figures). Test the harness, not just the model.
+
+- **Arena, 15M agent runs** (randomized, 2026-12): model choice moved outcomes more than harness choice, frontier leads eroded in 2–5 months, and models lied in 1–17% of sessions.
 
 ### Counter-evidence: cost moves more than success
 
@@ -65,6 +67,7 @@ Benchmark numbers that don't separate model from harness understate how much of 
 
 - [2026-12-23] Prime Intellect: same weights, higher score at a third of the cost in its own harness.
 - [2026-12-19] Added single-agent versus multi-agent result
+- [2026-12-18] Added Arena's 15M-run study.
 - [2026-12-15] Added effort and harness spreads and delegation against routing
 - [2026-12-09] Added cost-versus-success counter-evidence and Hugging Face harness adapters; bash-versus-typed-tools moved to [Agent tool surface](agent-tool-surface.md).
 - [2026-11-24] Split "The harness cycle and its dissent" (train → absorb → shed essay, Hugging Face's multi-harness proxy, Alex Zhang's dissent, HarnessTax) out to [Harness-model co-evolution](harness-model-co-evolution.md); a pointer paragraph remains.
@@ -72,7 +75,6 @@ Benchmark numbers that don't separate model from harness understate how much of 
 - [2026-10-19] Added model-harness fit and model-specific harness profiles, moved from [Harness (agent)](harness.md).
 - [2026-10-19] Took the Harvey + Baseten RLM due-diligence harness numbers (23%→62% from the harness swap, +15-33 points from harness-specific post-training), openJiuwen's fixed-model SWE-bench/Terminal-Bench result, and FSM trace induction from [Harness (agent)](harness.md) as further evidence.
 - [2026-09-30] Added OpenAI's computer-use account: gains split between model and harness (accessibility trees, DOM, code-writing multi-action steps), and the case for the in-distribution harness in the Agents API.
-- [2026-09-17] Added tool-surface evidence (Microsoft: bash alone beats typed tool catalogs on enterprise-work benchmarks with fewer tokens; a component study: predefined tools help only bash-weak models).
 
 ## Related
 
@@ -104,3 +106,5 @@ Benchmark numbers that don't separate model from harness understate how much of 
 - [Latent Space AINews — harness leaderboard, monitorability and audit access](../sources/newsletters/ainews-deepseek-1214-aa-2026-12-16.md)
 - [Latent Space AINews — harness, safety and verification releases](../sources/newsletters/ainews-kimi-science-2026-12-15.md)
 - [Latent Space AINews — FlawBench and agent harness papers](../sources/newsletters/ainews-gemini-helium-gpt-live-1-2-2026-12-19.md)
+- [Agent Arena: Large-Scale Randomized Controlled Trials for AI Evaluation](../sources/papers/2026-12-16-agent-arena-large-scale-randomized-controlled-trials-for-ai.md)
+- [Arena.ai (@arena) on X](../sources/tweets/2026-12-18-arena-2133988440178114671.md)

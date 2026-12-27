@@ -4,7 +4,7 @@ type: concept
 domains: [agents]
 tags: [agentic]
 as_of: 2026-12-19
-sources: [agents-evals-deep-research, cost-aware-agent-evaluation-2026-04-28, ainews-not-much-happened-2026-07-02, autoresearch-agent-recipes-2026-07, ai-code-review-eval-integrity-2026-06, dashbench-code-review-understanding-2026-07, effective-feedback-compute-harness-2026-05, every-after-automation-2026-05, ainews-fal-h3-max-live-2026-09-01, ainews-openai-shuts-off-cursor-2026-08-29, epoch-review-agents-last-exam-2026-10-18, ainews-mai-transcribe-medgemma-2026-12-04, latent-p-ainews-anthropic-s1-2026-10-27, yacinelearning-2114711779511022038-2026-10-26, 2026-12-16-langchain-raven-1-evaluating-agent-trajectories, 2026-12-16-langchain-how-we-built-raven-1-million-token-trajectories, 2026-12-16-langchain-2133256911893983259, ainews-gemini-helium-gpt-live-1-2-2026-12-19]
+sources: [agents-evals-deep-research, cost-aware-agent-evaluation-2026-04-28, ainews-not-much-happened-2026-07-02, autoresearch-agent-recipes-2026-07, ai-code-review-eval-integrity-2026-06, dashbench-code-review-understanding-2026-07, effective-feedback-compute-harness-2026-05, every-after-automation-2026-05, ainews-fal-h3-max-live-2026-09-01, ainews-openai-shuts-off-cursor-2026-08-29, epoch-review-agents-last-exam-2026-10-18, ainews-mai-transcribe-medgemma-2026-12-04, latent-p-ainews-anthropic-s1-2026-10-27, yacinelearning-2114711779511022038-2026-10-26, 2026-12-16-langchain-raven-1-evaluating-agent-trajectories, 2026-12-16-langchain-how-we-built-raven-1-million-token-trajectories, 2026-12-16-langchain-2133256911893983259, ainews-gemini-helium-gpt-live-1-2-2026-12-19, 2026-12-09-the-shelf-life-of-llm-findings]
 ---
 
 # Agent evals
@@ -81,6 +81,7 @@ On ARC-AGI-3's public set, Prime Intellect's agent harness reportedly reached 95
 - The five-category taxonomy here is a synthesis of common practice, not a single canonical industry standard.
 - The harness-as-unit-under-test framing is widely shared, but the exact vocabulary varies by team and framework.
 - **Benchmark leakage through public artifacts.** Coding agents may improve benchmark scores by retrieving known solutions from the internet, public repos, or git history instead of solving the task under intended constraints. A benchmark's network access, repository history, hidden tests, and tool permissions are part of what it measures.
+- **Findings expire:** of 50 findings about LLM behaviour across 20 models, 78% had expired or weakened; the expired ones took a median 14.7 months. Re-test old results on current models.
 
 ## Related
 
@@ -95,6 +96,7 @@ On ARC-AGI-3's public set, Prime Intellect's agent harness reportedly reached 95
 ## Recent changes
 
 - [2026-12-16] Added raven-1, a cheap trace-grading model.
+- [2026-12-09] Added the shelf life of LLM findings.
 - [2026-12-04] Pointed to the new benchmark integrity page and METR time horizons
 - [2026-10-27] Noted Prime agent 95.5% on ARC-AGI-3 public set
 - [2026-10-19] Added CommerceAgentBench as an outcome-checking task benchmark, moved from [Harness (agent)](harness.md).
@@ -103,7 +105,6 @@ On ARC-AGI-3's public set, Prime Intellect's agent harness reportedly reached 95
 - [2026-07-14] Added a pointer to the new [Economic agent evals](economic-agent-evals.md) page (Cognition's human-hours-equivalent estimator alongside Vending Bench).
 - [2026-07-08] DashBench adds a historical-PR replay pattern for AI code review evals: measure whether the reviewer catches real past issues, not whether it sounds useful.
 - [2026-07-02] Added eval infrastructure layer: Agent Arena, AA-AgentPerf, WorldModelGym, and FLARE-AI show agent evaluation expanding into benchmarking, systems efficiency, world-model quality, and incident reporting.
-- [2026-06-26] Cursor/ProgramBench coverage adds public coding-benchmark leakage as an eval-harness failure mode.
 
 ## Sources
 
@@ -125,3 +126,4 @@ On ARC-AGI-3's public set, Prime Intellect's agent harness reportedly reached 95
 - [How raven-1 was built](../sources/articles/2026-12-16-langchain-how-we-built-raven-1-million-token-trajectories.md)
 - [raven-1 launch thread](../sources/tweets/2026-12-16-langchain-2133256911893983259.md)
 - [AINews — Gemini Helium, GPT-Live-1.2, Muse Glimmer 1.5](../sources/newsletters/ainews-gemini-helium-gpt-live-1-2-2026-12-19.md)
+- [The Shelf Life of LLM Findings](../sources/papers/2026-12-09-the-shelf-life-of-llm-findings.md)

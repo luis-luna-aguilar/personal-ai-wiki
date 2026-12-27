@@ -23,11 +23,14 @@ How models work inside and how they are trained, edited, compressed and overseen
 - [Agent safety and alignment research](../trends/agent-safety-and-alignment-research.md) — what labs publish on agent alignment: automated alignment research, speculative reward hacking, scrapped GPT-6.1 Astra, Mythos 5 AISI incident, EvoMal.
 - [Reasoning trace leakage](reasoning-trace-leakage.md) — can encrypted reasoning blocks be decoded? Replay-and-transcribe attack on signed traces; API keys found in shared sessions.
 - [Text watermarking of AI output](text-watermarking.md) — can AI-written text be detected? textGrain, SynthID-Text, C2PA, EU AI Act.
+- [Safety evaluation and incident reporting](../trends/ai-safety-evaluation.md) — safety leaderboards, incident taxonomies, evaluation awareness.
 
 ## Training and editing models
 - [Non-verifiable RL](non-verifiable-rl.md) — how to do RL on work with no automatic checker: rubric-graded tasks, one proposition per criterion, synthetic workspaces, Ultramarine 1 Flash.
 - [Autoresearch over models and AI research](autoresearch-over-models.md) — can agents run the training and research loop themselves? Palantir AutoResearch episodes and holdouts, Recursive's Eureka Machine (NanoChat, NanoGPT speedrun, SOL-ExecBench), Flint.
 - [Weight-space programming](weight-space-programming.md) — can a model edit another network's weights directly, without training? GPT-6 Astra fixing Qwen3.5-0.8B loops, `dspy-wsp`, IWIBench.
+- [Training method research](training-method-research.md) — what is new in pretraining and RL? Score centering, unified training, latent feedback, Model Carving, Deletion Tuning, JEPA alignment, softmax bug, e-means, UMAP, Nemotron-Cascade.
+- [New model architectures](new-model-architectures.md) — Fern 10M context, H-Net byte-level models.
 
 ## Compression and local running
 - [Quantization](quantization.md) — how to shrink a model to run locally: INT4/INT8 trade-offs, GGUF, GPTQ, AWQ, PrismML Ternary and 1-bit Bonsai.
@@ -37,6 +40,8 @@ How models work inside and how they are trained, edited, compressed and overseen
 - [Open pretraining and model-building](open-model-training.md) — how are open base models built now? Olmicro, the next Olmo, Marin Mochi, INTELLECT-5-mini trained by agents, Model Factory, Sakana Sawara, Axion 1.0.
 - [Local and server inference](local-and-server-inference.md) — how to run and serve open models: 8GB VRAM and 64GB setups, Gyro, Unsloth, vLLM 0.33/0.34, Vera Rubin, ThunderAgent, DSpine, NVFP4, Pluralis, MacBook Pro M6, Opera, Harbor.
 - [Retrieval and document-parsing models](retrieval-and-document-models.md) — which small models do embeddings and OCR? Clipstral, EmbeddingGemma 2, Jina v5.1-omni, Racine, OCRia-1, MiniCPM-OCR, Chandra 2.6, Indra OCR.
+- [Inference efficiency research](inference-efficiency-research.md) — how is serving getting cheaper? DCOCO, parallel language models, latent sparse attention, TokenGate, BeNice!, NVMe KV cache, MFlashKV, NF12, agent-written kernels.
+- [AI chips and serving hardware](../trends/ai-chips-and-serving-hardware.md) — Rubin, TPU, Trainium, Ascend, Jalapeño.
 
 ## World models
 - [LeWorldModel](leworldmodel.md) — LeCun's JEPA world model trained end-to-end from pixels: SIGReg against representation collapse, 15M parameters, Push-T results, 48x faster planning.

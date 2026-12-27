@@ -4,7 +4,7 @@ type: state-of
 domains: [creative]
 tags: []
 as_of: 2026-12-24
-sources: [legacy-ai-tools-roadmap-xlsx, genspark-slides, stitch-google, ai-music-commercialization-2026-05-01, claude-creative-tool-connectors-2026-04-29, powerpoint-agent-skill-failure-mode-2026-06, meta-muse-image-video-2026-07, google-io-agents-agents-agents, suno-speech-beta-2026-10, claude-cowork-is-now-claude-2026-09-16, quiverai-arrow-2-launch-2026-09-16, quiverai-arrow-2-announcement-2026-09-16, ainews-bria-fibo-krea-3-image-editing-2026-10-21, ainews-navier-stokes-2026-09-09, ainews-mai-build-june-2026, openai-intelligent-ui, 2026-12-08-nano-banana-3, 2026-11-04-introducing-images-2-6, 2026-11-07-latent-p-ainews-anthropic-ipo-whither-now, 2026-12-09-midjourney-2130759354194518145, 2026-12-12-vectorlab-news-image-generation-renaissance, 2026-12-16-muse-video-2-and-image-2, 2026-10-22-canva-craft, 2026-11-30-latent-p-canva, 2026-10-29-canva-brush, 2026-11-23-canva-mcp-update, 2026-11-23-canva-video-generation, 2026-12-09-ideogram-4-6-dev, 2026-10-15-flux-3-image-klein, undated-minimax-h3-image-model-card, 2026-11-11-thecode-p-minimax-gives-devs-open-weights-for-16mp-images, undated-moss-image, 2026-12-15-lyria-4, undated-magenta-realtime-3-model-card, 2026-12-24-openaidevs-2135893530501685493, 2026-12-23-openai-sound-system-card, 2026-11-17-artificialanlys-2122754535206846610, 2026-11-09-bytedanceseed_-2119720475068920181, 2026-11-09-seedream-5-5, 2026-12-04-skirano-2128907172826288167, 2026-12-04-juice-slop-off, 2026-11-03-prunaai-2117663564487926043, 2026-11-03-pruna-p-h3-image]
+sources: [legacy-ai-tools-roadmap-xlsx, genspark-slides, stitch-google, ai-music-commercialization-2026-05-01, claude-creative-tool-connectors-2026-04-29, powerpoint-agent-skill-failure-mode-2026-06, meta-muse-image-video-2026-07, google-io-agents-agents-agents, suno-speech-beta-2026-10, claude-cowork-is-now-claude-2026-09-16, quiverai-arrow-2-launch-2026-09-16, quiverai-arrow-2-announcement-2026-09-16, ainews-bria-fibo-krea-3-image-editing-2026-10-21, ainews-navier-stokes-2026-09-09, ainews-mai-build-june-2026, openai-intelligent-ui, 2026-12-08-nano-banana-3, 2026-11-04-introducing-images-2-6, 2026-11-07-latent-p-ainews-anthropic-ipo-whither-now, 2026-12-09-midjourney-2130759354194518145, 2026-12-12-vectorlab-news-image-generation-renaissance, 2026-12-16-muse-video-2-and-image-2, 2026-10-22-canva-craft, 2026-11-30-latent-p-canva, 2026-10-29-canva-brush, 2026-11-23-canva-mcp-update, 2026-11-23-canva-video-generation, 2026-12-09-ideogram-4-6-dev, 2026-10-15-flux-3-image-klein, undated-minimax-h3-image-model-card, 2026-11-11-thecode-p-minimax-gives-devs-open-weights-for-16mp-images, undated-moss-image, 2026-12-15-lyria-4, undated-magenta-realtime-3-model-card, 2026-12-24-openaidevs-2135893530501685493, 2026-12-23-openai-sound-system-card, 2026-11-17-artificialanlys-2122754535206846610, 2026-11-09-bytedanceseed_-2119720475068920181, 2026-11-09-seedream-5-5, 2026-12-04-skirano-2128907172826288167, 2026-12-04-juice-slop-off, 2026-11-03-prunaai-2117663564487926043, 2026-11-03-pruna-p-h3-image, 2026-12-09-qwen-svg-unified-vision-language-audio-generation-via-pure-c, 2026-09-02-veriphy-agentic-physical-reasoning-for-world-model-evaluatio]
 ---
 
 # State of Creative
@@ -51,6 +51,8 @@ Changing an existing image from an instruction, rather than generating one from 
 
 - [Stitch](../tools/stitch.md) — Google's design-to-interface generation surface, bridging prompts, references, and interface artifacts *(as of 2026-04-22)*
 - **ChatGPT Intelligent UI** — OpenAI; builds a small interactive interface for each answer, streaming Markdown, JSX and JavaScript components compiled server-side and run in a sandbox; added CPU cost fell from over 2x in tests to low single-digit percent *(as of 2026-12-18)*
+- **Qwen-SVG** — Alibaba research release representing images, motion, text and sound as one editable SVG file; report and code public *(as of 2026-12-09)*
+- **VeriPhy** — research checker of physical realism in generated video with traceable evidence; recall 75.0% against 73.0% for its underlying model on 149 clips *(as of 2026-09-02)*
 
 ### Visual design & prototyping
 
@@ -81,11 +83,11 @@ Changing an existing image from an instruction, rather than generating one from 
 - [2026-12-18] ChatGPT Intelligent UI added to UI generation.
 - [2026-12-15] Lyria 4 adds Google to music generation.
 - [2026-12-09] Nano Banana 3 (2026-12-08) replaces Nano Banana 2 and Ideogram 4.6 Dev replaces Ideogram 4.0.
+- [2026-12-09] Added Qwen-SVG and VeriPhy.
 - [2026-12-04] MagicPath Juice-1 design model added.
 - [2026-11-17] MAI-Image-2.7 takes #1 on AA image editing, replacing the MAI-Image-2.5 line; Seedream 5.5 and P-H3-Image added.
 - [2026-11-04] GPT-Image-2.6 replaces GPT-Image-2.5.
 - [2026-10-21] Image editing gets an open-weight leader: Bria's Fibo 2.0 (8B, non-commercial weights) tops Artificial Analysis's open-weight editing board; Krea 3 Ultra joins the closed editing top tier at #4–#8 depending on the arena. New AI image editing section gathers them with GPT-Image-2.5 and MAI-Image-2.5; Krea lines merged.
-- [2026-10-20] Suno opened Speech (beta), billed as the first audio model that generates voice and music together as one track.
 
 ## Sources
 
@@ -132,3 +134,5 @@ Changing an existing image from an instruction, rather than generating one from 
 - [Juice-1 Design Benchmark - Slop Off](../sources/articles/2026-12-04-juice-slop-off.md)
 - [Pruna AI (@PrunaAI) on X](../sources/tweets/2026-11-03-prunaai-2117663564487926043.md)
 - [P-Image-OSS: Turning a SOTA Video Model into an Efficient Open Image Model](../sources/articles/2026-11-03-pruna-p-h3-image.md)
+- [Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation](../sources/papers/2026-12-09-qwen-svg-unified-vision-language-audio-generation-via-pure-c.md)
+- [VeriPhy: Agentic Physical Reasoning for World Model Evaluation and Refinement](../sources/papers/2026-09-02-veriphy-agentic-physical-reasoning-for-world-model-evaluatio.md)

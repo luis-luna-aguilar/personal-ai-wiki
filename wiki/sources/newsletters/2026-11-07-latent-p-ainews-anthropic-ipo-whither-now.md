@@ -21,6 +21,7 @@ Artificial Analysis put Flare and Sunburst at #1 and #2 in text-to-image and edi
 - [State of Open-weight and Local Models](../../state-of/open-models.md)
 - [Open pretraining and model-building](../../concepts/open-model-training.md)
 - [Meta Muse](../../tools/meta-muse.md)
+- [Science, professional and forecasting benchmarks](../../concepts/science-and-knowledge-work-benchmarks.md)
 
 ## Key claims extracted
 
@@ -28,3 +29,5 @@ Artificial Analysis put Flare and Sunburst at #1 and #2 in text-to-image and edi
 - OpenAI will deprecate GPT-5.6 Sol Ultra Fast (SemiAnalysis).
 - Baseten's serverless Loops for managed SFT and RL became generally available with per-token pricing.
 - Muse Spaces builds and maintains persistent apps described in chat.
+- On VIALS-AA, Gemini 4 Carbon leads at 64%.
+- OpenAI BioBasicsBench has 100 wet-lab tasks built with Ligo.

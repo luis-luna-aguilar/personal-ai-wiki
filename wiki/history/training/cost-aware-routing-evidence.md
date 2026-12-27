@@ -12,3 +12,7 @@ Older recent-change entries spilled from [Cost-aware routing: evidence from prac
 - [2026-09-25] Added Anthropic's effort analysis to Model and harness selection wins (Terminal-Bench 3.0: effort buys edge-case verification, not a better approach).
 - [2026-09-17] Added Every's 4.5B-token uncapped swarm (coordination overhead, capped rebuild) and Databricks' GPT-6 Astra rollout (+60% coding spend, dedicated sub-budget) to Cost variance and budgeting tradeoffs.
 - [2026-10-01] Added the GPT-6.1 Sol per-task cost read: cheaper per task than GPT-6 Sol despite more output tokens, via fewer turns and cheaper cache reads.
+
+## Archived from current page on 2026-12-27
+
+- [2026-10-07] Added Anthropic's Haiku 5.5 / Sonnet 5.5 / Opus 5.5 tier split and Cognition's Haiku-sidekick result to Model and harness selection wins.

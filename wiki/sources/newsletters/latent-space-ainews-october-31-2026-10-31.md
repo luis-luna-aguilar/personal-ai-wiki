@@ -18,8 +18,11 @@ Google's Philipp Schindler said growth in AI Mode queries had an impact because 
 - [Nemotron 3.5 Lightning](../../models/nemotron-35-lightning.md)
 - [Local and server inference](../../concepts/local-and-server-inference.md)
 - [Software built by coding agents](../../use-cases/agent-built-software.md) — built largely by Opus 5.5
+- [Training method research](../../concepts/training-method-research.md)
+- [Compute infrastructure as decisive competitive moat](../../trends/compute-infrastructure.md)
 
 ## Key claims extracted
 - Google's Philipp Schindler said growth in AI Mode queries had an impact because of lower monetization
 - Nemotron 3.5 Super is 120B/12B active at 51.78% on SWE-bench Pro, beating Nemotron 3 Ultra.
 - TabStationToo's authors say Claude Opus 5.5 generated much of the PS2 emulator's implementation.
+- A 22B run at 33x the fit range landed within 1.1% of the pre-registered loss forecast.

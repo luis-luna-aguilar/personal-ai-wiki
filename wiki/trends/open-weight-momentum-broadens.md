@@ -4,7 +4,7 @@ type: trend
 domains: [models, computer-use]
 tags: [open-weights, google]
 as_of: 2026-12-23
-sources: [ainews-memory-prices-openai-pause-2026-08-19, ainews-death-of-params-glm-53-2026-08-20, open-weight-momentum-early-april, deepseek-v4-preview, ainews-2026-04-25, china-open-agent-models-2026-04-28, local-offline-agents-2026-04-29, nvidia-nemotron-3-nano-omni-2026-04-29, open-weight-economics-fragmenting-2026-04-30, open-weight-pricing-pressure-2026-04-29, fable-ban-june-2026, ainews-glm-52-june-2026, ainews-open-models-june-2026, ainews-cosmos-nemotron-june-2026, local-ai-infrastructure-2026-06, open-weight-adoption-access-risk-2026-05, cohere-command-a-plus-launch, ainews-erdos-benchmarks-cluster-2026-05-21, ainews-all-model-labs-are-now-agent-labs, alibaba-qwen38-preview-2026-07-20, ainews-kimi-k3-2026-07-17, ainews-thinkys-inkling-2026-07-16, ainews-much-ado-about-open-weights-2026-07-28, ainews-laguna-kratsios-2026-07-23, poolside-model-factory-interview-2026-07-23, ainews-cybersecurity-top-of-mind-2026-07-22, ainews-fearing-rsi-pacing-letter-2026-07-29, ainews-gpt-56-price-cut-2026-07-31, ainews-qwen38-max-launch-2026-08-04, anthropic-riemann-hypothesis-2026-08-11, unsloth-desktop-chatgpt-linux-2026-08-12, every-cloning-your-coworkers-2026-08-26, ainews-openai-shuts-off-cursor-2026-08-29, 0xbakeer-qwen38-flash-next-2026-08-26, ainews-fal-h3-max-live-2026-09-01, ainews-fablemythos-51-2026-09-02, ainews-reflection-beam-2026-10-06, ainews-reflection-beam-training-2026-10-07, ainews-muse-spark-open-2026-10-16, ainews-us-open-weights-push-2026-10-17, every-getting-started-open-models-2026-10-01, ainews-xiaomi-mimo-v26-pro-2026-09-22, ainews-mimo-aa-comparison-hysparse2-2026-09-25, amazon-ergo-launch, kimi-k3-1-pro-model-card, tencent-hy4-model-card, ainews-openhands-micro1-2026-12-23, epoch-laptop-model-lag-2026-12-22, epochairesearch-2135477104666108415-2026-12-22]
+sources: [ainews-memory-prices-openai-pause-2026-08-19, ainews-death-of-params-glm-53-2026-08-20, open-weight-momentum-early-april, deepseek-v4-preview, ainews-2026-04-25, china-open-agent-models-2026-04-28, local-offline-agents-2026-04-29, nvidia-nemotron-3-nano-omni-2026-04-29, open-weight-economics-fragmenting-2026-04-30, open-weight-pricing-pressure-2026-04-29, fable-ban-june-2026, ainews-glm-52-june-2026, ainews-open-models-june-2026, ainews-cosmos-nemotron-june-2026, local-ai-infrastructure-2026-06, open-weight-adoption-access-risk-2026-05, cohere-command-a-plus-launch, ainews-erdos-benchmarks-cluster-2026-05-21, ainews-all-model-labs-are-now-agent-labs, alibaba-qwen38-preview-2026-07-20, ainews-kimi-k3-2026-07-17, ainews-thinkys-inkling-2026-07-16, ainews-much-ado-about-open-weights-2026-07-28, ainews-laguna-kratsios-2026-07-23, poolside-model-factory-interview-2026-07-23, ainews-cybersecurity-top-of-mind-2026-07-22, ainews-fearing-rsi-pacing-letter-2026-07-29, ainews-gpt-56-price-cut-2026-07-31, ainews-qwen38-max-launch-2026-08-04, anthropic-riemann-hypothesis-2026-08-11, unsloth-desktop-chatgpt-linux-2026-08-12, every-cloning-your-coworkers-2026-08-26, ainews-openai-shuts-off-cursor-2026-08-29, 0xbakeer-qwen38-flash-next-2026-08-26, ainews-fal-h3-max-live-2026-09-01, ainews-fablemythos-51-2026-09-02, ainews-reflection-beam-2026-10-06, ainews-reflection-beam-training-2026-10-07, ainews-muse-spark-open-2026-10-16, ainews-us-open-weights-push-2026-10-17, every-getting-started-open-models-2026-10-01, ainews-xiaomi-mimo-v26-pro-2026-09-22, ainews-mimo-aa-comparison-hysparse2-2026-09-25, amazon-ergo-launch, kimi-k3-1-pro-model-card, tencent-hy4-model-card, ainews-openhands-micro1-2026-12-23, epoch-laptop-model-lag-2026-12-22, epochairesearch-2135477104666108415-2026-12-22, undated-kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our]
 ---
 
 # Open-weight momentum broadens
@@ -42,6 +42,8 @@ The trend: open-weight momentum has broadened well past its original coding-mode
 
 Epoch AI measures open-weight models small enough for a 48GB MacBook Pro matching frontier capability about 11 months later (11.2 months on average since January 2024). Hugging Face also launched a local-model leaderboard comparing quantized models by memory need.
 
+- **Cyber:** the UK AI Security Institute found the open-weight Kimi K3.1 Pro comparable to the restricted Claude Mythos 5 on new ranges (2026-12-08; [detail](ai-cyber-capabilities.md)).
+
 ## Why it matters
 
 This changes how the wiki should read open-model progress. The story is no longer only "a few coding models are getting good." It is that open-weight systems are broadening into multimodal and agentic/computer-use territory, which could change where state-of pages start to see credible alternatives.
@@ -62,6 +64,7 @@ The Fable 5 export-control ban turned **model sovereignty** — not being archit
 
 - [2026-12-22] Added Epoch estimate: laptop-sized open models trail by about 11 months
 - [2026-12-14] Kimi K3.1 Pro, Amazon Ergo and Tencent Hy4 add to the open-weight wave.
+- [2026-12-08] Added AISI's cyber comparison of Kimi K3.1 Pro with Mythos 5.
 - [2026-10-19] Split: the model-sovereignty section (Fable ban, reverse restriction pressure, Kratsios accusation, Open Secure AI Alliance) moved to [Model sovereignty](model-sovereignty.md).
 - [2026-10-16] US open-weight push: Muse Spark Open (AA 39) and Reflection Beam 1.0 (AA 30) ship in the same week, both behind GLM-5.3 and Kimi K3; Mistral Large 4 previewed with weights pending; open models reach 56% of Vercel AI Gateway tokens in August.
 - [2026-09-22] Xiaomi MiMo-V2.6-Pro released under MIT with RL environments and training code; AA Intelligence Index 46 at $0.13 per task; final RL run reported at about $2.6M.
@@ -69,7 +72,6 @@ The Fable 5 export-control ban turned **model sovereignty** — not being archit
 - [2026-08-29] Tencent Hy4-preview and Qwen3.8-Flash extend the open-weight wave; independent-practitioner thread details Qwen3.8-Flash-Next's 51B n-gram lookup-table architecture and its SSD-served, 128GB-unified-memory serving recipe.
 - [2026-08-26] Fable's low enterprise adoption (6% of Anthropic tokens purchased, 11% of model spend a month after launch — largely a zero-data-retention gap) and open-weight token share on Vercel's AI Gateway rising from 11% to 29% in two months both point toward a "diminishing returns on frontier intelligence for typical work" reading, reinforced by cost-normalized benchmark data on the routing page.
 - [2026-08-20] Qwen3.8-27B becomes the community reference point for local/open-model catch-up ("DeepSeek moment"): #1 in Cline, AA Intelligence Index parity claims with DeepSeek V4-Pro/GPT-5.6 Luna Max, refusal-removed MLX build — offset by a reported factual-recall regression. Gained its own page: [Qwen 3.8 27B](../models/qwen-3-8-27b.md).
-- [2026-08-12] Unsloth Desktop launches: open-source local-AI app (Mac/Windows/Linux) spanning training, inference, tool calling, sandboxed execution, RAG, and MCP — framed by observers as a full local-AI operating environment.
 
 ## Sources
 
@@ -115,3 +117,4 @@ The Fable 5 export-control ban turned **model sovereignty** — not being archit
 - [AINews — 23 December 2026 recap (Kimi K3.2 Flash, GPT-6.2 Cyber)](../sources/newsletters/ainews-openhands-micro1-2026-12-23.md)
 - [Epoch AI — laptop-sized open models trail by about 11 months](../sources/articles/epoch-laptop-model-lag-2026-12-22.md)
 - [Epoch AI thread on laptop-sized models](../sources/tweets/epochairesearch-2135477104666108415-2026-12-22.md)
+- [Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges | AISI Work](../sources/articles/undated-kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our.md)

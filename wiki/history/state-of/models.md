@@ -154,3 +154,7 @@
 
 - [2026-11-18] Gemini 4 Carbon (announced 2026-10-28, AA Intelligence Index v5.0 59) and Gemini 4 Neon ($3/$15, AA 61 at xhigh) added to Frontier models beside Argon; Gemini 4 Hydrogen ($1.50/$7.50, launched 2026-11-12) replaces Gemini 3.5 Flash in Small / fast models.
 - [2026-11-17] MAI-Image-2.7 takes #1 on AA image editing.
+
+## Archived from current page on 2026-12-27
+
+- [2026-11-23] GPT-6.2 Astra and GPT-6.2 Sol replace GPT-6 Astra and GPT-6.1 Sol in Frontier models. Astra drops to $8/$40 and, by OpenAI's numbers, leads Agents' Last Exam; Sol keeps $2/$10. Both meet OpenAI's Critical cyber threshold.

@@ -3,7 +3,7 @@ title: 'AI chip export controls and diversion'
 type: trend
 domains: [models]
 as_of: 2026-12-23
-sources: [bis-interim-final-rule-on-remote-access-to-advanced-chips-2026-11-19, latent-ainews-situational-awareness-2-years-in-to-the-decade-ahead-2026-11-30, the-national-nvidia-halts-shipments-to-southeast-asia-2026-11-26, epoch-ai-chip-smuggling-through-malaysia-2026-09-17, reuters-relayed-chinese-firms-shift-budgets-to-domestic-chips-2026-12-02, nvidia-announces-ceo-transition-2026-11-12, jensen-huang-is-back-as-nvidia-ceo-2026-11-23, engadget-huang-admits-chips-were-shipped-to-china-2026-12-02, supermicro-and-nvidia-reportedly-face-doj-inquiries-2026-11-12, superhuman-chip-location-tracking-bill-2026-12-23]
+sources: [bis-interim-final-rule-on-remote-access-to-advanced-chips-2026-11-19, latent-ainews-situational-awareness-2-years-in-to-the-decade-ahead-2026-11-30, the-national-nvidia-halts-shipments-to-southeast-asia-2026-11-26, epoch-ai-chip-smuggling-through-malaysia-2026-09-17, reuters-relayed-chinese-firms-shift-budgets-to-domestic-chips-2026-12-02, nvidia-announces-ceo-transition-2026-11-12, jensen-huang-is-back-as-nvidia-ceo-2026-11-23, engadget-huang-admits-chips-were-shipped-to-china-2026-12-02, supermicro-and-nvidia-reportedly-face-doj-inquiries-2026-11-12, superhuman-chip-location-tracking-bill-2026-12-23, 2026-11-12-top-chinese-frontier-ai-models-carry-the-fingerprint-of-expo]
 ---
 
 # AI chip export controls and diversion
@@ -29,6 +29,7 @@ The trend: US controls now reach remote access to chips and Southeast Asian inte
 ### China's response
 
 - Tencent, Alibaba and ByteDance are moving part of their 2027 NVIDIA budgets to Chinese chips; Tencent plans at least $4.2B (Reuters, relayed 2026-12-02).
+- **Weight fingerprints:** initialization patterns suggest six Chinese models, including DeepSeek-V4-Pro, Kimi K3 and MiniMax-M3, were initialized on Blackwell GPUs despite the controls (an OpenAI researcher's analysis, estimating 2,000–3,000 chips).
 
 ## What to watch
 
@@ -38,6 +39,7 @@ The trend: US controls now reach remote access to chips and Southeast Asian inte
 ## Recent changes
 
 - [2026-12-02] Page created.
+- [2026-11-12] Added the weight-fingerprint evidence of Blackwell use.
 
 ## Sources
 - [BIS interim final rule on remote access to advanced chips](../sources/articles/bis-interim-final-rule-on-remote-access-to-advanced-chips-2026-11-19.md)
@@ -50,3 +52,4 @@ The trend: US controls now reach remote access to chips and Southeast Asian inte
 - [Engadget: Huang admits chips were shipped to China](../sources/articles/engadget-huang-admits-chips-were-shipped-to-china-2026-12-02.md)
 - [Supermicro and Nvidia reportedly face DOJ inquiries](../sources/articles/supermicro-and-nvidia-reportedly-face-doj-inquiries-2026-11-12.md)
 - [Superhuman: chip location tracking bill](../sources/newsletters/superhuman-chip-location-tracking-bill-2026-12-23.md)
+- [Top Chinese Frontier AI Models Carry the Fingerprint of Export-Controlled NVIDIA Blackwell GPUs](../sources/articles/2026-11-12-top-chinese-frontier-ai-models-carry-the-fingerprint-of-expo.md)

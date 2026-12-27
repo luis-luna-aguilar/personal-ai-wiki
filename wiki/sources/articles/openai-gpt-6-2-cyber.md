@@ -16,6 +16,7 @@ Launch post.
 ## Influenced pages
 
 - [State of Cybersecurity](../../state-of/cybersecurity.md)
+- [AI cyber capabilities](../../trends/ai-cyber-capabilities.md) — content moved from state-of/cybersecurity
 
 ## Key claims extracted
 

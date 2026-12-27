@@ -20,9 +20,11 @@ On 58 hijacked tool calls the miss rate was 13.8% (Gemini Decision 1), 20.7% (Cl
 - [State of Models](../../state-of/models.md)
 - [Compute infrastructure as decisive competitive moat](../../trends/compute-infrastructure.md)
 - [Claude Fable 5.2 / Mythos 5.2](../../models/claude-fable-5-2.md)
+- [Inference efficiency research and serving software](../../concepts/inference-efficiency-research.md)
 
 ## Key claims extracted
 
 - On 58 hijacked tool calls the miss rate was 13.8% (Gemini Decision 1), 20.7% (Clef), 43.1% (Jev).
 - ERNIE 5.5 Flash and Ripple-65B news; MiniMax H3-Image ranks first among open-weight image models on Artificial Analysis.
 - Google shipped two 8th-gen TPUs, Gemini 4 Carbon, Gemini Robotics 2.5, AlphaGenome 2 and a Decisions API.
+- Databricks Kernel Factory agent-optimized kernels averaged 2.5x faster than SGLang.

@@ -16,6 +16,7 @@ Perplexity reported a two-week autonomous credential hunt; Epoch had GLM-5.3 bui
 ## Influenced pages
 
 - [State of Cybersecurity](../../state-of/cybersecurity.md)
+- [AI-enabled attacks and breaches](../../trends/ai-enabled-attacks.md) — content moved from state-of/cybersecurity
 - [AI developer supply chain attacks](../../trends/ai-developer-supply-chain-attacks.md)
 
 ## Key claims extracted

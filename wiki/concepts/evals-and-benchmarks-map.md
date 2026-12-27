@@ -60,6 +60,10 @@ How the wiki measures models and agents: eval concepts, practical eval playbooks
 
 - [Artificial Analysis Coding Agent Index](../benchmarks/artificial-analysis-coding-agent-index.md) — which model and harness pair scores highest? v2.0 and v2.1 scores, FrontierCode, Terminal-Bench, SWE-Atlas.
 
+## Science, professional work and safety
+- [Science and professional benchmarks](science-and-knowledge-work-benchmarks.md) — CritPt, FrontierPhysics, HyMath, BioBasicsBench, VIALS, ATLAS-Finance, GradeBench, Humanity's First Exam, OWE-Bench, AA-Omniscience, Time Portal, ChatY2K.
+- [Safety evaluation and incident reporting](../trends/ai-safety-evaluation.md) — AA Safety Index, Arena Safety and Alignment leaderboards, incident frameworks.
+
 ## Related maps
 - [Training map](../training/training-map.md) — enablement and rollout guidance, including the eval playbooks above
 - [State of Coding](../state-of/coding.md), [State of Agents](../state-of/agents.md), [State of Computer Use](../state-of/computer-use.md), [State of Healthcare](../state-of/healthcare.md), [State of Models](../state-of/models.md) — current leaders per category

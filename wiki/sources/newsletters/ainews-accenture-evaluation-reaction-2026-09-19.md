@@ -14,7 +14,7 @@ domains: [agents]
 The "AI Safety, Evaluation Governance" item of the 19 September 2026 AINews issue, covering the Anthropic–Accenture embedded-evaluation partnership and how it was received.
 
 ## Influenced pages
-- [Agent safety and alignment research](../../trends/agent-safety-and-alignment-research.md) — reception of the partnership
+- [Safety evaluation and incident reporting](../../trends/ai-safety-evaluation.md) — content moved from trends/agent-safety-and-alignment-research
 
 ## Key claims extracted
 - Reaction to the partnership was mixed to hostile

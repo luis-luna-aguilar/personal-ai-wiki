@@ -3,8 +3,8 @@ title: State of Science
 type: state-of
 domains: [science]
 tags: []
-as_of: 2026-12-17
-sources: [curiosity-driven-imagination, noetik-cancer-trials, gpt-rosalind-launch, futurehouse-homepage, legacy-ai-tools-roadmap-xlsx, openai-gpt-5-5-launch, ai-co-mathematician-2026-05-13, genesis-ai-gene-26-5-2026-05-09, self-driving-lab-radical-ai, axiom-math-june-2026, claude-science-beta-2026-07-06, every-tale-of-two-models-2026-07-05, claude-science-workbench-2026-07, esmfold2-protein-world-model-2026-05, openai-erdos-unit-distance-2026-05, anthropic-claude-art-enzyme-system-2026-09, john-platt-google-era-2026-09-22, openai-sharing-ai-progress-in-mathematics-2026-10-06, ainews-openai-722-math-manuscripts-2026-10-07, ainews-openai-math-release-pushback-2026-10-08, anthropic-early-progress-drug-development-2026-10-27, periodic-labs-neon-xrd-2026-09-15, anthropic-claude-conjectures-2026-12-17, openai-science-at-the-frontier-2026-11-16, deepmind-alphagenome-2-2026-11-11, google-cellgemma-2026-12-01]
+as_of: 2026-12-23
+sources: [curiosity-driven-imagination, noetik-cancer-trials, gpt-rosalind-launch, futurehouse-homepage, legacy-ai-tools-roadmap-xlsx, openai-gpt-5-5-launch, ai-co-mathematician-2026-05-13, genesis-ai-gene-26-5-2026-05-09, self-driving-lab-radical-ai, axiom-math-june-2026, claude-science-beta-2026-07-06, every-tale-of-two-models-2026-07-05, claude-science-workbench-2026-07, esmfold2-protein-world-model-2026-05, openai-erdos-unit-distance-2026-05, anthropic-claude-art-enzyme-system-2026-09, john-platt-google-era-2026-09-22, openai-sharing-ai-progress-in-mathematics-2026-10-06, ainews-openai-722-math-manuscripts-2026-10-07, ainews-openai-math-release-pushback-2026-10-08, anthropic-early-progress-drug-development-2026-10-27, periodic-labs-neon-xrd-2026-09-15, anthropic-claude-conjectures-2026-12-17, openai-science-at-the-frontier-2026-11-16, deepmind-alphagenome-2-2026-11-11, google-cellgemma-2026-12-01, 2026-11-23-finding-faster-quantum-algorithms-with-agents-and-formal-ver, 2026-11-23-pushmeet-2124914424326525182, 2026-12-23-advancing-chip-design-with-openai-models]
 ---
 
 # State of Science
@@ -23,6 +23,7 @@ Tools built to run or supervise literature-driven, hypothesis-oriented, or disco
 - [Claude Science](../tools/claude-science.md) — Anthropic beta science workbench for analysis, database search, reproducible artifacts, persistent kernels, reviewer agents, scientific visualizations, 60+ databases, BioNeMo/Boltz/OpenFold-style integrations, and local/HPC compute; case studies now include Manifold Bio, Allen Institute, and UCSF workflows *(as of 2026-07-06)*
 - **Anthropic life-sciences lab** — Claude agent swarms flagged the ART phage system (function unknown); Anthropic now runs its own drug programs after acquiring one-person Mithril Medicine, plus preclinical work with six partners — see [AI in Biology](../trends/ai-in-biology.md) *(as of 2026-10-27)*
 - **Google ERA** (Empirical Research Assistance) — Gemini tree search over experiment notebooks for any problem with a score function; 10+ papers *(as of 2026-09-22)*
+- **Gemini 4 agent teams (Google DeepMind)** — found Lean-verified quantum circuits that cut estimated compute by up to 10.9x (8.1x photochemistry, 2.5x a drug-metabolism molecule); solutions open-sourced *(as of 2026-11-23)*
 
 ### Protein models and molecular biology
 
@@ -50,6 +51,7 @@ General-purpose frontier models whose published evaluation or reported use now m
 - [GPT-5.5](../models/gpt-5-5.md) — OpenAI; BixBench 80.5%, meaningful GeneBench gains over GPT-5.4, and launch examples spanning bioinformatics analysis, theorem proving, and early research assistance *(as of 2026-04-23)*
 - **AI Co-Mathematician** — Google DeepMind; asynchronous, stateful research workbench for mathematicians; supports ideation, literature discovery, computational analysis, theorem verification, and formal proof outputs; 48% on FrontierMath Tier 4 (research-level math above olympiad-style, authored by 64 mathematicians); paper: arxiv.org/abs/2605.06651 *(as of 2026-05-13)*
 - **OpenAI internal reasoning models** — OpenAI; unreleased general-purpose models behind the Erdős unit-distance disproof (May, externally verified) and a 722-manuscript release of research results (October; 3 withdrawn and 14 revised within two days, contested by the Association for Human Mathematics); see [AI in mathematics](../trends/ai-in-mathematics.md) *(as of 2026-10-15)*
+- **OpenAI models in chip design** — improved circuit designs for AMD hardware by up to 14% against optimized baselines, with some changes in a manufactured design (OpenAI's own report) *(as of 2026-12-23)*
 
 ### Formal verification and theorem proving
 
@@ -64,6 +66,7 @@ AI systems that generate or verify formal mathematical proofs, providing machine
 
 ## Recent changes
 
+- [2026-12-23] Added agent-found quantum circuits and AI-assisted chip design.
 - [2026-12-17] Added genomics and cell models and Claude Conjectures
 - [2026-10-27] Anthropic life-sciences line extended: acquired Mithril Medicine (one founder, Claude coordinating 11 labs) to run its own drug programs; preclinical partner results across design, optimization and manufacturing.
 - [2026-10-06] OpenAI's internal-model line updated for its 722-manuscript math release: about 3 hours of ChatGPT Pro compute per result, 3 papers withdrawn and 14 revised within two days, and a mathematicians' call to stop working with OpenAI.
@@ -73,7 +76,6 @@ AI systems that generate or verify formal mathematical proofs, providing machine
 - [2026-07-05] Anthropic's internal drug programs make evaluation/verification feedback loops the Claude Science strategy point to watch.
 - [2026-07-01] Claude Science official announcement adds reviewer agents, artifact rendering, scientific model integrations, and Manifold Bio / Allen Institute / UCSF case studies.
 - [2026-06-17] Added `Self-driving labs` subcategory; Radical AI: ~10× DARPA/GE MACH pace; AI scientist proposed 300 new materials, 10 with novel state-of-the-art properties; TorchSim and MATRIX open-sourced
-- [2026-06-03] Added formal verification subcategory; Axiom Math: 12/12 Putnam 2025, 99% ProofGen vs o3's 4.9%; AXLE open-source Lean toolkit; $200M / $1.6B; thesis: formal verification = scalable RL reward signal
 
 ## Sources
 
@@ -81,3 +83,6 @@ AI systems that generate or verify formal mathematical proofs, providing machine
 - [OpenAI — Science at the frontier](../sources/articles/openai-science-at-the-frontier-2026-11-16.md)
 - [Google DeepMind — AlphaGenome 2](../sources/articles/deepmind-alphagenome-2-2026-11-11.md)
 - [Google — CellGemma](../sources/articles/google-cellgemma-2026-12-01.md)
+- [Finding faster quantum algorithms with agents and formal verification](../sources/articles/2026-11-23-finding-faster-quantum-algorithms-with-agents-and-formal-ver.md)
+- [Pushmeet Kohli (@pushmeet) on X](../sources/tweets/2026-11-23-pushmeet-2124914424326525182.md)
+- [Advancing chip design with OpenAI models](../sources/articles/2026-12-23-advancing-chip-design-with-openai-models.md)

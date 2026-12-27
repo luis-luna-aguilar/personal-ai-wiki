@@ -15,6 +15,7 @@ Anthropic's largest threat-intelligence report covers operations it disrupted be
 
 ## Influenced pages
 - [State of Cybersecurity](../../state-of/cybersecurity.md) — new "AI-enabled threat actors" section
+- [AI-enabled attacks and breaches](../../trends/ai-enabled-attacks.md) — content moved from state-of/cybersecurity
 - [Model sovereignty](../../trends/model-sovereignty.md) — new subsection on the seven-lab distillation disclosure
 - [Kimi K3](../../history/models/kimi-k3.md) — distillation caveat extended
 

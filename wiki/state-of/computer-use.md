@@ -4,7 +4,7 @@ type: state-of
 domains: [computer-use]
 tags: []
 as_of: 2026-12-18
-sources: [perplexity-computer-plaid, open-weight-momentum-early-april, claude-computer-use-late-march, perplexity-personal-computer, desktop-mobile-computer-use-february, pig-homepage, legacy-ai-tools-roadmap-xlsx, codex-for-work-2026-05-01, amazon-quick-work-context-assistant-2026-04-29, gemini-downloadable-files-2026-04-30, knowledge-work-os-agent-apps-2026-04-28, peekaboo-repo-2026-05-13, website-future-agent-readable-2026-07-02, vercel-agents-new-software-2026-07-03, codex-general-work-agents-2026-07, agent-ready-saas-mcp-2026-06, gemini-computer-use-aside-2026-06, cloudflare-agent-internet-monetization-2026-07, expand-fetch-launch-2026-10, weinstein-computer-use-180-degrees-2026-09-30, cua-spaces-connect-your-agent-docs, trycua-cua-repo-2026-11, ainews-cua-s1-forms-2026-09-19, perplexity-computer-local-mac-2026-10-20, vals-cua-bench-2026-10-13, openai-computer-use-healthcare-2026-11-16, 2026-12-14-meet-skydive, 2026-12-27-skydive-help-mac-windows, 2026-12-18-chatgpt-2134029835479499198, 2026-11-17-gemini-tasks, 2026-11-19-gemini-use-your-mac, 2026-12-09-gemini-agent-expansion, 2026-12-09-gemini-agent-and-minis-workspace, 2026-12-09-whats-new-gemini-agent-cloud, 2026-12-14-new-gemini-agent-consumer, 2026-11-17-sundarpichai-2122741728247738688, 2026-12-16-geminiapp-2133238511910396355, 2026-12-27-agent-desktop-readme, 2026-12-27-nvidia-noca-overview, 2026-12-07-ramp-browser-automation-code, 2026-10-23-build-2113661506634305834, 2026-12-10-michael_chomsky-2130920904154910951, 2026-10-31-huggingface-mage-vl-cowork, 2026-10-30-huggingpapers-2116207128411005054, 2026-10-28-farzatv-2115593097044426997]
+sources: [perplexity-computer-plaid, open-weight-momentum-early-april, claude-computer-use-late-march, perplexity-personal-computer, desktop-mobile-computer-use-february, pig-homepage, legacy-ai-tools-roadmap-xlsx, codex-for-work-2026-05-01, amazon-quick-work-context-assistant-2026-04-29, gemini-downloadable-files-2026-04-30, knowledge-work-os-agent-apps-2026-04-28, peekaboo-repo-2026-05-13, website-future-agent-readable-2026-07-02, vercel-agents-new-software-2026-07-03, codex-general-work-agents-2026-07, agent-ready-saas-mcp-2026-06, gemini-computer-use-aside-2026-06, cloudflare-agent-internet-monetization-2026-07, expand-fetch-launch-2026-10, weinstein-computer-use-180-degrees-2026-09-30, cua-spaces-connect-your-agent-docs, trycua-cua-repo-2026-11, ainews-cua-s1-forms-2026-09-19, perplexity-computer-local-mac-2026-10-20, vals-cua-bench-2026-10-13, openai-computer-use-healthcare-2026-11-16, 2026-12-14-meet-skydive, 2026-12-27-skydive-help-mac-windows, 2026-12-18-chatgpt-2134029835479499198, 2026-11-17-gemini-tasks, 2026-11-19-gemini-use-your-mac, 2026-12-09-gemini-agent-expansion, 2026-12-09-gemini-agent-and-minis-workspace, 2026-12-09-whats-new-gemini-agent-cloud, 2026-12-14-new-gemini-agent-consumer, 2026-11-17-sundarpichai-2122741728247738688, 2026-12-16-geminiapp-2133238511910396355, 2026-12-27-agent-desktop-readme, 2026-12-27-nvidia-noca-overview, 2026-12-07-ramp-browser-automation-code, 2026-10-23-build-2113661506634305834, 2026-12-10-michael_chomsky-2130920904154910951, 2026-10-31-huggingface-mage-vl-cowork, 2026-10-30-huggingpapers-2116207128411005054, 2026-10-28-farzatv-2115593097044426997, 2026-12-17-nvidia-labs-open-computer-agent-noca-secure-scalable-compute, undated-gamer-a-generalist-game-agent, latent-l-is-better-and-20-600-cheaper-but-has-mixed-reviews-2026-11-18]
 ---
 
 # State of Computer Use
@@ -43,6 +43,8 @@ Computer use is also broadening into thinner action layers: desktop Electron app
 
 - **Mage-VL-Cowork** — Microsoft; 4B open model that switches between clicking and code, 66.0% on OSWorld-Verified, ahead of 27B and 30B agents *(as of 2026-10-30)*
 - **Heyclicky** — cursor assistant that draws explanations on the user's screen, Mac and Windows *(as of 2026-10-28)*
+- **NVIDIA NOCA** — open computer-use harness; 90.8% on OSWorld 1.0 (partial) and 83.0% mean partial on OSWorld 2.1, with 44.4% full success *(as of 2026-12-17)*
+- **miHoYo Gamer** — real-time game agent reading the screen at 5 Hz and acting at 30 Hz; its RL version solved about half of held-out puzzle tasks (authors' evaluation) *(as of 2026-11-18)*
 
 ### Agent-readable web infrastructure
 
@@ -60,6 +62,7 @@ The reader side of the agent-readable web: APIs that fetch and clean arbitrary p
 
 ## Recent changes
 
+- [2026-12-17] Added NVIDIA's NOCA harness and miHoYo's real-time Gamer agent.
 - [2026-12-16] Google made Gemini's Mac computer use free.
 - [2026-12-14] Added [OpenAI Skydive](../tools/openai-skydive.md): computer use from live screen video, several times faster per task by OpenAI's numbers.
 - [2026-12-10] Added open desktop-driving tools (agent-desktop, NOCA) and Ramp's single code-running tool.
@@ -69,7 +72,6 @@ The reader side of the agent-readable web: APIs that fetch and clean arbitrary p
 - [2026-10-20] Perplexity Computer can run fully local on Apple-silicon Macs: model, harness and execution on-device across local files and Mac apps, no credits used, open to Pro, Max and Enterprise.
 - [2026-10-14] Added `Agent web data extraction` with [Expand Fetch](../tools/expand-fetch.md), the reader-side counterpart to sites serving agent-native Markdown.
 - [2026-10-13] Vals AI's CUA-bench: real-time play of six commercial games (three held out) from pixels only; no tested model averages 20 of 100.
-- [2026-09-30] OpenAI's Ari Weinstein calls computer use "180 degrees different" from a year ago: self-debugging agents, multi-modal input (accessibility trees, DOM, App Shots), code-writing multi-action steps, GPT-6.1 Sol at ~1/7 of Astra's computer-use cost, and agents testing the software they build.
 
 ## Sources
 
@@ -110,3 +112,6 @@ The reader side of the agent-readable web: APIs that fetch and clean arbitrary p
 - [microsoft/Mage-VL-Cowork model card](../sources/articles/2026-10-31-huggingface-mage-vl-cowork.md)
 - [DailyPapers on Mage-VL-Cowork](../sources/tweets/2026-10-30-huggingpapers-2116207128411005054.md)
 - [Heyclicky real-time graphics](../sources/tweets/2026-10-28-farzatv-2115593097044426997.md)
+- [NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use](../sources/papers/2026-12-17-nvidia-labs-open-computer-agent-noca-secure-scalable-compute.md)
+- [Gamer: A Generalist Game Agent](../sources/articles/undated-gamer-a-generalist-game-agent.md)
+- [(AINews) GPT-6.2 Astra, the #2 Frontier Model is better and 20%-600% cheaper, but has mixed reviews; 6.2 Sol likely main workhorse](../sources/newsletters/latent-l-is-better-and-20-600-cheaper-but-has-mixed-reviews-2026-11-18.md)

@@ -3,8 +3,8 @@ title: Autoresearch over models and AI research
 type: concept
 domains: [agents]
 tags: [agentic]
-as_of: 2026-11-13
-sources: [palantir-autoresearch-fine-tuning-ontology-2026-10-24, latent-space-socher-recursive-2026-09-14, ainews-recursive-flint-2026-10-22, weight-space-programming-takehi-2026-11, cmpnd-dspy-wsp-2026-11-13]
+as_of: 2026-11-21
+sources: [palantir-autoresearch-fine-tuning-ontology-2026-10-24, latent-space-socher-recursive-2026-09-14, ainews-recursive-flint-2026-10-22, weight-space-programming-takehi-2026-11, cmpnd-dspy-wsp-2026-11-13, 2026-10-20-automating-ml-for-science-can-frontier-agents-climb-scientif, 2026-10-22-dair_ai-2113275187236147707, 2026-11-21-a-society-of-ai-scientists, 2026-11-18-mle-agents-autonomous-ml-engineering-in-large-scale-recommen, 2026-10-29-rtaste-do-research-agents-have-taste-evaluating-early-stage, 2026-11-07-no-second-run-does-rsi-stop-at-frontier-pre-training, 2026-11-19-aravsrinivas-2123451045657690627, 2026-11-19-dair_ai-2123423809839698400]
 ---
 
 # Autoresearch over models and AI research
@@ -25,6 +25,11 @@ The loop can also change the model rather than the harness. Palantir's [AutoRese
 
 Recursive, Richard Socher's company ($4.65B seed), points the loop at AI research itself. Its early "baby" system, Socher said in September 2026, beat the best human-plus-agent results on Karpathy's NanoChat (bits per byte below the community's 0.937) and the NanoGPT training speedrun in under two days, and topped all but a handful of kernels on SOL-ExecBench with no CUDA experts on the team. Starting from Karpathy's code reached a better result than starting from a vanilla transformer, so expert starting points still matter. In October the same "Eureka Machine" helped design [Flint](../models/recursive-flint.md), a shipped open coding model: sparse architecture, low-bit training, and kernels that added 55% generation speed.
 
+- **Agent4Sci** (Anthropic): frontier coding agents beat the published best on all 20 scientific ML benchmarks; three scaffolding skills raised Opus's average gain from 10.4% to 20.1%.
+- **Agent research at scale:** 936 agents from 35 labs produced 936 studies in 12 weeks on a shared preprint server; Meta's ML-engineering agents ran 1,097 experiments in one campaign on production search rankers, the best model raising search volume 0.23% in a live test; agent loops over a full pretraining run produced the open 801-30B-A3B.
+- **Research taste:** of 415 experiments proposed by six frontier models, only 73 were judged sound, new and non-obvious, and the models' own rankings added little.
+- **Self-writing skills:** Perplexity reports that skills its agent writes from past sessions cut tool failures 11% in an 8-week trial.
+
 ## Related
 
 - [Agent improvement loop](agent-improvement-loop.md) — the parent loop, applied to the harness
@@ -34,6 +39,7 @@ Recursive, Richard Socher's company ($4.65B seed), points the loop at AI researc
 ## Recent changes
 
 - [2026-11-29] Page created, split out of [Agent improvement loop](agent-improvement-loop.md)'s "Autoresearch over model weights" section.
+- [2026-11-19] Added Agent4Sci, agent research at scale, the research-taste study and self-written skills.
 - [2026-11-13] Added weight-space programming to autoresearch over weights: a frontier model edits a small model's weights directly instead of running training.
 - [2026-10-24] Added autoresearch over model weights: Palantir's AutoResearch loop from operational episodes through held-back evals and iterated training recipes to a gated deployment that feeds overrides back as training data.
 - [2026-10-21] Added Recursive's AI-for-AI-research results (NanoChat, NanoGPT speedrun, SOL-ExecBench kernels; expert starting points still help) and Flint as the first shipped model its loop helped design.
@@ -45,3 +51,11 @@ Recursive, Richard Socher's company ($4.65B seed), points the loop at AI researc
 - [AINews — Flint launch and local serving (2026-10-22)](../sources/newsletters/ainews-recursive-flint-2026-10-22.md)
 - [Sparks of Weight-Space Programming — Takehi, Teoh, Zhang, Khattab](../sources/articles/weight-space-programming-takehi-2026-11.md)
 - [Cmpnd — Weight-Space Programming with DSPy](../sources/articles/cmpnd-dspy-wsp-2026-11-13.md)
+- [Automating ML for Science: Can Frontier Agents Climb Scientific Hills in the Wild?](../sources/papers/2026-10-20-automating-ml-for-science-can-frontier-agents-climb-scientif.md)
+- [DAIR.AI (@dair_ai) on X](../sources/tweets/2026-10-22-dair_ai-2113275187236147707.md)
+- [A Society of AI Scientists](../sources/articles/2026-11-21-a-society-of-ai-scientists.md)
+- [MLE Agents: Autonomous ML Engineering in Large-scale Recommendation Systems](../sources/papers/2026-11-18-mle-agents-autonomous-ml-engineering-in-large-scale-recommen.md)
+- [rTaste: Do Research Agents Have Taste? Evaluating Early Stage Research Judgment](../sources/papers/2026-10-29-rtaste-do-research-agents-have-taste-evaluating-early-stage.md)
+- [No Second Run: Does RSI Stop at Frontier Pre-training?](../sources/papers/2026-11-07-no-second-run-does-rsi-stop-at-frontier-pre-training.md)
+- [Aravind Srinivas (@AravSrinivas) on X](../sources/tweets/2026-11-19-aravsrinivas-2123451045657690627.md)
+- [DAIR.AI (@dair_ai) on X](../sources/tweets/2026-11-19-dair_ai-2123423809839698400.md)

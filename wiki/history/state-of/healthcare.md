@@ -11,3 +11,7 @@
 ## Archived from current page on 2026-12-27
 
 - [2026-06-16] Added "Patient-side AI" subcategory — frontier models documented to match/exceed PCP visits for ambiguous symptoms (Amy Deng, MetaLearn)
+
+## Archived from current page on 2026-12-27
+
+- [2026-06-18] Midjourney Medical Scanner added as a speculative imaging-infrastructure signal with strong validation and regulatory caveats.

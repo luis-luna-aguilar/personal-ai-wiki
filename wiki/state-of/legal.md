@@ -3,8 +3,8 @@ title: State of Legal
 type: state-of
 domains: [legal]
 tags: []
-as_of: 2026-11-24
-sources: [harvey-legal-is-next, wilson-homepage, legacy-ai-tools-roadmap-xlsx, microsoft-word-legal-agent, openai-astra-for-law-2026-09-17, harvey-astra-for-law-plugin-2026-09-17, openai-introducing-gpt-6-2-astra-sol, openai-astra-for-law-6-2-2026-11-17, amiruci-2125267897606099436-2026-11-24, claude-for-legal-artifacts-2026-10-28, superhuman-claude-for-legal-workflows-2026-10-29]
+as_of: 2026-12-17
+sources: [harvey-legal-is-next, wilson-homepage, legacy-ai-tools-roadmap-xlsx, microsoft-word-legal-agent, openai-astra-for-law-2026-09-17, harvey-astra-for-law-plugin-2026-09-17, openai-introducing-gpt-6-2-astra-sol, openai-astra-for-law-6-2-2026-11-17, amiruci-2125267897606099436-2026-11-24, claude-for-legal-artifacts-2026-10-28, superhuman-claude-for-legal-workflows-2026-10-29, 2026-12-11-superhuman-p-anthropic-s-proactive-agent-gets-a-broader-rollout, undated-astra-for-law-benchmarks-cost-and-capabilities-vals-ai, 2026-12-17-valsai-2133666118128783638, 2026-12-17-gregkamradt-2133610197042266264]
 ---
 
 # State of Legal
@@ -24,13 +24,16 @@ End-to-end AI products built specifically for legal workflows (matters, contract
 - [Wilson](../tools/wilson.md) — legal AI for in-house teams, centered on contract review, redlines, and workflow support rather than a broad all-of-legal platform story *(as of 2026-04-22)*
 - [Microsoft Word Legal Agent](../tools/microsoft-word-legal-agent.md) — Microsoft; contract review and redlining agent inside Word, with playbook review, cited changes, tracked changes, version comparison, and deterministic document-edit resolution *(as of 2026-05-01)*
 - **Claude for Legal** — pre-built legal workflows, 60+ connectors since launch, and artifacts for legal work *(as of 2026-10-28)*
+- **Lexifina** — converted US federal law into code and reported surfacing 65,000 bugs (a viral post, second-hand) *(as of 2026-12-11)*
 
 ## Benchmark leaders
 
 - [Harvey LAB](../benchmarks/harvey-lab.md): post-trained open-weight Muse Spark Open leads at 30.3% all-pass, research preview *(as of 2026-11-24)*
+- **Vals (2026-12-17):** Astra for Law leads the Vals Legal Index at 81.1% and Legal Research Bench v2 at 66.8%; Harvey's LAB 2.0 still shows under a quarter of outputs as lawyer-usable. The same week GPT-6.3 Astra was reported to beat all entrants in a programming contest and to have reportedly saturated ARC-AGI-3 (third-party posts).
 
 ## Recent changes
 
+- [2026-12-17] Added Astra for Law's Vals results and the LAB 2.0 usability figure.
 - [2026-11-24] Post-trained Muse Spark Open tops Harvey LAB all-pass
 - [2026-11-23] Astra for Law moved to GPT-6.2 Astra; OpenAI reports it above the base model on Harvey LAB-AA.
 - [2026-11-17] Astra for Law leader line: first on Harvey LAB-AA (20.8%) with the fewest material hallucinations, and open to every ChatGPT Enterprise customer on request; replaces "selected firms first, API coming".
@@ -53,3 +56,7 @@ End-to-end AI products built specifically for legal workflows (matters, contract
 - [amiruci thread on post-training open models with Harvey](../sources/tweets/amiruci-2125267897606099436-2026-11-24.md)
 - [Claude for Legal: artifacts](../sources/articles/claude-for-legal-artifacts-2026-10-28.md)
 - [Superhuman: Claude for Legal workflows](../sources/newsletters/superhuman-claude-for-legal-workflows-2026-10-29.md)
+- [Anthropic's proactive agent gets a broader rollout](../sources/newsletters/2026-12-11-superhuman-p-anthropic-s-proactive-agent-gets-a-broader-rollout.md)
+- [Astra for Law Benchmarks, Cost and Capabilities | Vals AI](../sources/articles/undated-astra-for-law-benchmarks-cost-and-capabilities-vals-ai.md)
+- [Vals AI (@ValsAI) on X](../sources/tweets/2026-12-17-valsai-2133666118128783638.md)
+- [Greg Kamradt (@GregKamradt) on X](../sources/tweets/2026-12-17-gregkamradt-2133610197042266264.md)

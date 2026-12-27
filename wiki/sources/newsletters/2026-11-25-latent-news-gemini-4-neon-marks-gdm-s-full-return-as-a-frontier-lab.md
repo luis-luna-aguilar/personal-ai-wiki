@@ -14,6 +14,7 @@ domains: [agents]
 MCP Tasks became generally available and Skills over MCP shipped (2026-11-24).
 
 ## Influenced pages
+- [Inference efficiency research and serving software](../../concepts/inference-efficiency-research.md)
 
 - [Model Context Protocol](../../concepts/mcp.md)
 - [Agent skill methodology](../../training/agent-skill-methodology.md)

@@ -15,6 +15,7 @@ Binance lost about $6.3B, suspected to start from a compromised engineer compute
 
 ## Influenced pages
 - [State of Cybersecurity](../../state-of/cybersecurity.md)
+- [AI-enabled attacks and breaches](../../trends/ai-enabled-attacks.md) — content moved from state-of/cybersecurity
 
 ## Key claims extracted
 - Binance lost about $6.3B, suspected to start from a compromised engineer computer

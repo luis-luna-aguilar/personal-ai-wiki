@@ -20,6 +20,7 @@ Official launch announcement for GPT-5.5. The strongest signals are broad benchm
 - [Claude Opus 4.7](../../history/models/claude-opus-4-7.md) — clearer competitive positioning versus GPT-5.5
 - [Codex](../../tools/codex.md) — GPT-5.5 now powers Codex; Fast mode and internal-usage details
 - [State of Cybersecurity](../../state-of/cybersecurity.md) — GPT-5.5 cyber capability and Trusted Access for Cyber
+- [AI cyber capabilities](../../trends/ai-cyber-capabilities.md) — content moved from state-of/cybersecurity
 - [State of Science](../../state-of/science.md) — GPT-5.5 scientific benchmark and research-use signal
 
 ## Key claims extracted

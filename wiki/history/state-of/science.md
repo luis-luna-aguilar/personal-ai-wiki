@@ -29,3 +29,7 @@
 ## Archived from current page on 2026-12-27
 
 - [2026-05-27] Added protein models and molecular biology subcategory with ESMFold2 as an open protein-world-model signal.
+
+## Archived from current page on 2026-12-27
+
+- [2026-06-03] Added formal verification subcategory; Axiom Math: 12/12 Putnam 2025, 99% ProofGen vs o3's 4.9%; AXLE open-source Lean toolkit; $200M / $1.6B; thesis: formal verification = scalable RL reward signal

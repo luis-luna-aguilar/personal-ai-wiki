@@ -18,6 +18,7 @@ Recap with Artificial Analysis figures.
 - [Nano Banana 3](../../models/nano-banana-3.md)
 - [AI infrastructure consolidation](../../trends/ai-infrastructure-consolidation.md)
 - [Open pretraining and model-building](../../concepts/open-model-training.md)
+- [AI in Biology](../../trends/ai-in-biology.md)
 
 ## Key claims extracted
 
@@ -25,3 +26,4 @@ Recap with Artificial Analysis figures.
 - Artificial Analysis ranks Nano Banana 3 #4 in text-to-image and #1 for reasoning-dependent edits, up from #9 for Nano Banana 2.1.
 - NVIDIA 10-Q discloses a definitive agreement (Sept. 2026) to acquire Hugging Face
 - The next Olmo targets an early 2027 release; post-training is still under way.
+- AlphaFold Kinome predicts which kinase phosphorylates which protein; the right kinase lands in the top 12 of 372 candidates.

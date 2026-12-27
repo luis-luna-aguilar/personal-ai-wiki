@@ -4,7 +4,7 @@ type: trend
 domains: [science]
 tags: []
 as_of: 2026-12-24
-sources: [every-our-agents-ourselves-2026-08-30, anthropic-flt-formalization-2026-09-09, anthropic-claude-fable-mythos-5-2, latent-l-is-better-and-20-600-cheaper-but-has-mixed-reviews-2026-11-18, latent-p-ainews-gemini-4-neon-gdm-s-opus-sol-contender-2026-11-19, latent-ainews-situational-awareness-2-years-in-to-the-decade-ahead-2026-11-30, latent-ainews-anthropic-ends-coding-interviews-hunger-beats-2026-10-28, ainews-hy4-pricing-2026-11-05, ainews-agent-oversight-2026-12-24, valsai-2123129588066959380-2026-11-18, kimmonismus-2127087061131743627-2026-11-29, omarsar0-2127467601219719473-2026-11-30, epochairesearch-2122762380463735010-2026-11-17, axiom-enormous-theorem-2026-10-26, axiom-stacks-project-2026-11-04, anthropic-golden-library-lean-2026-12-23, google-nmr-structure-elucidation-2026-12-23, axiommathai-2115089794867040584-2026-10-27, axiommathai-2118028834515874112-2026-11-04, anthropicai-2135847190467641383-2026-12-23, googleresearch-2135760750429835670-2026-12-23]
+sources: [every-our-agents-ourselves-2026-08-30, anthropic-flt-formalization-2026-09-09, anthropic-claude-fable-mythos-5-2, latent-l-is-better-and-20-600-cheaper-but-has-mixed-reviews-2026-11-18, latent-p-ainews-gemini-4-neon-gdm-s-opus-sol-contender-2026-11-19, latent-ainews-situational-awareness-2-years-in-to-the-decade-ahead-2026-11-30, latent-ainews-anthropic-ends-coding-interviews-hunger-beats-2026-10-28, ainews-hy4-pricing-2026-11-05, ainews-agent-oversight-2026-12-24, valsai-2123129588066959380-2026-11-18, kimmonismus-2127087061131743627-2026-11-29, omarsar0-2127467601219719473-2026-11-30, epochairesearch-2122762380463735010-2026-11-17, axiom-enormous-theorem-2026-10-26, axiom-stacks-project-2026-11-04, anthropic-golden-library-lean-2026-12-23, google-nmr-structure-elucidation-2026-12-23, axiommathai-2115089794867040584-2026-10-27, axiommathai-2118028834515874112-2026-11-04, anthropicai-2135847190467641383-2026-12-23, googleresearch-2135760750429835670-2026-12-23, 2026-11-24-hadwiger-s-covering-conjecture-in-three-dimensions, 2026-11-30-googleresearch-2127502796509651115]
 ---
 
 # AI math verification
@@ -21,10 +21,12 @@ Split out from [AI in mathematics](ai-in-mathematics.md) because checking, forma
 - **Very large formalizations:** Axiom reports the Classification of Finite Simple Groups (about 43.1M lines in 24 days per Axiom's write-up; its launch thread said 50M) and the Stacks Project (16M lines) in Lean; David Jordan and Anthropic formalized 421 quantum-topology proofs.
 - **The statement can be wrong:** a swarm attacking 55,000+ open problems reported 2,616 solved, 77% routine in one window, but 734 proofs passed Lean while proving a mis-stated version. Checking the statement stays a human job.
 - **Erdős problems:** Epoch verified seven Lean solutions of 68 FrontierMath Erdős problems with GPT-6.2 (previous best three).
+- **Hadwiger covering conjecture in 3D** (2026-11): Google Research, with a harness running on Gemini 4 Carbon, proved that any convex body can be covered by 8 smaller copies, down from a best bound of 14; the proof is verified in Lean.
 
 ## Recent changes
 
 - [2026-12-24] Added large formalizations, mis-stated-problem proofs and Erdős results
+- [2026-11-30] Added the Lean-verified proof of the three-dimensional Hadwiger covering conjecture.
 - [2026-11-23] Page split out from [AI in mathematics](ai-in-mathematics.md): Tao's "proof indigestion", Anthropic's Fermat's Last Theorem formalization, and dedicated math tooling moved here.
 - [2026-11-09] Fable 5.2 launch: 1,000 Fable 5.2 agents formalized Fermat's Last Theorem in Lean in 30 hours (first attempt: 11 days), from minimal prompts, with one-third the action tokens and a proof seven times shorter; Opus 5.5 reached 26% in 18 hours.
 - [2026-09-09] Anthropic reports the first complete computer-checked (Lean) proof of Fermat's Last Theorem — a formalization of Wiles's existing 1995 proof, not new mathematics — completed 2026-08-18 by a Fable-5.1-class internal model working largely autonomously over 11 days via the Prove2Me collaborative-formalization platform; framed as the verification-side answer to Tao's "proof indigestion" concern tracked above.
@@ -53,3 +55,5 @@ Split out from [AI in mathematics](ai-in-mathematics.md) because checking, forma
 - [Axiom thread on the Stacks formalization](../sources/tweets/axiommathai-2118028834515874112-2026-11-04.md)
 - [Anthropic thread on the golden library](../sources/tweets/anthropicai-2135847190467641383-2026-12-23.md)
 - [Google Research thread on NMR structure elucidation](../sources/tweets/googleresearch-2135760750429835670-2026-12-23.md)
+- [Hadwiger's Covering Conjecture in Three Dimensions](../sources/papers/2026-11-24-hadwiger-s-covering-conjecture-in-three-dimensions.md)
+- [Google Research (@GoogleResearch) on X](../sources/tweets/2026-11-30-googleresearch-2127502796509651115.md)

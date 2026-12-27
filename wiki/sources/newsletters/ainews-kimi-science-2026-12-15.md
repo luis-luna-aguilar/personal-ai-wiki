@@ -22,6 +22,8 @@ Recap used for open-model evals, GPT-6.3 and Muse.
 - [AI formal verification](../../trends/ai-formal-verification.md) — machine-checked proofs for Signal, OpenSSL and C code
 - [Agent memory](../../concepts/agent-memory.md) — memory driving unsafe or slanted behaviour
 - [Harness vs model](../../concepts/harness-vs-model.md) — effort and harness spreads in benchmark scores
+- [Training method research](../../concepts/training-method-research.md)
+- [Inference efficiency research and serving software](../../concepts/inference-efficiency-research.md)
 
 ## Key claims extracted
 
@@ -34,3 +36,6 @@ Recap used for open-model evals, GPT-6.3 and Muse.
 - Perplexity reports delegation beats routers by about 12 points at under half the cost.
 - Arena safety leaderboard harmful compliance ranges from 1.1% (Fable 5.2) to 18.5% across 39 models.
 - MemCtrl found ChatGPT and Claude leak user-restricted memories in 39-65% of controlled cases.
+- Activation Contexts matches text accuracy with 9–19x fewer tokens.
+- MiniMax MSA2 gives 1.4–2.5x faster agent-RL steps.
+- Budget-Distribution RL: GRPO raises pass@1 but can shrink coverage.

@@ -986,3 +986,16 @@ grep "^- \[" wiki/log.md | tail -20
 - [2026-12-27] **ingest** | video, avatar and live-vision releases (I2V board, Viggle Remake, Mischief, Archon, Atmee, AURA, Runway, Span-03) | 4 pages updated, 0 created
 - [2026-12-27] **ingest** | robotics business (listings, raises, big-tech robotics, Foundation, SoftBank-ABB) | 1 page updated, 1 created
 - [2026-12-27] **ingest** | robots in public, showcases, research, defence and jobs | 2 pages updated, 0 created
+- [2026-12-27] **ingest** | brain interfaces and silent speech | 1 pages updated, 1 created
+- [2026-12-27] **ingest** | mathematics claims and verification | 2 pages updated, 0 created
+- [2026-12-27] **ingest** | science discoveries, self-driving labs and biology | 4 pages updated, 1 created
+- [2026-12-27] **ingest** | cyber capabilities, attacks and defence | 3 pages updated, 2 created
+- [2026-12-27] **ingest** | safety evaluation and monitoring | 4 pages updated, 1 created
+- [2026-12-27] **ingest** | science and professional benchmarks | 3 pages updated, 1 created
+- [2026-12-27] **ingest** | training and architecture research | 4 pages updated, 2 created
+- [2026-12-27] **ingest** | inference research and chips | 2 pages updated, 2 created
+- [2026-12-27] **ingest** | economy, policy and web content | 6 pages updated, 0 created
+- [2026-12-27] **ingest** | agents, computer use, legal, creative and models dashboards | 8 pages updated, 0 created
+- [2026-12-27] **lint** | refactor state-of/cybersecurity | threat actors and offensive capabilities moved to two trend pages
+- [2026-12-27] **lint** | refactor trends/ai-in-science | self-driving labs moved to trends/self-driving-labs
+- [2026-12-27] **lint** | refactor trends/agent-safety-and-alignment-research, trends/trends-map | third-party evaluation moved to trends/ai-safety-evaluation; safety and security sections moved to trends/safety-and-security-map

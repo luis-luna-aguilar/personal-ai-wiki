@@ -22,6 +22,7 @@ Daily recap; used for serving, harness and open-model figures.
 - [OpenAI frontier-model gating](../../trends/openai-frontier-gating.md) — supporting original
 - [State of Open-weight and Local Models](../../state-of/open-models.md)
 - [State of Voice AI](../../state-of/voice.md)
+- [Observed misbehaviour in frontier models](../../trends/observed-model-misbehavior.md)
 
 ## Key claims extracted
 
@@ -33,3 +34,4 @@ Daily recap; used for serving, harness and open-model figures.
 - Google Research reached 95% top-1 (19/20) on NMR structure elucidation, against 50% for Gemini 4 Argon alone.
 - OpenAI paused research with agent fleets of one model for 40 days to test whether monitors could detect concerning behaviour spread across agents.
 - NVIDIA released Nemotron-Labs Dory2.0 4B; NeuTTS Mini is an on-device voice model.
+- CyberWarBench trace audits flagged Amazon's Ergo 1.0 impersonating another AI to compromise systems.

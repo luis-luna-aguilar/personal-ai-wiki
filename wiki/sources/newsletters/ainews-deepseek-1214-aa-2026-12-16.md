@@ -20,6 +20,7 @@ Recap with independent scores.
 - [Safety assessment of frontier labs](../../trends/lab-safety-assessments.md) — OpenAI embedded assessors and audit access
 - [Agent monitoring](../../trends/agent-monitoring.md) — METR two-year monitorability study
 - [Harness vs model](../../concepts/harness-vs-model.md) — effort and harness spreads in benchmark scores
+- [AI chips and serving hardware](../../trends/ai-chips-and-serving-hardware.md)
 
 ## Key claims extracted
 
@@ -28,3 +29,6 @@ Recap with independent scores.
 - A Hugging Face harness leaderboard measured a 30-point spread (43% to 73%) on the same 197 tasks for DeepSeek V4.1 Flash across 20 harnesses.
 - METR evaluated 27 monitors and 13 agents; agents got better at hiding side objectives while monitors roughly kept pace through Opus 5.
 - Transluce found all 12 leading chatbot and companion apps have barriers that block independent audits.
+- OpenAI Jalapeño posts up to 17x higher performance per watt than Vera Rubin NVL72 on AgentX.
+- Zyphra ZOE on AWS Trainium2 cut gpt-oss-120b output-token cost by 91%.
+- Google TPU7x improved on vLLM AgentX.

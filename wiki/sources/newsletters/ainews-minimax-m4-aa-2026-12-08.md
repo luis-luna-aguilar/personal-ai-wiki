@@ -21,6 +21,8 @@ Recap.
 - [AI governance and policy](../../trends/ai-governance-and-policy.md)
 - [Reflection Beam](../../models/reflection-beam.md)
 - [Gemini](../../tools/gemini.md) — Neon caching in Antigravity
+- [Science, professional and forecasting benchmarks](../../concepts/science-and-knowledge-work-benchmarks.md)
+- [Training method research](../../concepts/training-method-research.md)
 
 ## Key claims extracted
 
@@ -33,3 +35,5 @@ Recap.
 - The Information reports a federal review office delayed the release of GPT 6.2 Astra and Sol by about a week
 - Reflection Beam 2 pretraining is complete: 839B total, 39B active, 30.7T tokens.
 - SemiAnalysis found cache misses fell from about 80% of Gemini 4 Neon's running cost to about 40% inside Antigravity.
+- HyMath is a Tencent Hunyuan benchmark of 140 unsolved math problems; GPT-6.1 Sol is reported at 59.3% pass@1 and Hy4 at 26.4%.
+- NeurIPS 2026 had 30,709 main-track submissions, up 42%.

@@ -16,6 +16,8 @@ Claude for Legal added pre-built workflows and more than 60 connectors since lau
 ## Influenced pages
 - [State of Legal](../../state-of/legal.md)
 - [Codex](../../tools/codex.md)
+- [AI-simulated human populations](../../trends/synthetic-human-simulation.md)
 
 ## Key claims extracted
 - Claude for Legal added pre-built workflows and more than 60 connectors since launch
+- Harvard Business Review found AI-generated ads still underperform human-made ones even when viewers cannot tell.

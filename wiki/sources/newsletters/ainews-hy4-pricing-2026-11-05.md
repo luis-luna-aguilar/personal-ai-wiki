@@ -20,6 +20,8 @@ Recap.
 - [Open pretraining and model-building](../../concepts/open-model-training.md)
 - [State of Open-weight and Local Models](../../state-of/open-models.md)
 - [State of Voice AI](../../state-of/voice.md)
+- [Science, professional and forecasting benchmarks](../../concepts/science-and-knowledge-work-benchmarks.md)
+- [Inference efficiency research and serving software](../../concepts/inference-efficiency-research.md)
 
 ## Key claims extracted
 
@@ -28,3 +30,5 @@ Recap.
 - Axiom released a 16M-line Lean formalization of the full Stacks Project.
 - Ripple-65B Preview claims 80.5% on Terminal-Bench 2.1 with 12T training tokens and Apache 2.0; Axion 1.0 also released.
 - Grok Bot can place US calls, except in Washington and Illinois, and navigate phone menus.
+- The Collaborative Intelligence Benchmark tested 18 models as teammates on 240 tasks; the top score was 82.2/100.
+- Together reports its compiler up to 2.6x faster than leading configurations.

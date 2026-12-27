@@ -4,7 +4,7 @@ type: trend
 domains: [science]
 tags: []
 as_of: 2026-12-18
-sources: [noetik-cancer-trials, gpt-rosalind-launch, chai-discovery-bioai-phase-shift-2026-08-11, anthropic-claude-art-enzyme-system-2026-09, ainews-claude-art-amodei-2026-09-24, ainews-art-critique-2026-09-25, anthropic-early-progress-drug-development-2026-10-27, anthropic-claude-conjectures-2026-12-17, ainews-koa-mistral-5-2026-12-18]
+sources: [noetik-cancer-trials, gpt-rosalind-launch, chai-discovery-bioai-phase-shift-2026-08-11, anthropic-claude-art-enzyme-system-2026-09, ainews-claude-art-amodei-2026-09-24, ainews-art-critique-2026-09-25, anthropic-early-progress-drug-development-2026-10-27, anthropic-claude-conjectures-2026-12-17, ainews-koa-mistral-5-2026-12-18, 2026-11-11-latent-p-ainews-mercor-750m-series-d-at-20b-valuation-3b-run-rate, ainews-muse-ember-1-1-2026-12-12, 2026-12-16-diagenstech-2133231639040004557, 2026-11-04-investigating-vault-particles-with-claude]
 ---
 
 # AI in Biology
@@ -47,6 +47,13 @@ Chai's product bet is UX-driven: a CAD-like molecule editor ("Photoshop for mole
 
 Anthropic's agents narrowed 2.3 million research leads to 270 curated conjectures across genomics and proteins, released as an open catalog with up to $100M in grants to test them. One follow-up found FRIDGE, a new family of RNA-guided DNA-cutting enzymes. Most conjectures are untested.
 
+## Structure and prediction releases (as of 2026-12-16)
+
+- **AlphaFold Kinome** (Google DeepMind) predicts which kinase phosphorylates which protein and is free; the right kinase lands in the top 12 of 372 candidates, with more than 150M predictions across six species (second-hand).
+- **NovaAtom-Lite** reports 79.07% on antibody-antigen structure prediction against 47.90% for AlphaFold 3 (developer's figures, second-hand).
+- **Vault particles:** Anthropic's biology team used Claude to map the first 3D structure of a vault particle from bacteria.
+- **DIAGENS** announced iMed-6 Horus, marketed as a "world model of the human body"; no results or numbers were given.
+
 ## Related pages
 
 Protein world models, genomic language models, virtual cells and cell-response prediction moved to [AI genomics, protein design and virtual cells](ai-genomics-and-protein-design.md).
@@ -54,6 +61,7 @@ Protein world models, genomic language models, virtual cells and cell-response p
 ## Recent changes
 
 - [2026-12-17] Added Claude Conjectures; genomics, protein and cell models split out to a new page
+- [2026-12-16] Added AlphaFold Kinome, NovaAtom-Lite, the bacterial vault structure and DIAGENS' marketed body model.
 - [2026-10-27] Added Claude across the drug pipeline: Anthropic acquired one-person Mithril Medicine (Claude coordinated 11 outside labs; mouse results in under 18 months) and reported preclinical results with Generate, Divergence, BigHat, Enveda, The Column Group and BMS.
 - [2026-10-21] Page split out from [AI in Science](ai-in-science.md): protein world models, virtual cells, AI-native drug design, ART, and genomic language models moved here.
 - [2026-09-24] Anthropic's life-sciences lab reported ART, a CRISPR-like phage reverse-transcriptase system found by ~950 Claude agents (21 hours, 210M tokens); array confirmed transcribed into short RNAs, function unknown; critics and Amodei both call its significance unclear.
@@ -70,3 +78,7 @@ Protein world models, genomic language models, virtual cells and cell-response p
 - [Anthropic — Early progress on accelerating drug development with Claude](../sources/articles/anthropic-early-progress-drug-development-2026-10-27.md)
 - [Anthropic — Claude Conjectures](../sources/articles/anthropic-claude-conjectures-2026-12-17.md)
 - [Latent Space AINews — Claude Conjectures and security items](../sources/newsletters/ainews-koa-mistral-5-2026-12-18.md)
+- [(AINews) Mercor $750m Series D at $20B valuation, $3B run rate](../sources/newsletters/2026-11-11-latent-p-ainews-mercor-750m-series-d-at-20b-valuation-3b-run-rate.md)
+- [(AINews) TRACE Act tracks Open Weights Downloads](../sources/newsletters/ainews-muse-ember-1-1-2026-12-12.md)
+- [DIAGENS (@DiagensTech) on X](../sources/tweets/2026-12-16-diagenstech-2133231639040004557.md)
+- [Investigating vault particles with Claude](../sources/articles/2026-11-04-investigating-vault-particles-with-claude.md)

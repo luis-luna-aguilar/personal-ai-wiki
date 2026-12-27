@@ -3,8 +3,8 @@ title: Agent monitoring
 type: trend
 domains: [agents, cybersecurity]
 tags: [agentic]
-as_of: 2026-12-22
-sources: [ainews-devday-agent-safety-roundup-2026-09-30, latent-space-thariq-pacing-the-frontier-2026-09-29, 2026-10-22-red-teaming-openai-agent-monitoring, 2026-10-29-detecting-frontier-model-misalignment, 2026-10-16-self-assessment-misuse-detection, 2026-10-22-metr_evals-2113290966933389390, 2026-10-22-openai-2113298833392496746, 2026-10-29-openai-2115896329645723836, 2026-10-29-anthropicai-2115871889549865429, metr-anthropic-control-assessment-2026-12-22, ainews-deepseek-1214-aa-2026-12-16, metr-evals-2135453474666189127-2026-12-22, metr-anthropic-alignment-assessment-2026-12-22, 2026-12-04-grafana-agento11y]
+as_of: 2026-12-23
+sources: [ainews-devday-agent-safety-roundup-2026-09-30, latent-space-thariq-pacing-the-frontier-2026-09-29, 2026-10-22-red-teaming-openai-agent-monitoring, 2026-10-29-detecting-frontier-model-misalignment, 2026-10-16-self-assessment-misuse-detection, 2026-10-22-metr_evals-2113290966933389390, 2026-10-22-openai-2113298833392496746, 2026-10-29-openai-2115896329645723836, 2026-10-29-anthropicai-2115871889549865429, metr-anthropic-control-assessment-2026-12-22, ainews-deepseek-1214-aa-2026-12-16, metr-evals-2135453474666189127-2026-12-22, metr-anthropic-alignment-assessment-2026-12-22, 2026-12-04-grafana-agento11y, 2026-10-29-control-room-a-central-system-to-track-and-stop-model-worklo, 2026-11-09-openai-2119913172039868579, 2026-12-23-securing-our-frontier-model-training-environment]
 ---
 
 # Agent monitoring
@@ -23,6 +23,9 @@ How labs watch what their own agents do while they work, and where that watching
 - **OpenAI** describes probes, reviewer models and investigator agents to detect misalignment.
 - **Anthropic** has had Claude self-assess conversations for misuse since June 2026.
 - **Anthropic's layered runtime defence (as described 2026-09-29):** Thariq Shihipar laid out the stack: training (including refusals), inference-time probes that read activations (from the constitutional-classifiers work) with a classifier fallback, which is why Fable falls back to Opus on some requests, then Auto Mode, a further classifier that checks an agent's actions against what the user actually permitted, then identity and permission scoping. Probes judge intent ("hacking Artifactory is bad"); Auto Mode judges scope ("you were not given write access to this database"). Probes can be refined live without retraining.
+- **OpenAI Control Room** (2026-10-29): a central system that tracks internal model workloads and can halt research runs within 35 seconds.
+- **OpenAI containment** for frontier training and evaluation runs has been tightened and red-teamed with its strongest models (2026-12-23).
+- **Chain-of-thought limits:** OpenAI reports that both what models can do without chain of thought and how controllable that text is rise over training.
 
 ## Red-teaming a production monitoring pipeline (METR at Anthropic)
 
@@ -46,6 +49,7 @@ Grafana Labs open-sourced agento11y (2026-12-04), a CLI that records what Claude
 
 ## Recent changes
 
+- [2026-12-23] Added OpenAI's Control Room, training-run containment and chain-of-thought findings.
 - [2026-12-22] METR red-team: none of 861 staged rogue-deployment attempts was caught by human review
 - [2026-12-16] Added METR monitorability study
 - [2026-12-04] Added Grafana's agento11y.
@@ -70,3 +74,6 @@ Grafana Labs open-sourced agento11y (2026-12-04), a CLI that records what Claude
 - [METR thread on Anthropic control and monitoring](../sources/tweets/metr-evals-2135453474666189127-2026-12-22.md)
 - [METR — Anthropic alignment assessment](../sources/articles/metr-anthropic-alignment-assessment-2026-12-22.md)
 - [agento11y: open source safety and observability for local coding agents, by Grafana Labs | Grafana Labs](../sources/articles/2026-12-04-grafana-agento11y.md)
+- [Control Room: A central system to track and stop model workloads across our research infrastructure](../sources/articles/2026-10-29-control-room-a-central-system-to-track-and-stop-model-worklo.md)
+- [OpenAI (@OpenAI) on X](../sources/tweets/2026-11-09-openai-2119913172039868579.md)
+- [Securing our frontier model training environment](../sources/articles/2026-12-23-securing-our-frontier-model-training-environment.md)

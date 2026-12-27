@@ -17,6 +17,7 @@ The Batch 379 — keyword search on a long report (published 2026-11-13).
 
 - [Agent-local search](../../concepts/agent-local-search.md) — keyword search against embedding RAG
 - [State of Cybersecurity](../../state-of/cybersecurity.md)
+- [AI-enabled attacks and breaches](../../trends/ai-enabled-attacks.md) — content moved from state-of/cybersecurity
 
 ## Key claims extracted
 

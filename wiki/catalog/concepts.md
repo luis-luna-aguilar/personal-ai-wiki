@@ -35,11 +35,14 @@ Ideas and techniques.
 - [concepts/harness-model-co-evolution](../concepts/harness-model-co-evolution.md) — whether models absorb the harness over time: the train→absorb→shed cycle and its "attention interface" thesis, Hugging Face's multi-harness RL proxy, Alex Zhang's same-loop dissent and Arena's HarnessTax cost gap *(as_of: 2026-10-06)*
 - [concepts/harness-vs-model](../concepts/harness-vs-model.md) — how much of a benchmark score comes from harness choice rather than the model, with SWE-bench Pro/Composio/Harvey RLM/openJiuwen numbers, bash vs typed tool catalogs (Microsoft), OpenAI's computer-use model/harness split, Periodic Labs' same-model 3.8× science harness, whatmodel.sh's lab-vs-independent score gap, and model-harness fit; the co-evolution debate split out *(as_of: 2026-12-23)*
 - [concepts/harness](../concepts/harness.md) — scaffolding around an acting model: prompts, tools, recipes, orchestration, environment, evals, controls, security boundaries, design principles, self-modifying harnesses, and live-run recovery; runtime/platform layer split to agent-runtime-platforms *(as_of: 2026-11-25)*
+- [concepts/inference-efficiency-research](../concepts/inference-efficiency-research.md) — decoding, attention, KV cache, quantization and kernel work *(as_of: 2026-12-15)*
 - [concepts/mcp](../concepts/mcp.md) — open protocol for exposing tools, resources, prompts, and compressed SaaS product surfaces to AI hosts and agents *(as_of: 2026-12-08)*
 - [concepts/model-hardware-standard](../concepts/model-hardware-standard.md) — Anthropic's shared specification for AI agents to discover and safely operate programmable lab and factory devices (standard driver, safety-limit reference file, MCP/CLI/code control); research preview with HHMI Janelia, open-source after safety evaluations *(as_of: 2026-08-27)*
 - [concepts/multiplayer-ai](../concepts/multiplayer-ai.md) — teams working with the same AI agents in shared sessions and shared learnings, instead of siloed private chats; five-principle rubric plus implementation considerations, and design lessons from a shared company agent (thread etiquette, connection slots, permissions in code) *(as_of: 2026-12-15)*
+- [concepts/new-model-architectures](../concepts/new-model-architectures.md) — long-context and byte-level model designs: Fern, H-Net *(as_of: 2026-10-28)*
 - [concepts/prompt-injection](../concepts/prompt-injection.md) — AI-specific attack where untrusted content steers a model or agent, especially dangerous when agents combine private context, tools, and action authority *(as_of: 2026-10-22)*
 - [concepts/rl-harness-quality](../concepts/rl-harness-quality.md) — eight failure modes when a harness doubles as an RL training environment; "environment failure rate above 5% is a harness problem, not a model problem"; environment-design choices from a non-verifiable RL run; open RL environments (Xiaomi MiMo) *(as_of: 2026-10-14)*
+- [concepts/science-and-knowledge-work-benchmarks](../concepts/science-and-knowledge-work-benchmarks.md) — research, professional-work and forecasting benchmarks: CritPt, FrontierPhysics, OWE-Bench, Time Portal *(as_of: 2026-12-24)*
 - [concepts/spec-driven-development](../concepts/spec-driven-development.md) — SDD concept, three-level taxonomy, and critiques *(as_of: 2026-04-22)*
 
 ### Knowledge and memory (hub: knowledge-architectures)
@@ -58,19 +61,20 @@ Ideas and techniques.
 
 ### Evals (map: evals-and-benchmarks-map)
 
-- [concepts/agent-evals](../concepts/agent-evals.md) — taxonomy of agent evaluation categories, trajectory-vs-result evaluation, historical replay, infrastructure evals, and cost/variance tracking *(as_of: 2026-12-04)*
-- [concepts/economic-agent-evals](../concepts/economic-agent-evals.md) — dollar-denominated (Vending Bench) and human-hours-equivalent (Cognition/Devin) agent eval methods *(as_of: 2026-12-08)*
+- [concepts/agent-evals](../concepts/agent-evals.md) — taxonomy of agent evaluation categories, trajectory-vs-result evaluation, historical replay, infrastructure evals, and cost/variance tracking *(as_of: 2026-12-19)*
+- [concepts/economic-agent-evals](../concepts/economic-agent-evals.md) — dollar-denominated (Vending Bench) and human-hours-equivalent (Cognition/Devin) agent eval methods *(as_of: 2026-12-09)*
 
 ### Model research (map: model-research-map)
 
-- [concepts/autoresearch-over-models](../concepts/autoresearch-over-models.md) — autoresearch pointed at the model or at AI research: Palantir AutoResearch training loop (episodes, stratified holdouts, gated promotion), weight-space programming / `dspy-wsp`, Recursive's Eureka Machine results and Flint *(as_of: 2026-11-13)*
+- [concepts/autoresearch-over-models](../concepts/autoresearch-over-models.md) — autoresearch pointed at the model or at AI research: Palantir AutoResearch training loop (episodes, stratified holdouts, gated promotion), weight-space programming / `dspy-wsp`, Recursive's Eureka Machine results and Flint *(as_of: 2026-11-21)*
 - [concepts/functional-emotions](../concepts/functional-emotions.md) — emotion-concept representations in LLMs can causally shape behavior without implying subjective feeling *(as_of: 2026-04-02)*
 - [concepts/leworldmodel](../concepts/leworldmodel.md) — LeWM JEPA world model with SIGReg and much faster planning than DINO-WM *(as_of: 2026-03-13)*
-- [concepts/mechanistic-interpretability](../concepts/mechanistic-interpretability.md) — reading neural networks from the inside; superposition vs "networks are already clean" (Goodfire) debate, with Goodfire's Qwen3.6 neuron-level companion report *(as_of: 2026-11-15)*
+- [concepts/mechanistic-interpretability](../concepts/mechanistic-interpretability.md) — reading neural networks from the inside; superposition vs "networks are already clean" (Goodfire) debate, with Goodfire's Qwen3.6 neuron-level companion report *(as_of: 2026-12-23)*
 - [concepts/model-internal-workspace](../concepts/model-internal-workspace.md) — Anthropic J-space / global-workspace research as an interpretability and audit surface, with caveats around consciousness framing *(as_of: 2026-07-07)*
 - [concepts/non-verifiable-rl](../concepts/non-verifiable-rl.md) — RL on work with no automatic checker: rubrics written with each task, one checkable proposition per criterion, synthetic workspaces instead of production traces *(as_of: 2026-10-14)*
 - [concepts/quantization](../concepts/quantization.md) — LLM weight compression: 4× smaller, 2× faster, 5-10% accuracy loss; makes local deployment practical *(as_of: 2026-11-13)*
 - [concepts/reasoning-trace-leakage](../concepts/reasoning-trace-leakage.md) — encrypted/signed CoT from Claude, GPT, and Gemini can be decoded and replayed onto a different model/session/user; leaked API keys/emails/passwords found in public traces *(as_of: 2026-08-12)*
+- [concepts/training-method-research](../concepts/training-method-research.md) — pretraining and RL method results: score centering, unified training, Model Carving, latent feedback *(as_of: 2026-12-22)*
 - [concepts/weight-space-programming](../concepts/weight-space-programming.md) — frontier models reading and editing a small model's weights directly, without training: Astra's Qwen3.5-0.8B loop fix (MATH-500 7.9%→48.1%) and Cmpnd's dspy-wsp optimizer for decision models *(as_of: 2026-11-13)*
 - [concepts/text-watermarking](../concepts/text-watermarking.md) — statistical watermarks in Claude and ChatGPT text, EU AI Act, detection limits *(as_of: 2026-12-21)*
 - [concepts/open-model-training](../concepts/open-model-training.md) — how are open base models built now? Olmicro, the next Olmo, Marin Mochi, INTELLECT-5-mini trained by agents, Model Factory, Sakana Sawara, Axion 1.0 *(as_of: 2026-12-23)*

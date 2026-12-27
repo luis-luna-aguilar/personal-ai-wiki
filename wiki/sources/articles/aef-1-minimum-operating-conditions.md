@@ -14,7 +14,7 @@ domains: [agents, models]
 The AI Evaluator Forum's first standard: a minimum floor of operating conditions for independent third-party AI evaluations, with a checklist evaluators publish alongside their results (documenting any conditions not met, and why). Version 1 is dated 4 December 2025; the Forum promoted it again on 14 September 2026 in response to the embedded-evaluator proposals. The adoption list was read from the page as fetched on 2026-11-24.
 
 ## Influenced pages
-- [Agent safety and alignment research](../../trends/agent-safety-and-alignment-research.md) — AEF-1 as the baseline for evaluator independence
+- [Safety evaluation and incident reporting](../../trends/ai-safety-evaluation.md) — content moved from trends/agent-safety-and-alignment-research
 
 ## Key claims extracted
 - Five principles: sufficient access and resources; minimized conflicts of interest; analytic autonomy; transparent methods and results; protection of sensitive information
