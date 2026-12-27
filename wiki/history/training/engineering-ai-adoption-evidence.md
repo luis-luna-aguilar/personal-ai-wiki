@@ -14,3 +14,6 @@
 
 ## Archived from current page on 2026-12-27
 - [2026-07-16] Added the Bun Zig→Rust rewrite case study: one implementer and two fresh-context adversarial reviewers, pilot-then-scale, ~$165K in tokens.
+
+## Archived from current page on 2026-12-27
+- [2026-09-14] Added Anthropic's test-impact-analysis CI-scaling case study (25x CI job growth, three successive patches, a three-week stateless redesign, a dedicated Claude Tag monitoring session).

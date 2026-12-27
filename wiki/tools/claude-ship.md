@@ -20,6 +20,7 @@ Anthropic's product for everything after a pull request is opened: it reviews th
 - **Claude Approvals** applies an approval policy written as a file in the repository ("a smarter CODEOWNERS"): approves routine changes alone where the policy allows, requires human sign-off elsewhere, and can weigh Code Review findings and team-written plain-language classifiers. Starts when a connected repository has a policy file on its default branch.
 - Two entry points: `/ship` in [Claude Code](claude-code.md) for a developer's own PRs, or per-repository enablement by an admin (review level, when reviews run, monthly spend limit). Works with existing branch protection and required checks.
 - Eligible Claude Enterprise organizations can claim at least $10,000 in credits, usable for 30 days after claiming, by 2027-01-15.
+- **Availability:** Claude Team and Enterprise plans, for GitHub repositories.
 
 ## Evidence from practice
 

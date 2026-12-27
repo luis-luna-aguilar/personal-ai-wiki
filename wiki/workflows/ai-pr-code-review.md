@@ -5,7 +5,7 @@ domains: [coding, agents]
 subcategory: agentic-orchestration-patterns
 tags: [agentic]
 as_of: 2026-12-17
-sources: [ai-code-review-eval-integrity-2026-06, agent-review-artifacts-2026-05-13, dashbench-code-review-understanding-2026-07, crabbox-remote-execution-2026-07, cognition-async-agents-testing-2026-05, lavaee-verification-pyramid-2026-10, agents-evals-deep-research, thorstenball-how-i-work-with-agents-2026-10-25, claude-ship-launch-2026-11-23, claudedev-claude-code-team-verification-2026-11-25, belay-coding-agent-models-2026-12-27, aws-emulator-built-by-agents-2026-11-11]
+sources: [ai-code-review-eval-integrity-2026-06, agent-review-artifacts-2026-05-13, dashbench-code-review-understanding-2026-07, crabbox-remote-execution-2026-07, cognition-async-agents-testing-2026-05, lavaee-verification-pyramid-2026-10, agents-evals-deep-research, thorstenball-how-i-work-with-agents-2026-10-25, claude-ship-launch-2026-11-23, claudedev-claude-code-team-verification-2026-11-25, belay-coding-agent-models-2026-12-27, aws-emulator-built-by-agents-2026-11-11, 2026-10-12-poteto-2109436202554372476, 2026-12-17-googlecloudtech-2133604470655180843, 2026-10-24-no-mistakes-push-gate, 2026-11-18-coderabbit-verify, 2026-07-02-understanding-is-the-new-bottleneck, 2026-10-31-do-coding-agents-catch-their-own-bugs, 2026-11-04-shaswat_patel-2118043824270238022]
 ---
 
 # AI PR and code review
@@ -95,6 +95,9 @@ Artifacts should make review faster and more accurate. They should not become de
 - Cognition's Walden Yan frames testing and proof artifacts as central to async coding-agent trust: screenshots, videos, and command results become the review surface, not just generated code.
 - Cursor's "/thermo-nuclear-code-review" signal suggests deep AI code review is becoming a productized mode, though the fetched source is only a thin tweet and should be treated as directional.
 - On Anthropic's Claude Code team, where Claude's review is one layer of a broader process, merged PRs more than doubled from June to September 2026 while the share of PRs reverted fell by more than 40% ([Claude Ship](../tools/claude-ship.md)).
+- **Proof before review.** Lauren Tan starts from verification: the agent uses the product like a user and attaches screenshots or video, which is easier to judge than the whole diff. The open-source `no-mistakes` tool puts a gate on `git push` so a change is checked before the PR, and CodeRabbit Verify (generally available 2026-12-09) runs the app per PR and posts recordings.
+- **Very large PRs.** Google Cloud's advice: split them if possible; otherwise run several AI reviewers in parallel, flag what they agree on, and have sub-agents check screenshots at several screen sizes.
+- **Bugs that show up later.** On Foresight-SWE (212 tasks, 11 models), agents solved the requested issue 60.7% of the time but only 14.8% when they also had to avoid a bug developers later fixed. Told about the defect they resolved 91.2%, so spotting it is the bottleneck; self-review helped some and often cost task success (2026-11-04).
 
 ## Related
 
@@ -109,6 +112,7 @@ Artifacts should make review faster and more accurate. They should not become de
 
 ## Recent changes
 
+- [2026-12-17] Added verification proof, push gates, per-PR app testing, large-PR review and the Foresight-SWE result.
 - [2026-12-17] Split out [Risk-tiered merge approval](risk-tiered-merge-approval.md) (fixer/approver policy, blast-radius review) and [Evaluating code reviewers](code-review-evals.md) (judge calibration, historical replay, reviewer grading); added the test-rewriting failure mode and local cloud emulators.
 - [2026-11-23] Added fixer/approver separation with a repo-file approval policy run observe-only first, and the Claude Code team's merge and revert numbers, from Anthropic's Claude Ship launch.
 - [2026-11-16] Added the Claude Code team's review practice: tune one reviewer via REVIEW.md, base-branch rules, commit-pinned review, a diff-triggered reliability checklist, reviewer grading (reverts, answer-key eval, per-stage recall, severity tags), and turning misses into rules.
@@ -132,3 +136,10 @@ Artifacts should make review faster and more accurate. They should not become de
 - [How the Claude Code team thinks about verification](../sources/articles/claudedev-claude-code-team-verification-2026-11-25.md)
 - [Belay — coding agent models](../sources/articles/belay-coding-agent-models-2026-12-27.md)
 - [Amazon — how autonomous agents built AWS Emulator](../sources/articles/aws-emulator-built-by-agents-2026-11-11.md)
+- [lauren (@poteto): verification first](../sources/tweets/2026-10-12-poteto-2109436202554372476.md)
+- [Google Cloud Tech: reviewing massive agent-generated PRs](../sources/tweets/2026-12-17-googlecloudtech-2133604470655180843.md)
+- [kunchenguid/no-mistakes (GitHub)](../sources/repos/2026-10-24-no-mistakes-push-gate.md)
+- [Introducing CodeRabbit Verify: Agentic application testing and AI quality assurance](../sources/articles/2026-11-18-coderabbit-verify.md)
+- [Understanding is the new bottleneck](../sources/articles/2026-07-02-understanding-is-the-new-bottleneck.md)
+- [(2611.01181) Do Coding Agents Catch Their Own Bugs? (They Don't.)](../sources/papers/2026-10-31-do-coding-agents-catch-their-own-bugs.md)
+- [Shaswat Patel: introducing Foresight-SWE](../sources/tweets/2026-11-04-shaswat_patel-2118043824270238022.md)

@@ -15,7 +15,9 @@ Price and positioning.
 ## Influenced pages
 
 - [Qwen4-Max](../../models/qwen4-max.md)
+- [Software factory deployments](../../workflows/software-factory-deployments.md) — Grok Bot merge and revert figures
 
 ## Key claims extracted
 
 - $1.50/$4.50 per 1M tokens; narrowly beats Opus 5.5 and GPT-6.1 Sol on DeepSWE per Alibaba.
+- The Grok Bot team merges 11,000 PRs a month with a 0.5% revert rate, one engineer says.

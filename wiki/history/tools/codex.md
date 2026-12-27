@@ -24,3 +24,6 @@
 ## Archived from current page on 2026-12-27
 - [2026-09-30] Computer use in Codex now writes JavaScript that performs many actions per step and reads accessibility trees and the DOM instead of only screenshots; App Shots (double Command press) bring an app's full accessibility representation into a chat. OpenAI says GPT-6.1 Sol runs computer use at ~1/7 of Astra's cost, and the same implementation is now in the Agents API.
 - [2026-09-30] Codex cloud environments keep sessions running with the laptop closed, alongside a refreshed Codex CLI with worktrees and `/agents` (per AINews); see [Agent runtime platforms](../../concepts/agent-runtime-platforms.md).
+
+## Archived from current page on 2026-12-27
+- [2026-10-05] Capacity squeeze after DevDay: new $200 sign-ups reportedly paused and limits cut; Tibo pledges a Codex improvement or reset every day for 28 days, starting with a ~50% default speed increase.

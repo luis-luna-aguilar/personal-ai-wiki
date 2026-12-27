@@ -13,12 +13,14 @@ domains: [models]
 Recap of local-running reports.
 
 ## Influenced pages
+- [Local and server inference](../../concepts/local-and-server-inference.md) — MoE cache user report
 
 - [Qwen4-35B-A3B](../../models/qwen4-35b-a3b.md)
 - [State of Cybersecurity](../../state-of/cybersecurity.md)
 - [AI developer supply chain attacks](../../trends/ai-developer-supply-chain-attacks.md)
 
 ## Key claims extracted
+- A user reports 40 tok/s decode for Qwen4-35B-A3B on an RTX 2070 SUPER 8GB with llama.cpp and `--moe-cache-mib 2560`.
 
 - Unsloth GGUFs run in 18 GB of memory.
 - Dragos's canary prompts exposed compromised providers, prompt-reading resellers and ignored retention settings.

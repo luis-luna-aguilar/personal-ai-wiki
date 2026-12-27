@@ -36,16 +36,7 @@ How agents are built and run: the harness around the model, loop and multi-agent
 - [Claude Code Projects](../tools/claude-code-projects.md) — Claude Code's coordinator chat that runs parallel cloud threads; a shipped coordinator-specialist case.
 
 ## Coding-agent practice and customization
-- [Claude Code practices](../workflows/claude-code-practices.md) — how to work day to day with Claude Code: context management, verification criteria, explore-plan-code, the Claude Code team's `verify` skill, three-round hand-off, commit gate with observe mode and verification stamps, `/ultrareview`.
-- [AI PR and code review](../workflows/ai-pr-code-review.md) — how to run AI code review that catches real bugs: deterministic gates first, calibrated rubrics, blast-radius review, diff-triggered reliability checklist, REVIEW.md from the base branch, reviewer grading and misses-to-rules, cognitive debt, Claude Ship.
-- [Risk-tiered merge approval](../workflows/risk-tiered-merge-approval.md) — which changes can merge without a person? Claude Approvals, Intercom, Roblox, merge-risk, LinearB.
-- [Evaluating code reviewers](../workflows/code-review-evals.md) — does the reviewer catch our past bugs? DashBench, judge calibration, eval-builder.
-- [Codex practices](../workflows/codex-practices.md) — heartbeats, goals, file memory, maintenance passes.
-- [Agent-generated HTML artifacts](../workflows/agent-generated-html-artifacts.md) — when an agent should output an HTML page instead of Markdown: comparison grids, PR explainers, export paths.
-- [Claude Code Mods](../tools/claude-code-mods.md) — Claude Code's in-process plugin layer (function hooks): built-in mods like `agents-md`, not sandboxed.
-- [gstack](../tools/gstack.md) — Garry Tan's 23-slash-command Claude Code setup acting as a virtual engineering team; the 810× productivity claim.
-- [Crabbox](../tools/crabbox.md) — run tests and builds on remote runners from a local edit loop (`crabbox run`), with auditable proof output.
-- [Shepherd](../tools/shepherd.md) — Git-like checkpoint, rollback and fork for live agent runs.
+Day-to-day use of coding agents, code review, merge approval, repository setup and coding add-ons are on the [Coding-agent practice map](coding-agent-practice-map.md).
 
 ## Context, memory, search and research agents
 - [Context editing](context-editing.md) — managing the context window mid-task: compaction by summary vs deletion, WikiSkill / SKILL.state, ContextPilot, protocol-preserving trimming.
@@ -56,6 +47,7 @@ How agents are built and run: the harness around the model, loop and multi-agent
 
 ## Runtimes, platforms and frameworks
 - [Agent execution runtimes](agent-execution-runtimes.md) — where agents run: isolates vs containers (`@cloudflare/computer`), Claude Managed Agents, OpenAI Agents API, DigitalOcean, TrueForge, DeepSeek Harness, Pi Durable.
+- [Durable agent harnesses](durable-agent-harnesses.md) — how do agent sessions survive crashes? Pi Durable checkpoints, Mecatl, ToolHive, AI gateway.
 - [Agent runtime platforms](agent-runtime-platforms.md) — governing and distributing agent fleets: LLM proxy at Shopify, enterprise MCP auth, `deepagents.toml`, managed-agent cookbooks.
 - [Multiplayer AI](multiplayer-ai.md) — teams sharing one agent: Karayev's five principles, the P&G team experiment, Every Agent's design lessons, Claude Tag.
 - [Flue](../tools/flue.md) — Fred Schott's TypeScript agent framework built on Pi, with React-style Agent Hooks (`useSkill`, `useTool`); host-portable rival to eve.
@@ -86,6 +78,7 @@ How agents are built and run: the harness around the model, loop and multi-agent
 - [Curiosity-driven imagination](curiosity-driven-imagination.md) — how an agent recovers when its plan breaks: explore, learn new steps; simulated robot-arm paper.
 
 ## Related maps
+- [Coding-agent practice map](coding-agent-practice-map.md)
 - [Knowledge architectures](knowledge-architectures.md) — hub for memory, knowledge layers, company brains and ontologies
 - [Model research map](model-research-map.md) — interpretability, training and compression of the models themselves
 - [State of Agents](../state-of/agents.md) · [State of Coding](../state-of/coding.md) · [State of Computer Use](../state-of/computer-use.md)

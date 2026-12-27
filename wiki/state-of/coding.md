@@ -58,12 +58,17 @@ CLI-based AI coding agents that still anchor in the terminal, but are increasing
 - [MAI Code 2.1](../models/mai-code-2.md) — Microsoft; level with GPT-6.2 Astra max on the Coding Agent Index at about a tenth of the cost, promotional price *(as of 2026-12-12)*
 - **Multi-model setups lead:** Copilot Fusion and Perplexity's CLI (Gemini 4 Carbon checked by an Opus 5.5 critic) tie at 60 on Coding Agent Index v2.1 *(as of 2026-12-18)*
 - [Cline](../tools/cline.md) — open-source agent, being acquired by Replit; hosted services winding down *(as of 2026-12-16)*
+- [Factory](../tools/factory.md) — free for individuals who bring their own subscription or keys *(as of 2026-12-09)*
 
 ### Agent test sandboxes
 
 Local or isolated environments where coding agents can run and test what they build.
 
 - [AWS Emulator](../tools/aws-emulator.md) — AWS; free local stand-in for over 200 services, no throttling or outage simulation *(as of 2026-11-12)*
+
+### Agentic coding workspaces
+
+- [T3 Code](../tools/t3-code.md) — open-source; one thread across models, harnesses and machines; telemetry is on by default *(as of 2026-11-25)*
 
 ### Agent toolkits
 

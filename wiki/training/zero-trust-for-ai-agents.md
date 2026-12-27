@@ -4,7 +4,7 @@ type: training
 domains: [cybersecurity, agents]
 tags: [agentic]
 as_of: 2026-12-09
-sources: [anthropic-zero-trust-for-ai-agents-guide, 2026-12-08-workload-authorization-grant, 2026-12-08-claudedevs-2130359349377986909]
+sources: [anthropic-zero-trust-for-ai-agents-guide, 2026-12-08-workload-authorization-grant, 2026-12-08-claudedevs-2130359349377986909, 2026-11-03-jackhcable-2117731409246978489]
 ---
 
 # Zero Trust for AI agents
@@ -98,9 +98,14 @@ The guide maps controls to Claude Code features: deny-by-default permissions and
 
 - The guide is undated and offered as Anthropic's current thinking, not as compliance assurance. How the tiers line up with NIST SP 800-207, the NSA implementation guides and the 2027 US federal deadline is asserted, not mapped control by control.
 
+## Developer machines that run agents
+
+A November 2026 guide by Jack Cable, written after a run of incidents, treats the laptop as the weak point: scan it for secrets and move production keys off it; inventory extensions, plugins and MCP servers; set a minimum package age of at least 7 days; require phishing-resistant sign-in; and prefer cloud agents and remote dev environments so a compromised tool reaches less.
+
 ## Recent changes
 
 - [2026-12-08] Added the Workload Authorization Grant: per-agent short-lived credentials instead of shared API keys.
+- [2026-11-03] Added developer-machine steps from a November 2026 security guide.
 - [2026-05-27] Page created from Anthropic's Zero Trust for AI agents guide: threat table, three tiers (Foundation, Enterprise, Advanced), eight-phase workflow and defensive operations.
 
 ## Related
@@ -115,3 +120,4 @@ The guide maps controls to Claude Code features: deny-by-default permissions and
 - [Anthropic — Zero Trust for AI agents (guide)](../sources/papers/anthropic-zero-trust-for-ai-agents-guide.md)
 - [Workload authorization grant](../sources/articles/2026-12-08-workload-authorization-grant.md)
 - [ClaudeDevs (@ClaudeDevs) on X](../sources/tweets/2026-12-08-claudedevs-2130359349377986909.md)
+- [Jack Cable: A Practical Guide to Security in November 2026](../sources/tweets/2026-11-03-jackhcable-2117731409246978489.md)

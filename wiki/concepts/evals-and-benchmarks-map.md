@@ -56,6 +56,10 @@ How the wiki measures models and agents: eval concepts, practical eval playbooks
 - [TesterArmy e2e](../tools/tester-army-e2e.md) — open-source agentic end-to-end testing: natural-language `agent.act()` steps with Playwright assertions and recorded-action replay, web and mobile.
 - [AIUC](../tools/aiuc.md) — external certification and insurance for agents: the AIUC-1 standard, quarterly adversarial testing, Lloyd's-backed agent liability insurance.
 
+## Coding agents
+
+- [Artificial Analysis Coding Agent Index](../benchmarks/artificial-analysis-coding-agent-index.md) — which model and harness pair scores highest? v2.0 and v2.1 scores, FrontierCode, Terminal-Bench, SWE-Atlas.
+
 ## Related maps
 - [Training map](../training/training-map.md) — enablement and rollout guidance, including the eval playbooks above
 - [State of Coding](../state-of/coding.md), [State of Agents](../state-of/agents.md), [State of Computer Use](../state-of/computer-use.md), [State of Healthcare](../state-of/healthcare.md), [State of Models](../state-of/models.md) — current leaders per category

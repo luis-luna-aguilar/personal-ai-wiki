@@ -16,6 +16,7 @@ Anthropic describes moving the Messages API, the main way customers and its own 
 - [Acceptance contracts and test oracles](../../training/acceptance-contracts-and-test-oracles.md) — production as the differential oracle; verifier-gaming failure mode
 - [Engineering AI adoption: evidence from practice](../../training/engineering-ai-adoption-evidence.md) — large-rewrite case study with CPU and latency results
 - [Agent loop design](../../workflows/agent-loop-design.md) — "verification loops at three speeds" pattern
+- [Engineering AI adoption: evidence from practice](../../training/engineering-ai-adoption-evidence.md) — Messages API rewrite
 
 ## Key claims extracted
 - Messages API traffic grew about 1,800x from early 2024 to fall 2026; Python overhead on validation, prompt building, tokenizing, safety classification and token sorting drove the move
@@ -32,3 +33,4 @@ Anthropic describes moving the Messages API, the main way customers and its own 
 - Memory loop: a "port exactly what Python did" rule found seven more guessed behaviours; an agent turned ~60 review comments into CLAUDE.md rules; lints and a merge check requiring matching Rust changes followed
 - Result: about 70% less CPU per request and about 20% lower median time to first token, with no downtime and no feature freeze
 - Lessons: verification is the new bottleneck; design the verification signal; keep loops simple; move humans toward outer loops
+- Anthropic moved the Messages API from Python to Rust with about 70% less CPU per request and about 20% lower median time to first token.

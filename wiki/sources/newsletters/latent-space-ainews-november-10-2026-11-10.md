@@ -17,8 +17,10 @@ A Reddit screenshot claims OpenRouter screening may override zero data retention
 - [Training-data use and opt-outs](../../training/ai-data-use-and-opt-outs.md)
 - [Local and server inference](../../concepts/local-and-server-inference.md)
 - [Claude Fable 5.2 / Mythos 5.2](../../models/claude-fable-5-2.md)
+- [Software built by coding agents](../../use-cases/agent-built-software.md) — 68-cent run
 
 ## Key claims extracted
 - A Reddit screenshot claims OpenRouter screening may override zero data retention
 - Tencent released a DSpine draft model; testers reported mixed results.
 - Fable 5.2: $88.15 per GDPx task up from $67.16 (SemiAnalysis); ARC-AGI-3 81.2% standard and 97.7% with adapter; data retention required by default; 50% weekly limit cap.
+- Reverse engineering the game Sopwith with DeepSeek V4.1 Flash cost $0.68.

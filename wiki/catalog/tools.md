@@ -56,6 +56,7 @@ Tools and products built on top of models. One page per tool.
 - [tools/claude-code](../tools/claude-code.md) — Anthropic's terminal-first AI coding agent; /goal, Agent View, cloud sessions (GA), AGENTS.md fallback (v2.1.277), experimental Code Mode, Claude Security plugin, `/ship` hand-off to Claude Ship, `/design-sync`; Mods, Projects and dynamic workflows split to sub-pages, practices and /ultrareview to workflows/claude-code-practices *(as_of: 2026-12-18)*
 - [tools/codex](../tools/codex.md) — OpenAI's cloud agent surface for coding, computer work, cyber-defense workflows (Codex Security CLI/CI/SDK, Daybreak plugin and Defense Factory), mobile supervision, subagents, cloud environments, code-writing computer use and App Shots, Ultrafast, DevDay plan re-tiering and capacity squeeze, ChatGPT for Sales plugin pack, and broader knowledge-work automation *(as_of: 2026-12-18)*
 - [tools/devin](../tools/devin.md) — Cognition's coding agent; in-house SWE-2 model, Fusion lead+sidekick harness (Cloud, Desktop, CLI), Security Swarm and Code Scans (Agentic MapReduce), AWS single-tenant and cross-OS VMs, Devin Cloud in the terminal, Dynamic Workflows and Devin trees, Devin Dreaming, RSA-260 research swarm; Devin Oncall and Devin Bots on their own pages *(as_of: 2026-12-17)*
+- [tools/factory](../tools/factory.md) — Factory coding agent; free individual plan with bring-your-own inference *(as_of: 2026-12-09)*
 - [tools/devin-security](../tools/devin-security.md) — Devin Red Teaming, Security Swarm, Code Scans (Agentic MapReduce) *(as_of: 2026-12-07)*
 - [tools/kimi-code](../tools/kimi-code.md) — Moonshot AI open-source coding agent; 1-line CLI install, video-as-coding-context, ACP support, and Kimi Work Goal Mode *(as_of: 2026-12-22)*
 - [tools/muse-code](../tools/muse-code.md) — Meta's terminal coding agent (beta August 2026, GA September); only surface for Muse Wonder Full; AA Coding Agents Index 68, tying Claude Code + Sonnet 5.5 *(as_of: 2026-10-13)*
@@ -151,6 +152,7 @@ Tools and products built on top of models. One page per tool.
 
 ### Agentic coding workspace
 
+- [tools/t3-code](../tools/t3-code.md) — open-source multi-vendor coding-agent workspace; telemetry dispute *(as_of: 2026-11-25)*
 - [tools/orca](../tools/orca.md) — open-source worktree IDE for supervising multiple coding agents across isolated branches *(as_of: 2026-04-21)*
 - [tools/windsurf](../tools/windsurf.md) — Cognition's AI coding workspace; Adaptive model router, pricing-transparent model picker, and removed Max-plan daily limits *(as_of: 2026-07-14)*
 - [tools/zcode](../tools/zcode.md) — Z.ai's official GLM-5.2 coding workspace for long-running coding sessions *(as_of: 2026-07-02)*

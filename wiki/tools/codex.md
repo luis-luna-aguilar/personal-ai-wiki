@@ -5,7 +5,7 @@ domains: [coding, agents, cybersecurity, computer-use]
 subcategory: terminal-coding-agent
 tags: [openai, closed-source, agentic]
 as_of: 2026-12-18
-sources: [openai-pro-100, ainews-2026-04-21, openai-codex-ongoing-tasks, coding-agents-review-and-orchestration-march, codex-security-march, codex-updates-april-2026, openai-gpt-5-5-launch, superhuman-2026-04-23, codex-broader-computer-work-2026-04-24, codex-for-work-2026-05-01, symphony-devin-terminal-orchestration-2026-04-28, openai-daybreak-2026-05-13, codex-mobile-may-2026, codex-adoption-ecosystem-2026-05, codex-maxxing-jxnl-2026-05, codex-zoom-mobile-2026-05, codex-general-work-agents-2026-07, every-urge-to-merge-2026-07-14, ainews-devin-fusion-router-moat-2026-07-14, chatgpt-work-launch-2026-08-04, unsloth-desktop-chatgpt-linux-2026-08-12, developersopenaicom-blog-maintaining-software-gpt-6, ainews-codex-cloud-environments-2026-09-30, weinstein-computer-use-180-degrees-2026-09-30, ainews-openai-devday-2026-dots-2026-09-30, every-sam-altman-dots-ultrafast-2026-09-30, ainews-devday-agent-stack-recap-2026-10-01, every-vibe-check-openai-devday-2026-09-29, ainews-openai-capacity-squeeze-codex-pledge-2026-10-06, ainews-codex-windows-sandbox-2026-10-10, openai-cybersecurity-solutions-page, openai-chatgpt-data-agent-2026-09-10, openai-chatgpt-for-sales-2026-11-17, openai-introducing-gpt-6-3-astra, codex-cloud-environments-docs-2026-12-27, openaidevs-2127535412822659537-2026-11-30, 2026-12-14-meet-skydive, 2026-12-27-skydive-help-mac-windows, 2026-12-18-chatgpt-2134029835479499198, 2026-12-27-chatgpt-chat-and-work-together, 2026-11-02-chatgpt-merging-chat-work-tabs, 2026-12-14-chatgpt-2132537083780825269, openai-developers-api-credits-for-pro-and-business-2026-10-28, ainews-phonic-1-2026-10-30, ainews-mai-transcribe-medgemma-2026-12-04, azianmike-agents-api-budget-controls-2026-11-24, linear-changelog-coding-sessions-2026-06-11, chatgpt-for-accounting-page, openai-chatgpt-for-marketing-2026-07-09, openai-computer-use-healthcare-2026-11-16, openai-new-healthcare-plugins-2026-11-16, superhuman-claude-for-legal-workflows-2026-10-29]
+sources: [openai-pro-100, ainews-2026-04-21, openai-codex-ongoing-tasks, coding-agents-review-and-orchestration-march, codex-security-march, codex-updates-april-2026, openai-gpt-5-5-launch, superhuman-2026-04-23, codex-broader-computer-work-2026-04-24, codex-for-work-2026-05-01, symphony-devin-terminal-orchestration-2026-04-28, openai-daybreak-2026-05-13, codex-mobile-may-2026, codex-adoption-ecosystem-2026-05, codex-maxxing-jxnl-2026-05, codex-zoom-mobile-2026-05, codex-general-work-agents-2026-07, every-urge-to-merge-2026-07-14, ainews-devin-fusion-router-moat-2026-07-14, chatgpt-work-launch-2026-08-04, unsloth-desktop-chatgpt-linux-2026-08-12, developersopenaicom-blog-maintaining-software-gpt-6, ainews-codex-cloud-environments-2026-09-30, weinstein-computer-use-180-degrees-2026-09-30, ainews-openai-devday-2026-dots-2026-09-30, every-sam-altman-dots-ultrafast-2026-09-30, ainews-devday-agent-stack-recap-2026-10-01, every-vibe-check-openai-devday-2026-09-29, ainews-openai-capacity-squeeze-codex-pledge-2026-10-06, ainews-codex-windows-sandbox-2026-10-10, openai-cybersecurity-solutions-page, openai-chatgpt-data-agent-2026-09-10, openai-chatgpt-for-sales-2026-11-17, openai-introducing-gpt-6-3-astra, codex-cloud-environments-docs-2026-12-27, openaidevs-2127535412822659537-2026-11-30, 2026-12-14-meet-skydive, 2026-12-27-skydive-help-mac-windows, 2026-12-18-chatgpt-2134029835479499198, 2026-12-27-chatgpt-chat-and-work-together, 2026-11-02-chatgpt-merging-chat-work-tabs, 2026-12-14-chatgpt-2132537083780825269, openai-developers-api-credits-for-pro-and-business-2026-10-28, ainews-phonic-1-2026-10-30, ainews-mai-transcribe-medgemma-2026-12-04, azianmike-agents-api-budget-controls-2026-11-24, linear-changelog-coding-sessions-2026-06-11, chatgpt-for-accounting-page, openai-chatgpt-for-marketing-2026-07-09, openai-computer-use-healthcare-2026-11-16, openai-new-healthcare-plugins-2026-11-16, superhuman-claude-for-legal-workflows-2026-10-29, 2026-12-16-openaidevs-2133268232807358505, 2026-12-16-codex-auto-review-docs]
 ---
 
 # Codex
@@ -26,6 +26,8 @@ OpenAI's cloud-based agent surface, accessed via CLI, ChatGPT, and mobile. It st
 - Dedicated subsystems below: Workspace Agents (shareable team agents), Codex Chronicle (ambient screen memory), and ChatGPT Work's persistent microVM architecture
 
 [GPT-6.3 Astra](../models/gpt-6-3-astra.md) (2026-12-11) is the newest model here: Plus, Pro and Business get about 3x the included usage, shared between Chat and Codex.
+
+- **Auto-review by default (2026-12-16):** "Approve for me" is now the desktop app's default approval setting unless a user or admin already chose one. A separate AI reviewer checks eligible actions, and it does not count against usage limits with ChatGPT sign-in.
 
 ## Workspace Agents (as of 2026-04-23)
 
@@ -85,6 +87,7 @@ Besides the Sales and Accounting bundles noted above, OpenAI offers a ChatGPT fo
 
 ## Recent changes
 
+- [2026-12-16] Auto-review ("Approve for me") became the desktop default.
 - [2026-12-14] ChatGPT Chat and Work merged, with one usage allowance shared with Codex; Skydive computer use launched in the desktop app.
 - [2026-12-11] GPT-6.3 Astra arrives with about 3x included usage.
 - [2026-11-30] Cloud environments gained a browser and desktop, SSH, OIDC, Tailscale, GitLab and HIPAA support; usage patterns moved to [Codex practices](../workflows/codex-practices.md).
@@ -94,7 +97,6 @@ Besides the Sales and Accounting bundles noted above, OpenAI offers a ChatGPT fo
 - [2026-11-17] ChatGPT for Sales: an OpenAI Sales plugin plus 30+ partner plugins (CRM, prospecting, call notes, deal risk, quoting), enabled workspace-wide by admins; dots can run the same plugins for deal tracking.
 - [2026-10-19] Added OpenAI's maintenance-pass pattern: short evidence-first prompts for dead code, stale experiments and CI cost, run on GPT-6 Astra and GPT-6.1 Sol in Codex.
 - [2026-10-09] Windows sandbox mode built on Microsoft Execution Containers (faster setup, network enforcement, granular file controls); Pro-only composer predictions in beta; DHH switches to Codex as his primary tool.
-- [2026-10-05] Capacity squeeze after DevDay: new $200 sign-ups reportedly paused and limits cut; Tibo pledges a Codex improvement or reset every day for 28 days, starting with a ~50% default speed increase.
 
 ## Sources
 
@@ -149,3 +151,5 @@ Besides the Sales and Accounting bundles noted above, OpenAI offers a ChatGPT fo
 - [OpenAI — Advancing computer-use agents for healthcare teams](../sources/articles/openai-computer-use-healthcare-2026-11-16.md)
 - [OpenAI: new healthcare plugins](../sources/tweets/openai-new-healthcare-plugins-2026-11-16.md)
 - [Superhuman: Claude for Legal workflows](../sources/newsletters/superhuman-claude-for-legal-workflows-2026-10-29.md)
+- [OpenAI Developers: auto-review on by default in Codex](../sources/tweets/2026-12-16-openaidevs-2133268232807358505.md)
+- [OpenAI docs: Auto-review](../sources/articles/2026-12-16-codex-auto-review-docs.md)

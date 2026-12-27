@@ -5,7 +5,7 @@ domains: [agents, coding]
 subcategory: agentic-orchestration-patterns
 tags: [agentic]
 as_of: 2026-12-21
-sources: [software-factories-fde-2026-07, aiewf-2026-five-trends-latentspace, ubereng-software-factory-2026-08-28, port-shopify-software-factory-2026-12-16, uber-portcon-factory-deck-2026-12-27, vishalsingh2972-2125208627460141093-2026-11-24, gumloop-software-factory-2026-12-27, snyk-software-factory-2026-12-16]
+sources: [software-factories-fde-2026-07, aiewf-2026-five-trends-latentspace, ubereng-software-factory-2026-08-28, port-shopify-software-factory-2026-12-16, uber-portcon-factory-deck-2026-12-27, vishalsingh2972-2125208627460141093-2026-11-24, gumloop-software-factory-2026-12-27, snyk-software-factory-2026-12-16, 2026-11-01-davidfowl-2117020540628340983, 2026-11-11-theturingpost-2120607968408531110, thecode-qwen4-max-2026-11-16, 2026-12-08-thecode-s-new-model-comes-with-real-time-vision-and-unlimited-memory, 2026-07-09-monaco-agent-developer-workspaces, latent-p-cs146s-2026-11-08]
 ---
 
 # Software factory deployments
@@ -18,6 +18,10 @@ What named companies report from running agent pipelines across the software lif
 - **Uber.** About 5,000 agent skills with over a million runs a month and a production feedback loop. The factory chains a cloud agent, AI review, an auto-fixer, a risk-gated approval lane (rolling out across about 100 projects, about 40% of their changes) and post-merge self-healing, and picks models with a private benchmark built from Uber's own merged work. No outcome figures.
 - **Gumloop.** 571 merged agent PRs in six weeks, with 83% of closed ones needing no human code edits; merges without edits rose from 57% to 89% once 94 skills recorded team decisions.
 - **Snyk.** 56% of merged PRs were AI-signed by October; AI PRs failed dependency checks 2.7% of the time against 1.7% for human ones; CI volume rose 6x at a 94% pass rate and reverts fell from 1.5 to 0.4.
+- **ASP.NET Core (2026-11-01).** A one-day experiment with GitHub cloud agents and Opus 5.5 produced about 90 performance PRs for about $230 in tokens.
+- **Grok Bot team.** One engineer reports merging 11,000 agent PRs a month with a 0.5% revert rate (self-reported). Its practices: clean up the code agents copy, turn corrections into checks, give agents a way to run the product, and review evidence of behaviour.
+- **Spawn.** A 10-person team reports shipping 70,000 PRs a month, with agents shipping to production without human approval (self-reported).
+- **Monaco (2026-07-09).** Built its own cloud agent workspaces on the open-source Coder while buying review tools (Devin, Hex). Its AI lead's rule of thumb: you buy to learn, and you build to keep.
 
 ## Forward-deployed factories
 
@@ -32,6 +36,7 @@ What named companies report from running agent pipelines across the software lif
 ## Recent changes
 
 - [2026-12-21] Page created, split out of [Software factory](software-factory.md)’s forward-deployed section, with Shopify, Uber, Gumloop and Snyk deployments.
+- [2026-12-08] Added the ASP.NET Core run, Grok Bot and Spawn PR volumes and Monaco's workspaces.
 
 ## Sources
 - [Software factories and forward-deployed agent engineering](../sources/newsletters/software-factories-fde-2026-07.md)
@@ -42,3 +47,9 @@ What named companies report from running agent pipelines across the software lif
 - [vishalsingh2972 on X — Uber skills](../sources/tweets/vishalsingh2972-2125208627460141093-2026-11-24.md)
 - [Gumloop — software factory](../sources/articles/gumloop-software-factory-2026-12-27.md)
 - [Snyk — building a software factory](../sources/articles/snyk-software-factory-2026-12-16.md)
+- [David Fowler: about 90 ASP.NET Core performance PRs](../sources/tweets/2026-11-01-davidfowl-2117020540628340983.md)
+- [Turing Post: how the Grok Bot team makes coding agents trustworthy](../sources/tweets/2026-11-11-theturingpost-2120607968408531110.md)
+- [Alibaba's new flagship comes cheap](../sources/newsletters/thecode-qwen4-max-2026-11-16.md)
+- [Gemini's new model comes with real-time vision and unlimited memory](../sources/newsletters/2026-12-08-thecode-s-new-model-comes-with-real-time-vision-and-unlimited-memory.md)
+- [Build or Buy? Agent-Developer Workspaces | Monaco](../sources/articles/2026-07-09-monaco-agent-developer-workspaces.md)
+- [How Stanford teaches AI-native engineering (Latent Space)](../sources/newsletters/latent-p-cs146s-2026-11-08.md)

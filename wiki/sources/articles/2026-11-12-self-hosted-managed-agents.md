@@ -18,7 +18,9 @@ Fully self-hosted Claude Managed Agents in private beta; async tools; resumable 
 - [Claude Managed Agents](../../tools/claude-managed-agents.md)
 - [Claude Managed Agents: architecture](../../tools/claude-managed-agents-architecture.md)
 - [Claude Platform](../../tools/claude-platform.md)
+- [Agent execution runtimes](../../concepts/agent-execution-runtimes.md) — self-hosted Managed Agents
 
 ## Key claims extracted
 
 - Fully self-hosted Claude Managed Agents in private beta; async tools; resumable messages (public beta, 2026-12-22).
+- Self-hosted Claude Managed Agents is in private beta: the customer hosts agents, credentials and session history in its own cloud or on-premise.

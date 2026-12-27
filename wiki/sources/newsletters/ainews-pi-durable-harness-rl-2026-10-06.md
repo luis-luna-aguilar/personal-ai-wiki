@@ -15,7 +15,7 @@ Two items from the "Agent Harnesses, RL Environments and Developer Tooling" sect
 ## Influenced pages
 
 - [Pi](../../tools/pi.md) — Pi Durable design details
-- [Agent execution runtimes](../../concepts/agent-execution-runtimes.md) — durable-harness section (moved from Agent runtime platforms)
+- [Durable agent harnesses](../../concepts/durable-agent-harnesses.md) — durable-harness section (moved from Agent runtime platforms)
 - [Harness-model co-evolution](../../concepts/harness-model-co-evolution.md) — same-weights harness swap and multi-harness training result
 
 ## Key claims extracted

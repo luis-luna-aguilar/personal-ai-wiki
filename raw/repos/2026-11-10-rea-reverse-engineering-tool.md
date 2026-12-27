@@ -1,0 +1,655 @@
+---
+title: 'GitHub - morluto/rea: Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools · GitHub'
+type: repo
+publisher: morluto (GitHub)
+url: https://github.com/morluto/rea
+published: 2026-11-10
+---
+
+Skip to content
+
+## Navigation Menu
+
+Sign in
+
+- 
+
+- 
+
+- 
+- 
+- 
+
+- 
+- 
+- 
+- 
+
+- 
+- 
+
+- 
+
+- 
+
+- 
+- 
+- 
+- 
+
+- 
+- 
+- 
+- 
+
+- 
+- 
+- 
+- 
+
+- 
+- 
+
+- 
+
+- 
+- 
+- 
+- 
+- 
+
+- 
+- 
+- 
+- 
+- 
+- 
+
+- 
+- 
+- 
+- 
+- 
+
+- 
+- 
+- 
+- 
+
+- 
+
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+
+- 
+- 
+- 
+- 
+
+- 
+- 
+- 
+- 
+
+- 
+- 
+
+Search/
+
+Sign inSign up
+Appearance settings
+
+ You signed in with another tab or window. Reload to refresh your session.
+ You signed out in another tab or window. Reload to refresh your session.
+ You switched accounts on another tab or window. Reload to refresh your session.
+
+Dismiss alert
+
+- 
+- 
+
+## Repository navigation
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+
+reaPublic
+
+- NotificationsYou must be signed in to change notification settings
+- Fork122k (122k)
+- Star513k (513k)You must be signed in to star a repository
+
+## About
+Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools
+rea.tools
+### Topics
+agent-skillsaiandroidbloodclaude-codeclicppdsh-pluginhtmljavajavascriptlinuxmcpnodejspythonreareactrusttouhoutypescript
+### Resources
+Readme
+MIT license
+### Contributing
+Contributing
+### Security policy
+Security policy
+
+Activity
+
+### Stars
+512.6k stars
+### Watchers
+1.9k watching
+### Forks
+121.6k forks
+Report repository
+
+main
+
+BranchesTags
+
+Go to fileCode
+Open more actions menu
+
+## Latest commit
+
+## History20,172 Commits
+
+20,172 Commits
+## Folders and files
+
+NameName
+Last commit message
+Last commit date
+
+.agents
+
+.agents
+
+.claude-plugin
+
+.claude-plugin
+
+.codex-plugin
+
+.codex-plugin
+
+.cursor-plugin
+
+.cursor-plugin
+
+.github
+
+.github
+
+.husky
+
+.husky
+
+assets
+
+assets
+
+bridge
+
+bridge
+
+docs
+
+docs
+
+examples/github-actions
+
+examples/github-actions
+
+licenses
+
+licenses
+
+native
+
+native
+
+nix
+
+nix
+
+patches
+
+patches
+
+scripts
+
+scripts
+
+src
+
+src
+
+tests
+
+tests
+
+third_party
+
+third_party
+
+website
+
+website
+
+.git-blame-ignore-revs
+
+.git-blame-ignore-revs
+
+.gitattributes
+
+.gitattributes
+
+.gitignore
+
+.gitignore
+
+.gitmodules
+
+.gitmodules
+
+.jscpd.json
+
+.jscpd.json
+
+.npmrc
+
+.npmrc
+
+.nvmrc
+
+.nvmrc
+
+.oxfmtrc.json
+
+.oxfmtrc.json
+
+.oxlintrc.json
+
+.oxlintrc.json
+
+.release-please-manifest.json
+
+.release-please-manifest.json
+
+AGENTS.md
+
+AGENTS.md
+
+CHANGELOG.md
+
+CHANGELOG.md
+
+CONTRIBUTING.md
+
+CONTRIBUTING.md
+
+DISCLAIMER.md
+
+DISCLAIMER.md
+
+LICENSE
+
+LICENSE
+
+README.md
+
+README.md
+
+SECURITY.md
+
+SECURITY.md
+
+THIRD_PARTY_NOTICES.md
+
+THIRD_PARTY_NOTICES.md
+
+flake.lock
+
+flake.lock
+
+flake.nix
+
+flake.nix
+
+install.sh
+
+install.sh
+
+knip.json
+
+knip.json
+
+knip.production.json
+
+knip.production.json
+
+mcp.json
+
+mcp.json
+
+package-lock.json
+
+package-lock.json
+
+package.json
+
+package.json
+
+release-please-config.json
+
+release-please-config.json
+
+server.json
+
+server.json
+
+stryker.config.mjs
+
+stryker.config.mjs
+
+stryker.semantics.config.mjs
+
+stryker.semantics.config.mjs
+
+tsconfig.build.json
+
+tsconfig.build.json
+
+tsconfig.frida-verification.json
+
+tsconfig.frida-verification.json
+
+tsconfig.json
+
+tsconfig.json
+
+tsconfig.reverse-tools-mutation.json
+
+tsconfig.reverse-tools-mutation.json
+
+tsconfig.scripts.json
+
+tsconfig.scripts.json
+
+turbo.json
+
+turbo.json
+
+vitest.config.ts
+
+vitest.config.ts
+
+vitest.reverse-tools-semantics.config.ts
+
+vitest.reverse-tools-semantics.config.ts
+
+vitest.reverse-tools.config.ts
+
+vitest.reverse-tools.config.ts
+
+View all files
+
+## Repository files navigation
+- 
+- 
+- 
+- 
+- 
+
+# REA: Reverse Engineer Anything
+
+See a feature you like. Understand how it works, down to the binary level.
+
+Ask your coding agent about an app, a game or a website. REA lets it look inside,
+
+explain how a feature works, show the evidence, and build a version for your project.
+
+English · 简体中文 · 繁體中文 · 日本語 · 한국어 · Türkçe · Русский · Tiếng Việt · ไทย · Deutsch · Español · Français · Українська · Polski · Português (Brasil) · العربية · فارسی · Bahasa Indonesia · Italiano · Ελληνικά · മലയാളം · Roman Urdu · Română · Български · हिन्दी · Nederlands · বাংলা
+
+REA opening a real program in Hopper for an agent. The answer comes with the instructions behind it.
+
+## What REA does
+
+REA lets your coding agent inspect software locally when you have the built
+artifact or a recording. It returns evidence such as functions, module
+relationships, or network requests, along with the limits of what it examined.
+Use it through MCP or run an individual analysis from your terminal.
+
+## Get started
+
+Follow the setup guide at rea.tools. It
+walks through each step for your computer and agent, and gives you a prompt
+you can paste so your agent sets REA up for you.
+
+Never used an AI agent? Start with the
+beginner's guide. New to the
+term? Read what reverse engineering is.
+
+With Node.js installed, run this
+from a trusted folder outside the project you plan to analyze:
+
+npx rea-agents setup
+
+Choose your agent, approve the setup plan, then restart your agent. Setup
+backs up your existing configuration first. Native analysis can use Hopper,
+Ghidra, IDA or Kuna if you have one; setup can install Hopper for you after
+asking. Then try your first investigation.
+
+To update later, run npx rea-agents@latest setup again, or ask your agent to
+update REA. Get REA only from this repository, rea.tools
+or the rea-agents npm package.
+
+Setup works with the supported agents;
+other agents that support local MCP servers can use
+manual registration. The
+installation guide also covers NixOS,
+updates and troubleshooting. The Nix package includes Node.js.
+
+## Showcases
+
+Each example starts with one question to an agent. Read the case study to see
+the evidence REA returned and how the result was checked.
+
+### Dinosaur game: change how fast it runs
+
+Find the rule that makes the game speed up, then rebuild it with a speed slider.
+Play the rebuilt game
+
+### Notion: follow a copy from the page to the clipboard
+
+Trace how Notion's desktop app copies text and HTML, step by step, with the
+code at each step. Read the case study
+
+### Aegis: rebuild an Android app's login codes
+
+Find how the Aegis authenticator makes its six-digit login codes, then rebuild
+the calculation with a clock you can move. Read the case study
+
+### DX-Ball: recover a game's sound panning
+
+Recover how a brick's position sets where you hear the hit, and check the
+rebuilt C against the original in 3,205 cases.
+Read the case study ·
+Reconstruction repository
+
+### CTF: solve a flag checker
+
+Find the checks in DownUnderCTF's masked squares challenge, turn them into
+equations, and confirm the flag with the original program.
+Read the case study
+
+### TH04: recover a DOS game's bullet rings
+
+Find how the PC-98 game spaces a ring of bullets and aims it at the player.
+Read the case study ·
+Reconstruction repository
+
+See all case studies
+
+Used REA on something interesting? Share it in an
+issue or a
+pull request with the target, your
+question, and what you found.
+
+## How REA works
+
+Give your agent a specific target and question, such as which module sends a
+request. The agent selects the tools, reads their results, and decides what to
+examine next. Ask it to cite the observations it used and call out what remains
+unknown. Each CLI invocation runs one command. Save its Evidence to use it in a
+later command.
+
+## What you can analyze
+
+REA covers native binaries, JavaScript and Electron apps, websites, .NET
+assemblies, Android apps, firmware, and recorded runtime and network activity.
+See supported targets and requirements
+and the guides.
+
+Your agent can also look inside a program while it runs, for example to read its
+memory, with Frida, or with GDB or Rizin on Linux.
+
+For native decompilation, choose a provider that supports your target format
+and host OS. See choosing a deep analysis provider.
+Already use Ghidra or IDA? See use Ghidra or IDA with an AI agent.
+
+## Also in the box
+
+- A command-line tool. Run the same analysis from your terminal, for
+example npx -y rea-agents@latest analyze-javascript-application /path/to/app --json.
+See the CLI and Evidence guide.
+
+- Practice environments for agents. Build a local copy of a recorded web
+session or a Linux desktop app so an agent can practice a task and check its
+result. See Build an RL environment.
+
+## Questions
+
+Wondering whether you need Hopper, whether your app gets uploaded, or what to
+do when something breaks? The FAQ has answers, and
+you're always welcome to ask on Discord.
+
+## Documentation
+
+Start with the website's worked guides.
+For exact options, prerequisites and result contracts:
+
+- Installation and setup: agent registration, provider configuration, updates and uninstall.
+
+- Readiness and troubleshooting: diagnose one agent or analysis engine.
+
+- CLI and Evidence: commands, provider selection, snapshots, import/export and exit statuses.
+
+- MCP contracts and agent prompts: tool results, sessions and guided investigations.
+
+- Tool catalog: generated inventory of tools, providers and CLI commands.
+
+Report vulnerabilities through SECURITY.md.
+
+## Community
+
+- Discord: ask questions and share what you're investigating.
+
+- X (@reatools): releases and new showcases.
+
+- GitHub issues: report a bug or ask for a feature or file format.
+
+## Contributing
+
+We'd love your help with REA! Open an issue to
+report a bug or suggest a feature, or send a pull request
+to improve the code or docs. See CONTRIBUTING.md for
+development setup and checks, and the testing guide
+for verification lanes.
+
+Thanks to everyone using REA, reporting bugs, testing builds, and contributing fixes.
+
+## Disclaimer
+
+See DISCLAIMER.md for responsible-use guidance.
+
+The project's position on illegal or unauthorized use covers all REA versions,
+distribution channels, and platforms; each copy retains its applicable licenses.
+
+REA is for lawful research, education, interoperability, software preservation,
+and analysis of software you own or are authorized to examine.
+
+## License
+
+MIT
+
+REA-authored code is licensed under MIT. Third-party material retains its own
+licenses and copyright notices; see
+Third-party notices for the dependency inventory,
+preserved license texts, and external-tool terms.
+
+You must legally obtain and be authorized to use commercial tools, including
+IDA Pro / Hex-Rays decompilers, Hopper, and JEB, under their applicable
+licenses. REA grants no tool license, key, or activation entitlement. Trials and
+demos remain subject to vendor terms, including user, feature, automation, and
+output sharing restrictions. Cracked copies, stolen keys, unauthorized key
+sharing, and bypassing license restrictions are not authorized. This guidance
+does not amend MIT or third-party licenses.
+
+## About
+Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools
+rea.tools
+### Topics
+agent-skillsaiandroidbloodclaude-codeclicppdsh-pluginhtmljavajavascriptlinuxmcpnodejspythonreareactrusttouhoutypescript
+### Resources
+Readme
+MIT license
+### Contributing
+Contributing
+### Security policy
+Security policy
+
+Activity
+
+### Stars
+512.6k stars
+### Watchers
+1.9k watching
+### Forks
+121.6k forks
+Report repository
+
+## Releases
+
+## Used by
+
+## Contributors
+
+## Languages
+
+## 
+
+### 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+
+ You can’t perform that action at this time.

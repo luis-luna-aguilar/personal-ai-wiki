@@ -14,9 +14,11 @@ domains: [agents, coding]
 The Code — 1,000-agent swarm on one codebase (published 2026-11-26).
 
 ## Influenced pages
+- [Software built by coding agents](../../use-cases/agent-built-software.md) — quota used
 
 - [Multi-agent coordination: evidence](../../workflows/multi-agent-coordination-evidence.md) — 1,000-agent run and coordination failures
 
 ## Key claims extracted
+- The map build burned half of Karpathy's weekly Claude quota.
 
 - The swarm merged over 8,500 pull requests and sent 175,000 messages; strict merge gates beat management layers and voting.

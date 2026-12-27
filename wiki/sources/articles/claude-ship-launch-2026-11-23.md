@@ -19,6 +19,7 @@ Anthropic's launch post for Claude Ship (beta), which takes a pull request throu
 - [State of Coding](../../state-of/coding.md) — new "AI code review" section
 - [Claude Code](../../tools/claude-code.md) — `/ship` command
 - [AI PR and code review](../../workflows/ai-pr-code-review.md) — fixer/approver separation, repo approval policy, Claude Code team numbers
+- [Claude Ship](../../tools/claude-ship.md) — availability
 
 ## Key claims extracted
 - Claude Ship available in beta on 2026-11-23; reviews PRs, fixes them, and decides what is ready to merge based on per-team policies.
@@ -30,3 +31,5 @@ Anthropic's launch post for Claude Ship (beta), which takes a pull request throu
 - Claude Code team: Claude writes most of the code; merged PRs more than doubled June to September while the share reverted fell by more than 40% (Claude review being one layer of a broader process).
 - Example: a PM used Claude Tag to open a docs fix from customer feedback about the Analytics API; Code Review found nothing blocking, a docs reviewer signed off, Claude Approvals passed, and it merged the same evening.
 - Eligible Claude Enterprise organizations can claim at least $10,000 in Claude Ship credits, usable within 30 days of claiming; claim by 2027-01-15.
+- Claude Ship is available on Claude Team and Enterprise plans for GitHub repositories.
+- Code Review is generally available; PR Steward and Claude Approvals are in beta.

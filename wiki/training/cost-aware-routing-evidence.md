@@ -3,8 +3,8 @@ title: 'Cost-aware routing: evidence from practice'
 type: training
 domains: [agents, models]
 tags: [agentic]
-as_of: 2026-11-16
-sources: [thinking-machines-financial-expert-judgment-2026-07-02, superhuman-bridgewater-thinking-machines-2026-07-02, efficiencymaxxing-model-routing-2026-07, fable-unknowns-routing-2026-07, ai-cost-spike-token-budgets-2026-08-17, ainews-andrew-ng-ai-engineering-2026-08-25, every-cloning-your-coworkers-2026-08-26, cursor-agent-swarm-economics-2026-09-07, ubereng-software-factory-2026-08-28, developersopenaicom-blog-maintaining-software-gpt-6, claude-haiku-5-5-launch-2026-10-19, ainews-claude-haiku-5-5-2026-10-08, ainews-haiku-5-5-vals-cost-per-test-2026-10-08, ainews-claude-opus-5-5-launch-2026-09-23, ainews-opus-5-5-simplebench-effort-2026-09-25, claudedev-spending-your-effort-2026-09-25, ainews-gpt-6-1-sol-evals-2026-10-01, ainews-cma-flows-agent-teams-2026-10-10, reasoning-effort-economics-2026-10, every-burn-more-tokens-2026-09-17, ainews-databricks-astra-sub-budget-2026-09-17, zachlloydtweets-2115443494374539635-2026-10-28, microsoft-token-economizer-2026-12-27, mulletiq-fable-5-2-usage-limits-2026-11-14, the-register-revolut-self-hosts-coding-models-2026-11-03, minimaxir-cheap-llms-2026-10-25]
+as_of: 2026-12-11
+sources: [thinking-machines-financial-expert-judgment-2026-07-02, superhuman-bridgewater-thinking-machines-2026-07-02, efficiencymaxxing-model-routing-2026-07, fable-unknowns-routing-2026-07, ai-cost-spike-token-budgets-2026-08-17, ainews-andrew-ng-ai-engineering-2026-08-25, every-cloning-your-coworkers-2026-08-26, cursor-agent-swarm-economics-2026-09-07, ubereng-software-factory-2026-08-28, developersopenaicom-blog-maintaining-software-gpt-6, claude-haiku-5-5-launch-2026-10-19, ainews-claude-haiku-5-5-2026-10-08, ainews-haiku-5-5-vals-cost-per-test-2026-10-08, ainews-claude-opus-5-5-launch-2026-09-23, ainews-opus-5-5-simplebench-effort-2026-09-25, claudedev-spending-your-effort-2026-09-25, ainews-gpt-6-1-sol-evals-2026-10-01, ainews-cma-flows-agent-teams-2026-10-10, reasoning-effort-economics-2026-10, every-burn-more-tokens-2026-09-17, ainews-databricks-astra-sub-budget-2026-09-17, zachlloydtweets-2115443494374539635-2026-10-28, microsoft-token-economizer-2026-12-27, mulletiq-fable-5-2-usage-limits-2026-11-14, the-register-revolut-self-hosts-coding-models-2026-11-03, minimaxir-cheap-llms-2026-10-25, 2026-12-11-artificialanlys-2131207591149936657]
 ---
 
 # Cost-aware routing: evidence from practice
@@ -44,8 +44,13 @@ Evidence on routing built as infrastructure (the eval-data moat and Devin Fusion
 - **Planner/executor split (Warp, October 2026):** cost per PR from $80 to $20 with fewer reverts. Microsoft's TokenEconomizer reports 18.4–30.9% lower mean cost on SWE-Bench tasks.
 - **Subscription value (MulletIQ, one tester, 2026-11-14):** the $200 Claude plan yielded about $2,500 a week of Opus 5.5 at API prices against about $630–640 of Fable 5.2; other estimates differ.
 
+## One model, many providers
+
+Artificial Analysis found GLM-5.4 on 12 endpoints differed up to about 7x in time per task and 6x in cost per task (2026-12-11). Cache hit rate explained most of the cost gap: an endpoint caching 30% of input cost $18.53 per task against $2.97 for the cheapest, which cached almost everything.
+
 ## Recent changes
 
+- [2026-12-11] Added the GLM-5.4 provider spread.
 - [2026-11-29] Split: the "Routing as infrastructure" evidence (eval-data moat, Router Index, Databricks, Arkadium, OpenRouter/Glean, AT&T, ScaleDown, decision models, Every Agent) moved to [Routing as infrastructure: evidence from practice](routing-infrastructure-evidence.md), with its four Recent-changes entries; a pointer remains.
 - [2026-11-23] Page created, split out of [Cost-aware AI task routing](cost-aware-ai-task-routing.md)'s "Evidence from practice" section; the origin keeps the guidance, AI FinOps controls, and failure modes this evidence supports.
 - [2026-11-16] Added Warp’s planner/executor cost cut, TokenEconomizer and one tester’s Claude plan value by model.
@@ -92,3 +97,4 @@ Evidence on routing built as infrastructure (the eval-data moat and Devin Fusion
 - [MulletIQ — Claude Fable 5.2 usage limits](../sources/articles/mulletiq-fable-5-2-usage-limits-2026-11-14.md)
 - [The Register: Revolut self-hosts coding models](../sources/articles/the-register-revolut-self-hosts-coding-models-2026-11-03.md)
 - [minimaxir: Cheap LLMs](../sources/articles/minimaxir-cheap-llms-2026-10-25.md)
+- [Artificial Analysis: GLM-5.4 across providers](../sources/tweets/2026-12-11-artificialanlys-2131207591149936657.md)

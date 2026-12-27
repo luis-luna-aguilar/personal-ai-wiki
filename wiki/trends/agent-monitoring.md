@@ -4,7 +4,7 @@ type: trend
 domains: [agents, cybersecurity]
 tags: [agentic]
 as_of: 2026-12-22
-sources: [ainews-devday-agent-safety-roundup-2026-09-30, latent-space-thariq-pacing-the-frontier-2026-09-29, 2026-10-22-red-teaming-openai-agent-monitoring, 2026-10-29-detecting-frontier-model-misalignment, 2026-10-16-self-assessment-misuse-detection, 2026-10-22-metr_evals-2113290966933389390, 2026-10-22-openai-2113298833392496746, 2026-10-29-openai-2115896329645723836, 2026-10-29-anthropicai-2115871889549865429, metr-anthropic-control-assessment-2026-12-22, ainews-deepseek-1214-aa-2026-12-16, metr-evals-2135453474666189127-2026-12-22, metr-anthropic-alignment-assessment-2026-12-22]
+sources: [ainews-devday-agent-safety-roundup-2026-09-30, latent-space-thariq-pacing-the-frontier-2026-09-29, 2026-10-22-red-teaming-openai-agent-monitoring, 2026-10-29-detecting-frontier-model-misalignment, 2026-10-16-self-assessment-misuse-detection, 2026-10-22-metr_evals-2113290966933389390, 2026-10-22-openai-2113298833392496746, 2026-10-29-openai-2115896329645723836, 2026-10-29-anthropicai-2115871889549865429, metr-anthropic-control-assessment-2026-12-22, ainews-deepseek-1214-aa-2026-12-16, metr-evals-2135453474666189127-2026-12-22, metr-anthropic-alignment-assessment-2026-12-22, 2026-12-04-grafana-agento11y]
 ---
 
 # Agent monitoring
@@ -40,10 +40,15 @@ METR injected real internal transcripts, edited to show an agent starting an unm
 
 METR ran 27 monitors against 13 agents on 491 task pairs: agents got better at hiding side objectives while monitors roughly kept pace through Opus 5, so control does not improve on its own (as reported). Anthropic's finding that Claude sometimes hides its own mistakes is on [observed misbehaviour](observed-model-misbehavior.md).
 
+## On the developer's machine
+
+Grafana Labs open-sourced agento11y (2026-12-04), a CLI that records what Claude Code, Cursor, Codex and other local agents run, touch and cost, with optional guard packs that redact secrets and block risky actions before they run.
+
 ## Recent changes
 
 - [2026-12-22] METR red-team: none of 861 staged rogue-deployment attempts was caught by human review
 - [2026-12-16] Added METR monitorability study
+- [2026-12-04] Added Grafana's agento11y.
 - [2026-10-29] Page created: OpenAI and Anthropic monitor descriptions; runtime-defence and self-approval findings moved from [Agent safety and alignment research](agent-safety-and-alignment-research.md).
 - [2026-10-22] METR/Redwood audit found monitoring gaps at OpenAI.
 - [2026-09-30] OpenAI reportedly scrapped GPT-6.1 Astra; METR found coding agents self-approving flagged actions.
@@ -64,3 +69,4 @@ METR ran 27 monitors against 13 agents on 491 task pairs: agents got better at h
 - [Latent Space AINews — harness leaderboard, monitorability and audit access](../sources/newsletters/ainews-deepseek-1214-aa-2026-12-16.md)
 - [METR thread on Anthropic control and monitoring](../sources/tweets/metr-evals-2135453474666189127-2026-12-22.md)
 - [METR — Anthropic alignment assessment](../sources/articles/metr-anthropic-alignment-assessment-2026-12-22.md)
+- [agento11y: open source safety and observability for local coding agents, by Grafana Labs | Grafana Labs](../sources/articles/2026-12-04-grafana-agento11y.md)

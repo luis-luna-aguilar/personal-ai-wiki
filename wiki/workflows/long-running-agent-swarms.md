@@ -5,7 +5,7 @@ domains: [agents, coding]
 subcategory: agentic-orchestration-patterns
 tags: [agentic]
 as_of: 2026-12-16
-sources: [cursor-self-driving-codebases-2026-09-09, cursor-agent-swarm-economics-2026-09-07, cursor-scaling-long-running-coding-2026-09-09, bessoussa-gpt-6-3-astra-code-2026-12-13, chatprd-gpt-6-3-astra-2026-12-14, codex-long-running-work-docs-2026-12-27, 2026-12-16-email-vibe-shift-your-agents-need-to-get-persistent, 2026-12-27-factory-workstreams-docs, 2026-12-14-devin-outcomes-and-budgets, 2026-12-27-devin-outcomes-docs, 2026-12-27-factory-workstreams-product, 2026-12-14-cognition-2132539722706956389, 2026-12-15-factory-2132899014794490058, 2026-12-16-thecode-p-factory-drops-always-on-agent-teams]
+sources: [cursor-self-driving-codebases-2026-09-09, cursor-agent-swarm-economics-2026-09-07, cursor-scaling-long-running-coding-2026-09-09, bessoussa-gpt-6-3-astra-code-2026-12-13, chatprd-gpt-6-3-astra-2026-12-14, codex-long-running-work-docs-2026-12-27, 2026-12-16-email-vibe-shift-your-agents-need-to-get-persistent, 2026-12-27-factory-workstreams-docs, 2026-12-14-devin-outcomes-and-budgets, 2026-12-27-devin-outcomes-docs, 2026-12-27-factory-workstreams-product, 2026-12-14-cognition-2132539722706956389, 2026-12-15-factory-2132899014794490058, 2026-12-16-thecode-p-factory-drops-always-on-agent-teams, 2026-10-31-xla-correctness-tpu-workloads, 2026-11-03-omarsar0-2117613273189376072]
 ---
 
 # Long-running agent swarms
@@ -33,10 +33,15 @@ Case-study lessons from running hundreds of coding agents together for days with
 - **Accept a steady error rate over enforcing per-commit correctness.** Requiring 100% correctness before every single commit caused major serialization: a single small error (an API typo) would halt the whole system, and multiple workers would pile onto the same fix and trample each other. Allowing a small, stable, non-worsening error rate — on the trust that other agents will fix issues they encounter — kept throughput high; the tradeoff is a final "green branch" reconciliation pass before release. The same acceptance applies to merge/sync overhead: rather than architecting collisions away, let the system absorb some turbulence and converge naturally, which stays simpler to align, observe, and manage than a conflict-proof design would be. Named design principles: anti-fragile (expect and absorb individual-agent failure as scale increases probability of it), empirical over assumption-driven (adjust from observed data, not analogies to human orgs or classical distributed-systems designs), and design-for-throughput-explicitly (a stated tradeoff, not an accident). *Source: Cursor, "Towards self-driving codebases"*
 - **Pick the model per role, and expect prompts to matter most.** In the first-generation runs, GPT-5.2 held focus over extended autonomous work better than Opus 4.5, which tended to stop early and take shortcuts, and planned better than the coding-tuned GPT-5.1-Codex; Cursor moved to the model best suited to each role instead of one model for all. Those specific models are now superseded; the durable lessons are to test models per role on long runs, and that coordination quality "comes down to how we prompt the agents" more than to harness or model. The right amount of structure sat in the middle: too little and agents conflict, duplicate, and drift; too much and the system turns fragile. *Source: Cursor, "Scaling long-running autonomous coding"*
 
+## Compiler-bug swarm at Google
+
+Google verifies its XLA:TPU compiler with fuzzing plus agent swarms that write stress tests, reproduce failures and draft fixes. It has resolved more than 142 silent compiler bugs, with 103 more findings under review. The team steered agents away from easy crashes toward silent data corruption, and found that reviewer effort grew faster than the complexity of the fixes, so agent patches needed adversarial filtering before people saw them. *Source: arXiv 2611.00624 (2026-10-31)*
+
 ## Recent changes
 
 - [2026-12-16] Added steer-halfway evidence and metric-and-budget goals from Factory, Cognition and OpenAI.
 - [2026-12-14] Early GPT-6.3 Astra reports of 5 to 12 hour unattended bug hunts and cleanups.
+- [2026-11-03] Added Google's agent swarm on its TPU compiler.
 - [2026-10-19] Page created, split out of [Multi-agent coordination](multi-agent-coordination.md)'s "Coordination mechanics and case studies" section, which keeps the general patterns (Agentic MapReduce, sidekick harness, scripted subagent orchestration, Field Guide).
 - [2026-09-09] Added detail from Cursor's first swarm post, "Scaling long-running autonomous coding": the optimistic-concurrency step and its risk-aversion failure, browser and migration run sizes, model choice by role, and open problems.
 - [2026-09-09] Added Cursor's harness-evolution lessons from its predecessor browser-building research (recursive planner/subplanner/worker topology, freshness mechanisms, constraints-over-instructions and concrete-range prompting, and accept-a-steady-error-rate design principles), and extended the swarm-coordination-failures pattern with the new-VCS throughput jump (1,000 commits/hour → 1,000 commits/second) and the context-efficiency/Coase explanation for why the planner/worker split scales.
@@ -65,3 +70,5 @@ Case-study lessons from running hundreds of coding agents together for days with
 - [Cognition (@cognition) on X](../sources/tweets/2026-12-14-cognition-2132539722706956389.md)
 - [Factory (@factory) on X](../sources/tweets/2026-12-15-factory-2132899014794490058.md)
 - [Factory drops always-on agent teams](../sources/newsletters/2026-12-16-thecode-p-factory-drops-always-on-agent-teams.md)
+- [(2611.00624) XLA from the Trenches: Correctness on TPU Workloads at Scale](../sources/papers/2026-10-31-xla-correctness-tpu-workloads.md)
+- [elvis (@omarsar0): agent swarms on the TPU compiler](../sources/tweets/2026-11-03-omarsar0-2117613273189376072.md)

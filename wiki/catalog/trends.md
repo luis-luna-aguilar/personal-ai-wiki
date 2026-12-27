@@ -17,6 +17,7 @@ Things being watched that haven't solidified yet.
 - [trends/agentic-commerce](../trends/agentic-commerce.md) — personal agents as buyers ("B2A"): Stripe Link Agent Wallet spend ~80x Sep–Nov 2026, agent browser traffic 8x, ChatGPT Wallet's tokenized per-purchase approval, merchants blocking vs. writing for agents *(as_of: 2026-12-02)*
 - [trends/agents-and-saas-demand](../trends/agents-and-saas-demand.md) — whether agents erode demand for SaaS: HubSpot new customers halved at 101% NRR, Zhao's build-versus-buy line, SaaS as a team agreement, professionals building their own tools, 80/20 split of AI-built software *(as_of: 2026-11-25)*
 - [trends/agents-reshape-organizations](../trends/agents-reshape-organizations.md) — leverage moves from individual to org as autonomous agents, FDE teams, and deployment services take coordination work; the human-attention bottleneck; top-down vs bottom-up vs reorganizing around AI *(as_of: 2026-11-25)*
+- [trends/employee-built-apps](../trends/employee-built-apps.md) — governed internal platforms where employees ship agent-built apps: Uber Vibe, Block App Kit *(as_of: 2026-12-15)*
 - [trends/agent-scale-inside-labs](../trends/agent-scale-inside-labs.md) — agents per employee at Anthropic, attention bottleneck, Cursor and Linear agent shares *(as_of: 2026-12-15)*
 - [trends/ai-labor-market-effects](../trends/ai-labor-market-effects.md) — adoption, productivity, and hiring data on AI's effect on work: Stanford junior-displacement study, Anthropic 81K survey, internal employment report and 58-company customer interviews, Ramp, McKinsey, Adecco worker survey, ALE *(as_of: 2026-12-23)*
 - [trends/ai-workforce-reallocation-2035](../trends/ai-workforce-reallocation-2035.md) — McKinsey Global Institute forecast: ~11M US workers changing occupation by 2035, pathways and credential barriers *(as_of: 2026-09-29)*
@@ -93,6 +94,7 @@ Concrete applications and repeatable business/workflow use cases.
 - [use-cases/ai-assisted-healthcare-triage](../use-cases/ai-assisted-healthcare-triage.md) — AI-assisted prescription renewal and patient-side self-triage workflows where AI prepares recommendations/questions and clinicians retain judgment *(as_of: 2026-05-31)*
 - [use-cases/agent-scripted-vfx](../use-cases/agent-scripted-vfx.md) — general-purpose agents doing professional VFX by scripting Blender, Nuke and segmentation models (Afterimage test); rigid objects work, organic forms fail; SAM 3.1 pricing *(as_of: 2026-11-24)*
 - [use-cases/agent-run-commercial-production](../use-cases/agent-run-commercial-production.md) — directing an agent to produce a commercial on an AI canvas, with costs *(as_of: 2026-11-24)*
+- [use-cases/agent-built-software](../use-cases/agent-built-software.md) — what individuals and small teams have built with coding agents, with costs and caveats *(as_of: 2026-12-12)*
 
 ## Robotics
 

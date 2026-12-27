@@ -5,7 +5,7 @@ domains: [coding, agents]
 subcategory: agentic-coding-workspace
 tags: [github, closed-source, agentic]
 as_of: 2026-12-18
-sources: [github-universe-2026-2026-10-28, kdaigle-2115490644143874425-2026-10-28, artificialanlys-2115477376981508419-2026-10-28, artificialanlys-2128897423720202341-2026-12-04, artificialanlys-2133622264377847972-2026-12-17, perplexity_ai-2133618005741645871-2026-12-17, batch-384-2026-12-18, github-noodles-preview-2026-12-15]
+sources: [github-universe-2026-2026-10-28, kdaigle-2115490644143874425-2026-10-28, artificialanlys-2115477376981508419-2026-10-28, artificialanlys-2128897423720202341-2026-12-04, artificialanlys-2133622264377847972-2026-12-17, perplexity_ai-2133618005741645871-2026-12-17, batch-384-2026-12-18, github-noodles-preview-2026-12-15, 2026-11-13-gemini-hydrogen-github-copilot]
 ---
 
 # GitHub Copilot
@@ -23,6 +23,10 @@ GitHub's coding assistant and agent product across editors, a desktop app, the C
 ## Weaknesses / caveats
 
 - The "40% faster" and cost claims are GitHub's own; the index comparison depends on Artificial Analysis's version and harness settings.
+
+## Models added
+
+Gemini 4 Hydrogen has been generally available in Copilot since 2026-11-13, billed at provider list price.
 
 ## Related
 
@@ -42,3 +46,4 @@ GitHub's coding assistant and agent product across editors, a desktop app, the C
 - [Perplexity on X — coding CLI with a critic model](../sources/tweets/perplexity_ai-2133618005741645871-2026-12-17.md)
 - [The Batch issue 384](../sources/newsletters/batch-384-2026-12-18.md)
 - [GitHub Changelog — Noodles technical preview](../sources/articles/github-noodles-preview-2026-12-15.md)
+- [Gemini 4 Hydrogen in GitHub Copilot - GitHub Changelog](../sources/articles/2026-11-13-gemini-hydrogen-github-copilot.md)

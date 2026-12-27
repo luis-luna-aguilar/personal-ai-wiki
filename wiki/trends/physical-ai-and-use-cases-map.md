@@ -25,3 +25,4 @@ Navigation map for robots, self-driving and the applied use-case pages. Other mo
 - [Agent-scripted VFX](../use-cases/agent-scripted-vfx.md) — Can a coding agent do visual effects on real footage? Afterimage test, Nuke scripting, Blender, SAM 3.1 masks, rigid vs organic failures.
 - [Onboarding videos from screenshots](../use-cases/onboarding-videos-from-screenshots.md) — How do I turn app screenshots into a training video? ROFI Claude skill, tap-target highlights, teaching vs replaying.
 - [Agent-run commercial production](../use-cases/agent-run-commercial-production.md) — Can an agent make a video ad? Flora canvas over MCP, about $43, script and direction stay human.
+- [Software built by coding agents](../use-cases/agent-built-software.md) — What can one person build with agents now? HackerTube, US map game, Ambient Town, ArtCraft, PS2 in the browser, rea.

@@ -5,7 +5,7 @@ domains: [models, computer-use, agents]
 subcategory: ai-assistant
 tags: [google, closed-source]
 as_of: 2026-12-21
-sources: [gemini-browser-utility-updates, gemini-deep-research-max, ainews-2026-04-22, gemini-downloadable-files-2026-04-30, gemini-computer-use-aside-2026-06, google-io-2026-search-blog, ainews-google-io-2026, gemini-personal-agent-superhuman-2026-05, ainews-death-of-params-glm-53-2026-08-20, sundarpichai-gemini-35-transcribe-2026-08-26, ainews-argon-ga-aie-nyc-2026-10-14, google-introducing-gemini-4-carbon, google-introducing-gemini-4-hydrogen, google-introducing-gemini-4-neon, gemini-helium-launch, gemini-api-deprecations-2026-12, thecode-gemini-cloud-agents-2026-12-22, thecode-muse-glimmer-1-5-2026-12-21, gemini-live-duplex-1-launch, gemini-transcribe-1-launch, ainews-argon-removed-agy-2026-12-02, google-ai-ultra-coding-agents-2026-12-09, officiallogank-2130793015321215148-2026-12-09, _philschmid-2130793413155131898-2026-12-09, ainews-minimax-m4-vals-2026-12-10, julesagent-2115883717705261283-2026-10-29, 2026-11-17-gemini-tasks, 2026-11-19-gemini-use-your-mac, 2026-12-09-gemini-agent-expansion, 2026-12-09-gemini-agent-and-minis-workspace, 2026-12-09-whats-new-gemini-agent-cloud, 2026-12-14-new-gemini-agent-consumer, 2026-11-17-sundarpichai-2122741728247738688, 2026-12-16-geminiapp-2133238511910396355, 2026-11-05-gemini-omni-1-2-flash, 2026-11-12-deepmind-model-cards-gemini-4-hydrogen, 2026-11-12-googledeepmind-2120940338869055788, 2026-11-13-latent-p-ainews-jensen-huang-resigns-after-33-years-leading-nvidia]
+sources: [gemini-browser-utility-updates, gemini-deep-research-max, ainews-2026-04-22, gemini-downloadable-files-2026-04-30, gemini-computer-use-aside-2026-06, google-io-2026-search-blog, ainews-google-io-2026, gemini-personal-agent-superhuman-2026-05, ainews-death-of-params-glm-53-2026-08-20, sundarpichai-gemini-35-transcribe-2026-08-26, ainews-argon-ga-aie-nyc-2026-10-14, google-introducing-gemini-4-carbon, google-introducing-gemini-4-hydrogen, google-introducing-gemini-4-neon, gemini-helium-launch, gemini-api-deprecations-2026-12, thecode-gemini-cloud-agents-2026-12-22, thecode-muse-glimmer-1-5-2026-12-21, gemini-live-duplex-1-launch, gemini-transcribe-1-launch, ainews-argon-removed-agy-2026-12-02, google-ai-ultra-coding-agents-2026-12-09, officiallogank-2130793015321215148-2026-12-09, _philschmid-2130793413155131898-2026-12-09, ainews-minimax-m4-vals-2026-12-10, julesagent-2115883717705261283-2026-10-29, 2026-11-17-gemini-tasks, 2026-11-19-gemini-use-your-mac, 2026-12-09-gemini-agent-expansion, 2026-12-09-gemini-agent-and-minis-workspace, 2026-12-09-whats-new-gemini-agent-cloud, 2026-12-14-new-gemini-agent-consumer, 2026-11-17-sundarpichai-2122741728247738688, 2026-12-16-geminiapp-2133238511910396355, 2026-11-05-gemini-omni-1-2-flash, 2026-11-12-deepmind-model-cards-gemini-4-hydrogen, 2026-11-12-googledeepmind-2120940338869055788, 2026-11-13-latent-p-ainews-jensen-huang-resigns-after-33-years-leading-nvidia, 2026-10-26-_philschmid-2114773524787187804, 2026-11-23-googledevs-2124936137739542604, 2026-11-23-gemini-api-file-slicing, 2026-11-23-_philschmid-2124929125974450503, 2026-11-24-_philschmid-2125296446459056156, 2026-11-30-googleaistudio-2127481942493037009, 2026-11-30-gemini-api-docs-for-agents, 2026-11-27-_philschmid-2126312943520243885, 2026-11-27-google-gemini-demolab, 2026-11-16-_mohansolo-2122119826575646918, 2026-11-13-gemini-hydrogen-github-copilot, ainews-minimax-m4-aa-2026-12-08, 2026-12-14-coding-harness-ssd-wear-audit]
 ---
 
 # Gemini
@@ -70,6 +70,11 @@ The significance is productization: Google is putting computer-use primitives in
 - **Gemini 3.5 Transcribe (August 2026):** speech-understanding model with multi-speaker intent detection, automatic 85+ language detection, and custom vocabulary adaptation, available via the Gemini API in Google AI Studio and Gemini Enterprise
 - **AI Ultra in outside coding agents (pilot, 2026-12-09 to 2027-01-09):** Gemini 4 works in OpenCode, OpenClaw, Hermes, Amp, Pi and others on personal accounts with a separate monthly quota; before this, subscriptions worked only through Antigravity. A user remark says data may be used for training even for paying subscribers (not in Google's announcement).
 - **Jules** (Google's coding agent) is winding down and folding into Antigravity (2026-10-29).
+- **Gemini API for agents (November 2026):** a stateless Gemini API CLI for other agents to call; file slicing that loads only chosen pages, cells or timestamps; documents, audio and video as function results; Google Workspace MCP servers generally available; and API docs rebuilt for coding agents with `llms.txt` and Markdown pages.
+- **Deep-research skill (2026-11-27):** an experimental 16-line skill in `google-gemini/demolab` for Gemini 4 Neon, preferred over 90% of the time against no skill in Google's blind evals.
+- **Antigravity context and cost:** the context window for Argon, Carbon and Hydrogen doubled (2026-11-16), and SemiAnalysis measured cache misses falling from about 80% to about 40% of Neon's running cost there.
+- **Antigravity disk writes (2026-12-14):** one user measured 471 GiB written by an idle CLI session over 46 hours, and cites a GitHub report of 287 GB in 3.5 hours; restarting on 1.5.31 stopped the rewrites in that report.
+- **Hydrogen in GitHub Copilot:** generally available since 2026-11-13.
 
 ## Strengths
 
@@ -87,13 +92,13 @@ The significance is productization: Google is putting computer-use primitives in
 - [2026-12-18] Gemini Helium replaces Hydrogen; Antigravity adds /swarm.
 - [2026-12-16] Gemini Live 1 and Live Duplex 1 launched.
 - [2026-12-15] Argon deprecated: requests route to Gemini 4 Carbon.
+- [2026-12-14] Added Gemini API agent features, the deep-research skill and Antigravity context, caching and disk-write reports.
 - [2026-12-14] Free consumer Gemini agent with one continuous thread and proactive pings.
 - [2026-12-09] AI Ultra subscriptions work in outside coding agents until 2027-01-09 (pilot).
 - [2026-12-09] Gemini agent and minis for Workspace and business, able to run on Claude or OpenAI models.
 - [2026-11-18] Gemini 4 Neon launched as the midweight model at $3/$15; AA Intelligence Index v5.0 61 at xhigh, #2 Vals Index.
 - [2026-11-17] Gemini Tasks launched free in six countries.
 - [2026-11-12] Added Hydrogen launch details (since replaced by Helium).
-- [2026-11-12] Gemini 4 Hydrogen launched for every tier and Search, replacing Gemini 3.8 Flash at $1.50/$7.50; Orchestrator in Antigravity switches between Carbon and Hydrogen within a session.
 
 ## Sources
 
@@ -135,3 +140,16 @@ The significance is productization: Google is putting computer-use primitives in
 - [Gemini 4 Hydrogen](../sources/articles/2026-11-12-deepmind-model-cards-gemini-4-hydrogen.md)
 - [Google DeepMind (@GoogleDeepMind) on X](../sources/tweets/2026-11-12-googledeepmind-2120940338869055788.md)
 - [(AINews) Jensen Huang resigns after 33 years leading NVIDIA](../sources/newsletters/2026-11-13-latent-p-ainews-jensen-huang-resigns-after-33-years-leading-nvidia.md)
+- [Philipp Schmid: the Gemini API CLI](../sources/tweets/2026-10-26-_philschmid-2114773524787187804.md)
+- [Google for Developers: file slicing in the Gemini API](../sources/tweets/2026-11-23-googledevs-2124936137739542604.md)
+- [Introducing file slicing controls in the Gemini API](../sources/articles/2026-11-23-gemini-api-file-slicing.md)
+- [Philipp Schmid: multimodal function results in the Gemini API](../sources/tweets/2026-11-23-_philschmid-2124929125974450503.md)
+- [Philipp Schmid: Google Workspace MCP servers generally available](../sources/tweets/2026-11-24-_philschmid-2125296446459056156.md)
+- [Google AI Studio: Gemini API docs for agents](../sources/tweets/2026-11-30-googleaistudio-2127481942493037009.md)
+- [Rebuilding the Gemini API docs for agents - Gemini API | Google AI Studio](../sources/articles/2026-11-30-gemini-api-docs-for-agents.md)
+- [Philipp Schmid: deep research skill for Gemini 4 Neon](../sources/tweets/2026-11-27-_philschmid-2126312943520243885.md)
+- [google-gemini/demolab (GitHub)](../sources/repos/2026-11-27-google-gemini-demolab.md)
+- [Varun Mohan: larger context window in Antigravity](../sources/tweets/2026-11-16-_mohansolo-2122119826575646918.md)
+- [Gemini 4 Hydrogen in GitHub Copilot - GitHub Changelog](../sources/articles/2026-11-13-gemini-hydrogen-github-copilot.md)
+- [(AINews) Top 100 Papers of 2026 and  NeurIPS 2026 field report](../sources/newsletters/ainews-minimax-m4-aa-2026-12-08.md)
+- [carteakey: auditing coding harnesses for SSD wear](../sources/articles/2026-12-14-coding-harness-ssd-wear-audit.md)

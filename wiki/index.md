@@ -19,7 +19,8 @@ Read this file, then take one hop to a dashboard or map, then to the page. Maps 
 | Question | Go to |
 |---|---|
 | Who leads / what is best for X right now | the matching `state-of/` page below |
-| How agents are built and run: harness, loops, multi-agent, context, runtimes, protocols, coding-agent practice | [concepts/agent-design-map](concepts/agent-design-map.md) |
+| How agents are built and run: harness, loops, multi-agent, context, runtimes, protocols | [concepts/agent-design-map](concepts/agent-design-map.md) |
+| Working with coding agents: practice, review, merge approval, repository setup | [concepts/coding-agent-practice-map](concepts/coding-agent-practice-map.md) |
 | Knowledge base, memory, company brain, ontology, "second brain" and other coinages | [concepts/knowledge-architectures](concepts/knowledge-architectures.md) and its [term map](concepts/knowledge-term-map.md) |
 | Measuring models or agents, benchmarks, eval tooling | [concepts/evals-and-benchmarks-map](concepts/evals-and-benchmarks-map.md) |
 | How models work inside, interpretability, safety research, training methods | [concepts/model-research-map](concepts/model-research-map.md) |
@@ -37,7 +38,8 @@ Read this file, then take one hop to a dashboard or map, then to the page. Maps 
 
 Middle layer between this index and the pages (`hub: true`): every content page is linked from a state-of page or a map.
 
-- [concepts/agent-design-map](concepts/agent-design-map.md) — how agents are built and run: harness, loops, multi-agent patterns, context and memory, runtimes, protocols, routing, agent tooling *(as_of: 2026-12-27)*
+- [concepts/agent-design-map](concepts/agent-design-map.md) — how agents are built and run: harness, loops, multi-agent patterns, context and memory, runtimes, protocols, routing *(as_of: 2026-12-27)*
+- [concepts/coding-agent-practice-map](concepts/coding-agent-practice-map.md) — working with coding agents: practices, review, merge approval, repository setup, add-ons *(as_of: 2026-12-27)*
 - [concepts/evals-and-benchmarks-map](concepts/evals-and-benchmarks-map.md) — measuring models and agents: eval concepts and playbooks, eval/testing tools, all benchmarks by coding, agents, computer use, domain *(as_of: 2026-12-27)*
 - [concepts/model-research-map](concepts/model-research-map.md) — model research: interpretability, chain-of-thought oversight and safety, RL and weight editing, quantization, open pretraining, local and server inference, retrieval and OCR models, world models *(as_of: 2026-12-27)*
 - [trends/trends-map](trends/trends-map.md) — all trend, use-case and robotics pages by theme: economy, safety and governance, security incidents, compute and open models, science, media and voice, physical AI (through its companion map) *(as_of: 2026-12-27)*
@@ -87,13 +89,13 @@ See `wiki/sources/` — source summaries are not indexed here. Use `grep` or Glo
 
 - state-of: 13
 - models: 57
-- tools: 141
-- benchmarks: 19
-- workflows: 16
-- concepts: 56
-- trends: 49
+- tools: 143
+- benchmarks: 20
+- workflows: 17
+- concepts: 58
+- trends: 50
 - training: 28
-- use-cases: 5
+- use-cases: 6
 - robotics: 1
 
-**Total content pages: 382.**
+**Total content pages: 390.**

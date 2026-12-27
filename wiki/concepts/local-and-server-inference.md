@@ -4,7 +4,7 @@ type: concept
 domains: [models]
 tags: [open-weights]
 as_of: 2026-12-17
-sources: [2026-10-27-huggingface-agentionai-qwen3-8-flash-next-gyro-gguf, latent-p-ainews-anthropic-s1-2026-10-27, latent-ainews-anthropic-ends-coding-interviews-hunger-beats-2026-10-28, 2026-10-30-unslothai-2116156587404562491, 2026-12-14-unsloth-deepseek-v4-1-flash, latent-space-ainews-october-31-2026-10-31, 2026-11-03-github-tag-v0-33-0, 2026-11-16-github-tag-v0-34-0, 2026-11-03-vllm_project-2117767095090053475, 2026-11-18-vllm_project-2123102778885276004, 2026-11-04-latent-ehind-latent-space-kill-my-saas-jev-ai-in-2026-aiei-shanghai, latent-p-ainews-gemini-4-neon-gdm-s-opus-sol-contender-2026-11-19, 2026-11-12-vllm-2026-11-12-deepseek-v41-flash-vera-rubin, 2026-11-12-vllm_project-2121008091538092393, 2026-11-13-latent-p-ainews-jensen-huang-resigns-after-33-years-leading-nvidia, 2026-11-12-latent-p-ainews-d-day-decision-models-day, 2026-11-03-mlsys_haokang-2117749580431544558, 2026-11-10-huggingface-tencent-qwen3-8-27b-dspine-b16, latent-space-ainews-november-10-2026-11-10, 2026-11-11-unsloth-qwen3-8, 2026-11-11-danielhanchen-2120544760041730294, 2026-12-17-huggingface-nvidia-qwen4-35b-a3b-nvfp4, 2026-12-16-pluralis-decentralized-serving-of-1t-models, 2026-10-27-apple-10-apple-introduces-the-new-14-inch-macbook-pro-with-m6, 2026-10-28-thecode-p-google-s-new-model-lets-you-steer-ai-generated-worlds, 2026-10-27-opera-27-opera-doubles-down-on-local-ai-shipping-models-directly-in-its-browsers, 2026-11-10-9to5mac-10-apple-has-new-mac-app-coming-to-make-running-local-ai-models-easy, 2026-11-11-latent-p-ainews-mercor-750m-series-d-at-20b-valuation-3b-run-rate]
+sources: [2026-10-27-huggingface-agentionai-qwen3-8-flash-next-gyro-gguf, latent-p-ainews-anthropic-s1-2026-10-27, latent-ainews-anthropic-ends-coding-interviews-hunger-beats-2026-10-28, 2026-10-30-unslothai-2116156587404562491, 2026-12-14-unsloth-deepseek-v4-1-flash, latent-space-ainews-october-31-2026-10-31, 2026-11-03-github-tag-v0-33-0, 2026-11-16-github-tag-v0-34-0, 2026-11-03-vllm_project-2117767095090053475, 2026-11-18-vllm_project-2123102778885276004, 2026-11-04-latent-ehind-latent-space-kill-my-saas-jev-ai-in-2026-aiei-shanghai, latent-p-ainews-gemini-4-neon-gdm-s-opus-sol-contender-2026-11-19, 2026-11-12-vllm-2026-11-12-deepseek-v41-flash-vera-rubin, 2026-11-12-vllm_project-2121008091538092393, 2026-11-13-latent-p-ainews-jensen-huang-resigns-after-33-years-leading-nvidia, 2026-11-12-latent-p-ainews-d-day-decision-models-day, 2026-11-03-mlsys_haokang-2117749580431544558, 2026-11-10-huggingface-tencent-qwen3-8-27b-dspine-b16, latent-space-ainews-november-10-2026-11-10, 2026-11-11-unsloth-qwen3-8, 2026-11-11-danielhanchen-2120544760041730294, 2026-12-17-huggingface-nvidia-qwen4-35b-a3b-nvfp4, 2026-12-16-pluralis-decentralized-serving-of-1t-models, 2026-10-27-apple-10-apple-introduces-the-new-14-inch-macbook-pro-with-m6, 2026-10-28-thecode-p-google-s-new-model-lets-you-steer-ai-generated-worlds, 2026-10-27-opera-27-opera-doubles-down-on-local-ai-shipping-models-directly-in-its-browsers, 2026-11-10-9to5mac-10-apple-has-new-mac-app-coming-to-make-running-local-ai-models-easy, 2026-11-11-latent-p-ainews-mercor-750m-series-d-at-20b-valuation-3b-run-rate, 2026-12-16-tokenizers-1-0-release, 2026-10-27-opencode-qwen-local-setup, 2026-11-06-zdnet-local-ai-coding-test, 2026-11-04-deepseek-v4-1-flash-coder-gguf, 2026-12-05-llama-app-moe-cache, ainews-qwen4-memory-2026-12-05]
 ---
 
 # Local and server inference
@@ -15,11 +15,15 @@ Running open-weight models on your own hardware or servers: fitting large models
 
 - **Qwen3.8 Flash Next on 8GB of VRAM:** users report about 30 tok/s generation with 8GB VRAM and 32GB RAM using Gyro quants and Strata, which keeps parts on disk. Self-reported, not tested by the quant's publisher.
 - **DeepSeek V4.1 Flash on 64GB:** Unsloth GGUFs run it on 64GB of RAM plus VRAM by streaming the 110GB Engram table from SSD (1017 build in late October, 1214 build since). Unsloth says it could not reproduce a rival quant's benchmark numbers.
+- **llama.cpp MoE disk streaming:** when a mixture-of-experts model exceeds memory, hot experts stay in a GPU cache and the rest stream from SSD (2026-12-05). One user reports Qwen4-35B-A3B at 40 tok/s on an 8GB RTX 2070 Super this way.
+- **Pruned coder checkpoint:** an IST Austria GGUF of DeepSeek V4.1 Flash removes half the experts per layer, leaving 72.1 GB of transformer weights (2026-11-04).
+- **Local coding in practice:** an offline OpenCode, Ollama and Qwen3.5 9B setup handles small Python exercises. On a 128GB M4 Max, ZDNET built a simple Mac app with a free local stack but it could not reliably debug (2026-11-06).
 
 ## Server engines
 
 - **vLLM 0.33 (2026-11-03) and 0.34 (2026-11-16):** 1.5-2x decode gains on GB300 in 0.33; in 0.34 the KV cache sizes itself from free memory by default, Model Runner V2 is the only GPU runner (old logits processors must be ported) and NVFP4 decoding is up to 1.95x faster on GB200.
 - **Vera Rubin:** vLLM serves DeepSeek V4.1 Flash on Rubin NVL72 at 58x GB300 throughput at 387 tok/s per user (2.7x at peak) and reports 10.2x per chip on MiniMax M3.1 Flash. SGLang reports 576 tok/s per user.
+- **Hugging Face tokenizers 1.0 (2026-12-16):** claims up to 50x faster encoding.
 
 ## Faster decoding
 
@@ -42,6 +46,7 @@ Running open-weight models on your own hardware or servers: fitting large models
 ## Recent changes
 
 - [2026-12-17] Page created.
+- [2026-12-16] Added llama.cpp MoE streaming, local coding tests and tokenizers 1.0.
 
 ## Related
 
@@ -77,3 +82,9 @@ Running open-weight models on your own hardware or servers: fitting large models
 - [Opera doubles down on local AI, shipping models directly in its browsers](../sources/articles/2026-10-27-opera-27-opera-doubles-down-on-local-ai-shipping-models-directly-in-its-browsers.md)
 - [Apple has new Mac app coming to make running local AI models easy](../sources/articles/2026-11-10-9to5mac-10-apple-has-new-mac-app-coming-to-make-running-local-ai-models-easy.md)
 - [(AINews) Mercor $750m Series D at $20B valuation, $3B run rate](../sources/newsletters/2026-11-11-latent-p-ainews-mercor-750m-series-d-at-20b-valuation-3b-run-rate.md)
+- [huggingface/tokenizers v1.0.0 release](../sources/repos/2026-12-16-tokenizers-1-0-release.md)
+- [RittikaJ/opencode-qwen-local-setup (GitHub)](../sources/repos/2026-10-27-opencode-qwen-local-setup.md)
+- [I tried replacing Claude Code with a local AI stack that's completely free - how it went - ZDNET](../sources/articles/2026-11-06-zdnet-local-ai-coding-test.md)
+- [ISTA-DASLab DeepSeek-V4.1-Flash coder GGUF](../sources/repos/2026-11-04-deepseek-v4-1-flash-coder-gguf.md)
+- [MoE cache (RAM + disk) — llama.app](../sources/articles/2026-12-05-llama-app-moe-cache.md)
+- [AINews — Qwen4-35B-A3B local runs](../sources/newsletters/ainews-qwen4-memory-2026-12-05.md)

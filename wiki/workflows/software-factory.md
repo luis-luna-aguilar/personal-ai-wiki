@@ -5,7 +5,7 @@ domains: [agents, coding]
 subcategory: agentic-orchestration-patterns
 tags: [agentic]
 as_of: 2026-12-21
-sources: [gas-city-software-factory-2026-05, aiewf-loops-debate-2026-07-03, software-factories-fde-2026-07, aiewf-2026-five-trends-latentspace, latent-space-pr-not-welcome-2026-09-01, ubereng-software-factory-2026-08-28, composio-anti-slop-software-factory-2026-10-12, rauchg-gdp-ts-2026-10, thorstenball-how-i-work-with-agents-2026-10-25, claude-ai-native-sdlc-playbook-2026-08-21, zachlloyd-software-factory-adoption-2026-11-16, lauren-tan-all-code-is-slop-transcript-2026-11-14, gumloop-software-factory-2026-12-27, snyk-software-factory-2026-12-16]
+sources: [gas-city-software-factory-2026-05, aiewf-loops-debate-2026-07-03, software-factories-fde-2026-07, aiewf-2026-five-trends-latentspace, latent-space-pr-not-welcome-2026-09-01, ubereng-software-factory-2026-08-28, composio-anti-slop-software-factory-2026-10-12, rauchg-gdp-ts-2026-10, thorstenball-how-i-work-with-agents-2026-10-25, claude-ai-native-sdlc-playbook-2026-08-21, zachlloyd-software-factory-adoption-2026-11-16, lauren-tan-all-code-is-slop-transcript-2026-11-14, gumloop-software-factory-2026-12-27, snyk-software-factory-2026-12-16, 2026-12-17-ai-native-sdlc-how-to-start, 2026-12-09-compound-engineering-plugin, 2026-12-09-email-the-nsa-asked-ai-labs-to-please-stop, 2026-12-11-warp-open-factory-spec]
 ---
 
 # Software factory
@@ -18,6 +18,8 @@ A software factory is an agent pipeline that covers most of the software lifecyc
 
 - **Software factory loop.** Long-running agents can cover planning, design, coding, testing, review, deployment, maintenance, and feedback, while humans supervise interfaces, policies, escalation, and customer-specific workflow fit rather than editing every artifact.
 - **Dark factory / light factory.** Split agentic workflows into a **light** layer (planning, review, and human-agent interaction stay visible) and a **dark** layer (clearly defined execution runs in the background without human monitoring). As trust builds in the dark layer's output, more work moves out of the visible layer. Distinct from simple background execution: the light/dark split is a deliberate architectural boundary, not just async scheduling. *Source: Gas City workshop, Every (2026-05-19)*
+- **Agents that pick their own jobs.** Every's Kieran Klaassen runs AFG, a skill in the compound-engineering plugin: about once an hour it picks the next job in a repository (a failing build, a bug, a security fix). A per-repository contract file says which work is allowed, which checks must pass and whether a change merges itself or waits for approval. He reports 1,078 merges in five days with none needing to be undone (2026-12-09).
+- **The factory as a spec.** Warp's [Open Factory Spec](https://github.com/warpdotdev/open-factory-spec) describes agents, workflows, triggers, execution environments, governance and evaluation loops as version-controlled Markdown and YAML, independent of the infrastructure that runs them (2026-12-11).
 
 ### Stage hand-offs
 
@@ -43,20 +45,10 @@ Anthropic's AI-native SDLC playbook (also called the agentic SDLC, AI SDLC or ag
 ### Prerequisites
 
 - **Control layer before software factory.** The AI Engineer World's Fair loops debate sharpened the current constraint: loops are already useful, but the field has not settled the control layer for permissions, cost ceilings, review bottlenecks, and recovery. Treat "software factory" as a destination, not a starting architecture.
-- **Make unsafe agent code fail to compile.** Rules an agent must follow at every call site, such as running the authorization check before a sensitive write, hold up better as type and lint errors than as review comments. [gdp-ts](../tools/gdp-ts.md) has data-layer functions demand a proof, minted only by a trusted module, that the check ran on those exact values; a bundled agent skill steers coding agents toward the pattern and a lint preset blocks forged proofs. It adds about 0.3 ms of type-check time per authorized call site and almost no runtime cost. *Source: gdp-ts README (2026-10-19)*
 
-### Repository as the factory
+### Repository prerequisites
 
-- **The factory is the repository, not the agent.** Composio's product-engineering lead argues that a factory's quality lives in the repo's own machinery (CI, lint rules, types, tests), so that anyone can bring their own agent, harness, and model and still find it nearly impossible to write bad code. Without it, slop compounds: a cloud agent in a messy repo plans from the mess, implements that plan, then self-reviews its own output, and each round degrades the next. Her Composio dashboard repo, designed for agents from February 2026 and now worked on by ~50 contributors across engineering, product, and marketing, reports most changes as one-shot-able. Her layering, in order:
-  1. **Co-location.** Everything a feature needs (components, helpers, tests) lives in one folder, as with the Next.js App Router, so agents find it with little searching and reviewers see a PR's real scope. Shared `lib` and `utils` folders are banned.
-  2. **End-to-end types** (tRPC, OpenAPI), so the compiler names every place a schema change touches.
-  3. **Duplication over shared abstractions**, since generating a helper twice is cheap; the exception is global primitives (buttons, style tokens), which lint rules enforce.
-  4. **Lint rules instead of skills.** Agents ignore written instructions, and skills go stale as models change; a lint rule fails immediately, says how to fix it, and binds every contributor's agent. Composio runs 38 custom rules, including a ban on `useState`/`useEffect` without a justifying comment: "every time an agent gets something wrong, you lint it away."
-  5. **Global end-to-end tests**: Meticulous replays recorded staging and preview sessions for visual diffs; MCPJam tests MCP servers.
-  6. **Review bots last among checks**, only for bugs no deterministic check can catch, because their loop is slower and noisier than a lint rule's; a `BUGBOT.md` of house practices turns the bot into an enforced self-review on every PR.
-  7. **Fast CI**, because non-engineers work only through preview deployments, so the build is their whole loop (moving to Blacksmith cut some checks by 50-70%).
-- **Enforced rules over longer instructions.** Lauren Tan, shipping about 3,000 agent PRs a month, bans error-prone constructs with lint rules and types, cleans up outdated patterns, and merges most product code without deep human review (reverts about 0.5%). *Source: talk (2026-11-14)*
-- **Then a shared cloud agent.** Only once the repo enforces its own standards does Composio point its internal cloud agent, Zen, at it. Zen is triggered from a Slack message, a Linear issue, a Datadog alert, or a cron job, reads logs, session replays, and tickets through Composio's managed auth, and has merged 1,300+ PRs across Composio's repos since February 2026 (245 in September). *Source: Sarah (@sarahfim), Composio (2026-10-12)*
+A factory's quality lives in the repository's own machinery: co-located code, end-to-end types, lint rules and fast CI, so that any agent finds it hard to write bad code. Those patterns, including compile-time guards, are on [Agent-ready repository and CI](agent-ready-repository.md).
 
 ### Lifecycle legibility
 
@@ -74,8 +66,9 @@ Named company results (Shopify, Uber, Gumloop, Snyk) and the forward-deployed ex
 ### Adoption
 
 - **Engineers design the factory; they don't work the line.** Warp CEO Zach Lloyd argues that the harder part of rolling out a software factory is getting developers to want one, and that the name works against it: "factory" suggests an assembly line turning out identical products. His reframing for teams is that the engineer's job becomes designing the factory, which turns out bespoke software. The only part of the metaphor he keeps is the factory mindset of maximizing throughput while holding cost down and quality up.
-- **Agent setups move from personal cockpits to team-owned infrastructure.** Developers have always tuned a private toolkit, and with agents that means each person's own harness, model, skills and MCP servers, with work going public only at the PR. Lloyd argues this stops scaling once leaders care which model is spending the tokens, whether a skill lets a prompt-injected agent act as the developer, and why output varies so widely between engineers. A factory moves agent behaviour off laptops into cloud infrastructure, defined in code and owned by the team, so improvements are shared and work happens in public by default. This is the opposite bet from Composio's "Repository as the factory" above, which lets each contributor bring their own agent and puts the standards in the repo.
+- **Agent setups move from personal cockpits to team-owned infrastructure.** Developers have always tuned a private toolkit, and with agents that means each person's own harness, model, skills and MCP servers, with work going public only at the PR. Lloyd argues this stops scaling once leaders care which model is spending the tokens, whether a skill lets a prompt-injected agent act as the developer, and why output varies so widely between engineers. A factory moves agent behaviour off laptops into cloud infrastructure, defined in code and owned by the team, so improvements are shared and work happens in public by default. This is the opposite bet from Composio's [Repository as the factory](agent-ready-repository.md), which lets each contributor bring their own agent and puts the standards in the repo.
 - **Expect pushback from senior engineers, and hold the line.** The cost is lost autonomy, and engineers with finely tuned local setups may get less done at first. Lloyd's advice to engineering leaders and platform teams: acknowledge the transition friction, frame building the shared setup as an engineering problem the team solves together, and take a firm stand that shared agent infrastructure, not individual setups, is the end state. *Source: Zach Lloyd, Warp (2026-11-16)*
+- **Where to start.** Anthropic's follow-up to its playbook: agree on targets (one speed and one quality metric), find the biggest bottleneck, and fix it with one team. Run a new agent in shadow mode first, grading it on an eval set and comparing its output on live changes with the team's decisions. *Source: Anthropic (2026-12-17)*
 
 ## Failure modes
 
@@ -85,6 +78,7 @@ Named company results (Shopify, Uber, Gumloop, Snyk) and the forward-deployed ex
 
 ## Recent changes
 
+- [2026-12-21] Split the repository prerequisites to [Agent-ready repository and CI](agent-ready-repository.md); added AFG job picking, Warp's Open Factory Spec and Anthropic's starting steps.
 - [2026-11-16] Added "Adoption": Zach Lloyd's (Warp) reframing of engineers as factory designers, the move from personal agent setups to team-owned cloud agent infrastructure (contrasted with Composio's bring-your-own-agent repo), and advice on senior-engineer pushback.
 - [2026-11-14] Added Lauren Tan’s lint-and-types practice; named deployments moved to [Software factory deployments](software-factory-deployments.md).
 - [2026-10-25] Added "Lifecycle legibility" (agents see and act on logs, deploys, rollouts, flags, bug reports, and customer email through SDLC plugins; remote machines over local dev) and Thorsten Ball's dissent on the slop failure mode.
@@ -120,3 +114,7 @@ Named company results (Shopify, Uber, Gumloop, Snyk) and the forward-deployed ex
 - [Lauren Tan — All code is slop (talk transcript)](../sources/articles/lauren-tan-all-code-is-slop-transcript-2026-11-14.md)
 - [Gumloop — software factory](../sources/articles/gumloop-software-factory-2026-12-27.md)
 - [Snyk — building a software factory](../sources/articles/snyk-software-factory-2026-12-16.md)
+- [The path to an AI-native SDLC: where and how to start](../sources/articles/2026-12-17-ai-native-sdlc-how-to-start.md)
+- [EveryInc/compound-engineering-plugin (GitHub)](../sources/repos/2026-12-09-compound-engineering-plugin.md)
+- [Every: The NSA Asked AI Labs to Please Stop](../sources/newsletters/2026-12-09-email-the-nsa-asked-ai-labs-to-please-stop.md)
+- [warpdotdev/open-factory-spec (GitHub)](../sources/repos/2026-12-11-warp-open-factory-spec.md)

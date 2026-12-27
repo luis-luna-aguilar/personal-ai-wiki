@@ -20,6 +20,7 @@ Navigation map for everything the wiki tracks as a moving trend, plus the applie
 - [LLMs as commercial discovery channel](llm-as-discovery-channel.md) — Does traffic from ChatGPT or Gemini convert better than search? Adobe Analytics +54% conversion, LLM visibility as a new SEO.
 - [AI-simulated human populations](synthetic-human-simulation.md) — Can models replace focus groups and surveys? Simile AI digital twins, synthetic focus groups, Gallup/CVS customers, Hacker News persona clone at 60%.
 - [AI adoption and productivity data](ai-adoption-and-productivity.md) — Is AI raising output yet? Anthropic Economic Index, Goldman, JPMorganChase SMBs, McKinsey, Adecco, 81K survey.
+- [Employee-built apps](employee-built-apps.md) — Where do apps built by non-engineers run safely? Uber Vibe, Block App Kit, Ramp Glass, Stripe Harbor.
 
 ## Safety, governance and frontier access
 - [Agent safety and alignment research](agent-safety-and-alignment-research.md) — What are labs publishing on agent alignment? Automated alignment research, speculative reward hacking, GPT-6.1 Astra scrapped, Mythos 5 AISI assessment, embedded evaluators, Goodfire interpretability.

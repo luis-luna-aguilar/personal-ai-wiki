@@ -16,8 +16,11 @@ Official prompting guide.
 ## Influenced pages
 
 - [Claude Fable 5.2 / Mythos 5.2](../../models/claude-fable-5-2.md)
+- [Claude Fable 5.2 / Mythos 5.2](../../models/claude-fable-5-2.md) — ownership sentence
 
 ## Key claims extracted
 
 - Remove old harness rules that slow the model or make it overly cautious; tune effort; control early stops, approvals and subagents.
 - Prompting guidance for Claude Fable 5.2.
+- Recommended sentence: "This codebase is yours: what it's for and how it's built are your call, and you'll keep building on it."
+- Even with a "no drive-by refactors" rule earlier in the prompt, the model still consolidated duplicates in more than half of runs.

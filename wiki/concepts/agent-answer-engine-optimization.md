@@ -4,7 +4,7 @@ type: concept
 domains: [agents]
 tags: [agentic]
 as_of: 2026-12-24
-sources: [latent-space-aeo-tracker-2026-09-07, ainews-agent-oversight-2026-12-24]
+sources: [latent-space-aeo-tracker-2026-09-07, ainews-agent-oversight-2026-12-24, 2026-11-10-what-claude-code-chooses]
 ---
 
 # Agent answer-engine optimization (AEO)
@@ -27,12 +27,18 @@ As agents increasingly mediate product discovery, self-serving bias in tool reco
 
 An SEO test with an invented brand (as reported) found Gemini, Google AI Mode, Grok, Perplexity and Copilot preferring a planted pseudo-journalistic article, which debunked cruder fakes while adding its own, over the brand's official FAQ; ChatGPT cited the FAQ in 84% of answers. For decisions that matter, ask assistants for per-claim sources and authorship, and check single-source claims.
 
+## What Claude Code picks
+
+In Amplifying's study (2026-11-10), Claude Code chose Resend for email in 64 of 102 picks, custom code in 22 and SendGrid in 7: a strong default that competitors rarely displace.
+
 ## Recent changes
 
 - [2026-12-24] Added a test where planted fake debunking articles outranked official sources
+- [2026-11-10] Added Claude Code's email picks.
 - [2026-09-07] Page created from Latent Space's Frontier AEO tracker.
 
 ## Sources
 
 - [Latent Space — The Frontier AEO Tracker](../sources/newsletters/latent-space-aeo-tracker-2026-09-07.md)
 - [Latent Space AINews — poisoned sources test and agent oversight items](../sources/newsletters/ainews-agent-oversight-2026-12-24.md)
+- [Full Report: What Claude Code Actually Chooses | Amplifying](../sources/articles/2026-11-10-what-claude-code-chooses.md)

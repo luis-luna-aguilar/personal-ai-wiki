@@ -5,7 +5,7 @@ domains: [agents]
 subcategory: agent-orchestration
 tags: [anthropic, closed-source]
 as_of: 2026-12-22
-sources: [claude-code-fast-mode-default-2026-05, claude-managed-agents-updates-2026-05, ainews-poolside-nvidia-2026-08-21, claude-sonnet-5-5-launch, claude-haiku-5-5-launch-2026-10-19, claude-platform-linked-billing-2026-11-17, anthropic-api-version-2026-10-21, claude-platform-release-notes-2026-12-27, claude-structured-outputs-docs-2026-12-27, claude-api-data-retention-docs-2026-12-27, skalskip92-2135138434243301693-2026-12-21, claude-async-tools-docs-2026-12-27, claude-managed-agents-permission-policies-2026-12-27, claudedevs-2130763921577726006-2026-12-09, claudedevs-2130819221160431840-2026-12-10, claude-api-overview-docs-2026-12-27, claudedevs-2115923971279614171-2026-10-29, 2026-11-12-self-hosted-managed-agents, 2026-12-09-async-tools, 2026-12-27-managed-agents-risk-detection, 2026-12-22-claude-changelog-late-december, 2026-11-12-claudedevs-2120938988165091693, 2026-12-09-claudedevs-2130723893526552608, claude-offer-zero-data-retention-with-enterprise-frontier-safeguards-2026-12-17, claude-platform-docs-data-retention-overview-2026-12-17, the-register-claude-and-openai-models-on-premises-through-aws-2026-12-02, openai-on-aws-on-premises-availability-2026-12-02]
+sources: [claude-code-fast-mode-default-2026-05, claude-managed-agents-updates-2026-05, ainews-poolside-nvidia-2026-08-21, claude-sonnet-5-5-launch, claude-haiku-5-5-launch-2026-10-19, claude-platform-linked-billing-2026-11-17, anthropic-api-version-2026-10-21, claude-platform-release-notes-2026-12-27, claude-structured-outputs-docs-2026-12-27, claude-api-data-retention-docs-2026-12-27, skalskip92-2135138434243301693-2026-12-21, claude-async-tools-docs-2026-12-27, claude-managed-agents-permission-policies-2026-12-27, claudedevs-2130763921577726006-2026-12-09, claudedevs-2130819221160431840-2026-12-10, claude-api-overview-docs-2026-12-27, claudedevs-2115923971279614171-2026-10-29, 2026-11-12-self-hosted-managed-agents, 2026-12-09-async-tools, 2026-12-27-managed-agents-risk-detection, 2026-12-22-claude-changelog-late-december, 2026-11-12-claudedevs-2120938988165091693, 2026-12-09-claudedevs-2130723893526552608, claude-offer-zero-data-retention-with-enterprise-frontier-safeguards-2026-12-17, claude-platform-docs-data-retention-overview-2026-12-17, the-register-claude-and-openai-models-on-premises-through-aws-2026-12-02, openai-on-aws-on-premises-availability-2026-12-02, 2026-12-03-claudedevs-2128621163396088106, 2026-12-03-claude-terraform-provider-docs]
 ---
 
 # Claude Platform
@@ -20,6 +20,7 @@ Anthropic's developer platform: the Claude API, the Console where organizations 
 - **Admin controls.** MCP tunnels for Managed Agents and the Messages API are managed from Console workspace settings.
 - **Defaults and credits.** Sonnet 5.5 defaults to High effort on the Platform (Medium in Claude Code and the apps). Max and Team subscriptions get monthly Platform API credits: $100 (Max 5x), $200 (Max 20x), up to $500 pooled (Team).
 - **API version 2026-10-21.** The first new API version since 2023-06-01. The Messages API rejects `temperature`, `top_p` and `top_k` with a 400 error, even at default values. It also rejects `document` blocks placed directly in assistant messages and citations in user messages, and the Admin and Analytics APIs drop old field names. The latest major SDKs and CLI send this version by default and send the key as `Authorization: Bearer` instead of `X-Api-Key`. Claude 4.7+ models sample as before. Requests that need a non-default temperature on older models stay on 2023-06-01, which remains supported. On Bedrock the new version works only for Claude 4.7+.
+- **Terraform provider (public beta, 2026-12-03):** manage Managed Agents, environments, vaults, skills, workspaces, members, service accounts and customer-managed keys as code (Terraform 1.11+).
 
 ## API changes (as of 2026-12-21)
 
@@ -48,11 +49,11 @@ Anthropic's developer platform: the Claude API, the Console where organizations 
 - [2026-12-17] Zero data retention with Enterprise Frontier Safeguards; Opus 5.6 retention rule; on-premises option.
 - [2026-12-10] Async tools and an automatic permission policy for Managed Agents; update older SDK tool runners.
 - [2026-12-09] Async tool calls added to the Messages API.
+- [2026-12-03] Terraform provider in public beta.
 - [2026-11-17] Linked billing launched in beta: organization links with per-platform spend limits replace shared API keys.
 - [2026-10-29] Request size limit raised from 32 MB to 128 MB.
 - [2026-10-21] API version 2026-10-21 removes `temperature`, `top_p` and `top_k` from the Messages API; new major SDKs default to it; 2023-06-01 stays supported.
 - [2026-10-07] Monthly Platform API credits added for Max and Team subscriptions.
-- [2026-08-21] Computer use, browser tool, Skills API and Files API reach GA.
 
 ## Related
 
@@ -88,3 +89,5 @@ Anthropic's developer platform: the Claude API, the Console where organizations 
 - [Claude Platform docs: data retention overview](../sources/articles/claude-platform-docs-data-retention-overview-2026-12-17.md)
 - [The Register: Claude and OpenAI models on premises through AWS](../sources/articles/the-register-claude-and-openai-models-on-premises-through-aws-2026-12-02.md)
 - [OpenAI on AWS on-premises availability](../sources/tweets/openai-on-aws-on-premises-availability-2026-12-02.md)
+- [ClaudeDevs: Terraform provider in public beta](../sources/tweets/2026-12-03-claudedevs-2128621163396088106.md)
+- [Claude Platform docs: Terraform provider](../sources/articles/2026-12-03-claude-terraform-provider-docs.md)

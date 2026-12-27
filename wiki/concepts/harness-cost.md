@@ -4,7 +4,7 @@ type: concept
 domains: [agents, coding]
 tags: [agentic, cli]
 as_of: 2026-12-09
-sources: [arena-harnesstax-2026-09, harnesstax-2026-12-04, artificialanlys-2125069725977968935-2026-11-24, baseten-2122768212177592359-2026-11-17, nathanhabib1011-2115440923404607622-2026-10-28, omarsar0-2128860130443981000-2026-12-04, arena-2130471768548897149-2026-12-09]
+sources: [arena-harnesstax-2026-09, harnesstax-2026-12-04, artificialanlys-2125069725977968935-2026-11-24, baseten-2122768212177592359-2026-11-17, nathanhabib1011-2115440923404607622-2026-10-28, omarsar0-2128860130443981000-2026-12-04, arena-2130471768548897149-2026-12-09, 2026-07-24-scaffold-effect-coding-agents, 2026-11-27-0xlogicrw-2126264363635953768, 2026-11-19-googledevs-2123493028732207296, 2026-11-20-_philschmid-2123806623114440911, 2026-11-19-openaidevs-2123566018866151579, 2026-11-19-openai-keep-prefix-unchanged]
 ---
 
 # Harness cost
@@ -26,6 +26,14 @@ Arena's HarnessTax study (September 2026) had already measured that cost gap. Se
 
 Where success is similar, harness choice is a cost decision: measure cost per passing task on your own work, and remove tools and prompt text that go unused.
 
+## Keeping the prompt cache
+
+Changing what sits earlier in a conversation throws away cached tokens and, on newer models, reasoning.
+
+- **Append, don't edit.** With GPT-6.2 in the Responses API, editing earlier messages drops the reasoning that followed; OpenAI says to add new turns instead.
+- **Load tools late.** Gemini (preview) and DeepSeek (on deepseek-flash) can now load tool definitions on demand mid-session while keeping the cached prefix; Anthropic and OpenAI support similar mechanisms (2026-11-27).
+- **Token use varies by harness.** With two open models in three harnesses, tokens per solved task differed by 40x while pass rates stayed within 0-8 points (50 Terminal-Bench Pro tasks, July 2026).
+
 ## Related
 
 - [Harness vs model](harness-vs-model.md) - success-rate effects of the harness
@@ -34,6 +42,7 @@ Where success is similar, harness choice is a cost decision: measure cost per pa
 ## Recent changes
 
 - [2026-12-09] Page created with the HarnessTax paper and Artificial Analysis, Baseten and system-prompt figures; Arena’s HarnessTax study moved from [Harness-model co-evolution](harness-model-co-evolution.md).
+- [2026-11-27] Added cache-safe tool loading and history handling, and the Scaffold Effect token gap.
 
 ## Sources
 - [Arena — HarnessTax: How much does the harness matter for coding agents?](../sources/articles/arena-harnesstax-2026-09.md)
@@ -43,3 +52,9 @@ Where success is similar, harness choice is a cost decision: measure cost per pa
 - [nathanhabib1011 on X — harness system prompts](../sources/tweets/nathanhabib1011-2115440923404607622-2026-10-28.md)
 - [omarsar0 on X — HarnessTax summary](../sources/tweets/omarsar0-2128860130443981000-2026-12-04.md)
 - [Arena on X — harness cost](../sources/tweets/arena-2130471768548897149-2026-12-09.md)
+- [The Scaffold Effect in Coding Agents](../sources/papers/2026-07-24-scaffold-effect-coding-agents.md)
+- [0xLogicrw: DeepSeek deferred tool loading](../sources/tweets/2026-11-27-0xlogicrw-2126264363635953768.md)
+- [Google for Developers: Tool Retrieval in the Gemini API](../sources/tweets/2026-11-19-googledevs-2123493028732207296.md)
+- [Philipp Schmid: Dynamic Tool Retrieval in the Gemini API](../sources/tweets/2026-11-20-_philschmid-2123806623114440911.md)
+- [OpenAI Developers: keep conversation history unchanged](../sources/tweets/2026-11-19-openaidevs-2123566018866151579.md)
+- [Keep the prefix unchanged | OpenAI API](../sources/articles/2026-11-19-openai-keep-prefix-unchanged.md)

@@ -20,6 +20,7 @@ Recap.
 - [AI-claimed proofs of major open problems](../../trends/ai-math-claimed-proofs.md) — supporting original
 - [AI governance and policy](../../trends/ai-governance-and-policy.md)
 - [Reflection Beam](../../models/reflection-beam.md)
+- [Gemini](../../tools/gemini.md) — Neon caching in Antigravity
 
 ## Key claims extracted
 
@@ -31,3 +32,4 @@ Recap.
 - California ASSURE Act would require embedded safety auditors; a Keep Human Control of AI Act was also introduced
 - The Information reports a federal review office delayed the release of GPT 6.2 Astra and Sol by about a week
 - Reflection Beam 2 pretraining is complete: 839B total, 39B active, 30.7T tokens.
+- SemiAnalysis found cache misses fell from about 80% of Gemini 4 Neon's running cost to about 40% inside Antigravity.

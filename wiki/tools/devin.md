@@ -5,7 +5,7 @@ domains: [coding, agents, cybersecurity]
 subcategory: terminal-coding-agent
 tags: [cognition]
 as_of: 2026-12-17
-sources: [devin-auto-triage-2026-05, the-code-devin-security-2026-07-02, ainews-not-much-happened-2026-07-02, devinai-blog-agentic-map-reduce, cognitioncom-blog-devin-fusion, cognitioncom-blog-ai-productivity, the-code-spacexai-drops-grok-45-2026-07-09, ainews-devin-fusion-router-moat-2026-07-14, cognition-devin-outposts-2026-07-21, devinai-blog-introducing-devin-oncall, cognition-agent-memory-repo-2026-10, ainews-devin-dreaming-2026-10-06, devin-cloud-in-your-terminal-2026-09-21, ainews-cma-flows-agent-teams-2026-10-10, devin-dynamic-workflows-docs-2026-10, devinai-bots, cognitioncom-blog-factoring-rsa-260, cognition-swe-2-2026-09-10, cognition-local-fusion-2026-09-11, cognition-aws-sca-2026-09-15, cognition-code-scans-2026-09-16, cognition-swe-2-1, devin-neon-vs-opus-2026-12-17, 2026-12-27-factory-workstreams-docs, 2026-12-14-devin-outcomes-and-budgets, 2026-12-27-devin-outcomes-docs, 2026-12-27-factory-workstreams-product, 2026-12-14-cognition-2132539722706956389, 2026-12-15-factory-2132899014794490058, 2026-12-16-thecode-p-factory-drops-always-on-agent-teams, cognition-raises-at-78b-2026-12-03, corridor-is-joining-cognition-2026-10-28]
+sources: [devin-auto-triage-2026-05, the-code-devin-security-2026-07-02, ainews-not-much-happened-2026-07-02, devinai-blog-agentic-map-reduce, cognitioncom-blog-devin-fusion, cognitioncom-blog-ai-productivity, the-code-spacexai-drops-grok-45-2026-07-09, ainews-devin-fusion-router-moat-2026-07-14, cognition-devin-outposts-2026-07-21, devinai-blog-introducing-devin-oncall, cognition-agent-memory-repo-2026-10, ainews-devin-dreaming-2026-10-06, devin-cloud-in-your-terminal-2026-09-21, ainews-cma-flows-agent-teams-2026-10-10, devin-dynamic-workflows-docs-2026-10, devinai-bots, cognitioncom-blog-factoring-rsa-260, cognition-swe-2-2026-09-10, cognition-local-fusion-2026-09-11, cognition-aws-sca-2026-09-15, cognition-code-scans-2026-09-16, cognition-swe-2-1, devin-neon-vs-opus-2026-12-17, 2026-12-27-factory-workstreams-docs, 2026-12-14-devin-outcomes-and-budgets, 2026-12-27-devin-outcomes-docs, 2026-12-27-factory-workstreams-product, 2026-12-14-cognition-2132539722706956389, 2026-12-15-factory-2132899014794490058, 2026-12-16-thecode-p-factory-drops-always-on-agent-teams, cognition-raises-at-78b-2026-12-03, corridor-is-joining-cognition-2026-10-28, 2026-12-08-devin-opensysml, 2026-11-04-cognition-2118069614521241739, 2026-11-04-cognition-swe-2-flash, 2026-11-24-cognition-2125305349414523061, 2026-11-12-devin-new-teams-plan, 2026-11-12-cognition-2121005637371146355]
 ---
 
 # Devin
@@ -39,6 +39,11 @@ Security Swarm, Code Scans and Devin Red Teaming are on [Devin security](devin-s
 
 Since December 2026 much of Devin's work runs on [Gemini 4 Neon](../models/gemini-4-neon.md) instead of Opus, after Cognition's live test.
 
+- **SWE-2 Flash (2026-11-04):** a smaller, cheaper coding model on Inkling-Small. Cognition says it is 3x faster than SWE-2 at a fifth of the cost; it scores 24.0 on FrontierCode 2.0. Weights are not public; it runs in Devin.
+- **SWE-2.1 (2026-11-24):** successor to SWE-2, again trained on Kimi K3: 41.3 on FrontierCode 2.0 (SWE-2: 24.1) and 50.0 on Terminal-Bench 4.1. A Cyber variant is offered in Devin Security and a Lightning variant runs on Cerebras.
+- **Teams plan (2026-11-12):** Devin Desktop for every member, a Free mode on SWE-2 with 2 concurrent sessions per user, SSO, usage limits and a standard BAA.
+- **Outside case (2026-12-08):** OpenMBEE and NASA JPL built OpenSysML, a SysML v2 runtime, in 10 weeks; Devin authored 80.8% of 17,228 commits and the work exposed three bugs in the standards body's own implementation.
+
 ### Deployment: Outposts, AWS and cross-OS VMs
 
 - **Devin Outposts (July 2026):** Devin's planning/inference loop continues running in Cognition's cloud, but command execution, file edits, and repository access can now run on infrastructure the customer controls — a Mac mini, a lab GPU box, a private-network VM, or a Kubernetes cluster. Launch-partner deployment guides ship with Cloudflare (isolated edge sandbox), Daytona (sub-90ms snapshot-started sandboxes), E2B (fast configurable cloud sandboxes reaching into a private cloud), Modal (same GPU infra used for training/serving, so Devin can reproduce failures on production hardware), and Namespace (M5-powered Mac with Xcode/computer use for Apple-platform apps).
@@ -68,7 +73,6 @@ Since December 2026 much of Devin's work runs on [Gemini 4 Neon](../models/gemin
 
 Devin's parent/child structure, which [Devin Oncall](devin-oncall.md) applies to production alerts, extends into enterprise security work through Security Swarm, and Cognition has now named and documented the underlying pattern as [Agentic MapReduce](../workflows/multi-agent-coordination.md): deterministic selection guarantees whole-repo coverage, parallel bounded workers keep cost proportional to relevant code rather than repo size, and a reasoning Reduce step connects findings that isolated workers couldn't see on their own. Devin Fusion applies a different multi-model idea — [sidekick harnesses](../workflows/multi-agent-coordination.md), contrasted with the [Advisor strategy](../workflows/advisor-strategy.md) pattern by keeping both models' contexts persistently cached instead of paying a cache-miss cost per escalation. The productivity estimator is a production instance of [dollar/hours-denominated agent evals](../concepts/economic-agent-evals.md).
 
-
 ## Funding (as of 2026-12-03)
 
 Cognition raised more than $3B at a $78B valuation led by Founders Fund; its run-rate went from nearly $900M to over $1.4B since September, having crossed $1B on 2026-09-25. Corridor is joining the company.
@@ -77,6 +81,7 @@ Cognition raised more than $3B at a $78B valuation led by Founders Fund; its run
 
 - [2026-12-17] Much of Devin’s work moved from Opus to Gemini 4 Neon after a live test.
 - [2026-12-14] Devin Outcomes added (metric, baseline, budget).
+- [2026-12-08] Added the OpenSysML case, SWE-2 Flash, SWE-2.1 figures and the Teams plan.
 - [2026-12-07] Split: security products moved to [Devin security](devin-security.md), which adds Devin Red Teaming.
 - [2026-12-03] Cognition raises over $3B at $78B; Corridor joins.
 - [2026-11-24] Devin Oncall (Responders, Incidents, review agent, context layers, SREGym-Lite and customer results) split out to its own page, [Devin Oncall](devin-oncall.md).
@@ -84,7 +89,6 @@ Cognition raised more than $3B at a $78B valuation led by Founders Fund; its run
 - [2026-11-23] [Devin Bots](devin-bots.md) launched: persistent AI teammates that split a goal across parallel Devin sessions on separate VMs, reachable by text, Slack or phone; own page.
 - [2026-10-13] Devin Dynamic Workflows: deterministic Python orchestration of Devin sessions with record-and-replay resume; Devins can also spawn trees of managed Devins.
 - [2026-10-06] Devin Dreaming (overnight memory prune-and-link) launched; storage format open-sourced as Agent Memory Repo.
-- [2026-09-21] Devin Cloud in the terminal: `devin --cloud`, two-way `/handoff` between the local CLI and a cloud VM, `/open web|desktop`, `--resume`, and `devin ssh` into the agent's VM.
 
 ## Sources
 
@@ -120,3 +124,9 @@ Cognition raised more than $3B at a $78B valuation led by Founders Fund; its run
 - [Factory drops always-on agent teams](../sources/newsletters/2026-12-16-thecode-p-factory-drops-always-on-agent-teams.md)
 - [Cognition raises at $78B](../sources/articles/cognition-raises-at-78b-2026-12-03.md)
 - [Corridor is joining Cognition](../sources/articles/corridor-is-joining-cognition-2026-10-28.md)
+- [Systems engineering at a new pace with OpenMBEE, NASA JPL & Devin](../sources/articles/2026-12-08-devin-opensysml.md)
+- [Cognition: introducing SWE-2 Flash](../sources/tweets/2026-11-04-cognition-2118069614521241739.md)
+- [Introducing SWE-2 Flash | Cognition](../sources/articles/2026-11-04-cognition-swe-2-flash.md)
+- [Cognition: introducing SWE-2.1](../sources/tweets/2026-11-24-cognition-2125305349414523061.md)
+- [Devin's new Teams plan | Devin](../sources/articles/2026-11-12-devin-new-teams-plan.md)
+- [Cognition: Devin Teams upgrade](../sources/tweets/2026-11-12-cognition-2121005637371146355.md)

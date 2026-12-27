@@ -5,7 +5,7 @@ domains: [models, coding, cybersecurity, science]
 subcategory: frontier-model
 tags: [anthropic, closed-source]
 as_of: 2026-12-23
-sources: [anthropic-claude-fable-mythos-5-2, every-vibe-check-fable-5-2-2026-11-10, every-fable-5-2-verdict-2026-11-15, every-daily-driver-fable-5-2-2026-11-18, openai-introducing-gpt-6-2-astra-sol, remote-labor-index-leaderboard, prompting-claude-fable-5-2, mulletiq-fable-5-2-usage-limits-2026-11-14, 2026-11-09-artificialanlys-2119878995386982508, latent-space-ainews-november-10-2026-11-10, 2026-11-12-latent-p-ainews-d-day-decision-models-day, 2026-11-11-latent-p-ainews-mercor-750m-series-d-at-20b-valuation-3b-run-rate, 2026-11-09-claudeai-2119867114450268322, 2026-11-10-superhuman-p-fable-5-2-is-here-and-almost-agi-says-wharton-professor, 2026-11-13-arena-2121333119173468261, 2026-11-14-latent-p-ainews-the-no-ai-slop-manifesto, batch-380-2026-11-20, 2026-11-09-remotelabor, 2026-11-09-claude-27d60918d218125e7504bc7354c4b4626ec56b11-pdf]
+sources: [anthropic-claude-fable-mythos-5-2, every-vibe-check-fable-5-2-2026-11-10, every-fable-5-2-verdict-2026-11-15, every-daily-driver-fable-5-2-2026-11-18, openai-introducing-gpt-6-2-astra-sol, remote-labor-index-leaderboard, prompting-claude-fable-5-2, mulletiq-fable-5-2-usage-limits-2026-11-14, 2026-11-09-artificialanlys-2119878995386982508, latent-space-ainews-november-10-2026-11-10, 2026-11-12-latent-p-ainews-d-day-decision-models-day, 2026-11-11-latent-p-ainews-mercor-750m-series-d-at-20b-valuation-3b-run-rate, 2026-11-09-claudeai-2119867114450268322, 2026-11-10-superhuman-p-fable-5-2-is-here-and-almost-agi-says-wharton-professor, 2026-11-13-arena-2121333119173468261, 2026-11-14-latent-p-ainews-the-no-ai-slop-manifesto, batch-380-2026-11-20, 2026-11-09-remotelabor, 2026-11-09-claude-27d60918d218125e7504bc7354c4b4626ec56b11-pdf, 2026-11-10-bebuu_ai-2120080226801820156, 2026-11-30-grx_xce-2127462898645827598]
 ---
 
 # Claude Fable 5.2 / Mythos 5.2
@@ -26,6 +26,7 @@ Anthropic's top model tier, released about 2026-11-09, superseding [Claude Fable
 - Launched on paid plans with a promotion of extra usage and resets.
 - **Agent Arena (2026-11-13):** +30.48% net improvement, about 1.6x Opus 5.5 (19.51%); in sessions of 16+ turns, 93% of responses needed no correction against 85%.
 - Its cost per task is the highest of any model Artificial Analysis had priced at launch (The Batch), alongside the 41.3% Remote Labor Index result at high effort.
+- **Code ownership prompt (Anthropic guide):** told it owns the codebase ("what it's for and how it's built are your call"), the model merges duplicate code and fixes related bugs far more often than when it assumes it is a guest; one reader paraphrases the effect as about 50% of runs against under 10%.
 
 ## Weaknesses / caveats
 
@@ -35,10 +36,12 @@ Anthropic's top model tier, released about 2026-11-09, superseding [Claude Fable
 - OpenAI's GPT-6.2 launch reports [GPT-6.2 Astra](../history/models/gpt-6-2-astra.md) ahead of Fable 5.2 on Agents' Last Exam (at 5% of the cost), [Harvey LAB-AA](../benchmarks/harvey-lab.md) (more than double the pass rate) and AA-3D (1,318 vs 1,271 Elo).
 - Uses subscription limits much faster than Opus: one tester (MulletIQ, 2026-11-14) got about $630–640 a week of API value from Fable 5.2 on the $200 plan against about $2,500 of Opus 5.5; Fable has its own weekly meter, and other estimates differ.
 - Data retention (30 days) is required by default, with exceptions for eligible customers and Enterprise Frontier Safeguards in private beta; Pro and Team Standard plans cap Fable at 50% of weekly limits.
+- **Cut-off one-shot answers:** in DesignArena single-turn API calls, Fable 5.2 hit the 128K output limit 15.5% of the time (Opus 5.5: 7.4%), per a third-party measurement (2026-11-30).
 
 ## Recent changes
 
 - [2026-12-23] Remote Labor Index: 41.25%, about double earlier models; Claude Opus 5.6 leads at 52.92.
+- [2026-11-30] Added output-limit truncation and the code-ownership prompt.
 - [2026-11-20] Added launch details, data retention and Agent Arena results.
 - [2026-11-18] Every's Daily Driver: most staff run Opus 5.5 as the workhorse and Fable 5.2 for the hardest work or higher-level judgment.
 - [2026-11-15] Every's verdict: gold from six of seven testers; best for long unattended builds, slow and costly; high effort beats max for taste-dependent work.
@@ -67,3 +70,5 @@ Anthropic's top model tier, released about 2026-11-09, superseding [Claude Fable
 - [Jensen Huang’s Nvidia legacy, Claude Fable 5.2 and Anthropic’s IPO, World Labs Releases Atlas to Developers](../sources/newsletters/batch-380-2026-11-20.md)
 - [Remote Labor Index (RLI)](../sources/articles/2026-11-09-remotelabor.md)
 - [https://assets.claude.com/27d60918d218125e7504bc7354c4b4626ec56b11.pdf](../sources/papers/2026-11-09-claude-27d60918d218125e7504bc7354c4b4626ec56b11-pdf.md)
+- [bebu: the Fable 5.2 ownership sentence](../sources/tweets/2026-11-10-bebuu_ai-2120080226801820156.md)
+- [Grace Li: output-limit truncation on one-shot prompts](../sources/tweets/2026-11-30-grx_xce-2127462898645827598.md)

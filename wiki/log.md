@@ -902,3 +902,21 @@ grep "^- \[" wiki/log.md | tail -20
 - [2026-12-27] **ingest** | decision, voice, video and utility models | 4 pages updated, 0 created
 - [2026-12-27] **ingest** | frontier and mid-tier model updates (Fable 5.2, GPT-6.x, Gemini 4, Muse, Beam, M3.1, Flint, Nemotron) | 16 pages updated, 0 created
 - [2026-12-27] **ingest** | policy, infrastructure and safety notes (Model Spec, TPU 8, Heretic, ternary) | 6 pages updated, 0 created
+- [2026-12-27] **ingest** | Coding Agent Index v2.0 and v2.1 | 1 pages updated, 1 created
+- [2026-12-27] **ingest** | software factory: getting started, self-picking agents, factory specs | 1 pages updated, 0 created
+- [2026-12-27] **ingest** | agent-ready repository split from software factory | 2 pages updated, 1 created
+- [2026-12-27] **ingest** | company factory results | 2 pages updated, 0 created
+- [2026-12-27] **ingest** | Devin SWE-2 Flash, SWE-2.1, Teams and OpenSysML | 1 pages updated, 0 created
+- [2026-12-27] **ingest** | Factory, T3 Code | 2 pages updated, 2 created
+- [2026-12-27] **ingest** | Claude Code, Claude Ship, Claude Platform updates | 3 pages updated, 0 created
+- [2026-12-27] **ingest** | Gemini, Codex, Grok Build and Supabase updates | 5 pages updated, 0 created
+- [2026-12-27] **ingest** | local inference and harness cost | 4 pages updated, 0 created
+- [2026-12-27] **ingest** | code review and verification | 1 pages updated, 0 created
+- [2026-12-27] **ingest** | agent security and monitoring | 4 pages updated, 0 created
+- [2026-12-27] **ingest** | employee-built apps | 1 pages updated, 1 created
+- [2026-12-27] **ingest** | software built by coding agents | 1 pages updated, 1 created
+- [2026-12-27] **ingest** | adoption, training and formal verification | 6 pages updated, 0 created
+- [2026-12-27] **ingest** | agent runtimes and sandboxes | 1 pages updated, 0 created
+- [2026-12-27] **lint** | refactor workflows/software-factory | repository prerequisites moved to workflows/agent-ready-repository
+- [2026-12-27] **lint** | refactor concepts/agent-design-map | coding-agent practice section moved to concepts/coding-agent-practice-map; subheads added on agent-execution-runtimes
+- [2026-12-27] **lint** | refactor concepts/agent-execution-runtimes | durable and cloud-native harnesses moved to concepts/durable-agent-harnesses
