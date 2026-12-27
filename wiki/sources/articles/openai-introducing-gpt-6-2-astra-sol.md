@@ -16,7 +16,7 @@ The capture (rendered through a logged-in browser after a headless fetch hit a J
 
 ## Influenced pages
 
-- [GPT-6.2 Astra](../../models/gpt-6-2-astra.md) — new page: pricing, benchmark claims, customer reports, preparedness thresholds, alignment findings
+- [GPT-6.2 Astra](../../history/models/gpt-6-2-astra.md) — new page: pricing, benchmark claims, customer reports, preparedness thresholds, alignment findings
 - [GPT-6.2 Sol](../../models/gpt-6-2-sol.md) — new page: pricing, Ultrafast, FrontierCode 2.0, GDPval v2, LifeVal
 - [State of Models](../../state-of/models.md) — both OpenAI leader lines replaced
 - [State of Cybersecurity](../../state-of/cybersecurity.md) — GPT-6.2 offensive-capability line, Daybreak lineup

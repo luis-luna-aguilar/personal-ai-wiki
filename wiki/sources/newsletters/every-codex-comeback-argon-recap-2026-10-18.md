@@ -15,7 +15,7 @@ Story-specific page for the Argon Vibe Check summary in Every's 18 October 2026 
 
 ## Influenced pages
 
-- [Gemini 4 Argon](../../models/gemini-4-argon.md) — Every's verdict
+- [Gemini 4 Argon](../../history/models/gemini-4-argon.md) — Every's verdict
 
 ## Key claims extracted
 

@@ -14,7 +14,7 @@ domains: [models, coding]
 Free preview of Every's paywalled Opus 5.5 review by Katie Parrott; the full review was not read. The team tested coding, design, writing and consulting work and found Fable 5.1-level performance at roughly 60% less per token, with a habit of doing extra credit while missing the assignment.
 
 ## Influenced pages
-- [Claude Opus 5.5](../../models/claude-opus-5-5.md) — hands-on verdict
+- [Claude Opus 5.5](../../history/models/claude-opus-5-5.md) — hands-on verdict
 
 ## Key claims extracted
 - Kieran Klaassen replaced Fable 5.1 with Opus 5.5 as his daily driver; Mike Taylor and Tyler Nishida are reconsidering moves to Codex; Dan Shipper still prefers Codex for knowledge work and writing

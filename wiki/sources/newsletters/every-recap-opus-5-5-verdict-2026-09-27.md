@@ -13,7 +13,7 @@ domains: [models]
 Every's Sunday recap ("Opus 5.5 and Sol Split the Team") summarizes the week's Vibe Checks. This page covers the Opus 5.5 verdict only.
 
 ## Influenced pages
-- [Claude Opus 5.5](../../models/claude-opus-5-5.md) — condensed verdict and trade-offs
+- [Claude Opus 5.5](../../history/models/claude-opus-5-5.md) — condensed verdict and trade-offs
 
 ## Key claims extracted
 - Opus 5.5 matched or beat Fable 5.1 on product and design work at 60% less per token

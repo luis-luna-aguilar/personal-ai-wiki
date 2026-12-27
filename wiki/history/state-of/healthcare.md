@@ -3,3 +3,7 @@
 ## Archived from current page on 2026-11-29
 
 - [2026-04-22] Created the `healthcare` domain and added initial pages for clinical voice, medical knowledge, patient-access, and healthcare operations tools from the legacy workbook exception
+
+## Archived from current page on 2026-12-27
+
+- [2026-05-31] Doctronic prescription-renewal pilot and patient-side AI self-triage added as healthcare workflow signals.

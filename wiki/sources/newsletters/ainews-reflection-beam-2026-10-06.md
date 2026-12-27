@@ -17,7 +17,7 @@ AINews' lead story for 3–5 October 2026: Reflection announced Beam, a US-train
 
 - [Reflection Beam](../../models/reflection-beam.md) — new page
 - [Open-weight momentum broadens](../../trends/open-weight-momentum-broadens.md) — US push, Kolibri
-- [State of Models](../../state-of/models.md) — Open-weight models line
+- [State of Open-weight and Local Models](../../state-of/open-models.md) — Open-weight models line
 
 ## Key claims extracted
 

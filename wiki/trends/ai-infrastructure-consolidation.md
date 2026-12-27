@@ -3,8 +3,8 @@ title: AI infrastructure consolidation
 type: trend
 domains: [models]
 tags: [huggingface]
-as_of: 2026-08-29
-sources: [ainews-nvidia-buys-huggingface-2026-08-27, ainews-openai-shuts-off-cursor-2026-08-29]
+as_of: 2026-11-13
+sources: [ainews-nvidia-buys-huggingface-2026-08-27, ainews-openai-shuts-off-cursor-2026-08-29, llama-cpp-v1]
 ---
 
 # AI infrastructure consolidation
@@ -17,6 +17,7 @@ The trend: as the open-weight model ecosystem matures, the infrastructure it dep
 - **The incentive-alignment argument for NVIDIA specifically:** r/LocalLlama reaction (recapped by AINews) is more favorable to NVIDIA than it likely would be to a model-lab acquirer, on the theory that NVIDIA profits from GPU sales regardless of which models win, so it benefits from keeping the hub open and model-agnostic rather than steering it toward proprietary models.
 - **Governance risk to `llama.cpp`:** Hugging Face hired core `llama.cpp`/`ggml` maintainer Georgi Gerganov in February 2026, so the acquisition hands NVIDIA indirect influence over that project's direction too. Commenters specifically worry about deprioritized support for non-NVIDIA inference backends (ROCm, Vulkan).
 - **Early hedging behavior:** some threads are already discussing mirroring or torrenting important model repositories in case access policy changes, reasoning that Hugging Face's core value is mostly as the default distribution hub (weights, datasets, Spaces, community discovery) rather than unique, hard-to-replicate infrastructure.
+- **`llama.cpp` and `ggml` reached 1.0 (2026-11-13):** a stable API, 150+ architectures, and Llama desktop apps announced by Hugging Face.
 
 ## Why it matters
 
@@ -30,6 +31,7 @@ Most of the wiki's open-weight coverage (`trends/open-weight-momentum-broadens.m
 
 ## Recent changes
 
+- [2026-11-13] llama.cpp and ggml reach 1.0.
 - [2026-08-29] r/LocalLlama reaction (via AINews) surfaces governance risk to `llama.cpp` (Gerganov's February 2026 hire) and early mirroring/torrenting hedges.
 - [2026-08-27] NVIDIA's ~$13B acquisition of Hugging Face confirmed (The Information, Business Insider).
 
@@ -37,3 +39,4 @@ Most of the wiki's open-weight coverage (`trends/open-weight-momentum-broadens.m
 
 - [AINews — NVIDIA buys Hugging Face for $13B, GLM-5.3-Flash reveal](../sources/newsletters/ainews-nvidia-buys-huggingface-2026-08-27.md)
 - [AINews — OpenAI shuts off Cursor (Reddit recap: llama.cpp/Gerganov governance risk)](../sources/newsletters/ainews-openai-shuts-off-cursor-2026-08-29.md)
+- [Hugging Face — llama.cpp 1.0](../sources/articles/llama-cpp-v1.md)

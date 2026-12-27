@@ -18,7 +18,7 @@ This source cluster connects open-weight adoption momentum with model-access ris
 ## Influenced pages
 
 - [Open-weight momentum broadens](../../trends/open-weight-momentum-broadens.md) - adoption and access-risk update
-- [State of Models](../../state-of/models.md) - recent-change note
+- [State of Open-weight and Local Models](../../state-of/open-models.md) - recent-change note
 
 ## Key claims extracted
 

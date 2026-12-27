@@ -3,7 +3,8 @@ title: Model research map
 type: concept
 domains: [models]
 hub: true
-as_of: 2026-11-29
+sources: [subq-savant-launch-tweet, subq-quickstart-docs]
+as_of: 2026-12-02
 ---
 
 # Model research map
@@ -27,6 +28,7 @@ How models work inside and how they are trained, edited, compressed and overseen
 
 ## Compression and local running
 - [Quantization](quantization.md) — how to shrink a model to run locally: INT4/INT8 trade-offs, GGUF, GPTQ, AWQ, PrismML Ternary and 1-bit Bonsai.
+- **Non-transformer long context** (no page yet): Subquadratic's SubQ Savant offers a 4M-token context at $0.10/$0.50 per 1M tokens; RULER 92.6% at 4M and DeepSWE 66.4% are the seller's own numbers ([source](../sources/tweets/subq-savant-launch-tweet.md), [docs](../sources/articles/subq-quickstart-docs.md), 2026-12-02).
 
 ## World models
 - [LeWorldModel](leworldmodel.md) — LeCun's JEPA world model trained end-to-end from pixels: SIGReg against representation collapse, 15M parameters, Push-T results, 48x faster planning.

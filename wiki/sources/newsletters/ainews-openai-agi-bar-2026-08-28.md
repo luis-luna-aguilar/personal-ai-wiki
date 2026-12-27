@@ -17,7 +17,7 @@ AINews digest covering OpenAI's Astra/AGI timeline claims (Pachocki, Altman), Mi
 
 - [Automated harness optimization](../../concepts/automated-harness-optimization.md) — JIT-Agent (moved from Harness)
 - [AGI timeline claims](../../trends/agi-timeline-claims.md) — Pachocki/Astra and Altman/TIME claims
-- [GLM-5.3](../../models/glm-5-3.md) — Flash quantization/local-serving reaction
+- [GLM-5.3](../../history/models/glm-5-3.md) — Flash quantization/local-serving reaction
 - [Physical AI deployment curve](../../trends/physical-ai-deployment.md) — Microduck launch, spec, early reaction
 - [Harness (agent)](../../concepts/harness.md) — JIT-Agent
 - [Agent runtime platforms](../../concepts/agent-runtime-platforms.md) — Claude Managed Agents cookbook (moved from Harness (agent))

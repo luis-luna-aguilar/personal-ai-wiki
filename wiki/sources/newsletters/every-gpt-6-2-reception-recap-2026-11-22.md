@@ -14,7 +14,7 @@ domains: [models]
 The GPT-6.2 items in Every's 2026-11-22 Sunday recap ("Stop Telling AI How You Write—Show It"): the Vibe Check's summary ratings and the result of the live re-Vibe Check of the public release. This page covers only those items; the newsletter's other stories are separate. Every's 2026-11-18 newsletter (raw/newsletters/2026-11-18-microsofts-ceo-wants-every-company-to-own-its-own.md) announced the live re-test, citing back-and-forth about differences between the build the frontier team tested and the public release.
 
 ## Influenced pages
-- [GPT-6.2 Astra](../../models/gpt-6-2-astra.md) — ratings, grain-texture figure, live re-test result
+- [GPT-6.2 Astra](../../history/models/gpt-6-2-astra.md) — ratings, grain-texture figure, live re-test result
 - [GPT-6.2 Sol](../../models/gpt-6-2-sol.md) — ratings
 
 ## Key claims extracted

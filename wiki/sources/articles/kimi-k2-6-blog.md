@@ -24,4 +24,4 @@ Moonshot AI's official launch post for Kimi K2.6. Covers the model architecture,
 ## Influenced pages
 
 - [Kimi K2.6](../../history/models/kimi-k2-6.md) — archived model page
-- [Models](../../state-of/models.md) — added to Coding models subcategory
+- [Models](../../state-of/open-models.md) — added to Coding models subcategory

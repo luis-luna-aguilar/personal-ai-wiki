@@ -4,8 +4,8 @@ type: model
 domains: [models, coding]
 subcategory: frontier-model
 tags: [alibaba, open-weights]
-as_of: 2026-09-01
-sources: [alibaba-qwen38-preview-2026-07-20, ainews-china-policy-openweight-2026-07-21, ainews-qwen38-max-launch-2026-08-04, ainews-spacexai-grok-46-and-grok-bot-2026-08-13, ainews-memory-prices-openai-pause-2026-08-19, ainews-death-of-params-glm-53-2026-08-20, ainews-fablemythos-51-2026-09-02]
+as_of: 2026-11-16
+sources: [alibaba-qwen38-preview-2026-07-20, ainews-china-policy-openweight-2026-07-21, ainews-qwen38-max-launch-2026-08-04, ainews-spacexai-grok-46-and-grok-bot-2026-08-13, ainews-memory-prices-openai-pause-2026-08-19, ainews-death-of-params-glm-53-2026-08-20, ainews-fablemythos-51-2026-09-02, alibaba-qwen4-max-press]
 ---
 
 # Qwen 3.8
@@ -34,6 +34,8 @@ Succeeds [Qwen 3.7](qwen-3-7.md) as Alibaba's flagship, moving from preview to a
 - Active-parameter count (~95B) and some benchmark framing come from third-party summaries (ZhihuFrontier), not Alibaba's own spec sheet
 - The license-restriction claim comes from a single X post (@ostrisai) reacting to the terms; no clarifying statement from Alibaba appears in the source coverage
 
+Alibaba's later closed flagship is [Qwen4-Max](qwen4-max.md).
+
 ## Recent changes
 
 - [2026-09-01] Qwen3.8-Max-0902 refresh debuts #1 on Arena's Code Arena: WebDev (1691), ahead of Claude Opus 5 Max and Kimi K3 Max.
@@ -49,3 +51,4 @@ Succeeds [Qwen 3.7](qwen-3-7.md) as Alibaba's flagship, moving from preview to a
 - [AINews — Open-weight competition, Chinese model policy, geopolitics of AI](../sources/newsletters/ainews-china-policy-openweight-2026-07-21.md)
 - [AINews — Qwen 3.8 Max (2.4T) and 27B ship](../sources/newsletters/ainews-qwen38-max-launch-2026-08-04.md)
 - [AINews — SpaceXAI Grok 4.6 and Grok Bot (Qwen3.8-Max open weights)](../sources/newsletters/ainews-spacexai-grok-46-and-grok-bot-2026-08-13.md)
+- [Alibaba — Qwen4-Max](../sources/articles/alibaba-qwen4-max-press.md)

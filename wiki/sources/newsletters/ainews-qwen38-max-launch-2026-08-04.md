@@ -16,7 +16,7 @@ AINews recap of Alibaba's Qwen3.8-Max full launch: 2.4T total / ~95B active para
 ## Influenced pages
 
 - [models/qwen-3-8](../../models/qwen-3-8.md) — full-launch update: real benchmarks, pricing, Qwen3.8-27B sibling, licensing caveat
-- [state-of/models](../../state-of/models.md) — added to Open-weight models subcategory
+- [state-of/models](../../state-of/open-models.md) — added to Open-weight models subcategory
 - [trends/open-weight-momentum-broadens](../../trends/open-weight-momentum-broadens.md) — Current-signal bullet updated from preview to full launch; licensing-restriction pattern noted
 
 ## Key claims extracted

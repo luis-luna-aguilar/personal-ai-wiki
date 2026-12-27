@@ -1,7 +1,7 @@
 ---
 title: Wiki Index
 type: index
-as_of: 2026-12-24
+as_of: 2026-12-27
 ---
 
 # Wiki Index
@@ -37,9 +37,9 @@ Read this file, then take one hop to a dashboard or map, then to the page. Maps 
 
 Middle layer between this index and the pages (`hub: true`): every content page is linked from a state-of page or a map.
 
-- [concepts/agent-design-map](concepts/agent-design-map.md) — how agents are built and run: harness, loops, multi-agent patterns, context and memory, runtimes, protocols, routing, agent tooling *(as_of: 2026-11-29)*
-- [concepts/evals-and-benchmarks-map](concepts/evals-and-benchmarks-map.md) — measuring models and agents: eval concepts and playbooks, eval/testing tools, all benchmarks by coding, agents, computer use, domain *(as_of: 2026-11-25)*
-- [concepts/model-research-map](concepts/model-research-map.md) — model research: interpretability, chain-of-thought oversight and safety, RL and weight editing, quantization, world models *(as_of: 2026-11-29)*
+- [concepts/agent-design-map](concepts/agent-design-map.md) — how agents are built and run: harness, loops, multi-agent patterns, context and memory, runtimes, protocols, routing, agent tooling *(as_of: 2026-12-27)*
+- [concepts/evals-and-benchmarks-map](concepts/evals-and-benchmarks-map.md) — measuring models and agents: eval concepts and playbooks, eval/testing tools, all benchmarks by coding, agents, computer use, domain *(as_of: 2026-12-23)*
+- [concepts/model-research-map](concepts/model-research-map.md) — model research: interpretability, chain-of-thought oversight and safety, RL and weight editing, quantization, world models *(as_of: 2026-12-02)*
 - [trends/trends-map](trends/trends-map.md) — all trend, use-case and robotics pages by theme: economy, safety and governance, security incidents, compute and open models, science, media and voice, physical AI *(as_of: 2026-11-29)*
 - [training/training-map](training/training-map.md) — all training pages by audience: leaders, engineering, chat users, delegation, evals and review, cost routing, hiring *(as_of: 2026-11-29)*
 
@@ -47,17 +47,18 @@ Middle layer between this index and the pages (`hub: true`): every content page 
 
 Read-me-first dashboards per domain.
 
-- [state-of/coding](state-of/coding.md) — current state of AI coding tools and workflows *(as_of: 2026-12-10)*
-- [state-of/models](state-of/models.md) — current state of foundation models *(as_of: 2026-11-24)*
+- [state-of/coding](state-of/coding.md) — current state of AI coding tools and workflows *(as_of: 2026-12-21)*
+- [state-of/models](state-of/models.md) — current state of foundation models: frontier, small and fast, image, utility, domain and decision models *(as_of: 2026-12-23)*
+- [state-of/open-models](state-of/open-models.md) — open-weight, local and coding-tier models and architecture experiments (Kimi, GLM, DeepSeek, Qwen, Mistral) *(as_of: 2026-12-24)*
 - [state-of/agents](state-of/agents.md) — current state of agentic systems and tool use *(as_of: 2026-11-24)*
 - [state-of/legal](state-of/legal.md) — current state of AI in legal practice *(as_of: 2026-11-23)*
 - [state-of/computer-use](state-of/computer-use.md) — current state of AI computer-use agents and agent-readable web infrastructure *(as_of: 2026-11-24)*
 - [state-of/finance](state-of/finance.md) — current state of AI in finance *(as_of: 2026-11-23)*
 - [state-of/science](state-of/science.md) — current state of AI in scientific research *(as_of: 2026-10-27)*
-- [state-of/creative](state-of/creative.md) — current state of AI creative tools across video, image generation, image editing, avatar, slides, UI generation, real-time world models, open models, AI music, and creative-agent caveats *(as_of: 2026-10-21)*
-- [state-of/healthcare](state-of/healthcare.md) — current state of AI in healthcare workflows, medical knowledge, patient operations, and patient-side AI investigation *(as_of: 2026-11-24)*
-- [state-of/cybersecurity](state-of/cybersecurity.md) — current state of AI applied to cybersecurity: attack surfaces, AI-enabled threat actors, vulnerability detection (incl. attack-surface reduction), frontier model capability, trusted defensive access and coordinated disclosure (PHP2Shell / Patch the Planet); agent incidents and supply-chain attacks on their own pages *(as_of: 2026-11-23)*
-- [state-of/voice](state-of/voice.md) — current state of AI voice and real-time interaction tools: voice-agent platforms (Cartesia Managed Agents leads), speech-to-speech, TTS, speech-to-text (Voxtral 3, Grok Voice Transcribe 2.0), and audio understanding/decision leaders *(as_of: 2026-11-08)*
+- [state-of/creative](state-of/creative.md) — current state of AI creative tools across video, image generation, image editing, avatar, slides, UI generation, real-time world models, open models, AI music, and creative-agent caveats *(as_of: 2026-12-18)*
+- [state-of/healthcare](state-of/healthcare.md) — current state of AI in healthcare workflows, medical knowledge, patient operations, and patient-side AI investigation *(as_of: 2026-12-03)*
+- [state-of/cybersecurity](state-of/cybersecurity.md) — current state of AI applied to cybersecurity: attack surfaces, AI-enabled threat actors, vulnerability detection (incl. attack-surface reduction), frontier model capability, trusted defensive access and coordinated disclosure (PHP2Shell / Patch the Planet); agent incidents and supply-chain attacks on their own pages *(as_of: 2026-12-21)*
+- [state-of/voice](state-of/voice.md) — current state of AI voice and real-time interaction tools: voice-agent platforms (Gemini Live Duplex leads speech-to-speech), speech-to-speech, TTS, speech-to-text (Voxtral 3, Grok Voice Transcribe 2.0), and audio understanding/decision leaders *(as_of: 2026-12-18)*
 
 ## Catalog
 
@@ -80,10 +81,10 @@ See `wiki/sources/` — source summaries are not indexed here. Use `grep` or Glo
 
 ## Page count
 
-- state-of: 11
-- models: 51
-- tools: 131
-- benchmarks: 16
+- state-of: 12
+- models: 56
+- tools: 132
+- benchmarks: 17
 - workflows: 12
 - concepts: 47
 - trends: 33
@@ -91,4 +92,4 @@ See `wiki/sources/` — source summaries are not indexed here. Use `grep` or Glo
 - use-cases: 5
 - robotics: 1
 
-**Total content pages: 333.**
+**Total content pages: 341.**

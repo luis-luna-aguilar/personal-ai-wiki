@@ -17,7 +17,7 @@ OpenAI's announcement of the updated Astra for Law, its legal configuration of G
 
 - [Astra for Law](../../tools/astra-for-law.md) — access, index, LAB-AA, Harvey LAB and Vals figures; caveats revised
 - [State of Legal](../../state-of/legal.md) — Astra for Law leader line
-- [GPT-6.2 Astra](../../models/gpt-6-2-astra.md) — LAB-AA score (15.0%)
+- [GPT-6.2 Astra](../../history/models/gpt-6-2-astra.md) — LAB-AA score (15.0%)
 - [Harvey LAB](../../benchmarks/harvey-lab.md) — LAB-AA v1.1 leaderboard, hallucination rates, Harvey's own LAB figures
 
 ## Key claims extracted

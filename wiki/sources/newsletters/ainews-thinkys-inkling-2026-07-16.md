@@ -15,7 +15,7 @@ Thinking Machines Lab released Inkling, its first flagship model: a 975B-total/4
 ## Influenced pages
 
 - [Inkling](../../models/inkling.md) — new page
-- [State of Models](../../state-of/models.md) — new Open-weight models line
+- [State of Open-weight and Local Models](../../state-of/open-models.md) — new Open-weight models line
 - [Open-weight momentum broadens](../../trends/open-weight-momentum-broadens.md) — new Current-signal bullet
 
 ## Key claims extracted

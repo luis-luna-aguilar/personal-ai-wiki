@@ -4,58 +4,30 @@ type: tool
 domains: [models, computer-use, agents]
 subcategory: ai-assistant
 tags: [google, closed-source]
-as_of: 2026-11-18
-sources: [gemini-browser-utility-updates, gemini-deep-research-max, ainews-2026-04-22, google-cloud-next-2026, gemini-downloadable-files-2026-04-30, gemini-computer-use-aside-2026-06, gemini-managed-agents-2026-07, google-io-2026-search-blog, ainews-google-io-2026, gemini-personal-agent-superhuman-2026-05, ainews-death-of-params-glm-53-2026-08-20, sundarpichai-gemini-35-transcribe-2026-08-26, ainews-argon-ga-aie-nyc-2026-10-14, google-introducing-gemini-4-carbon, google-introducing-gemini-4-hydrogen, google-introducing-gemini-4-neon]
+as_of: 2026-12-21
+sources: [gemini-browser-utility-updates, gemini-deep-research-max, ainews-2026-04-22, gemini-downloadable-files-2026-04-30, gemini-computer-use-aside-2026-06, google-io-2026-search-blog, ainews-google-io-2026, gemini-personal-agent-superhuman-2026-05, ainews-death-of-params-glm-53-2026-08-20, sundarpichai-gemini-35-transcribe-2026-08-26, ainews-argon-ga-aie-nyc-2026-10-14, google-introducing-gemini-4-carbon, google-introducing-gemini-4-hydrogen, google-introducing-gemini-4-neon, gemini-helium-launch, gemini-api-deprecations-2026-12, thecode-gemini-cloud-agents-2026-12-22, thecode-muse-glimmer-1-5-2026-12-21, gemini-live-duplex-1-launch, gemini-transcribe-1-launch, ainews-argon-removed-agy-2026-12-02]
 ---
 
 # Gemini
 
 Google's AI assistant product, built on the Gemini model family. Combines conversational AI, search, productivity features, and increasingly agentic research and workflow utilities across browser, desktop, API, and media-generation surfaces.
 
-## Current status (as of 2026-11-18)
+## Current status (as of 2026-12-21)
 
-### Gemini 4 lineup (as of 2026-11-18)
+### Gemini 4 lineup (as of 2026-12-21)
 
 Google shipped four Gemini 4 models in about five weeks, now sold as tiers:
 
 - [Gemini 4 Carbon](../models/gemini-4-carbon.md) (announced 2026-10-28) — strongest model, for long-horizon engineering and cyber defense; defenders first through the Fairwind Program
-- [Gemini 4 Argon](../models/gemini-4-argon.md) (GA 2026-10-13) — still offered as a frontier model beside Carbon
+- [Gemini 4 Argon](../history/models/gemini-4-argon.md) (GA 2026-10-13) — deprecated 2026-12-01; since 2026-12-15 it routes to Carbon
 - [Gemini 4 Neon](../models/gemini-4-neon.md) (2026-11-18) — midweight at $3/$15, aimed at complex, high-frequency work
-- **Gemini 4 Hydrogen** (2026-11-12) — fast everyday model for all tiers, including free users, Gemini for business, the Gemini app and Search; replaces Gemini 3.8 Flash at $1.50/$7.50 flat across its 1M-token context, with up to 1M output tokens. Google reports AA Intelligence Index v5.0 51 at high and 54 at xhigh (Argon 50), Terminal-Bench 4.1 57% (3.8 Flash 18.2%), 2.5x faster task completion than 3.8 Flash, and 5x fewer fabricated claims; four thinking levels (low, medium, high default, xhigh)
+- **Gemini Helium** (2026-12-18) — the fast, cheap tier, replacing Hydrogen (2026-11-12) at $1.50/$7.50 with a 95% cache discount; 1M context, 64K output by default (up to 1M with long decode), five thinking levels. AA Intelligence Index v5.1 55 at xhigh, tying Claude Opus 5.5 max at $3.80 vs $11.99 per task, with over 40% fewer output tokens than Hydrogen; higher hallucination rate than Hydrogen, rising at lower effort. Approved Fairwind accounts get it for cyber work
 
-**Orchestrator in Antigravity** (2026-11-12) switches between models such as Carbon and Hydrogen inside one session: on Terminal-Bench 4.0 it came close to Carbon's success rate using 24% less quota and finishing 19% faster. For parallel work Carbon or Neon coordinates while Hydrogen runs worker and verifier agents. Argon's GA brought the Antigravity coding interface to the Gemini macOS app and 40+ connected apps.
+**Antigravity** (December 2026): `/swarm` fans out many Helium workers across a codebase, and cloud remote agents are open to all developers. **Orchestrator in Antigravity** (2026-11-12) switches between models such as Carbon and Hydrogen inside one session: on Terminal-Bench 4.0 it came close to Carbon's success rate using 24% less quota and finishing 19% faster. For parallel work Carbon or Neon coordinates while the fast tier (now Helium) runs worker and verifier agents. Argon's GA brought the Antigravity coding interface to the Gemini macOS app and 40+ connected apps.
 
-### Gemini Enterprise Agent Platform (Cloud Next '26)
+Enterprise agent building, runtime and governance, and the hosted agents in the Gemini API, are on [Gemini Enterprise Agent Platform](gemini-enterprise-agent-platform.md).
 
-Google is now using Gemini as the umbrella brand over both assistant and enterprise agent surfaces. On the enterprise side, Gemini Enterprise Agent Platform replaces Vertex AI as the unified platform for building, scaling, governing, and optimizing agents.
-
-*Build:*
-- Agent Studio: low-code environment for building agents, with export to ADK for full-code customization
-- Model Garden: 200+ models including Gemini 3.1 Pro, Gemini 3.1 Flash Image, Gemma 4, and Lyria 3
-- Agent Garden: pre-built templates for code modernization, financial analysis, invoice processing, economic research, and more
-- Agent Simulation: synthetic pre-ship testing with automatic scoring on task success and safety
-- Workspace Intelligence GA: semantic layer over Docs, Sheets, Gmail, and Meet for agents
-- Knowledge Catalog: Google's enterprise context layer for agent grounding
-- Gemini Embedding 2 GA: unified embeddings across text, image, video, audio, and documents
-
-*Scale:*
-- Agent Runtime: sub-second cold starts with support for multi-day agent workflows
-- Agent Memory Bank: long-term memory layer with Memory Profiles and custom session IDs that map to internal systems like CRMs
-- Agent Sandbox: hardened environment for model-generated code execution and browser-based computer use
-- Bidirectional streaming over WebSocket for low-latency audio/video agent interactions
-
-*Govern and optimize:*
-- Agent Identity, Agent Registry, and Agent Gateway position Google as a full enterprise control-plane vendor, not only a model provider
-- Agent Anomaly Detection and Agent Threat Detection extend governance into runtime monitoring
-- Agent Evaluation and Agent Optimizer bring live-traffic autorating, observability, and instruction refinement into the platform
-- AP2 (Agent Payment Protocol) adds trusted payment flows to the stack
-
-**Production deployments:**
-- Comcast Xfinity: multi-agent customer support on ADK + Agent Runtime
-- L'Oréal: MCP-connected multi-LLM agent stack tied to operational systems
-- PayPal: AP2 payment flows
-- Color Health: screening eligibility and appointment scheduling
-- Payhawk: Financial Controller Agent with Memory Bank; 50%+ faster expense submission
+**Voice (December 2026):** Gemini 4 Live and Live Translate (2026-12-02), then **Gemini Live 1** and **Live Duplex 1** (2026-12-16), which lead or place third on Artificial Analysis's speech-to-speech index; details on [State of Voice](../state-of/voice.md). **Gemini Transcribe 1** (2026-12-10) handles 8-hour files in 93 languages with speaker labels.
 
 ### Downloadable file generation (as of 2026-04-30)
 
@@ -79,10 +51,6 @@ Gemini 3.5 Flash now has computer use as a built-in developer capability across 
 
 The significance is productization: Google is putting computer-use primitives into a mainstream Gemini model/API path rather than leaving them as a separate demo or bespoke agent environment.
 
-### Managed agents in Gemini API (as of 2026-07-08)
-
-Google added hosted-agent primitives to the Gemini API: MCP support for direct access to internal tools and databases, background execution for long-running tasks, custom function calling, and credential refresh across interactions. AINews also describes the Gemini Interactions API as GA and the new default interface for Gemini models and agents, combining models, agents, async execution, tool support, multimodal generation, and managed execution surfaces.
-
 ### Other surfaces and recent capability additions
 
 - Deep Research and Deep Research Max available via the Gemini API — see [Gemini Deep Research](gemini-deep-research.md) for capabilities and benchmarks; see [Deep Research (concept)](../concepts/deep-research.md) for the category
@@ -99,32 +67,29 @@ Google added hosted-agent primitives to the Gemini API: MCP support for direct a
 
 ## Weaknesses / caveats
 
-- Gemini is increasingly a brand spanning multiple distinct products; the current page now mixes assistant, research, API, and enterprise-platform layers more than is ideal
+- Gemini is increasingly a brand spanning multiple distinct products; assistant, research, API and enterprise layers are separate surfaces
 - Deep Research Max benchmark and quality claims here come from Google's own launch post
-- Current page likely needs to split later into separate Gemini assistant, enterprise platform, and developer surfaces once source coverage is deeper
 
 ## Recent changes
 
+- [2026-12-18] Gemini Helium replaces Hydrogen; Antigravity adds /swarm.
+- [2026-12-16] Gemini Live 1 and Live Duplex 1 launched.
+- [2026-12-15] Argon deprecated: requests route to Gemini 4 Carbon.
 - [2026-11-18] Gemini 4 Neon launched as the midweight model at $3/$15; AA Intelligence Index v5.0 61 at xhigh, #2 Vals Index.
 - [2026-11-12] Gemini 4 Hydrogen launched for every tier and Search, replacing Gemini 3.8 Flash at $1.50/$7.50; Orchestrator in Antigravity switches between Carbon and Hydrogen within a session.
 - [2026-10-28] Gemini 4 Carbon announced as Google's strongest model; Fairwind defenders first, at Argon's $2/$10 introductory price.
 - [2026-10-13] Gemini 4 Argon GA across the API, app, AI Mode, AI Studio and Antigravity; Antigravity coding interface coming to the macOS app; 40+ connected apps.
 - [2026-08-26] Gemini 3.5 Transcribe launched: multi-speaker intent detection, 85+ languages auto-detected, custom vocabulary adaptation for specialized jargon; available via the Gemini API in Google AI Studio and Gemini Enterprise.
 - [2026-08-20] Gemini 3.7 Flash posts strong cost-adjusted benchmarks: 84.6% ARC-AGI-2 at $0.25/task, 95.5% ARC-AGI-1 at $0.12/task, #1 on AA-AnalystAgent at $0.54/task average.
-- [2026-07-08] Gemini API managed agents add MCP support, background execution, custom function calling, and credential refresh; AINews frames Interactions API as Google's default stateful interface for models and agents.
 - [2026-06-25] Gemini 3.5 Flash adds built-in computer use for browser, desktop, and mobile with sensitive-action confirmations and prompt-injection shutdown behavior.
-- [2026-05-19] Google I/O 2026: Gemini 3.5 Flash GA as the new AI Mode default (per AINews: Terminal-Bench 2.1 76.2%; AA flags Intelligence Index 55 but 5.5x costlier than Gemini 3 Flash), Antigravity 2.0 (desktop/CLI/SDK multi-agent coding orchestration), Gemini Spark (24/7 personal background agent on cloud VMs), and a Search AI-Mode redesign with generative UI, mini-apps, and persistent information agents.
-- [2026-04-30] Downloadable file generation from chat: Google/Microsoft Office formats, PDF, CSV, LaTeX, TXT, RTF, Markdown — positions Gemini as an artifact-producing workplace assistant, not only conversational AI
 
 ## Sources
 
 - [Gemini browser and utility updates](../sources/newsletters/gemini-browser-utility-updates.md)
 - [Gemini Deep Research and Deep Research Max launch](../sources/articles/gemini-deep-research-max.md)
 - [AINews — 2026-04-22 (GPT-Image-2, Hermes, Deep Research Max)](../sources/newsletters/ainews-2026-04-22.md)
-- [Google Cloud Next 2026 — TPU v8 and Gemini Enterprise Agent Platform](../sources/articles/google-cloud-next-2026.md)
 - [Gemini downloadable file generation](../sources/newsletters/gemini-downloadable-files-2026-04-30.md)
 - [Gemini computer use and Aside agentic browser](../sources/newsletters/gemini-computer-use-aside-2026-06.md)
-- [Gemini managed agents in the API](../sources/newsletters/gemini-managed-agents-2026-07.md)
 - [Google I/O 2026 — AI agents and more (Search blog)](../sources/articles/google-io-2026-search-blog.md)
 - [AINews — Google I/O 2026: Gemini 3.5 Flash, Omni, Spark, Antigravity](../sources/newsletters/ainews-google-io-2026.md)
 - [Superhuman — Gemini becomes your personal agent](../sources/newsletters/gemini-personal-agent-superhuman-2026-05.md)
@@ -134,3 +99,10 @@ Google added hosted-agent primitives to the Gemini API: MCP support for direct a
 - [Google — Introducing Gemini 4 Carbon](../sources/articles/google-introducing-gemini-4-carbon.md)
 - [Google — Introducing Gemini 4 Hydrogen](../sources/articles/google-introducing-gemini-4-hydrogen.md)
 - [Google — Introducing Gemini 4 Neon](../sources/articles/google-introducing-gemini-4-neon.md)
+- [Google — Introducing Gemini Helium](../sources/articles/gemini-helium-launch.md)
+- [Google — Gemini API deprecations](../sources/articles/gemini-api-deprecations-2026-12.md)
+- [The Code — Opus 5.6 launch, Helium /swarm](../sources/newsletters/thecode-gemini-cloud-agents-2026-12-22.md)
+- [The Code — cloud coding agents, Muse Glimmer 1.5](../sources/newsletters/thecode-muse-glimmer-1-5-2026-12-21.md)
+- [Google — Gemini Live 1 and Live Duplex 1](../sources/articles/gemini-live-duplex-1-launch.md)
+- [Google — Gemini Transcribe 1](../sources/articles/gemini-transcribe-1-launch.md)
+- [AINews — Amazon Ergo; Argon leaves Antigravity](../sources/newsletters/ainews-argon-removed-agy-2026-12-02.md)

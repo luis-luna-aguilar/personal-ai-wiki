@@ -13,7 +13,7 @@ domains: [models, coding]
 Items in the 2026-09-25 issue on Claude Opus 5.5: a SimpleBench lead, a vision ranking, a reasoning-effort curve on Terminal-Bench-Science, and Reddit threads on videos generated entirely from code. This page covers the Opus 5.5 items only.
 
 ## Influenced pages
-- [Claude Opus 5.5](../../models/claude-opus-5-5.md) — SimpleBench, effort curve, code-built media
+- [Claude Opus 5.5](../../history/models/claude-opus-5-5.md) — SimpleBench, effort curve, code-built media
 - [Cost-aware routing: evidence from practice](../../training/cost-aware-routing-evidence.md) — effort is not monotonic in quality
 
 ## Key claims extracted

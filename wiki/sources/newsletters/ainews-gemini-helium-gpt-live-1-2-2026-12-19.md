@@ -1,0 +1,27 @@
+---
+title: 'AINews — Gemini Helium, GPT-Live-1.2, Muse Glimmer 1.5'
+type: source
+source_type: newsletter
+source_file: raw/newsletters/2026-12-19-latent-p-ainews-gpt-live-1-2.md
+published: 2026-12-19
+ingested: 2026-12-27
+domains: [models]
+---
+
+# AINews — Gemini Helium, GPT-Live-1.2, Muse Glimmer 1.5
+
+Recap with Artificial Analysis v5.1 figures.
+
+## Influenced pages
+
+- [Amazon Ergo](../../models/amazon-ergo.md)
+- [GPT-6.3 Astra](../../models/gpt-6-3-astra.md)
+- [Kimi K3.1 Pro and K3.2 Flash](../../models/kimi-k3-1-pro.md)
+- [Mistral 5 (Flash and Nano previews)](../../models/mistral-5.md)
+- [Muse Glimmer](../../models/muse-glimmer.md)
+- [GPT-Live](../../tools/gpt-live.md)
+
+## Key claims extracted
+
+- Helium 55 at xhigh at $3.80 per task against $11.99 for Opus 5.5 max.
+- AA v5.1: Fable 5.2 62, GPT-6.3 Astra 61, Kimi K3.1 Pro 43 (top open), DeepSeek 1214 38, Mistral 5 Flash 37, Amazon Ergo 35.

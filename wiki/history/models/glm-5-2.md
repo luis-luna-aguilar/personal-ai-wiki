@@ -12,7 +12,7 @@ sources: [ainews-glm-52-june-2026, ainews-not-much-happened-2026-07-02, the-code
 
 Z.ai's June 2026 open-weight frontier model. MIT-licensed, 744B total / 40B active MoE, 1M context. Released opportunistically right after the Fable 5 export-control ban; positioned as the practical open alternative for teams that lost access to the strongest closed frontier models.
 
-**Superseded by [GLM-5.3](../../models/glm-5-3.md), 2026-08-20.**
+**Superseded by [GLM-5.3](glm-5-3.md), 2026-08-20.**
 
 ## Current status (as of 2026-06-17)
 
@@ -59,7 +59,7 @@ Follow-on coverage described GLM-5.2 as the first open-weight model many practit
 
 ## Recent changes
 
-- [2026-08-20] Superseded by GLM-5.3 (same 753B/40B footprint and price, +246 GDPval-AA v2, post-training RL gains) — see [GLM-5.3](../../models/glm-5-3.md).
+- [2026-08-20] Superseded by GLM-5.3 (same 753B/40B footprint and price, +246 GDPval-AA v2, post-training RL gains) — see [GLM-5.3](glm-5-3.md).
 - [2026-06-23] Follow-on coverage adds strong ecosystem signal: GLM-5.2 quickly landed in coding-agent harnesses and inference providers; AA-Briefcase and practitioner reports frame it as frontier-adjacent but still behind Fable/Opus on hardest long-horizon work.
 - [2026-07-02] ZCode launched as GLM-5.2's official coding environment; APEX-SWE reported GLM-5.2 leading Integration at 55.3% Pass@1; DSpark/vLLM work reinforced inference optimization as part of the open-model stack.
 - [2026-07-02] Correction: Claude Fable 5 returned online this same day after its export-control suspension. The "[banned]" / "[unavailable]" qualifiers on the FrontierSWE/DeepSWE and Code Arena benchmark lines above reflect the measurement window when those benchmarks were run (June 2026) and are not being restated as current.

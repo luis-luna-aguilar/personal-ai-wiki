@@ -3,7 +3,7 @@ title: Agent design map
 type: concept
 domains: [agents, coding]
 hub: true
-as_of: 2026-11-29
+as_of: 2026-12-27
 ---
 
 # Agent design map
@@ -57,6 +57,8 @@ How agents are built and run: the harness around the model, loop and multi-agent
 - [Browserbase](../tools/browserbase.md) — cloud browser sessions, search and fetch for browser agents and automated testing.
 - [Stagehand](../tools/stagehand.md) — Browserbase's browser automation framework mixing natural language and code: `act`, `extract`, `observe`, `agent`, works with Playwright.
 - [Databricks](../tools/databricks.md) — enterprise agent stack: Genie One coworker on Genie Ontology, Unity AI Gateway (budgets, MCP auth), Lakebase agent-native Postgres.
+
+- [Gemini Enterprise Agent Platform](../tools/gemini-enterprise-agent-platform.md) — Google's enterprise agent build, runtime, memory and governance platform; Agent Studio, Agent Gateway, managed agents.
 
 ## Protocols, the agent-facing web and security
 - [Model Context Protocol](mcp.md) — the standard for connecting agents to tools: API vs CLI vs MCP choice, stateless release candidate, MCP Apps, enterprise-managed auth, Agent Plugins.

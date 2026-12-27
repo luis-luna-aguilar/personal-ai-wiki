@@ -13,7 +13,7 @@ domains: [models, coding]
 A short item in the 2026-09-24 issue (headlined on Meta Connect) reporting Artificial Analysis results for Claude Opus 5.5. This page covers the Opus 5.5 item only.
 
 ## Influenced pages
-- [Claude Opus 5.5](../../models/claude-opus-5-5.md) — Coding Agent Index rank, tokens and cost per task
+- [Claude Opus 5.5](../../history/models/claude-opus-5-5.md) — Coding Agent Index rank, tokens and cost per task
 
 ## Key claims extracted
 - #1 on the AA Coding Agent Index at 66 (Opus 5: 60); Terminal-Bench 4.0 63.1%, DeepSWE v1.1 68.4%, SWE-Atlas-QnA 66.4%

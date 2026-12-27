@@ -46,3 +46,7 @@
 
 - [2026-07-29] Kimi K3 deployment economics documented: ~8×MI355X minimum to load, 64+ GPUs for production serving, six-figure entry cost; Composio's cross-harness comparison shows the same model performs similarly but at very different cost/speed depending on the agent harness used (Kimi Code, Hermes, Claude Code).
 - [2026-07-31] Thinking Machines shipped Inkling-Small (276B/12B MoE, Intelligence Index 40, ~1/4 the flagship's active footprint at near-flagship capability), extending its US-origin open-weight flagship into a smaller sibling.
+
+## Archived from current page on 2026-12-27
+
+- [2026-08-04] Qwen 3.8 Max ships in full (2.4T/~95B active): strong third-party benchmarks, open weights promised for Max + a 27B sibling — but license reportedly restricts use/download in US/EU/UK/Korea, echoing a similar MiniMax H3 complaint.

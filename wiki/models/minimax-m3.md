@@ -4,13 +4,15 @@ type: model
 domains: [models, coding]
 subcategory: coding-model
 tags: [minimax, agentic]
-as_of: 2026-10-20
-sources: [ainews-cosmos-nemotron-june-2026, ainews-june-05-2026, ainews-deepseek-v4-1-flash-1017-2026-10-20]
+as_of: 2026-12-03
+sources: [ainews-cosmos-nemotron-june-2026, ainews-june-05-2026, ainews-deepseek-v4-1-flash-1017-2026-10-20, minimax-m4-tweet]
 ---
 
 # MiniMax M3
 
 MiniMax's claimed "open-weight frontier model" with 1M context and strong agent benchmarks. Significant caveat: weights and parameter count were not publicly disclosed at launch, making the "open-weight" label contested. Supersedes MiniMax M2.7 in the coding model tier if the open-weight claim is ultimately fulfilled.
+
+[MiniMax M4](minimax-m4.md) (2026-12-03) is its successor; M4's weights were still pending.
 
 ## Current status (as of 2026-06-02)
 
@@ -45,6 +47,7 @@ MiniMax's cheaper, faster sibling, revealed as the stealth model "Space Bunny" t
 
 ## Recent changes
 
+- [2026-12-03] MiniMax M4 launched as the successor.
 - [2026-10-20] M3.1 Flash launched (formerly stealth "Space Bunny"): $0.15/$0.60, AA Intelligence Index 42 with a 93% hallucination rate; weights due 23 October.
 - [2026-06-02] Launched; initial benchmarks; weights not disclosed at launch despite open-weight claim
 
@@ -53,3 +56,4 @@ MiniMax's cheaper, faster sibling, revealed as the stealth model "Space Bunny" t
 - [AINews — NVIDIA Cosmos 3, Nemotron 3 Ultra, MiniMax M3 (June 2)](../sources/newsletters/ainews-cosmos-nemotron-june-2026.md)
 - [AINews — June 5 (PostTrainBench placement)](../sources/newsletters/ainews-june-05-2026.md)
 - [AINews — DeepSeek V4.1 Flash 1017, MiniMax M3.1 Flash, Mercury 3 (20 October 2026)](../sources/newsletters/ainews-deepseek-v4-1-flash-1017-2026-10-20.md)
+- [MiniMax — M4 launch](../sources/tweets/minimax-m4-tweet.md)

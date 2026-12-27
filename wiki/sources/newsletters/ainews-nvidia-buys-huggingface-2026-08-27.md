@@ -16,7 +16,7 @@ AINews digest covering NVIDIA's confirmed ~$13B acquisition of Hugging Face, and
 ## Influenced pages
 
 - [AI infrastructure consolidation](../../trends/ai-infrastructure-consolidation.md) — deal confirmation and terms
-- [GLM-5.3](../../models/glm-5-3.md) — GLM-5.3-Flash launch section
+- [GLM-5.3](../../history/models/glm-5-3.md) — GLM-5.3-Flash launch section
 
 ## Key claims extracted
 

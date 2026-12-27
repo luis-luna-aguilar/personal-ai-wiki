@@ -30,9 +30,9 @@ Terminal-Bench has multiple non-comparable variants (2.0, 2.1, Hard); scores bel
 | GPT-5.6 Sol | 2.1 | OpenAI claims a new state of the art; exact score not recoverable from the launch post | 2026-07-09 |
 | [MiniMax M3](../models/minimax-m3.md) | 2.1 | 66.0% | 2026-06-02 |
 | [GPT-5.5](../models/gpt-5-5.md) | 2.0 | 82.7% | 2026-05-06 |
-| [Qwen 3.6 27B](../models/qwen-3-6-27b.md) | 2.0 | 59.3% | 2026-05-01 |
+| [Qwen 3.6 27B](../history/models/qwen-3-6-27b.md) | 2.0 | 59.3% | 2026-05-01 |
 | [Composer 2](../history/models/composer-2.md) (historical) | 2.0 | 61.7% | 2026-03-23 |
-| [Claude Opus 4.8](../history/models/claude-opus-4-8.md) (historical, superseded by [Claude Opus 5](../history/models/claude-opus-5.md), itself since superseded by [Claude Opus 5.5](../models/claude-opus-5-5.md)) | Hard | gains reported; no exact score published | 2026-06-04 |
+| [Claude Opus 4.8](../history/models/claude-opus-4-8.md) (historical, superseded by [Claude Opus 5](../history/models/claude-opus-5.md), itself since superseded by [Claude Opus 5.5](../history/models/claude-opus-5-5.md)) | Hard | gains reported; no exact score published | 2026-06-04 |
 | [Cohere Command A+](../models/cohere-command-a-plus.md) | Hard | 3% → 25% (vs. Command A Reasoning) | 2026-05-21 |
 
 ## Why it matters
@@ -45,7 +45,7 @@ Even the strongest frontier scores (Fable 5 at 88.0% on the 2.1 variant) leave m
 
 Terminal-Bench Science (TB-Science) extends the Terminal-Bench franchise from software-engineering tasks into real computational workflows from the natural sciences: life, physical, earth, mathematical, and engineering sciences. It targets 100+ tasks, each scientifically grounded (drawn from real research), objectively verifiable via deterministic pytest-based checks, and calibrated toward a 10-20% solve rate at release so tasks remain genuinely hard rather than saturated on day one. Tasks are contributed by practicing scientists through a Propose → Build → Review pipeline (Harbor Task Format), hosted by Stanford University and the Laude Institute, with contributor co-authorship on the resulting paper. Task contributions were open as of the announcement.
 
-**Version 0.1 results (OpenAI, 2026-11-23):** OpenAI reports [GPT-6.2 Astra](../models/gpt-6-2-astra.md) sets a new high on Terminal-Bench-Science 0.1, 9 points above GPT-6 Astra at under a third of the cost. Its Claude Fable 5.2 comparison uses Artificial Analysis's run in the mini-swe-agent harness. Anthropic reported 74.6% for Fable 5.2 at max reasoning in Claude Code, so the two harnesses give different pictures (see [Harness vs. model](../concepts/harness-vs-model.md)).
+**Version 0.1 results (OpenAI, 2026-11-23):** OpenAI reports [GPT-6.2 Astra](../history/models/gpt-6-2-astra.md) sets a new high on Terminal-Bench-Science 0.1, 9 points above GPT-6 Astra at under a third of the cost. Its Claude Fable 5.2 comparison uses Artificial Analysis's run in the mini-swe-agent harness. Anthropic reported 74.6% for Fable 5.2 at max reasoning in Claude Code, so the two harnesses give different pictures (see [Harness vs. model](../concepts/harness-vs-model.md)).
 
 ## Caveats
 

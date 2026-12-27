@@ -3,8 +3,8 @@ title: State of Creative
 type: state-of
 domains: [creative]
 tags: []
-as_of: 2026-10-21
-sources: [legacy-ai-tools-roadmap-xlsx, seedance-2, luma-dream-machine, heygen-homepage, genspark-slides, stitch-google, claude-design-anthropic-labs, ai-music-commercialization-2026-05-01, claude-creative-tool-connectors-2026-04-29, video-agents-ethan-he-june-2026, ainews-cosmos-nemotron-june-2026, ainews-ideogram-june-2026, powerpoint-agent-skill-failure-mode-2026-06, open-creative-workflows-2026-06, meta-muse-image-video-2026-07, kimi-goal-mode-creative-agents-2026-06, google-io-agents-agents-agents, ainews-new-ai-infra-unicorns-2026-05-22, bfl-flux-3-2026-07-24, ainews-fal-h3-max-live-2026-09-01, latent-space-runway-worldprompt-2026-09-25, suno-speech-beta-2026-10, claude-cowork-is-now-claude-2026-09-16, quiverai-arrow-2-launch-2026-09-16, quiverai-arrow-2-announcement-2026-09-16, every-vibe-check-afterimage-vfx-2026-09-18, ainews-bria-fibo-krea-3-image-editing-2026-10-21, ainews-navier-stokes-2026-09-09, ainews-mai-build-june-2026]
+as_of: 2026-12-18
+sources: [legacy-ai-tools-roadmap-xlsx, seedance-2, luma-dream-machine, heygen-homepage, genspark-slides, stitch-google, claude-design-anthropic-labs, ai-music-commercialization-2026-05-01, claude-creative-tool-connectors-2026-04-29, video-agents-ethan-he-june-2026, ainews-cosmos-nemotron-june-2026, ainews-ideogram-june-2026, powerpoint-agent-skill-failure-mode-2026-06, open-creative-workflows-2026-06, meta-muse-image-video-2026-07, kimi-goal-mode-creative-agents-2026-06, google-io-agents-agents-agents, ainews-new-ai-infra-unicorns-2026-05-22, bfl-flux-3-2026-07-24, ainews-fal-h3-max-live-2026-09-01, latent-space-runway-worldprompt-2026-09-25, suno-speech-beta-2026-10, claude-cowork-is-now-claude-2026-09-16, quiverai-arrow-2-launch-2026-09-16, quiverai-arrow-2-announcement-2026-09-16, every-vibe-check-afterimage-vfx-2026-09-18, ainews-bria-fibo-krea-3-image-editing-2026-10-21, ainews-navier-stokes-2026-09-09, ainews-mai-build-june-2026, openai-intelligent-ui]
 ---
 
 # State of Creative
@@ -53,6 +53,7 @@ Changing an existing image from an instruction, rather than generating one from 
 ### UI generation
 
 - [Stitch](../tools/stitch.md) — Google's design-to-interface generation surface, bridging prompts, references, and interface artifacts *(as of 2026-04-22)*
+- **ChatGPT Intelligent UI** — OpenAI; builds a small interactive interface for each answer, streaming Markdown, JSX and JavaScript components compiled server-side and run in a sandbox; added CPU cost fell from over 2x in tests to low single-digit percent *(as of 2026-12-18)*
 
 ### Visual design & prototyping
 
@@ -70,6 +71,7 @@ Changing an existing image from an instruction, rather than generating one from 
 
 ## Recent changes
 
+- [2026-12-18] ChatGPT Intelligent UI added to UI generation.
 - [2026-10-21] Image editing gets an open-weight leader: Bria's Fibo 2.0 (8B, non-commercial weights) tops Artificial Analysis's open-weight editing board; Krea 3 Ultra joins the closed editing top tier at #4–#8 depending on the arena. New AI image editing section gathers them with GPT-Image-2.5 and MAI-Image-2.5; Krea lines merged.
 - [2026-10-20] Suno opened Speech (beta), billed as the first audio model that generates voice and music together as one track.
 - [2026-09-25] Runway GWM Worlds 2 (research preview) turns its audio-video model into a real-time interactive world at 720p/24fps via WorldPrompt, autoregressive post-training and step distillation (about 50 → 4 denoising steps); Runway also showed an "interface world model" that renders software UIs as pixels.
@@ -79,7 +81,6 @@ Changing an existing image from an instruction, rather than generating one from 
 - [2026-09-01] Fal's H3 Max Live crosses faster-than-realtime video generation (35x inference speedup over MiniMax H3's official endpoint), enabling a continuous, audience-steerable live-video product; Fal also launched Reference-to-Video for MiniMax H3 Max at up to real-time factor 1.
 - [2026-07-24] Black Forest Labs launched FLUX 3: unified image/video/audio/action-prediction model, positioned against Seedance 2.0/Gemini Omni/Grok Imagine; companion FLUX3-mimic release extends it to robot control.
 - [2026-07-08] Meta launched Muse Image into Meta AI, Instagram Stories, and WhatsApp and previewed Muse Video; AINews describes an agentic generation loop with planning, tool use, code execution, and self-refinement.
-- [2026-06-29] Every's PowerPoint analysis adds a caution for slide agents: polished enterprise decks require supporting skills, scripts, references, and review loops.
 
 ## Sources
 
@@ -108,3 +109,4 @@ Changing an existing image from an instruction, rather than generating one from 
 - [AINews — Bria Fibo 2.0 and Krea 3 Ultra image editing](../sources/newsletters/ainews-bria-fibo-krea-3-image-editing-2026-10-21.md)
 - [AINews — Navier-Stokes dispute, Muse, GPT-Image-2.5 (Sep 9)](../sources/newsletters/ainews-navier-stokes-2026-09-09.md)
 - [AINews — Microsoft Build 2026, MAI family (June 3)](../sources/newsletters/ainews-mai-build-june-2026.md)
+- [OpenAI — How we built Intelligent UI](../sources/articles/openai-intelligent-ui.md)

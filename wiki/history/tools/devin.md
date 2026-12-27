@@ -18,3 +18,7 @@ Older recent-change entries spilled from [Devin](../../tools/devin.md).
 - [2026-07-14] Cognition detailed Agentic MapReduce (Plan/Shard/Map/Reduce/Verify) as the architecture behind Security Swarm; reported 72% recall on a CVE-pinned benchmark vs. rival scanners.
 - [2026-07-14] Cognition's session-level productivity estimator (`r_log = 0.74`, human-hours-equivalent, calibrated conservative) is now running in production with customers.
 - [2026-07-14] Added the delegation-efficiency mechanism behind Devin Fusion's cost advantage on Fable 5: in 81% of sampled Fable-led runs, the lead model never edits code itself (per AINews, relaying an independent coding-agent index analysis).
+
+## Archived from current page on 2026-12-27
+
+- [2026-09-09] A Devin Cloud swarm (up to 18 concurrent sessions, 233 total) rebuilt CADO-NFS for GPUs and factored RSA-260 and 2^1277−1.

@@ -15,6 +15,7 @@ Benchmark pages. Current leaderboards and methodology.
 - [benchmarks/agents-last-exam](../benchmarks/agents-last-exam.md) — labor-market-aligned benchmark; 1,500+ tasks, 55 occupations; top agents score 2.6% on hardest tier *(as_of: 2026-11-23)*
 - [benchmarks/frontiercode](../benchmarks/frontiercode.md) — Cognition's benchmark for mergeable code quality; Diamond tier (Fable 5 29.3%), Extended cost-aware set, FrontierCode 1.1 Main (GPT-6 Astra 53.3%, SWE-2 50.0%), 2.0 in GPT-6.2 launch *(as_of: 2026-11-23)*
 - [benchmarks/swe-marathon](../benchmarks/swe-marathon.md) — long-horizon software engineering benchmark; 1B-token budget and multi-day project tasks *(as_of: 2026-06-06)*
+- [benchmarks/remote-labor-index](../benchmarks/remote-labor-index.md) — share of real freelance projects agents complete; Claude Opus 5.6 leads *(as_of: 2026-12-23)*
 - [benchmarks/swe-bench](../benchmarks/swe-bench.md) — de facto standard software engineering benchmark; leaderboard of model SWE-bench Verified/Pro/Multilingual scores *(as_of: 2026-07-09)*
 - [benchmarks/swe-polybench](../benchmarks/swe-polybench.md) — Amazon Science benchmark for multilingual and broader software engineering evaluation *(as_of: 2026-04-23)*
 - [benchmarks/osworld](../benchmarks/osworld.md) — computer-use benchmark across Ubuntu, Windows, and macOS; exposes GUI grounding gap; pointer to Vals AI's real-time CUA-bench (no model above 20 of 100) *(as_of: 2026-10-13)*

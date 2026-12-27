@@ -14,7 +14,7 @@ domains: [models, coding]
 The launch-day issue covering Claude Opus 5.5 (released 2026-09-22, about an hour before GPT-6 Sol and Luna). It collects Anthropic's launch claims, third-party and partner evals, an Artificial Analysis cost-per-task breakdown, effort-scaling and ProgramBench caveats, the safeguard over-triggering complaints, and demos of visual work built from code. AINews switched its own pipeline to Opus 5.5 on the strength of its writing. This page covers the Opus 5.5 story only.
 
 ## Influenced pages
-- [Claude Opus 5.5](../../models/claude-opus-5-5.md) — launch date, independent evals, cost and effort caveats, safeguard over-triggering
+- [Claude Opus 5.5](../../history/models/claude-opus-5-5.md) — launch date, independent evals, cost and effort caveats, safeguard over-triggering
 - [Cost-aware routing: evidence from practice](../../training/cost-aware-routing-evidence.md) — list price vs cost per task
 
 ## Key claims extracted

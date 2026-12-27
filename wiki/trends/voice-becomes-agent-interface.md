@@ -3,8 +3,8 @@ title: Voice becomes an agent interface
 type: trend
 domains: [models, agents, voice]
 tags: [agentic]
-as_of: 2026-10-29
-sources: [voice-becomes-agent-interface, gpt-live-launch-2026-07, bfl-flux-3-2026-07-24, every-voice-guide-2026-07-31, every-team-of-specialists-2026-08-02, chatgpt-voice-mode-vibe-check-2026-08-05, eleven-realtime-2026-10-20, xai-grok-voice-3-2026-10-14, microsoft-mai-transcribe-2-streaming-2026-10-01, elevenlabs-reception-2026-09-16, elevenlabs-reception-launch-2026-09-16, block-dessa-2026-10-28, cartesia-managed-agents-2026-10-29, mistral-voxtral-3-2026-10-22, ainews-voxtral-3-pocket-tts-2026-10-21]
+as_of: 2026-12-18
+sources: [voice-becomes-agent-interface, gpt-live-launch-2026-07, bfl-flux-3-2026-07-24, every-voice-guide-2026-07-31, every-team-of-specialists-2026-08-02, chatgpt-voice-mode-vibe-check-2026-08-05, eleven-realtime-2026-10-20, xai-grok-voice-3-2026-10-14, microsoft-mai-transcribe-2-streaming-2026-10-01, elevenlabs-reception-2026-09-16, elevenlabs-reception-launch-2026-09-16, block-dessa-2026-10-28, cartesia-managed-agents-2026-10-29, mistral-voxtral-3-2026-10-22, ainews-voxtral-3-pocket-tts-2026-10-21, gemini-live-duplex-1-launch, openai-gpt-live-1-2, inkling-interaction-launch]
 ---
 
 # Voice becomes an agent interface
@@ -27,6 +27,7 @@ Voice is becoming a practical agent interface rather than a chat add-on. What st
 - The voice-agent lead has moved from single speech-to-speech models to systems built as one product (October 2026). Cartesia's Managed Agents, whose harness and voice models were tuned together, tops both Artificial Analysis's Speech Agent Arena and ServiceNow's EVA-Bench, ahead of Grok Voice 3.0; ServiceNow's evaluator calls "harnesses and models designed together" a broader pattern in enterprise voice.
 - Voice agents are also being packaged for one narrow business job. ElevenLabs' Reception (2026-09-16), built on ElevenAgents, answers a small business's calls around the clock, answers questions in the caller's language, books appointments into the calendar, and texts a confirmation, set up from the business's website in minutes (see [AI receptionist for small businesses](../use-cases/ai-receptionist.md)).
 - Block's Dessa (October 2026) tests a second route to natural voice: a full-duplex model trained only on human speech, with no text, that keeps emotion, backchannels, and turn timing a speech-to-text pipeline drops, and runs locally on a laptop. GPT-Live keeps a text model behind the voice layer; Dessa removes it. Block presents emotional hearing as a safety concern and has opened early access to safety researchers only.
+- Voice is now a full-duplex, see-and-talk product line at the big vendors (December 2026): Gemini Live Duplex 1, GPT-Live-1.2 with camera and screen, and Thinking Machines' Inkling Interaction calling tools while it talks.
 
 ## Why it matters
 
@@ -42,6 +43,7 @@ Full-duplex voice changes the interaction model from "send a spoken prompt, wait
 
 ## Recent changes
 
+- [2026-12-18] Google, OpenAI and Thinking Machines ship audio-visual full-duplex models.
 - [2026-10-29] Cartesia's co-designed Managed Agents platform leads both voice-agent benchmarks; Mistral's Voxtral 3 (2026-10-22) ships a self-hostable voice-agent stack.
 - [2026-10-28] Block announces Dessa, a full-duplex voice model trained only on human speech that runs locally on a MacBook Pro M4 Max; safety-researcher access only.
 - [2026-10-20] ElevenLabs ships Eleven Realtime behind an OpenAI-compatible Realtime API, making voice vendors swappable at the protocol level.
@@ -51,7 +53,6 @@ Full-duplex voice changes the interaction model from "send a spoken prompt, wait
 - [2026-08-02] Monologue passed 500 million words dictated (up from ~1M/week at its September 2025 launch), now on Mac, iPhone, and Apple Watch.
 - [2026-07-31] Every formalized a five-step voice-agent workflow loop (capture → retrieve/ground → define outcome → act → review/redirect) for turning speech into finished work with an agent.
 - [2026-07-22] ChatGPT Voice ships on desktop with computer-control and cross-app coordination (ChatGPT Work, Codex).
-- [2026-07-07] GPT-Live launches in ChatGPT Voice with full-duplex listening/speaking and background delegation to GPT-5.5 for deeper work.
 
 ## Sources
 
@@ -70,3 +71,6 @@ Full-duplex voice changes the interaction model from "send a spoken prompt, wait
 - [Cartesia — Introducing Managed Agents](../sources/articles/cartesia-managed-agents-2026-10-29.md)
 - [Mistral — Voxtral 3](../sources/articles/mistral-voxtral-3-2026-10-22.md)
 - [AINews — Voxtral 3 rankings and Kyutai Pocket TTS (Oct 21)](../sources/newsletters/ainews-voxtral-3-pocket-tts-2026-10-21.md)
+- [Google — Gemini Live 1 and Live Duplex 1](../sources/articles/gemini-live-duplex-1-launch.md)
+- [OpenAI — Introducing GPT-Live-1.2](../sources/articles/openai-gpt-live-1-2.md)
+- [Thinking Machines — Inkling Interaction](../sources/articles/inkling-interaction-launch.md)

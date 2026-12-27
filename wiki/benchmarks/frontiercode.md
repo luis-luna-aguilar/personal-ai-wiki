@@ -73,7 +73,7 @@ SWE-2 reached its score at 64% lower cost than Fable 5.1. Fusion results on 1.1 
 
 ## FrontierCode 2.0 (as of 2026-11-23)
 
-OpenAI reports [GPT-6.2 Sol](../models/gpt-6-2-sol.md) within 0.5 points of [GPT-6.2 Astra](../models/gpt-6-2-astra.md) on Cognition's FrontierCode 2.0 at about a fifth of the cost, both at max effort. OpenAI describes 2.0 as testing whether changes to real codebases meet maintainers' standards for merging. No absolute scores were captured, and the post does not say how 2.0 relates to the Diamond and Extended results above.
+OpenAI reports [GPT-6.2 Sol](../models/gpt-6-2-sol.md) within 0.5 points of [GPT-6.2 Astra](../history/models/gpt-6-2-astra.md) on Cognition's FrontierCode 2.0 at about a fifth of the cost, both at max effort. OpenAI describes 2.0 as testing whether changes to real codebases meet maintainers' standards for merging. No absolute scores were captured, and the post does not say how 2.0 relates to the Diamond and Extended results above.
 
 ## Why it matters
 

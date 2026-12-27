@@ -14,7 +14,7 @@ domains: [models, coding]
 Anthropic's launch-day developer guide for Sonnet 5.5: when to choose it over Opus 5.5, pricing, model details, a migration path from Sonnet 5 with five breaking changes and one response-shape change, tuning advice, refusal handling and availability.
 
 ## Influenced pages
-- [Claude Sonnet 5.5](../../models/claude-sonnet-5-5.md) — launch date, "Building with it" section, model details
+- [Claude Sonnet 5.5](../../history/models/claude-sonnet-5-5.md) — launch date, "Building with it" section, model details
 
 ## Key claims extracted
 - Thinking on by default; `thinking: disabled` returns 400; `between_tools` replaces it, only at low/medium/high effort

@@ -16,7 +16,7 @@ The Code reports that Google added four production-oriented upgrades to hosted a
 
 ## Influenced pages
 
-- [Gemini](../../tools/gemini.md) - adds managed-agent API status.
+- [Gemini Enterprise Agent Platform](../../tools/gemini-enterprise-agent-platform.md) - adds managed-agent API status.
 - [State of Agents](../../state-of/agents.md) - adds Gemini managed agents under frameworks/platforms.
 - [Harness](../../concepts/harness.md) - adds managed-agent platform primitives.
 - [Agent execution runtimes](../../concepts/agent-execution-runtimes.md) — managed-agent platform primitives (moved from Harness (agent), then Agent runtime platforms)

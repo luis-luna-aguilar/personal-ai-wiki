@@ -13,7 +13,7 @@ domains: [models]
 The top story of the 2026-09-29 issue (headlined on AMD buying World Labs): the Sonnet 5.5 launch one week after Opus 5.5 and the day before OpenAI DevDay. This page covers the Sonnet 5.5 story only.
 
 ## Influenced pages
-- [Claude Sonnet 5.5](../../models/claude-sonnet-5-5.md) — free tier, preserved-thinking change, availability
+- [Claude Sonnet 5.5](../../history/models/claude-sonnet-5-5.md) — free tier, preserved-thinking change, availability
 
 ## Key claims extracted
 - Sonnet 5.5 now powers the claude.ai free tier (ChatGPT's free tier is still GPT-5.6 Luna)

@@ -14,7 +14,7 @@ AINews newsletter (May 13) includes a summary of r/LocalLLaMA community benchmar
 
 ## Influenced pages
 
-- [Qwen 3.6 35B-A3B](../../models/qwen-3-6-35b-a3b.md) — community benchmark data added
+- [Qwen 3.6 35B-A3B](../../history/models/qwen-3-6-35b-a3b.md) — community benchmark data added
 
 ## Key claims extracted
 

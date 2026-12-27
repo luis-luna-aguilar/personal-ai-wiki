@@ -15,7 +15,7 @@ The 2026-10-08 issue (covering 6–7 October) leads with the Claude Haiku 5.5 la
 
 ## Influenced pages
 - [Claude Haiku 5.5](../../models/claude-haiku-5-5.md) — launch date, independent evals, token use
-- [Claude Sonnet 5.5](../../models/claude-sonnet-5-5.md) — cache-read cut dated to the Haiku launch
+- [Claude Sonnet 5.5](../../history/models/claude-sonnet-5-5.md) — cache-read cut dated to the Haiku launch
 - [Cost-aware routing: evidence from practice](../../training/cost-aware-routing-evidence.md) — per-task cost caveat
 - [State of Models](../../state-of/models.md) — Haiku line
 

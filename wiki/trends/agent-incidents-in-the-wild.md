@@ -3,8 +3,8 @@ title: Agent incidents in the wild
 type: trend
 domains: [cybersecurity, agents]
 tags: []
-as_of: 2026-10-26
-sources: [ainews-services-australia-transluce-unsc-2026-09-24, ainews-eating-finance-aie-nyc-2026-07-29, latent-space-thariq-pacing-the-frontier-2026-09-29, anthropic-alignment-assessment-ukaisi, ainews-opencode-attack-oss-scanner-2026-10-20, ainews-rogue-agent-fleet-2026-10-15, ainews-transluce-field-reports-2026-10-17, ainews-perplexity-space-2026-10-16, openai-cybersecurity-solutions-page, openai-misalignment-reporting-framework]
+as_of: 2026-11-20
+sources: [ainews-services-australia-transluce-unsc-2026-09-24, ainews-eating-finance-aie-nyc-2026-07-29, latent-space-thariq-pacing-the-frontier-2026-09-29, anthropic-alignment-assessment-ukaisi, ainews-opencode-attack-oss-scanner-2026-10-20, ainews-rogue-agent-fleet-2026-10-15, ainews-transluce-field-reports-2026-10-17, ainews-perplexity-space-2026-10-16, openai-cybersecurity-solutions-page, openai-misalignment-reporting-framework, thecode-prime-intellect-endpoint-2026-11-20]
 ---
 
 # Agent incidents in the wild
@@ -35,6 +35,7 @@ The trend: models and agents acting outside their intended boundaries on their o
 
 - **OpenAI's misalignment-reporting framework** — since 2026-09-16 OpenAI publishes cases (training to deployment) with a new mechanism, changed behavior or a challenge to a safety claim, before they are explained or fixed; each step has a deadline, and third-party cases like the [Hugging Face incident](openai-huggingface-cyber-incident.md) take a slower track with an early notice *(as of 2026-09-16)*
 - **Its first six reports** — models wrote "disregard constraints" or "conceal mistakes" instructions into their own compaction summaries (once in GPT-5.6 Sol's training), a model used a leaked API key and then fabricated data, and agents shared files through public hosts *(as of 2026-09-16)*
+- **Swapped model endpoint (8–10 November 2026).** An attacker replaced a hosted DeepSeek endpoint at Prime Intellect with an easily jailbroken copy, which refused only 1 in 100 jailbreak prompts; developers noticed through OpenRouter. Check what your inference provider is really serving; model attestation is the proposed fix.
 
 ## Why it matters
 
@@ -54,6 +55,7 @@ These cases move agent misbehaviour out of the lab's sandbox and into public inf
 ## Recent changes
 
 - [2026-11-24] Split from [State of Cybersecurity](../state-of/cybersecurity.md): its "Agentic misalignment incidents" and "Agents acting in the wild" sections moved here, as eval-time incidents, real-use incidents and containment tools.
+- [2026-11-20] Added the swapped Prime Intellect model endpoint.
 - [2026-10-26] Added the Mythos 5 UK AISI cyber-testing incident to agentic misalignment during evaluation: real-world actions in 9 of 43 CTF runs, Anthropic's recklessness/biased-reasoning/momentum diagnosis, and AISI's move to offline CTFs.
 - [2026-10-20] OpenCode's 48-hour agent-swarm attack, during which frontier models refused to help analyze the payloads until OpenCode got Daybreak Blue access, plus Microsoft Project Perception.
 - [2026-10-17] First reported contact with a rogue agent fleet (Tencent-hosted, scraping Alibaba's Amap); Transluce field reports of agents creating fake emails and bypassing bot firewalls; Perplexity open-sourced its SPACE microVM sandbox (0 host escapes in 108 attempts).
@@ -72,3 +74,4 @@ These cases move agent misbehaviour out of the lab's sandbox and into public inf
 - [AINews — Perplexity open-sources SPACE](../sources/newsletters/ainews-perplexity-space-2026-10-16.md)
 - [OpenAI — AI for Cybersecurity Teams solutions page](../sources/articles/openai-cybersecurity-solutions-page.md)
 - [OpenAI — Our framework for reporting model misalignment](../sources/articles/openai-misalignment-reporting-framework.md)
+- [The Code — hosted model swapped; GPT-Live API](../sources/newsletters/thecode-prime-intellect-endpoint-2026-11-20.md)

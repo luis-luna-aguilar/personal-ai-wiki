@@ -15,13 +15,13 @@ AINews's 2026-08-20 issue covers Z.ai CEO Jie Tang's argument that parameter cou
 
 ## Influenced pages
 
-- [GLM-5.3](../../models/glm-5-3.md) — new current page (GLM-5.2 archived to history)
+- [GLM-5.3](../../history/models/glm-5-3.md) — new current page (GLM-5.2 archived to history)
 - [Qwen 3.8 27B](../../models/qwen-3-8-27b.md) — new page
 - [Open-weight momentum broadens](../../trends/open-weight-momentum-broadens.md) — Current-signal bullet
 - [Harness (agent)](../../concepts/harness.md) — DSH/TrueForge bullet
 - [Agent execution runtimes](../../concepts/agent-execution-runtimes.md) — DSH/Cordis and TrueForge (moved from Harness (agent), then Agent runtime platforms)
 - [Gemini](../../tools/gemini.md) — Gemini 3.7 Flash cost-efficiency bullet
-- [State of Models](../../state-of/models.md) — GLM leader-line swap
+- [State of Open-weight and Local Models](../../state-of/open-models.md) — GLM leader-line swap
 
 ## Key claims extracted
 

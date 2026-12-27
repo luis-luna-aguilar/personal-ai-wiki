@@ -4,8 +4,8 @@ type: tool
 domains: [voice, agents]
 subcategory: voice-models
 tags: [openai, closed-source, agentic]
-as_of: 2026-10-16
-sources: [gpt-live-launch-2026-07, bfl-flux-3-2026-07-24, chatgpt-voice-mode-vibe-check-2026-08-05, xai-grok-voice-3-2026-10-14, ainews-gpt-live-1-1-2026-10-16]
+as_of: 2026-12-18
+sources: [gpt-live-launch-2026-07, bfl-flux-3-2026-07-24, chatgpt-voice-mode-vibe-check-2026-08-05, xai-grok-voice-3-2026-10-14, ainews-gpt-live-1-1-2026-10-16, openai-gpt-live-1-2, openai-gpt-live-1-2-model-page, thecode-prime-intellect-endpoint-2026-11-20, ainews-gemini-helium-gpt-live-1-2-2026-12-19]
 ---
 
 # GPT-Live
@@ -25,6 +25,11 @@ GPT-Live is OpenAI's full-duplex voice model family for natural human-AI interac
 - Deeper work is delegated to a frontier model in the background; at launch, GPT-Live uses GPT-5.5 behind the scenes.
 - ChatGPT Voice adds reasoning-level choices: Instant for fast responses, Medium and High for more thinking.
 - Voice now supports visual response cards for topics such as weather, stocks, and sports, while continuing to support search, memory, images, and file uploads.
+
+## GPT-Live-1.1 and 1.2 in the API (as of 2026-12-18)
+
+- 1.1 reached the API on 2026-11-19 at $0.05 per minute.
+- **GPT-Live-1.2** (2026-12-18) can watch a camera or screen while it talks: $0.05/min audio ($3/hr), $0.07/min with video ($4.20/hr), backend model billed separately. τ-Voice 2.0 rose from 80.4% to 89.1%. It is the default in ChatGPT, Codex and Dots. Where the older notes below say the API is pending or video is missing, this section replaces them.
 
 ## Strengths
 
@@ -46,6 +51,8 @@ OpenAI says GPT-Live adds audio-native safety tests, generated-audio synthetic e
 
 ## Recent changes
 
+- [2026-12-18] GPT-Live-1.2: live video, in the API and default in ChatGPT, Codex and Dots.
+- [2026-11-19] GPT-Live-1.1 in the API at $0.05/min.
 - [2026-10-16] GPT-Live-1.1: multilingual voices and less filler, rolling out to ChatGPT, Codex, and dots; API later. GPT-Live-1 now ranks second on AA's Speech-to-Speech Index (83.2), behind Grok Voice 3.0 (2026-10-14).
 - [2026-08-05] Independent week-long trial (Every) finds strong read-and-ask/codebase workflows but real gaps: cross-device/thread context, ambient-speech filtering, and latency.
 - [2026-07-22] Desktop app rollout: ChatGPT Voice can now control the computer and coordinate work across ChatGPT Work and Codex.
@@ -58,3 +65,7 @@ OpenAI says GPT-Live adds audio-native safety tests, generated-audio synthetic e
 - [Mini-Vibe Check: ChatGPT Voice Mode](../sources/newsletters/chatgpt-voice-mode-vibe-check-2026-08-05.md)
 - [Introducing Grok Voice 3.0 (x.ai)](../sources/articles/xai-grok-voice-3-2026-10-14.md)
 - [AINews — GPT-Live-1.1 (Oct 16)](../sources/newsletters/ainews-gpt-live-1-1-2026-10-16.md)
+- [OpenAI — Introducing GPT-Live-1.2](../sources/articles/openai-gpt-live-1-2.md)
+- [OpenAI — GPT-Live-1.2 model page](../sources/articles/openai-gpt-live-1-2-model-page.md)
+- [The Code — hosted model swapped; GPT-Live API](../sources/newsletters/thecode-prime-intellect-endpoint-2026-11-20.md)
+- [AINews — Gemini Helium, GPT-Live-1.2, Muse Glimmer 1.5](../sources/newsletters/ainews-gemini-helium-gpt-live-1-2-2026-12-19.md)

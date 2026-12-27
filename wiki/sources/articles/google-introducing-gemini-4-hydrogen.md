@@ -17,7 +17,7 @@ Launch post for Gemini 4 Hydrogen, Google's fast everyday Gemini 4 model, availa
 
 - [State of Models](../../state-of/models.md) — Hydrogen replaces the Gemini 3.5 Flash line
 - [Gemini](../../tools/gemini.md) — Hydrogen and Orchestrator in the lineup section
-- [Gemini 4 Argon](../../models/gemini-4-argon.md) — v5.0 index value, still offered beside Carbon
+- [Gemini 4 Argon](../../history/models/gemini-4-argon.md) — v5.0 index value, still offered beside Carbon
 - [Gemini 4 Carbon](../../models/gemini-4-carbon.md) — Orchestrator availability
 
 ## Key claims extracted

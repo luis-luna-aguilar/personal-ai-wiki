@@ -17,7 +17,7 @@ Anthropic's Frontier Red Team, with Theorem Labs, shows Claude producing formal 
 - [AI formal verification](../../trends/ai-formal-verification.md) — new trend page built around this result
 - [State of Cybersecurity](../../state-of/cybersecurity.md) — one-line formal-verification pointer under AI-assisted vulnerability detection
 - [Acceptance contracts and test oracles](../../training/acceptance-contracts-and-test-oracles.md) — "proved fuzz tests" oracle
-- [Claude Opus 5.5](../../models/claude-opus-5-5.md) — verification token-cost data point
+- [Claude Opus 5.5](../../history/models/claude-opus-5-5.md) — verification token-cost data point
 
 ## Key claims extracted
 - In a few weeks, Claude patched found bugs and proved no crash on any input up to 64 MB for 239 entry points across 123 OSS-Fuzz libraries; ~180M lines of Rocq, ~600K lines per typical proof, median binary 18,000 RISC-V instructions

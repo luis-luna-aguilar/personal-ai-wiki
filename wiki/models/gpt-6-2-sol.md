@@ -10,7 +10,7 @@ sources: [openai-introducing-gpt-6-2-astra-sol, every-vibe-check-gpt-6-2-2026-11
 
 # GPT-6.2 Sol
 
-OpenAI's current mid-price model, launched with [GPT-6.2 Astra](gpt-6-2-astra.md) and billed as "our go-to model for everyday work". OpenAI says it is smarter and more efficient than its predecessor, so paid plans complete more tasks, and that many OpenAI employees use it as their default model. It supersedes [GPT-6.1 Sol](../history/models/gpt-6-1-sol.md) at the same price. [GPT-6 Luna](gpt-6-luna.md) remains the cheapest tier; no GPT-6.2 Luna was announced.
+OpenAI's current mid-price model, launched with [GPT-6.2 Astra](../history/models/gpt-6-2-astra.md) and billed as "our go-to model for everyday work". OpenAI says it is smarter and more efficient than its predecessor, so paid plans complete more tasks, and that many OpenAI employees use it as their default model. It supersedes [GPT-6.1 Sol](../history/models/gpt-6-1-sol.md) at the same price. [GPT-6 Luna](gpt-6-luna.md) remains the cheapest tier; no GPT-6.2 Luna was announced.
 
 ## Current status (as of 2026-11-23)
 
@@ -26,7 +26,7 @@ OpenAI's current mid-price model, launched with [GPT-6.2 Astra](gpt-6-2-astra.md
 
 ## Independent reception (as of 2026-11-22)
 
-- Every's Vibe Check found Sol gave most of its seven testers even fewer reasons to switch than [GPT-6.2 Astra](gpt-6-2-astra.md): four of the five who rated it gave it red, Every's lowest rating.
+- Every's Vibe Check found Sol gave most of its seven testers even fewer reasons to switch than [GPT-6.2 Astra](../history/models/gpt-6-2-astra.md): four of the five who rated it gave it red, Every's lowest rating.
 - It earned head of evals Mike Taylor's first perfect score on a trip-planning task, yet he does not plan to use it day to day.
 
 ## Weaknesses / caveats

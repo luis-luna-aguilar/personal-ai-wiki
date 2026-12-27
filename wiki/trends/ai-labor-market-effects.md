@@ -3,8 +3,8 @@ title: AI labor-market effects
 type: trend
 domains: [agents, coding]
 tags: [agentic]
-as_of: 2026-11-25
-sources: [ai-adoption-is-management, ramp-ai-adoption-playbook, mckinsey-agentic-org, stanford-labor-june-2026, anthropic-81k-economics, ainews-fable5-june-2026, anthropic-employment-report-2026-10, karpathy-capability-funnel-2026-10-11, every-fde-openings-trueup-2026-11-13, anthropic-working-with-ai-2026-11, adecco-global-workforce-of-the-future-2026]
+as_of: 2026-12-23
+sources: [ai-adoption-is-management, ramp-ai-adoption-playbook, mckinsey-agentic-org, stanford-labor-june-2026, anthropic-81k-economics, ainews-fable5-june-2026, anthropic-employment-report-2026-10, karpathy-capability-funnel-2026-10-11, every-fde-openings-trueup-2026-11-13, anthropic-working-with-ai-2026-11, adecco-global-workforce-of-the-future-2026, remote-labor-index-leaderboard]
 ---
 
 # AI labor-market effects
@@ -40,6 +40,8 @@ What adoption, productivity, and hiring data say about AI's effect on work: how 
 - **Adecco Group "Global Workforce of the Future" (November 2026).** A survey of 40,500 workers in 36 countries and 21 industries (June–July 2026): 74% use AI agents at work, up from 64% in 2025. Workers with well-integrated AI save 20% more time per day than low-integration users and are seven times less likely to feel overwhelmed by AI tools. 96% of workers involved in redesigning their work are willing to adapt, against 29% of those not involved (selection likely explains part of that gap, see [Company-wide AI enablement](../training/company-wide-ai-enablement.md#large-enterprise-rollout-politics-risk-and-runway)); 92% are comfortable with change when leaders explain how roles will shift, against 15% when they do not. Two-thirds say AI has changed the skills their job needs, yet AI training participation fell from 77% to 67%; 93% of trained users report higher productivity against 47% of untrained ones. Only 19% find leaders empathetic to the effects of change, 21% feel concerns are taken seriously, and 39% feel supported by their manager. Work-life balance overtook salary (now fourth) as the leading reason to consider leaving.
 - **[Agents' Last Exam](../benchmarks/agents-last-exam.md) (ALE, 2026):** a labor-market-aligned benchmark of 1,500+ tasks across 55 occupations; top agents score 2.6% on the hardest tier. A grounded counterpoint to displacement narratives: agents can do some professional tasks autonomously, but the hardest tier of real occupation-scoped work remains largely out of reach.
 
+**Freelance work, measured (December 2026):** on the [Remote Labor Index](../benchmarks/remote-labor-index.md), the share of real freelance projects an agent completes jumped from about 20% to 41% with Claude Fable 5.2, and Claude Opus 5.6 reached 53%.
+
 ## Projected reallocation to 2035
 
 McKinsey Global Institute's ten-year US forecast (about 11 million workers changing occupation) is on [AI workforce reallocation to 2035](ai-workforce-reallocation-2035.md).
@@ -54,6 +56,7 @@ McKinsey Global Institute's ten-year US forecast (about 11 million workers chang
 ## Recent changes
 
 - [2026-12-24] Split the McKinsey 2035 forecast out to [AI workforce reallocation to 2035](ai-workforce-reallocation-2035.md).
+- [2026-12-23] Remote Labor Index: top score up to 53% (Opus 5.6).
 - [2026-11-25] Added Anthropic's 58-company customer interviews: two-thirds hiring less, two positions eliminated by automation, nine companies cutting (largely offshore) contractors.
 - [2026-11-19] Added the Adecco Group's 40,500-worker survey: 74% use AI agents at work, AI training participation down to 67%, 96% vs 29% willingness to adapt with and without involvement in work redesign.
 - [2026-11-13] Added TrueUp role data: front-end −51%, iOS −46%, forward-deployed engineer openings 4.6x over a year.
@@ -76,3 +79,4 @@ McKinsey Global Institute's ten-year US forecast (about 11 million workers chang
 - [Every — The engineering job that's up 4.6x](../sources/newsletters/every-fde-openings-trueup-2026-11-13.md)
 - [Anthropic — Working with AI (58-company customer interviews)](../sources/articles/anthropic-working-with-ai-2026-11.md)
 - [The Adecco Group — Global Workforce of the Future 2026](../sources/articles/adecco-global-workforce-of-the-future-2026.md)
+- [Scale — Remote Labor Index leaderboard](../sources/articles/remote-labor-index-leaderboard.md)

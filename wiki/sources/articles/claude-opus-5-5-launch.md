@@ -14,7 +14,7 @@ domains: [models, coding]
 Anthropic's launch post for Claude Opus 5.5, the first model in the Claude 5.5 family and its first release since Dario Amodei's "We Must Pace the Frontier" essay. Anthropic says it performs at the level of Fable 5.1 on most work, costs about 40% less than Opus 5 to run, writes more clearly, and ships with Fable 5.1-class safeguards. It includes a benchmark table against Fable 5.1, Opus 5, GPT-6 Astra and GPT-5.6 Sol, a pricing table, about two dozen customer quotes, and a long safety section. The post itself carries no date; launch-day coverage (AINews, Every) dates the release to 2026-09-22, the same day as GPT-6 Sol and Luna, and Sonnet 5.5 and Haiku 5.5 followed, as the post said they would "in the coming weeks."
 
 ## Influenced pages
-- [Claude Opus 5.5](../../models/claude-opus-5-5.md) — new page: pricing, benchmarks, safeguards, availability
+- [Claude Opus 5.5](../../history/models/claude-opus-5-5.md) — new page: pricing, benchmarks, safeguards, availability
 - [Claude Opus 5](../../history/models/claude-opus-5.md) — archived as superseded
 - [State of Models](../../state-of/models.md) — Opus 5.5 replaces Opus 5 in Frontier models
 

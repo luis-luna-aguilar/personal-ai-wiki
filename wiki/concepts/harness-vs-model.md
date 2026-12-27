@@ -3,8 +3,8 @@ title: Harness vs model
 type: concept
 domains: [agents]
 tags: [agentic]
-as_of: 2026-11-24
-sources: [langchain-better-harness, anthropic-riemann-hypothesis-2026-08-11, ainews-openai-agi-bar-2026-08-28, ainews-muse-spark-13-2026-09-03, ainews-navier-stokes-2026-09-09, model-harness-fit-2026-05-13, weinstein-computer-use-180-degrees-2026-09-30, is-bash-all-you-need-2026-09, harness-design-empirical-study-2026-09, periodic-labs-neon-xrd-2026-09-15, whatmodelsh-lab-vs-independent-2026-11-24]
+as_of: 2026-12-23
+sources: [langchain-better-harness, anthropic-riemann-hypothesis-2026-08-11, ainews-openai-agi-bar-2026-08-28, ainews-muse-spark-13-2026-09-03, ainews-navier-stokes-2026-09-09, model-harness-fit-2026-05-13, weinstein-computer-use-180-degrees-2026-09-30, is-bash-all-you-need-2026-09, harness-design-empirical-study-2026-09, periodic-labs-neon-xrd-2026-09-15, whatmodelsh-lab-vs-independent-2026-11-24, ainews-agent-oversight-2026-12-24]
 ---
 
 # Harness vs model
@@ -24,6 +24,8 @@ Computer use shows the same split from inside a lab. OpenAI's computer-use lead 
 Science shows the same split in a domain harness. Periodic Labs held the model fixed (Claude Opus 5, high effort) and compared its own scientific harness, with lab context, in-house materials databases and XRD software, against Claude Code given open databases (COD, Materials Project) and standard XRD software (BGMN). On its FrontierXRD set its harness reached a 3.8× higher success rate at a similar cost per analysis, as graded by an LLM-judge ensemble calibrated to expert ratings. Both setups had appropriate tools, so the gap comes from domain context and data access in the harness, not from the model.
 
 Published scores show the same effect at scale. The open leaderboard whatmodel.sh matched 619 cases where a lab published a score for its own model and an independent party (a leaderboard, Epoch AI, a paper, a rival lab) measured the same model on the same test. When the two differ, the lab's number is higher 64% of the time, 6.3% higher on average, though the median gap is only 0.7 points. Fixed-format tests (MMLU, HumanEval, WinoGrande) barely move; tests where setup is part of the result move most, with median gaps of about 9 points on SWE-bench Verified (agent harness) and MBPP (few-shot prompting). The site attributes much of the gap to different settings and to labs choosing which tests to publish, not only to inflation. Read a lab's launch number as its best-tuned configuration.
+
+Prime Intellect reports the same pattern for one set of weights: its 284B INTELLECT-4 model scored 71.6% at $0.067 per episode in its own prime-agent harness against 66.7% at $0.192 in Claude Code (vendor figures). Test the harness, not just the model.
 
 ### Tool surface: bash vs typed tools
 
@@ -45,6 +47,7 @@ Benchmark numbers that don't separate model from harness understate how much of 
 
 ## Recent changes
 
+- [2026-12-23] Prime Intellect: same weights, higher score at a third of the cost in its own harness.
 - [2026-11-24] Split "The harness cycle and its dissent" (train → absorb → shed essay, Hugging Face's multi-harness proxy, Alex Zhang's dissent, HarnessTax) out to [Harness-model co-evolution](harness-model-co-evolution.md); a pointer paragraph remains.
 - [2026-11-24] Added whatmodel.sh's lab-vs-independent comparison: across 619 matched pairs the lab's score is higher 64% of the time when they differ, with the largest gaps on setup-sensitive tests (SWE-bench Verified, MBPP, about +9 points).
 - [2026-10-19] Added model-harness fit and model-specific harness profiles, moved from [Harness (agent)](harness.md).
@@ -75,3 +78,4 @@ Benchmark numbers that don't separate model from harness understate how much of 
 - [An Empirical Study of Harness Design for Coding Agents (arXiv)](../sources/papers/harness-design-empirical-study-2026-09.md)
 - [Periodic Labs — Nature Is Our Learning Environment (Neon)](../sources/articles/periodic-labs-neon-xrd-2026-09-15.md)
 - [whatmodel.sh — What AI labs report vs what independent tests find](../sources/articles/whatmodelsh-lab-vs-independent-2026-11-24.md)
+- [AINews — 24 December 2026 recap (agent oversight, GLM-5.4 weights)](../sources/newsletters/ainews-agent-oversight-2026-12-24.md)

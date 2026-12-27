@@ -10,7 +10,7 @@ sources: [openai-astra-for-law-2026-09-17, harvey-astra-for-law-plugin-2026-09-1
 
 # Astra for Law
 
-OpenAI's legal configuration of [GPT-6.2 Astra](../models/gpt-6-2-astra.md) (launched on [GPT-6 Astra](../history/models/gpt-6-astra.md)): the model plus a legal search index, built-in instructions for legal analysis and writing, and governance controls for law firms. Firms use it directly in ChatGPT and Codex, and legal-tech companies such as [Harvey](harvey.md) and Legora build their own products on it.
+OpenAI's legal configuration of [GPT-6.2 Astra](../history/models/gpt-6-2-astra.md) (launched on [GPT-6 Astra](../history/models/gpt-6-astra.md)): the model plus a legal search index, built-in instructions for legal analysis and writing, and governance controls for law firms. Firms use it directly in ChatGPT and Codex, and legal-tech companies such as [Harvey](harvey.md) and Legora build their own products on it.
 
 ## Current status (as of 2026-11-23)
 

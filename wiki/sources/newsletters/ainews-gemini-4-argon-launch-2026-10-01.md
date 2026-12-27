@@ -15,7 +15,7 @@ AINews' lead story for 29–30 September 2026: Google DeepMind announced Gemini 
 
 ## Influenced pages
 
-- [Gemini 4 Argon](../../models/gemini-4-argon.md) — new page
+- [Gemini 4 Argon](../../history/models/gemini-4-argon.md) — new page
 - [State of Models](../../state-of/models.md) — frontier line
 - [State of Cybersecurity](../../state-of/cybersecurity.md) — Fairwind gated access, CyberBench
 

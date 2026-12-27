@@ -62,3 +62,7 @@
 ## Archived from current page on 2026-12-24
 
 - [2026-07-02] Fable 5 returned to coding-tool surfaces; Sonnet 5 testing reinforced cost-per-completed-task as a better routing metric than token list price.
+
+## Archived from current page on 2026-12-27
+
+- [2026-07-14] Windsurf (Cognition) shipped Adaptive model router, transparent per-token pricing in the model picker, and removed daily quota limits for Max users.

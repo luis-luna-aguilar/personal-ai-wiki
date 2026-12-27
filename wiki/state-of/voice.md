@@ -3,8 +3,8 @@ title: State of Voice AI
 type: state-of
 domains: [voice]
 tags: []
-as_of: 2026-11-08
-sources: [eleven-v3, hume-evi-3, elevenlabs-scribe, voice-becomes-agent-interface, legacy-ai-tools-roadmap-xlsx, gpt-realtime-2-2026-05-08, thinking-machines-interaction-2026-05-12, cartesia-voice-june-2026, gpt-live-launch-2026-07, eleven-realtime-2026-10-20, xai-grok-voice-3-2026-10-14, spacexsi-grok-voice-3-2026-10-14, microsoft-mai-transcribe-2-streaming-2026-10-01, fishaudio-drama-3-2026-10-13, ainews-heygen-voice-whistle-2026-10-10, ainews-eleven-v4-turbo-2026-10-06, ainews-fish-drama-3-2026-10-14, ainews-grok-voice-3-results-2026-10-15, ainews-gpt-live-1-1-2026-10-16, elevenlabs-eleven-v4, block-dessa-2026-10-28, hume-audio-decision-model-api-2026-11-08, cartesia-managed-agents-2026-10-29, mistral-voxtral-3-2026-10-22, ainews-voxtral-3-pocket-tts-2026-10-21, ainews-grok-voice-transcribe-2-2026-09-19]
+as_of: 2026-12-18
+sources: [eleven-v3, hume-evi-3, elevenlabs-scribe, voice-becomes-agent-interface, legacy-ai-tools-roadmap-xlsx, gpt-realtime-2-2026-05-08, thinking-machines-interaction-2026-05-12, cartesia-voice-june-2026, gpt-live-launch-2026-07, eleven-realtime-2026-10-20, xai-grok-voice-3-2026-10-14, spacexsi-grok-voice-3-2026-10-14, microsoft-mai-transcribe-2-streaming-2026-10-01, fishaudio-drama-3-2026-10-13, ainews-heygen-voice-whistle-2026-10-10, ainews-eleven-v4-turbo-2026-10-06, ainews-fish-drama-3-2026-10-14, ainews-grok-voice-3-results-2026-10-15, ainews-gpt-live-1-1-2026-10-16, elevenlabs-eleven-v4, block-dessa-2026-10-28, hume-audio-decision-model-api-2026-11-08, cartesia-managed-agents-2026-10-29, mistral-voxtral-3-2026-10-22, ainews-voxtral-3-pocket-tts-2026-10-21, ainews-grok-voice-transcribe-2-2026-09-19, gemini-live-duplex-1-launch, gemini-4-live-translate-launch, ainews-phonic-1-2026-10-30, openai-gpt-live-1-2, openai-gpt-live-1-2-model-page, inkling-interaction-launch, gemini-transcribe-1-launch, cohere-transcribe-2, mai-transcribe-2-5, ainews-mai-transcribe-medgemma-2026-12-04, batch-384-2026-12-18]
 ---
 
 # State of Voice AI
@@ -21,9 +21,13 @@ Healthcare voice tools (Dragon Copilot, Zo, Kora) are tracked in [State of Healt
 
 Streaming AI systems that process live speech, audio, and sometimes screen/video context with sub-second response, native interruption handling, and multi-turn conversation management. This merges the "real-time voice" and "real-time interaction" categories rather than treating them as separate tracks.
 
+- [Gemini Live Duplex 1 and Live 1](../tools/gemini.md) — Google; Duplex 1 (full-duplex audio-visual, English-tuned, ~$8.12/hr) debuted #1 on AA's Speech-to-Speech Index (90.9); Live 1 (70+ languages, tools, ~$3.59/hr) #3 (89.6) *(as of 2026-12-18)*
+
 - [Cartesia Managed Agents](../tools/cartesia.md) — Cartesia; enterprise voice-agent platform whose harness and voice models are tuned together; #1 of 30 on AA's Speech Agent Arena (Elo 1115) and #1 on ServiceNow's EVA-Bench (87.4% accuracy, 90.7% experience); 44 languages *(as of 2026-10-29)*
-- [Grok Voice](../tools/grok-voice.md) — SpaceXAI; Grok Voice 3.0 is #1 on Artificial Analysis's Speech-to-Speech Index (86.9 vs GPT-Live-1 83.2, Gemini 3.8 Live 82.6) and the top speech-to-speech model on EVA-Bench (73.7%), behind Cartesia's platform; $0.08/min *(as of 2026-10-29)*
-- [GPT-Live](../tools/gpt-live.md) — OpenAI; full-duplex ChatGPT Voice family that delegates deeper work to frontier models; GPT-Live-1 is now second on the AA index; GPT-Live-1.1 adds multilingual voices and less filler, API later *(as of 2026-10-16)*
+- [Grok Voice](../tools/grok-voice.md) — SpaceXAI; Grok Voice 3.0 (86.9) no longer leads AA's Speech-to-Speech Index, passed by Phonic-1 (87.1, 2026-10-30) and then Gemini Live; $0.08/min *(as of 2026-12-18)*
+- **Phonic** — small vendor; Phonic-1 led the index from late October at $0.07/min *(as of 2026-10-30)*
+- [GPT-Live](../tools/gpt-live.md) — OpenAI; 1.2 watches camera or screen while talking and delegates deeper work; in the API at $0.05/min ($0.07 with video) *(as of 2026-12-18)*
+- [Inkling Interaction](../models/inkling.md) — Thinking Machines; full-duplex with tool calls while talking; AA 86.9; API waitlist *(as of 2026-12-17)*
 - [GPT-Realtime-2](../tools/gpt-realtime-2.md) — OpenAI; "GPT-5-class reasoning" in voice; 128K context (4× prior), 5 reasoning levels (minimal→xhigh), tool use, interruption recovery, graceful failure handling; API: $1.15/hr input, $4.61/hr output *(as of 2026-05-08)*
 - **GPT-Realtime-Translate** — OpenAI; live speech-to-speech translation; 70+ input languages → 13 output languages; available in Realtime API *(as of 2026-05-08)*
 - **GPT-Realtime-Whisper** — OpenAI; streaming transcription and captions; available in Realtime API *(as of 2026-05-08)*
@@ -54,6 +58,9 @@ Products focused primarily on transcription, speech recognition, and converting 
 - [Grok Voice Transcribe 2.0](../tools/grok-voice.md) — SpaceXAI; 2.7% WER on AA streaming final transcripts, delivered 0.49 s after end of speech (predecessor 3.9%); $0.20/hr streaming, $0.10/hr batch *(as of 2026-09-19)*
 - [ElevenLabs Scribe](../tools/elevenlabs-scribe.md) — ElevenLabs; enterprise transcription stack for real-time and operational documentation workflows *(as of 2026-04-22)*
 - **Whistle** — 16.9MB on-device speech-to-text model said to rival Whisper base *(as of 2026-10-10)*
+- **Gemini Transcribe 1** — Google; 8-hour files in one pass, 93 languages, speaker labels, 1,000 custom terms; AA WER 2.18% batch (live variant 2.58%, #3) *(as of 2026-12-10)*
+- **Cohere Transcribe 2** — top open model to host yourself; Apache 2.0, 2B and 450M Nano, 14 languages, 4.39% English WER *(as of 2026-12-07)*
+- [MAI-Transcribe-2.5](../models/mai-transcribe-voice.md) — Microsoft; $0.10/hr, reported 1.95% WER *(as of 2026-12-04)*
 
 ### Audio understanding / decision models
 
@@ -63,6 +70,8 @@ Models that listen to audio and return a judgment about it (how speech sounds, w
 
 ## Recent changes
 
+- [2026-12-18] Google takes the speech-to-speech lead with Gemini Live Duplex 1 and Live 1; Grok Voice no longer leads (Phonic-1 had passed it on 2026-10-30). GPT-Live-1.2 adds live video.
+- [2026-12-10] Speech to text: Gemini Transcribe 1, Cohere Transcribe 2 (top open model) and MAI-Transcribe-2.5 added.
 - [2026-11-08] New Audio understanding / decision models section for models that judge recordings rather than generate or transcribe speech; first entry is the Hume Audio Decision Model.
 - [2026-10-29] Cartesia Managed Agents takes the voice-agent lead (#1 Speech Agent Arena, #1 EVA-Bench at 87.4% vs Grok Voice 3.0's 73.7%); Grok Voice 3.0 keeps the speech-to-speech index. Speech-to-text and TTS lines added for Mistral's Voxtral 3 (2026-10-22), Grok Voice Transcribe 2.0 (2026-09-19) and Kyutai Pocket TTS (2026-10-21).
 - [2026-10-28] Added Dessa (Block) to real-time voice / interaction: first full-duplex conversation model trained only on human speech; research access only.
@@ -71,8 +80,6 @@ Models that listen to audio and return a judgment about it (how speech sounds, w
 - [2026-10-16] October refresh: Grok Voice 3.0 ranks #1 on AA's Speech-to-Speech Index (86.9), ahead of GPT-Live-1 (83.2), which gets a 1.1 update; MAI-Transcribe-2-Streaming leads streaming STT accuracy; new TTS lines for MAI-Voice-2.1, HeyGen Voice (controlled-voice arena #1), and open-weight Fish Audio Drama 3; Eleven v4 Turbo tops the provider-voice arena.
 - [2026-07-07] GPT-Live launched as the new ChatGPT Voice default: full-duplex interaction plus background delegation to GPT-5.5/frontier models.
 - [2026-06-16] Cartesia launches Sonic-3.5 (streaming TTS) and Ink-2 (streaming STT); claims #1 via Together AI benchmark; sub-90ms, 42 languages
-- [2026-05-13] Added merged `Real-time voice / interaction` subcategory: GPT-Realtime-2, GPT-Realtime-Translate, GPT-Realtime-Whisper, TML-Interaction-Small, and Gemini Magic Pointer; treats real-time voice and interaction as one category
-- [2026-04-23] Created `state-of/voice` page; added voice models and speech-to-text subcategories from existing tool pages that lacked state-of coverage
 
 ## Sources
 
@@ -92,3 +99,14 @@ Models that listen to audio and return a judgment about it (how speech sounds, w
 - [Mistral — Voxtral 3](../sources/articles/mistral-voxtral-3-2026-10-22.md)
 - [AINews — Voxtral 3 rankings and Kyutai Pocket TTS (Oct 21)](../sources/newsletters/ainews-voxtral-3-pocket-tts-2026-10-21.md)
 - [AINews — Grok Voice Transcribe 2.0 (Sep 19)](../sources/newsletters/ainews-grok-voice-transcribe-2-2026-09-19.md)
+- [Google — Gemini Live 1 and Live Duplex 1](../sources/articles/gemini-live-duplex-1-launch.md)
+- [Google — Gemini 4 Live and Live Translate](../sources/articles/gemini-4-live-translate-launch.md)
+- [AINews — Phonic-1 tops speech-to-speech](../sources/newsletters/ainews-phonic-1-2026-10-30.md)
+- [OpenAI — Introducing GPT-Live-1.2](../sources/articles/openai-gpt-live-1-2.md)
+- [OpenAI — GPT-Live-1.2 model page](../sources/articles/openai-gpt-live-1-2-model-page.md)
+- [Thinking Machines — Inkling Interaction](../sources/articles/inkling-interaction-launch.md)
+- [Google — Gemini Transcribe 1](../sources/articles/gemini-transcribe-1-launch.md)
+- [Cohere — Transcribe 2](../sources/articles/cohere-transcribe-2.md)
+- [Microsoft AI — MAI-Transcribe-2.5](../sources/articles/mai-transcribe-2-5.md)
+- [AINews — MAI-Transcribe-2.5, MedGemma 2](../sources/newsletters/ainews-mai-transcribe-medgemma-2026-12-04.md)
+- [The Batch issue 384](../sources/newsletters/batch-384-2026-12-18.md)

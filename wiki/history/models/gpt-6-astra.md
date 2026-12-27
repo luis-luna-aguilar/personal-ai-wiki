@@ -12,7 +12,7 @@ sources: [zawinskis-law-multiagents-2026-08-08, every-vibe-check-gpt-6-astra-202
 
 OpenAI's new flagship model, launched 2026-09-03 — the company's biggest launch by engagement since Sora. OpenAI bills it as "our most intelligent and aligned model yet," built for computer use, software engineering, math/science, office-document work, and cybersecurity. Pricing: $10/$50 per 1M input/output tokens standard, $20/$100 for a 2.5x-faster tier. Rollout was staged and bumpy (delayed paid-tier access, a broken launch blog, "banked resets" issued to compensate); by 2026-09-08 it reached full availability across Plus/Pro/Business/Enterprise in Codex and ChatGPT Work.
 
-**Superseded by [GPT-6.2 Astra](../../models/gpt-6-2-astra.md) (2026-11-23). Daybreak still offered a GPT-6 Astra alpha to defenders at that date.**
+**Superseded by [GPT-6.2 Astra](gpt-6-2-astra.md) (2026-11-23). Daybreak still offered a GPT-6 Astra alpha to defenders at that date.**
 
 ## Current status (as of 2026-10-19)
 

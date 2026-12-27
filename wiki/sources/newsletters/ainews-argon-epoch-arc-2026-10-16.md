@@ -15,7 +15,7 @@ Story-specific page for the Gemini 4 Argon evaluation items in AINews' 16 Octobe
 
 ## Influenced pages
 
-- [Gemini 4 Argon](../../models/gemini-4-argon.md) — Epoch ECI, ARC-AGI-3, Antigravity availability
+- [Gemini 4 Argon](../../history/models/gemini-4-argon.md) — Epoch ECI, ARC-AGI-3, Antigravity availability
 - [State of Models](../../state-of/models.md) — frontier line
 
 ## Key claims extracted

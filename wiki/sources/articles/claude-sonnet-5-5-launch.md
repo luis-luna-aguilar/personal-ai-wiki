@@ -14,7 +14,7 @@ domains: [models, coding]
 Anthropic's launch post for Claude Sonnet 5.5, the second Claude 5.5 model. Anthropic presents it as a clear upgrade on Sonnet 5 at the same token price, 30%+ faster and up to 30% cheaper per task, and as the faster, lower-cost complement to Opus 5.5. It includes a benchmark table against Sonnet 5, Opus 5.5 and GPT-6 Sol, pricing, about fifteen customer quotes, and safety notes. The post itself carries no date; Anthropic's build guide and launch-week coverage date the release to 2026-09-28, before Haiku 5.5, which the post says "will join the Claude 5.5 family in the coming weeks." The fetched page already shows the $0.10 cache-read price that the Haiku 5.5 launch announced as a cut.
 
 ## Influenced pages
-- [Claude Sonnet 5.5](../../models/claude-sonnet-5-5.md) — new page: pricing, benchmarks, safeguards, availability
+- [Claude Sonnet 5.5](../../history/models/claude-sonnet-5-5.md) — new page: pricing, benchmarks, safeguards, availability
 - [Claude Sonnet 5](../../history/models/claude-sonnet-5.md) — archived as superseded
 - [State of Models](../../state-of/models.md) — Sonnet 5.5 replaces Sonnet 5 in Frontier models
 - [Claude Platform](../../tools/claude-platform.md) — default High effort on the Platform

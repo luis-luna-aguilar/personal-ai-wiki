@@ -15,9 +15,9 @@ Story-specific page for the open-model items in AINews' 7 October 2026 issue: Mi
 
 ## Influenced pages
 
-- [Mistral Large 4](../../models/mistral-large-4.md) — new page: specs, pricing, independent evals, caveats
+- [Mistral Large 4](../../history/models/mistral-large-4.md) — new page: specs, pricing, independent evals, caveats
 - [Open-weight momentum broadens](../../trends/open-weight-momentum-broadens.md) — Mistral Large 4, Ling 3.1 Flash, EmbeddingGemma 2
-- [State of Models](../../state-of/models.md) — Mistral Large 4 Open-weight models line
+- [State of Open-weight and Local Models](../../state-of/open-models.md) — Mistral Large 4 Open-weight models line
 - [Reflection Beam](../../models/reflection-beam.md) — training details
 
 ## Key claims extracted

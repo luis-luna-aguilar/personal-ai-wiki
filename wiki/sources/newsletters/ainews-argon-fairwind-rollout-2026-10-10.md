@@ -16,7 +16,7 @@ Story-specific page for the Gemini 4 Argon item in AINews' 10 October 2026 issue
 ## Influenced pages
 
 - [State of Cybersecurity](../../state-of/cybersecurity.md) — Fairwind Program size
-- [Gemini 4 Argon](../../models/gemini-4-argon.md) — gated rollout
+- [Gemini 4 Argon](../../history/models/gemini-4-argon.md) — gated rollout
 
 ## Key claims extracted
 

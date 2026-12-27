@@ -23,7 +23,7 @@ A top-ranked answer counts if it matches the reference diagnosis or implies clin
 
 ## Current results (as of 2026-11-25)
 
-- **Image only:** [Gemini 4 Argon](../models/gemini-4-argon.md) leads at 46.5%; [Claude Fable 5.2](../models/claude-fable-5-2.md) 43.1%. Physicians averaged 30.2%, board-certified physicians 34.1%.
+- **Image only:** [Gemini 4 Argon](../history/models/gemini-4-argon.md) leads at 46.5%; [Claude Fable 5.2](../models/claude-fable-5-2.md) 43.1%. Physicians averaged 30.2%, board-certified physicians 34.1%.
 - **Interviews:** Claude Fable 5.2 leads at 86.4%; Gemini 4 Argon 83.2%. Physicians averaged 56.0%, board-certified physicians 78.8%.
 - Eight models from Anthropic, Google and OpenAI were tested; the post states scores only for the two leaders.
 

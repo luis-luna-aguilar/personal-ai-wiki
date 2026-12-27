@@ -18,7 +18,7 @@ OpenAI's product post expanding ChatGPT for Healthcare and the free ChatGPT for 
 - [ChatGPT for Healthcare](../../tools/chatgpt-for-healthcare.md) — new page: products, clinical search, model configuration, plugins
 - [State of Healthcare](../../state-of/healthcare.md) — new Healthcare AI line
 - [HealthBench](../../benchmarks/healthbench.md) — OpenAI's configured-system Professional result
-- [GPT-6.2 Astra](../../models/gpt-6-2-astra.md) — healthcare-configuration bullet
+- [GPT-6.2 Astra](../../history/models/gpt-6-2-astra.md) — healthcare-configuration bullet
 
 ## Key claims extracted
 

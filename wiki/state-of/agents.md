@@ -46,7 +46,7 @@ Platforms, surfaces, and patterns for running, supervising, or routing AI agents
 
 SDKs and development kits for building custom agents with tools, multi-agent patterns, and runtime scaffolding.
 
-- [Gemini](../tools/gemini.md) / Gemini API managed agents — Google; hosted managed-agent interface with MCP support, background execution, custom function calling, credential refresh, and Interactions API statefulness *(as of 2026-07-08)*
+- [Gemini API managed agents](../tools/gemini-enterprise-agent-platform.md) — Google; hosted managed-agent interface with MCP support, background execution, custom function calling and credential refresh *(as of 2026-07-08)*
 - [Google ADK](../tools/google-adk.md) — Google; open-source ADK now positioned as the developer layer inside Gemini Enterprise Agent Platform; Agent Studio adds a low-code wrapper, and Model Garden expands the surrounding stack to 200+ models *(as of 2026-04-23)*
 - [Hermes Agent](../tools/hermes-agent.md) — NousResearch; open-source; brain+muscle architecture (separate reasoning and execution layers); Kanban supervision dashboard, weekly automated skill pruning, local-first memory, and 118 bundled skills *(as of 2026-05-13)*
 - [LangChain / LangSmith](../tools/langchain-langsmith.md) — LangChain; open-source agent framework and observability platform; LangSmith Engine closes the trace→improvement loop automatically and keeps a per-agent knowledge factory; SmithDB is a purpose-built agent-trace database *(as of 2026-11-21)*

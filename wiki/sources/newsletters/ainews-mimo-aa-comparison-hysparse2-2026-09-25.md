@@ -17,7 +17,7 @@ Story-specific page for the MiMo items in AINews' 25 September 2026 issue: an Ar
 
 - [Xiaomi MiMo-V2.6](../../models/mimo-v2-6.md) — cost comparison, caveats, MiMo-V3 architecture
 - [Open-weight momentum broadens](../../trends/open-weight-momentum-broadens.md) — per-task cost
-- [State of Models](../../state-of/models.md) — per-task cost on the leader line
+- [State of Open-weight and Local Models](../../state-of/open-models.md) — per-task cost on the leader line
 
 ## Key claims extracted
 

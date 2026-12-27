@@ -18,7 +18,7 @@ Anthropic's launch post for the 5.2 pair. It confirms Fable and Mythos are one u
 - [Claude Fable 5.2 / Mythos 5.2](../../models/claude-fable-5-2.md) — new page
 - [State of Models](../../state-of/models.md) — leader line swap
 - [State of Cybersecurity](../../state-of/cybersecurity.md) — offensive-capabilities line, Claude Security model
-- [Claude Opus 5.5](../../models/claude-opus-5-5.md) — FrontierCode 2.0 comparison, start-with-Opus advice
+- [Claude Opus 5.5](../../history/models/claude-opus-5-5.md) — FrontierCode 2.0 comparison, start-with-Opus advice
 - [Claude Mythos Preview](../../models/claude-mythos-preview.md) — disambiguation note
 - [Cost-aware AI task routing](../../training/cost-aware-ai-task-routing.md) — routing advice
 - [AI math verification](../../trends/ai-math-verification.md) — Fermat's Last Theorem formalized in 30 hours by 1,000 Fable 5.2 agents

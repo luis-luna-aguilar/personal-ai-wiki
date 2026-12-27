@@ -14,7 +14,7 @@ domains: [models]
 Katie Parrott's Vibe Check of OpenAI's GPT-6.2 Astra and Sol, after seven Every staff used them for more than two weeks. Only the free preview was read, in the email and on the web page (raw/articles/2026-11-24-everyto-vibe-check-vibe-check-gpt-6-2-astra-and-sol-leave-us.md); the full review, with individual verdicts, screenshots and benchmarks, is paywalled.
 
 ## Influenced pages
-- [GPT-6.2 Astra](../../models/gpt-6-2-astra.md) — Independent reception section
+- [GPT-6.2 Astra](../../history/models/gpt-6-2-astra.md) — Independent reception section
 - [GPT-6.2 Sol](../../models/gpt-6-2-sol.md) — Independent reception section and rewritten caveat
 
 ## Key claims extracted

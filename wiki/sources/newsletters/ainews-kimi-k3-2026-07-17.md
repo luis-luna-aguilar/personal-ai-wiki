@@ -13,9 +13,9 @@ Moonshot AI announced Kimi K3, its new flagship: 2.8T total parameters, Kimi Del
 
 ## Influenced pages
 
-- [Kimi K3](../../models/kimi-k3.md) — new page
+- [Kimi K3](../../history/models/kimi-k3.md) — new page
 - [Kimi K2.7-Code](../../history/models/kimi-k2-7-code.md) — archived, superseded
-- [State of Models](../../state-of/models.md) — Coding models line removed, Open-weight models line added
+- [State of Open-weight and Local Models](../../state-of/open-models.md) — Coding models line removed, Open-weight models line added
 - [Open-weight momentum broadens](../../trends/open-weight-momentum-broadens.md) — new Current-signal bullet
 
 ## Key claims extracted

@@ -4,8 +4,8 @@ type: tool
 domains: [coding, agents, cybersecurity]
 subcategory: terminal-coding-agent
 tags: [cognition]
-as_of: 2026-11-23
-sources: [devin-auto-triage-2026-05, the-code-devin-security-2026-07-02, ainews-not-much-happened-2026-07-02, devinai-blog-agentic-map-reduce, cognitioncom-blog-devin-fusion, cognitioncom-blog-ai-productivity, the-code-spacexai-drops-grok-45-2026-07-09, ainews-devin-fusion-router-moat-2026-07-14, cognition-devin-outposts-2026-07-21, devinai-blog-introducing-devin-oncall, cognition-agent-memory-repo-2026-10, ainews-devin-dreaming-2026-10-06, devin-cloud-in-your-terminal-2026-09-21, ainews-cma-flows-agent-teams-2026-10-10, devin-dynamic-workflows-docs-2026-10, devinai-bots, cognitioncom-blog-factoring-rsa-260, cognition-swe-2-2026-09-10, cognition-local-fusion-2026-09-11, cognition-aws-sca-2026-09-15, cognition-code-scans-2026-09-16]
+as_of: 2026-11-24
+sources: [devin-auto-triage-2026-05, the-code-devin-security-2026-07-02, ainews-not-much-happened-2026-07-02, devinai-blog-agentic-map-reduce, cognitioncom-blog-devin-fusion, cognitioncom-blog-ai-productivity, the-code-spacexai-drops-grok-45-2026-07-09, ainews-devin-fusion-router-moat-2026-07-14, cognition-devin-outposts-2026-07-21, devinai-blog-introducing-devin-oncall, cognition-agent-memory-repo-2026-10, ainews-devin-dreaming-2026-10-06, devin-cloud-in-your-terminal-2026-09-21, ainews-cma-flows-agent-teams-2026-10-10, devin-dynamic-workflows-docs-2026-10, devinai-bots, cognitioncom-blog-factoring-rsa-260, cognition-swe-2-2026-09-10, cognition-local-fusion-2026-09-11, cognition-aws-sca-2026-09-15, cognition-code-scans-2026-09-16, cognition-swe-2-1]
 ---
 
 # Devin
@@ -36,7 +36,7 @@ Cognition's autonomous coding agent, initially positioned as one of the first "f
 - **Devin Fusion (Cloud since June; Desktop and CLI since 2026-09-11):** applies the [sidekick multi-model harness pattern](../workflows/multi-agent-coordination.md) — a frontier model and a cheaper model run as two persistent, separately-cached agents, with the frontier model planning and reviewing while the sidekick handles mechanical work. Running on Fable 5, Fusion can beat Opus 4.8 on cost per task not because Fable is cheaper per token, but because stronger delegation and judgment waste fewer actions: per an independent coding-agent index analysis relayed by AINews, in 81% of sampled Fable-led runs the lead model never makes a code edit itself.
 - **Fusion numbers (September–October 2026):** with SWE-2 as sidekick, Fusion cut cost 11–46% against the lead model alone across DeepSWE 1.1, Terminal-Bench 4.0, SWE-Atlas QnA, Vals Code Migration and FrontierCode 1.1 Extended, at near-equal scores (measured with Artificial Analysis and Vals AI). On Artificial Analysis's Coding Agent Index (chart updated 2026-10-19), Opus 5.5 led by Fusion with a GPT-6 Luna sidekick scores 68.1 at 31% lower cost than Claude Code on Opus 5.5; Cognition recommends that pairing. Cognition prices "per task, not per token": a sidekick 3.75x pricier per token cut the pair's cost per task 2% and raised the score (see [Cost-aware routing evidence](../training/cost-aware-routing-evidence.md)). Earlier, 88% of Cognition's own merged PRs ran entirely through the automated Fusion router.
 - **Session productivity estimator:** an automated system that reviews each completed Devin session, classifies whether it produced useful (typically merged) work, then estimates the equivalent human-engineering hours it saved; calibrated against 258 self-reported sessions from 126 users, reaching `r_log = 0.74` on held-out data, deliberately calibrated to underestimate rather than overestimate; now running in production with customers — Cognition frames this as the first automated system measuring AI engineering productivity in production
-- **SWE-2 (2026-09-10):** Cognition's current in-house coding model, post-trained from [Kimi K3](../models/kimi-k3.md) (2.8T) with RL scaled to multiple trillions of parameters; one RL run trains every reasoning-effort level, each with a cost penalty fitted to the base model's cost–performance curve. 50.0% on FrontierCode 1.1 Main (within a point of Fable 5.1 at 64% lower cost), 73.0% DeepSWE 1.1, 92.8% Terminal-Bench 2.1, 27.3% Terminal-Bench 4.0. At medium effort it takes 58% fewer turns and costs 81% less than SWE-1.7 while scoring higher. Available in Devin Desktop, CLI, Web and Fusion; Devin Voice runs on it with GPT-Live.
+- **SWE-2 (2026-09-10):** Cognition's current in-house coding model, post-trained from [Kimi K3](../history/models/kimi-k3.md) (2.8T) with RL scaled to multiple trillions of parameters; one RL run trains every reasoning-effort level, each with a cost penalty fitted to the base model's cost–performance curve. 50.0% on FrontierCode 1.1 Main (within a point of Fable 5.1 at 64% lower cost), 73.0% DeepSWE 1.1, 92.8% Terminal-Bench 2.1, 27.3% Terminal-Bench 4.0. At medium effort it takes 58% fewer turns and costs 81% less than SWE-1.7 while scoring higher. Available in Devin Desktop, CLI, Web and Fusion; Devin Voice runs on it with GPT-Live.
 
 ### Deployment: Outposts, AWS and cross-OS VMs
 
@@ -67,9 +67,12 @@ Cognition's autonomous coding agent, initially positioned as one of the first "f
 
 Devin's parent/child structure, which [Devin Oncall](devin-oncall.md) applies to production alerts, extends into enterprise security work through Security Swarm, and Cognition has now named and documented the underlying pattern as [Agentic MapReduce](../workflows/multi-agent-coordination.md): deterministic selection guarantees whole-repo coverage, parallel bounded workers keep cost proportional to relevant code rather than repo size, and a reasoning Reduce step connects findings that isolated workers couldn't see on their own. Devin Fusion applies a different multi-model idea — [sidekick harnesses](../workflows/multi-agent-coordination.md), contrasted with the [Advisor strategy](../workflows/advisor-strategy.md) pattern by keeping both models' contexts persistently cached instead of paying a cache-miss cost per escalation. The productivity estimator is a production instance of [dollar/hours-denominated agent evals](../concepts/economic-agent-evals.md).
 
+**SWE-2.1 (2026-11-24)** also gained in security: 80 on ExploitBench, against Claude Opus 5.5 at 91 and GPT-6.2 Sol at 100 (Cognition).
+
 ## Recent changes
 
 - [2026-11-24] Devin Oncall (Responders, Incidents, review agent, context layers, SREGym-Lite and customer results) split out to its own page, [Devin Oncall](devin-oncall.md).
+- [2026-11-24] SWE-2.1: ExploitBench 80.
 - [2026-11-23] [Devin Bots](devin-bots.md) launched: persistent AI teammates that split a goal across parallel Devin sessions on separate VMs, reachable by text, Slack or phone; own page.
 - [2026-10-13] Devin Dynamic Workflows: deterministic Python orchestration of Devin sessions with record-and-replay resume; Devins can also spawn trees of managed Devins.
 - [2026-10-06] Devin Dreaming (overnight memory prune-and-link) launched; storage format open-sourced as Agent Memory Repo.
@@ -78,7 +81,6 @@ Devin's parent/child structure, which [Devin Oncall](devin-oncall.md) applies to
 - [2026-09-15] AWS Strategic Collaboration Agreement: Devin on AWS Marketplace and deployable single-tenant in a customer-chosen region inside a dedicated VPC.
 - [2026-09-11] Fusion reaches Devin Desktop and CLI; with SWE-2 as sidekick it cuts cost 11–46% across five benchmarks; Cognition argues for pricing per task, not per token.
 - [2026-09-10] SWE-2 replaces SWE-1.7 as Cognition's model: post-trained from Kimi K3, 50.0% FrontierCode 1.1 Main within a point of Fable 5.1 at 64% lower cost.
-- [2026-09-09] A Devin Cloud swarm (up to 18 concurrent sessions, 233 total) rebuilt CADO-NFS for GPUs and factored RSA-260 and 2^1277−1.
 
 ## Sources
 
@@ -103,3 +105,4 @@ Devin's parent/child structure, which [Devin Oncall](devin-oncall.md) applies to
 - [Cognition — Introducing Fusion in Devin Desktop & CLI](../sources/articles/cognition-local-fusion-2026-09-11.md)
 - [Cognition — Cognition and AWS Strategic Collaboration Agreement](../sources/articles/cognition-aws-sca-2026-09-15.md)
 - [Cognition — Introducing Code Scans (X thread)](../sources/tweets/cognition-code-scans-2026-09-16.md)
+- [Cognition — Introducing SWE-2.1](../sources/articles/cognition-swe-2-1.md)

@@ -16,7 +16,7 @@ AINews' lead story for 19–21 September 2026: Xiaomi released MiMo-V2.6-Pro and
 ## Influenced pages
 
 - [Xiaomi MiMo-V2.6](../../models/mimo-v2-6.md) — new page
-- [State of Models](../../state-of/models.md) — Open-weight models leader line
+- [State of Open-weight and Local Models](../../state-of/open-models.md) — Open-weight models leader line
 - [Open-weight momentum broadens](../../trends/open-weight-momentum-broadens.md) — new-entrant bullet
 - [RL harness quality](../../concepts/rl-harness-quality.md) — open RL environments
 

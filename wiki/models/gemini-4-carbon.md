@@ -10,7 +10,7 @@ sources: [google-introducing-gemini-4-carbon, google-introducing-gemini-4-hydrog
 
 # Gemini 4 Carbon
 
-Google DeepMind's strongest Gemini 4 model, announced 2026-10-28, two weeks after [Gemini 4 Argon](gemini-4-argon.md) went GA. Built for long-horizon engineering (Google says it runs for days on root-causing and patching bugs in large codebases) and for cyber defense. Sits at the top of a four-model lineup with Argon, the midweight [Gemini 4 Neon](gemini-4-neon.md) and the fast Hydrogen (see [Gemini](../tools/gemini.md)).
+Google DeepMind's strongest Gemini 4 model, announced 2026-10-28, two weeks after [Gemini 4 Argon](../history/models/gemini-4-argon.md) went GA. Built for long-horizon engineering (Google says it runs for days on root-causing and patching bugs in large codebases) and for cyber defense. Sits at the top of a four-model lineup with Argon, the midweight [Gemini 4 Neon](gemini-4-neon.md) and the fast Hydrogen (see [Gemini](../tools/gemini.md)).
 
 ## Current status (as of 2026-11-15)
 

@@ -2,8 +2,8 @@
 title: Quantization
 type: concept
 domains: [models]
-as_of: 2026-07-15
-sources: [ngrok-quantization, local-offline-agents-2026-04-29, gpt-56-raising-concerns-2026-07-15]
+as_of: 2026-11-13
+sources: [ngrok-quantization, local-offline-agents-2026-04-29, gpt-56-raising-concerns-2026-07-15, llama-cpp-v1]
 ---
 
 # Quantization
@@ -44,8 +44,13 @@ Quantization is increasingly the enabling layer for local and offline agents. AI
 
 A July 2026 example pushes past standard INT4: PrismML compressed Alibaba's Qwen 3.6 27B into two Apache-2.0 variants — "Ternary Bonsai 27B" (5.9GB, 1.71 effective bits/parameter) and a "1-bit Bonsai 27B" (3.9GB, 1.125 effective bits) — claiming the 1-bit variant fits on an iPhone 17 Pro at 90% of the original model's performance (PrismML's own figure, not independently benchmarked). A developer-preview API is available via Together AI. Billed as the first 27B-class model that runs on a phone.
 
+## Engine status (as of 2026-11-13)
+
+`llama.cpp`, the engine behind most local model tools, and `ggml` reached version 1.0: a stable API (35 deprecated functions removed), 150+ model architectures, text-to-speech in the server and a new chat UI. Hugging Face announced Llama desktop apps built on it. SGLang also reached 1.0.
+
 ## Recent changes
 
+- [2026-11-13] llama.cpp and ggml 1.0.
 - [2026-07-15] PrismML ships Bonsai 27B, a sub-2-bit quantization of Qwen 3.6 27B claimed to run on an iPhone 17 Pro at 90% of original performance.
 
 ## Sources
@@ -53,3 +58,4 @@ A July 2026 example pushes past standard INT4: PrismML compressed Alibaba's Qwen
 - [Quantization from the ground up — ngrok blog](../sources/articles/ngrok-quantization.md)
 - [Local and offline agents become more credible](../sources/newsletters/local-offline-agents-2026-04-29.md)
 - [The Code — GPT-5.6 is raising concerns (PrismML Bonsai 27B)](../sources/newsletters/gpt-56-raising-concerns-2026-07-15.md)
+- [Hugging Face — llama.cpp 1.0](../sources/articles/llama-cpp-v1.md)

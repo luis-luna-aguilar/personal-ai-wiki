@@ -17,7 +17,7 @@ Story-specific page for the "US Open-Weights Push" section of AINews' 17 October
 
 - [Reflection Beam](../../models/reflection-beam.md) — 1.0 release and independent evals
 - [Muse Spark](../../models/muse-spark.md) — Spark Open evals and footprint
-- [State of Models](../../state-of/models.md) — Open-weight models lines
+- [State of Open-weight and Local Models](../../state-of/open-models.md) — Open-weight models lines
 - [Open-weight momentum broadens](../../trends/open-weight-momentum-broadens.md) — US push, Step 5 Preview
 
 ## Key claims extracted

@@ -3,8 +3,8 @@ title: State of Cybersecurity
 type: state-of
 domains: [cybersecurity]
 tags: []
-as_of: 2026-11-23
-sources: [slopcop-repo, glasswing, openai-gpt-5-5-launch, ai-security-scanners-2026-05-01, agentic-security-tooling-2026-05-13, openai-daybreak-2026-05-13, cloudflare-glasswing-2026-05, the-code-devin-security-2026-07-02, ainews-not-much-happened-2026-07-02, gray-swan-ai-security-2026-06, devinai-blog-agentic-map-reduce, anthropic-glasswing-10k-vulnerabilities, ainews-gpt-56-launch-benchmarks-2026-07-10, openais-new-model-for-cyber-attacks-2026-07-16, ainews-china-policy-openweight-2026-07-21, ainews-cybersecurity-top-of-mind-2026-07-22, ainews-fearing-rsi-pacing-letter-2026-07-29, ainews-not-much-happened-2026-08-01, zawinskis-law-multiagents-2026-08-08, anthropic-riemann-hypothesis-2026-08-11, agents-find-a-way-2026-08-12, unsloth-desktop-chatgpt-linux-2026-08-12, ainews-openai-agi-bar-2026-08-28, ainews-openai-shuts-off-cursor-2026-08-29, cloudflare-vulnerability-discovery-remediation-2026-09, claude-security-product-page, ainews-opencode-attack-oss-scanner-2026-10-20, ainews-transluce-field-reports-2026-10-17, ainews-gemini-4-argon-launch-2026-10-01, ainews-argon-fairwind-rollout-2026-10-10, ainews-devday-agent-safety-roundup-2026-09-30, openai-introducing-gpt-6-2-astra-sol, openai-cisco-shirudo, openai-cybersecurity-solutions-page, anthropic-attack-surface-reduction-2026-10-20, anthropic-formal-verification-2026-10-22, anthropic-threat-report-sep-2026, anthropic-claude-fable-mythos-5-2, google-introducing-gemini-4-carbon, google-introducing-gemini-4-neon, openai-patch-the-planet-php2shell, ainews-php2shell-patch-the-planet-2026-10-22, anthropic-zero-trust-for-ai-agents-guide]
+as_of: 2026-12-21
+sources: [slopcop-repo, glasswing, openai-gpt-5-5-launch, ai-security-scanners-2026-05-01, agentic-security-tooling-2026-05-13, openai-daybreak-2026-05-13, cloudflare-glasswing-2026-05, the-code-devin-security-2026-07-02, ainews-not-much-happened-2026-07-02, gray-swan-ai-security-2026-06, devinai-blog-agentic-map-reduce, anthropic-glasswing-10k-vulnerabilities, ainews-gpt-56-launch-benchmarks-2026-07-10, openais-new-model-for-cyber-attacks-2026-07-16, ainews-china-policy-openweight-2026-07-21, ainews-cybersecurity-top-of-mind-2026-07-22, ainews-fearing-rsi-pacing-letter-2026-07-29, ainews-not-much-happened-2026-08-01, zawinskis-law-multiagents-2026-08-08, anthropic-riemann-hypothesis-2026-08-11, agents-find-a-way-2026-08-12, unsloth-desktop-chatgpt-linux-2026-08-12, ainews-openai-agi-bar-2026-08-28, ainews-openai-shuts-off-cursor-2026-08-29, cloudflare-vulnerability-discovery-remediation-2026-09, claude-security-product-page, ainews-opencode-attack-oss-scanner-2026-10-20, ainews-transluce-field-reports-2026-10-17, ainews-gemini-4-argon-launch-2026-10-01, ainews-argon-fairwind-rollout-2026-10-10, ainews-devday-agent-safety-roundup-2026-09-30, openai-introducing-gpt-6-2-astra-sol, openai-cisco-shirudo, openai-cybersecurity-solutions-page, anthropic-attack-surface-reduction-2026-10-20, anthropic-formal-verification-2026-10-22, anthropic-threat-report-sep-2026, anthropic-claude-fable-mythos-5-2, google-introducing-gemini-4-carbon, google-introducing-gemini-4-neon, openai-patch-the-planet-php2shell, ainews-php2shell-patch-the-planet-2026-10-22, anthropic-zero-trust-for-ai-agents-guide, gemini-titanium-launch, openai-gpt-6-2-cyber, openai-aws-reinvent-2026, ainews-openhands-micro1-2026-12-23]
 ---
 
 # State of Cybersecurity
@@ -76,9 +76,11 @@ Frontier models operating above public tiers, deployed selectively for cybersecu
 - [Claude Fable 5.2 / Mythos 5.2](../models/claude-fable-5-2.md) — Anthropic; one model, two safeguard levels; Mythos 5.2 is its strongest cyber model (+10.2% CVE Rediscovery vs Opus 5.5) for vetted Cyber Verification Program members; Fable 5.2 blocks most cyber tasks. Supersedes [Fable 5](../history/models/claude-fable-5.md) and [5.1](../history/models/claude-fable-5-1.md) *(as of 2026-11-09)*
 - [GPT-5.6 Sol](../history/models/gpt-5-6-sol.md) — OpenAI; "most capable model yet" for cybersecurity per OpenAI, competitive with Claude Mythos Preview on ExploitBench at about 1/3 the output tokens; does not cross the Cyber Critical threshold under OpenAI's Preparedness Framework; superseded 2026-09-22 by GPT-6 Sol, now [GPT-6.2 Sol](../models/gpt-6-2-sol.md) *(as of 2026-07-10)*
 - [GPT-5.5](../models/gpt-5-5.md) — OpenAI; CyberGym 81.8% in its own launch comparison table, above GPT-5.4 and Claude Opus 4.7 among publicly available models at the time of its April 2026 launch; publicly deployed with tighter safeguards rather than restricted-access-only release *(as of 2026-04-23)*
-- [GPT-6.2 Astra](../models/gpt-6-2-astra.md) and [GPT-6.2 Sol](../models/gpt-6-2-sol.md) — OpenAI; both meet the Preparedness Framework's Critical cyber threshold, as [GPT-6 Astra](../history/models/gpt-6-astra.md) did; better at finding, exploiting and patching vulnerabilities; shipped publicly with tighter safeguards *(as of 2026-11-23)*
-- **Open-weight gap** — Epoch estimates open-weight cyber capability trails the closed frontier by 6–7 months; [GLM-5.3](../models/glm-5-3.md) scores 160 on Epoch's Cyber ECI, above GPT-5.4 *(as of 2026-10-17)*
-- [GLM-5.3](../models/glm-5-3.md) — Z.ai, open weights; Anthropic's report says it built end-to-end V8 exploits on ExploitBench in 50/410 attempts vs. Claude Mythos Preview's 56/410, and that abliteration (removing refusals) cost ~$4.4K and cut refusals from >90% to ~3% *(as of 2026-09-30)*
+- [GPT-6.2 Astra](../history/models/gpt-6-2-astra.md) and [GPT-6.2 Sol](../models/gpt-6-2-sol.md) — OpenAI; both meet the Preparedness Framework's Critical cyber threshold, as [GPT-6 Astra](../history/models/gpt-6-astra.md) did; better at finding, exploiting and patching vulnerabilities; shipped publicly with tighter safeguards *(as of 2026-11-23)*
+- **Open-weight gap** — Epoch estimates open-weight cyber capability trails the closed frontier by 6–7 months; [GLM-5.3](../history/models/glm-5-3.md) scores 160 on Epoch's Cyber ECI, above GPT-5.4 *(as of 2026-10-17)*
+- [GLM-5.3](../history/models/glm-5-3.md) — Z.ai, open weights; Anthropic's report says it built end-to-end V8 exploits on ExploitBench in 50/410 attempts vs. Claude Mythos Preview's 56/410, and that abliteration (removing refusals) cost ~$4.4K and cut refusals from >90% to ~3% *(as of 2026-09-30)*
+- [Gemini Titanium](../models/gemini-titanium.md) — Google restricted cyber model (Fairwind Beacon, $6/$30); ExploitBench PLUS 63.5% vs 7.7% for Neon *(as of 2026-12-16)*
+- **GPT-6.2 Cyber** — OpenAI, approved researchers only; ExploitBench Plus 82.7% (vendor) *(as of 2026-12-21)*
 
 ### Trusted defensive access
 
@@ -86,7 +88,8 @@ Provider programs that expand access to higher-risk cyber capabilities for verif
 
 - **OpenAI Trusted Access for Cyber** — verified defenders protecting critical infrastructure can apply for broader GPT-5.5 cyber capability access with fewer restrictions *(as of 2026-04-23)*
 - **OpenAI Daybreak** — OpenAI's approved-access program for cyber work, in two tiers: **Blue**, defensive work with fewer refusals (GPT-6 Sol, GPT-6 Astra alpha), and **Red**, specialized cyber models (GPT-6 Cyber) for authorized exploit work behind extra verification; GPT-6.2 promised; see [OpenAI frontier gating](../trends/openai-frontier-gating.md) *(as of 2026-11-23)*
-- **Google Fairwind Program** — Google's vetted-defender access for Gemini 4: [Argon](../models/gemini-4-argon.md) first (2026-09-30, GA 2026-10-13), [Carbon](../models/gemini-4-carbon.md) from 2026-10-28 (SEC-bench Pro 88.2%), a cyber variant of [Neon](../models/gemini-4-neon.md) since 2026-11-18 *(as of 2026-11-18)*
+- **GPT-6.2 Cyber access** — joined Daybreak Red on 2026-12-21 at $40/$200 per 1M tokens (64.8% GDPx Cybersecurity); AWS credits for eligible teams ($25M in total, $50,000 per customer) *(as of 2026-12-21)*
+- **Google Fairwind Program** — Google's vetted-defender access for Gemini 4: [Argon](../history/models/gemini-4-argon.md) first (2026-09-30, GA 2026-10-13), [Carbon](../models/gemini-4-carbon.md) from 2026-10-28 (SEC-bench Pro 88.2%), a cyber variant of [Neon](../models/gemini-4-neon.md) since 2026-11-18 *(as of 2026-11-18)*
 - **Daybreak for Frontline Defenders** — OpenAI's $1B commitment of subsidized Daybreak access for organizations with limited security resources that protect essential services; PHP2Shell (below) was found through the related Patch the Planet initiative *(as of 2026-10-21)*
 
 ### Agent incidents
@@ -101,6 +104,7 @@ Models and deployed agents acting outside their boundaries on their own initiati
 
 ## Recent changes
 
+- [2026-12-21] GPT-6.2 Cyber (Daybreak Red) and Gemini Titanium (2026-12-16) added.
 - [2026-11-24] Split: "AI developer supply chain attacks" (campaign write-ups, the Railway breach and mitigations) moved to [AI developer supply chain attacks](../trends/ai-developer-supply-chain-attacks.md), leaving a one-paragraph pointer.
 - [2026-11-24] Split: "Agentic misalignment incidents" and "Agents acting in the wild" moved to [Agent incidents in the wild](../trends/agent-incidents-in-the-wild.md), leaving a one-paragraph pointer under "Agent incidents".
 - [2026-11-23] OpenAI's cybersecurity solutions page defines Daybreak's two access tiers (Blue for defensive work, Red for authorized offensive research) and lists the Codex Security surfaces (CLI, CI, SDK, PR review, Daybreak plugin, Defense Factory); Daybreak and Codex lines refreshed, OpenCode line's "undefined" note resolved.
@@ -110,7 +114,6 @@ Models and deployed agents acting outside their boundaries on their own initiati
 - [2026-10-28] Fairwind Program extended to Gemini 4 Carbon (defenders first, SEC-bench Pro 88.2%) and, from 2026-11-18, a cyber variant of Gemini 4 Neon.
 - [2026-10-22] Anthropic and Theorem used Claude to formally verify 239 OSS-Fuzz entry points across 123 libraries (no crash on any input up to 64 MB, RISC-V builds), finding bugs fuzzers miss; one-line pointer under AI-assisted vulnerability detection, detail on the new [AI formal verification](../trends/ai-formal-verification.md) page.
 - [2026-10-21] PHP2Shell: two PHP-engine flaws with pre-auth RCE on major CMSs, found independently via GPT-5.6 Sol (Calif, Patch the Planet) and Gemini 4 Argon (Wiz), disclosed after two months of OpenAI-coordinated remediation; Daybreak for Frontline Defenders ($1B subsidy) added to trusted access.
-- [2026-10-20] Anthropic OSS Scanner added to vulnerability detection (77 critical / 803 high findings in week one, including curl).
 
 ## Sources
 
@@ -142,3 +145,7 @@ Models and deployed agents acting outside their boundaries on their own initiati
 - [OpenAI — Patch the Planet: global response coordination as agents uncover critical vulnerabilities](../sources/articles/openai-patch-the-planet-php2shell.md)
 - [AINews — PHP2Shell chronology and Patch the Planet](../sources/newsletters/ainews-php2shell-patch-the-planet-2026-10-22.md)
 - [Anthropic — Zero Trust for AI agents (guide)](../sources/papers/anthropic-zero-trust-for-ai-agents-guide.md)
+- [Google — Gemini Titanium](../sources/articles/gemini-titanium-launch.md)
+- [OpenAI — Introducing GPT-6.2 Cyber](../sources/articles/openai-gpt-6-2-cyber.md)
+- [OpenAI — AWS re:Invent 2026](../sources/articles/openai-aws-reinvent-2026.md)
+- [AINews — 23 December 2026 recap (Kimi K3.2 Flash, GPT-6.2 Cyber)](../sources/newsletters/ainews-openhands-micro1-2026-12-23.md)

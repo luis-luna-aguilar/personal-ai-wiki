@@ -15,7 +15,7 @@ This source summary groups the earlier-April open-model cluster around GLM-5.1 a
 
 - [GLM-5.1](../../history/models/glm-5-1.md)
 - [MiniMax M2.7](../../history/models/minimax-m2-7.md)
-- [Models](../../state-of/models.md)
+- [Models](../../state-of/open-models.md)
 
 ## Key claims extracted
 

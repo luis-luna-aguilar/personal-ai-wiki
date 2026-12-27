@@ -4,13 +4,15 @@ type: model
 domains: [models, coding]
 subcategory: open-weight-model
 tags: [alibaba, open-weights]
-as_of: 2026-10-19
-sources: [ainews-memory-prices-openai-pause-2026-08-19, ainews-death-of-params-glm-53-2026-08-20, lion-ai-meddecider-27b]
+as_of: 2026-12-18
+sources: [ainews-memory-prices-openai-pause-2026-08-19, ainews-death-of-params-glm-53-2026-08-20, lion-ai-meddecider-27b, batch-384-2026-12-18]
 ---
 
 # Qwen 3.8 27B
 
 Alibaba's smaller sibling to [Qwen 3.8](qwen-3-8.md) (the Max variant), and the reference point for how far local/open models had caught up with frontier models by August 2026. Community-reported usage implies its weights shipped in the days following Qwen3.8-Max's 2026-08-13 open-weight release, though no primary Alibaba announcement of the 27B's own release is captured here.
+
+[Qwen4-35B-A3B](qwen4-35b-a3b.md) has taken over as the local default: it scores higher on Artificial Analysis (25 vs 20 on v5.0.2) at about a sixth of the cost per task. This page remains for the fine-tunes built on 3.8-27B.
 
 ## Current status (as of 2026-10-19)
 
@@ -33,6 +35,7 @@ Repeated, corroborated signal across three consecutive AINews issues (not a sing
 
 ## Recent changes
 
+- [2026-12-04] No longer the local default; Qwen4-35B-A3B replaces it for that job.
 - [2026-10-19] Noted MedDecider-27B as a downstream medical fine-tune (LoRA adapter) of Qwen3.8-27B.
 - [2026-08-20] Page created: Qwen3.8-27B becomes the reference point for local/open-model catch-up — #1 local model in Cline, AA Intelligence Index parity claims with DeepSeek V4-Pro/GPT-5.6 Luna Max, refusal-removed MLX build — offset by a reported factual-recall regression vs. Qwen3.6-27B.
 
@@ -41,3 +44,4 @@ Repeated, corroborated signal across three consecutive AINews issues (not a sing
 - [AINews — Memory prices up 500% in 12 months](../sources/newsletters/ainews-memory-prices-openai-pause-2026-08-19.md)
 - [AINews — Death of Params: Z.ai CEO Jie Tang on GLM 5.3](../sources/newsletters/ainews-death-of-params-glm-53-2026-08-20.md)
 - [MedDecider-27B model card](../sources/repos/lion-ai-meddecider-27b.md)
+- [The Batch issue 384](../sources/newsletters/batch-384-2026-12-18.md)

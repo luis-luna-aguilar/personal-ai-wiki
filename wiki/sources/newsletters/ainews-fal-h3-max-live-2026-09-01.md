@@ -22,7 +22,7 @@ AINews' AI Twitter recap for 8/29–8/31/2026. Lead story: Fal's faster-than-rea
 - [Context editing](../../concepts/context-editing.md) — WikiSkill/SKILL.state, ContextPilot (moved from Harness (agent), then from Agent memory)
 - [Hermes Agent](../../tools/hermes-agent.md) — v0.21.0 release
 - [Open-weight momentum broadens](../../trends/open-weight-momentum-broadens.md) — GLM-5.3-Flash, Qwen3.8-Flash-Next Agent Arena results, Tencent Hy4 Preview
-- [GLM-5.3](../../models/glm-5-3.md) — Agent Arena placement
+- [GLM-5.3](../../history/models/glm-5-3.md) — Agent Arena placement
 - [Agent safety and alignment research](../../trends/agent-safety-and-alignment-research.md) — Anthropic reward-hacking research, cyber-incident hardening, Transluce eval
 - [Agent evals](../../concepts/agent-evals.md) — Transluce multi-turn eval methodology
 - [State of Creative](../../state-of/creative.md) — Fal H3 Max Live entry under AI video generation

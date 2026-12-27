@@ -14,7 +14,7 @@ AINews (Latent Space) coverage of DiffusionGemma release and Sarah Guo's "Agent 
 
 ## Influenced pages
 - [DiffusionGemma](../../models/diffusiongemma.md) — model page created
-- [State of Models](../../state-of/models.md) — Architecture experiments section added
+- [State of Open-weight and Local Models](../../state-of/open-models.md) — Architecture experiments section added
 - [Agent Labs vs Model Labs](../../concepts/agent-labs-vs-model-labs.md) — concept page created
 - [Open-weight momentum broadens](../../trends/open-weight-momentum-broadens.md) — Sarah Guo framing added
 

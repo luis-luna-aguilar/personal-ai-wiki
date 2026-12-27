@@ -13,7 +13,7 @@ domains: [models]
 The 2026-09-30 issue (headlined on OpenAI DevDay) includes a short block of independent Sonnet 5.5 results. This page covers the Sonnet 5.5 items only.
 
 ## Influenced pages
-- [Claude Sonnet 5.5](../../models/claude-sonnet-5-5.md) — independent evals
+- [Claude Sonnet 5.5](../../history/models/claude-sonnet-5-5.md) — independent evals
 
 ## Key claims extracted
 - Code Arena WebDev #4 at 1699 with a blended $8/M, +159 over Sonnet 5

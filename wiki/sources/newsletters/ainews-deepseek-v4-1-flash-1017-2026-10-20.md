@@ -18,7 +18,7 @@ AINews' issue covering 16–19 October leads with DeepSeek V4.1 Flash 1017, whic
 - [DeepSeek V4.1 Flash](../../models/deepseek-v4-1-flash.md) — 1017 build specs, scores, pricing, caveats
 - [DeepSeek V4](../../models/deepseek-v4.md) — V4 Flash superseded pointer
 - [MiniMax M3](../../models/minimax-m3.md) — M3.1 Flash section
-- [State of Models](../../state-of/models.md) — V4.1 Flash open-weight line, MiniMax line, Mercury 3 line
+- [State of Open-weight and Local Models](../../state-of/open-models.md) — V4.1 Flash open-weight line, MiniMax line, Mercury 3 line
 
 ## Key claims extracted
 

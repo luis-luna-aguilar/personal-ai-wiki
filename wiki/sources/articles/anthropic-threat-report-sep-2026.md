@@ -16,7 +16,7 @@ Anthropic's largest threat-intelligence report covers operations it disrupted be
 ## Influenced pages
 - [State of Cybersecurity](../../state-of/cybersecurity.md) — new "AI-enabled threat actors" section
 - [Model sovereignty](../../trends/model-sovereignty.md) — new subsection on the seven-lab distillation disclosure
-- [Kimi K3](../../models/kimi-k3.md) — distillation caveat extended
+- [Kimi K3](../../history/models/kimi-k3.md) — distillation caveat extended
 
 ## Key claims extracted
 - Covers December 2025–August 2026; all misuse used Claude Haiku, Sonnet or Opus, none Fable or Mythos, except one distillation case

@@ -10,7 +10,7 @@ sources: [anthropic-introducing-claude-duet-2026-10-21, every-vibe-check-claude-
 
 # Claude Duet
 
-Anthropic's proactive personal agent, in research preview since 2026-10-21. Duet is a separate app (iOS, Android, and the web at claude.ai) that runs on [Claude Opus 5.5](../models/claude-opus-5-5.md) in one ongoing message thread. It sends a morning brief, watches connected apps, takes tasks by text or voice, keeps working in its own cloud virtual machine while the user is away, and asks before acting. It is Anthropic's entry in the always-on agent category alongside [ChatGPT dots](chatgpt-dots.md), [Meta Muse](meta-muse.md) and [Grok Bot](grok-bot.md). Anthropic's Slack team agent is [Claude Tag](claude-tag.md).
+Anthropic's proactive personal agent, in research preview since 2026-10-21. Duet is a separate app (iOS, Android, and the web at claude.ai) that runs on [Claude Opus 5.5](../history/models/claude-opus-5-5.md) in one ongoing message thread. It sends a morning brief, watches connected apps, takes tasks by text or voice, keeps working in its own cloud virtual machine while the user is away, and asks before acting. It is Anthropic's entry in the always-on agent category alongside [ChatGPT dots](chatgpt-dots.md), [Meta Muse](meta-muse.md) and [Grok Bot](grok-bot.md). Anthropic's Slack team agent is [Claude Tag](claude-tag.md).
 
 ## Current status (as of 2026-10-25)
 

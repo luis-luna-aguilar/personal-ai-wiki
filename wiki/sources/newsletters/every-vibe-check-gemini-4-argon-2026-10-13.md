@@ -15,7 +15,7 @@ Every's Vibe Check of Gemini 4 Argon, published on GA day after a week of testin
 
 ## Influenced pages
 
-- [Gemini 4 Argon](../../models/gemini-4-argon.md) — reception
+- [Gemini 4 Argon](../../history/models/gemini-4-argon.md) — reception
 
 ## Key claims extracted
 

@@ -14,7 +14,7 @@ domains: [models, agents]
 A ClaudeDevs post (2026-09-29) saying preserved thinking now extends to Sonnet 5.5 to curb distillation through account switching, plus the API docs page it links to. The docs were fetched on 2026-10-20 and already cover Haiku 5.5.
 
 ## Influenced pages
-- [Claude Sonnet 5.5](../../models/claude-sonnet-5-5.md) — "Preserved thinking" section
+- [Claude Sonnet 5.5](../../history/models/claude-sonnet-5-5.md) — "Preserved thinking" section
 
 ## Key claims extracted
 - Sonnet 5.5 and Haiku 5.5 thinking blocks work only in the producing account or a linked one; from another account they are dropped silently and the model regenerates its reasoning

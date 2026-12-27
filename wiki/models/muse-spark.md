@@ -4,8 +4,8 @@ type: model
 domains: [models, creative]
 subcategory: frontier-model
 tags: [closed-source, agentic, meta]
-as_of: 2026-10-17
-sources: [muse-spark, open-creative-workflows-2026-06, meta-muse-image-video-2026-07, superhuman-chatgpt-work-muse-spark-2026-07, the-code-databricks-coding-benchmark-2026-07-10, ainews-gpt-56-rollout-not-much-happened-2026-07-11, amd-acquires-taalas-2026-08-07, anthropic-riemann-hypothesis-2026-08-11, ainews-poolside-nvidia-2026-08-21, ainews-muse-spark-13-2026-09-03, ainews-navier-stokes-2026-09-09, ainews-meta-connect-2026-09-24, ainews-muse-spark-cloud-availability-2026-09-25, ainews-muse-wonder-launch-2026-10-13, ainews-muse-spark-open-2026-10-16, ainews-us-open-weights-push-2026-10-17]
+as_of: 2026-11-09
+sources: [muse-spark, open-creative-workflows-2026-06, meta-muse-image-video-2026-07, superhuman-chatgpt-work-muse-spark-2026-07, the-code-databricks-coding-benchmark-2026-07-10, ainews-gpt-56-rollout-not-much-happened-2026-07-11, amd-acquires-taalas-2026-08-07, anthropic-riemann-hypothesis-2026-08-11, ainews-poolside-nvidia-2026-08-21, ainews-muse-spark-13-2026-09-03, ainews-navier-stokes-2026-09-09, ainews-meta-connect-2026-09-24, ainews-muse-spark-cloud-availability-2026-09-25, ainews-muse-wonder-launch-2026-10-13, ainews-muse-spark-open-2026-10-16, ainews-us-open-weights-push-2026-10-17, muse-ember-blog]
 ---
 
 # Muse Spark
@@ -20,6 +20,8 @@ Muse Spark is a new multimodal model from Meta's Superintelligence Labs effort. 
 - Sold through the metered Meta Model API since Muse Spark 1.1 (2026-07-09, $1.25 / $4.25 per 1M input/output tokens at that release); 1.3 discounts pricing by more than 90% for users who opt into training on their data
 - **Muse Spark Open (2026-10-16):** the promised open weights, as a separate model rather than Spark 1.3: 816B total / 42B active MoE, 1M context, text/image/video/audio input, under a custom Muse Model License (attribution required; separate deal for model-hosting businesses above $20M revenue). Observers place it near Spark 1.2. AA Intelligence Index 39, top US open-weight model but behind GLM-5.3 (45) and Kimi K3 (44); fewest output tokens and lowest hallucination among the top nine open models, but last of them on agentic evals; $0.84 per index task on Together/Fireworks/Baseten. The NVFP4 checkpoint (~530GB) runs on two 512GB Mac Studios. The smaller [Muse Glimmer](muse-glimmer.md) (30B, Apache 2.0) shipped 2026-08-11
 - Original framing (April 2026): part of Meta's "personal superintelligence" push, with capability scaling across pretraining, RL, and test-time reasoning, and a vendor claim of Llama 4 Maverick-level capability at over an order of magnitude less training compute
+
+Below Spark, [Muse Ember](muse-ember.md) (2026-11-09) is Meta's cheap small model for tool calls and routing.
 
 ## Why it matters
 
@@ -94,3 +96,4 @@ Reddit commenters flagged a striking long-context claim (MRCR 512k–1m at 98.1%
 - [AINews — Meta launches Muse Wonder and Wonder Full](../sources/newsletters/ainews-muse-wonder-launch-2026-10-13.md)
 - [AINews — Meta releases Muse Spark Open](../sources/newsletters/ainews-muse-spark-open-2026-10-16.md)
 - [AINews — US open-weights push: Spark Open and Beam 1.0](../sources/newsletters/ainews-us-open-weights-push-2026-10-17.md)
+- [Meta — Muse Ember](../sources/articles/muse-ember-blog.md)

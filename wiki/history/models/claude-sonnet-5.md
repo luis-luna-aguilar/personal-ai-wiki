@@ -12,7 +12,7 @@ sources: [every-sonnet-5-vibe-check-2026-07-02, the-code-devin-security-2026-07-
 
 Claude Sonnet 5 is Anthropic's middle-tier Claude 5 model, positioned as a default model for broad daily work: more capable than smaller utility tiers, cheaper on paper than Opus, and more available than Fable for many users.
 
-**Superseded by [Claude Sonnet 5.5](../../models/claude-sonnet-5-5.md), launched 2026-09-28.**
+**Superseded by [Claude Sonnet 5.5](claude-sonnet-5-5.md), launched 2026-09-28.**
 
 ## Current status (as of 2026-08-13)
 
@@ -39,7 +39,7 @@ Claude Sonnet 5 is Anthropic's middle-tier Claude 5 model, positioned as a defau
 
 ## Recent changes
 
-- [2026-10-20] Archived after Claude Sonnet 5.5 superseded it — see [Claude Sonnet 5.5](../../models/claude-sonnet-5-5.md).
+- [2026-10-20] Archived after Claude Sonnet 5.5 superseded it — see [Claude Sonnet 5.5](claude-sonnet-5-5.md).
 - [2026-08-13] Added note on Claude's rollout of imperceptible text watermarking and C2PA file-provenance metadata for models launched on/after 2026-08-02.
 - [2026-08-11] Introductory $2/M input, $10/M output pricing made permanent; the scheduled step-up to $3/M input, $15/M output was cancelled.
 - [2026-07-02] Every and The Code reported early testing: capable but not clearly best-in-class; cost per task depends heavily on effort and tokenizer behavior.

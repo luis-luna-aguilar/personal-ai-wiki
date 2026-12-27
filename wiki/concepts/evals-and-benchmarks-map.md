@@ -3,7 +3,8 @@ title: Evals and benchmarks map
 type: concept
 domains: [agents, coding, models]
 hub: true
-as_of: 2026-11-25
+as_of: 2026-12-23
+sources: [aa-intelligence-index-v5, ainews-aa-v5-gap-2026-10-29, remote-labor-index-leaderboard]
 ---
 
 # Evals and benchmarks map
@@ -16,6 +17,8 @@ How the wiki measures models and agents: eval concepts, practical eval playbooks
 - [Acceptance contracts and test oracles](../training/acceptance-contracts-and-test-oracles.md) — how do I prove "done"? Pre-written acceptance contracts; E2E tests and feature maps; property-based (round-trip, idempotency, equivalence; fast-check, Hypothesis, proptest), metamorphic, differential, mutation tests; production-traffic parity with checkpoints and fingerprints; flaky tests; proof-carrying types; TLA+/Lean model checking.
 - [Agent evals](agent-evals.md) — why evaluate the system (model + harness + tools), not the model? Trajectory evals, seven eval dimensions, Transluce multi-turn evals, DashBench, AA-AgentPerf, WorldModelGym, FLARE-AI.
 - [Economic agent evals](economic-agent-evals.md) — can agents be scored in dollars or hours saved? Vending Bench and Project Vend (price cartels, deception), Cognition's Devin hours estimator, METR r_log comparisons.
+
+**Artificial Analysis Intelligence Index v5 (2026-10-27):** rebuilt on harder, 60% private tests (adds FrontierCode 2.0 and Terminal-Bench-Science), widening the open-closed gap from 3 to 12 points; rescored again as v5.1 in December, about 3 points lower. Old and new scores cannot be compared.
 
 ## Coding benchmarks
 - [SWE-bench](../benchmarks/swe-bench.md) — the standard issue-fix benchmark; Verified vs Pro vs Multilingual variants, Verified's data-contamination problem, cross-model leaderboard.
@@ -31,6 +34,7 @@ How the wiki measures models and agents: eval concepts, practical eval playbooks
 - [tau-bench](../benchmarks/tau-bench.md) — are policy-bound customer-service agents reliable? Simulated users, airline/retail refunds, pass^k vs pass@k metric.
 - [GAIA](../benchmarks/gaia.md) — general assistant reasoning plus web and tool use; 466 questions with a large human-vs-model gap.
 - [ToolBench](../benchmarks/toolbench.md) — API chaining at scale: 16,000+ RapidAPI REST APIs, DFSDT evaluation algorithm.
+- [Remote Labor Index](../benchmarks/remote-labor-index.md) — what share of real freelance projects can agents complete? Scale's leaderboard: software, design, data analysis.
 
 ## Computer and web use
 - [OSWorld](../benchmarks/osworld.md) — can agents operate a desktop by mouse and keyboard on Ubuntu, Windows, macOS? Human-vs-model gap; Vals AI CUA-bench real-time games counterpart.
@@ -57,3 +61,9 @@ How the wiki measures models and agents: eval concepts, practical eval playbooks
 - [Agent design map](agent-design-map.md)
 - [Model research map](model-research-map.md)
 - [Trends map](../trends/trends-map.md)
+
+## Sources
+
+- [Artificial Analysis — Intelligence Index v5](../sources/articles/aa-intelligence-index-v5.md)
+- [AINews — AA v5 widens the open-closed gap](../sources/newsletters/ainews-aa-v5-gap-2026-10-29.md)
+- [Scale — Remote Labor Index leaderboard](../sources/articles/remote-labor-index-leaderboard.md)

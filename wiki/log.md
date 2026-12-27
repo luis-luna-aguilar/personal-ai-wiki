@@ -768,3 +768,51 @@ grep "^- \[" wiki/log.md | tail -20
 - [2026-12-24] **lint** | refactor index | per-page lines moved to wiki/catalog/; index.md is now the router
 - [2026-12-24] **lint** | deleted the raw HBR agentic enterprise paper at user request (proposal rejected); podcast checks removed from maintenance
 - [2026-12-24] **lint** | retrieval eval after catalog split; made the index's catalog descriptions say what each file holds
+- [2026-12-27] **ingest** | Claude Opus 5.6 and Sonnet 5.6 | 2 pages updated, 2 created
+- [2026-12-27] **ingest** | GPT-6.3 Astra | 3 pages updated, 1 created
+- [2026-12-27] **ingest** | Gemini Helium and Argon archive | 2 pages updated, 0 created
+- [2026-12-27] **ingest** | DeepSeek V4.1-Flash-1214 | 1 pages updated, 1 created
+- [2026-12-27] **ingest** | Kimi K3.1 Pro | 1 pages updated, 2 created
+- [2026-12-27] **ingest** | Qwen4-35B-A3B | 0 pages updated, 2 created
+- [2026-12-27] **ingest** | GLM-5.4 | 1 pages updated, 2 created
+- [2026-12-27] **ingest** | Gemini Live Duplex 1 and Live 1 | 4 pages updated, 0 created
+- [2026-12-27] **ingest** | Decision models (Gemini, Nvidia, Salesforce, Liquid) | 2 pages updated, 0 created
+- [2026-12-27] **ingest** | Qwen4-Max | 2 pages updated, 1 created
+- [2026-12-27] **ingest** | Kimi K3.2 Flash | 1 pages updated, 2 created
+- [2026-12-27] **ingest** | Amazon Ergo | 1 pages updated, 2 created
+- [2026-12-27] **ingest** | Mistral 5 previews | 0 pages updated, 2 created
+- [2026-12-27] **ingest** | Muse Glimmer 1.5 | 1 pages updated, 1 created
+- [2026-12-27] **ingest** | MiniMax M4 | 1 pages updated, 2 created
+- [2026-12-27] **ingest** | Inkling 2 | 1 pages updated, 1 created
+- [2026-12-27] **ingest** | Tencent Hy4 and Hy4 Flash | 1 pages updated, 2 created
+- [2026-12-27] **ingest** | Muse Ember | 2 pages updated, 1 created
+- [2026-12-27] **ingest** | Liquid LFM3 | 1 pages updated, 1 created
+- [2026-12-27] **ingest** | llama.cpp 1.0 | 2 pages updated, 0 created
+- [2026-12-27] **ingest** | Gemini Titanium | 2 pages updated, 1 created
+- [2026-12-27] **ingest** | GPT-6.2 Cyber and SWE-2.1 | 3 pages updated, 0 created
+- [2026-12-27] **ingest** | Swapped model endpoint | 1 pages updated, 0 created
+- [2026-12-27] **ingest** | Preserved thinking for all API accounts | 1 pages updated, 1 created
+- [2026-12-27] **ingest** | Fable 5.2 prompting guide | 1 pages updated, 0 created
+- [2026-12-27] **ingest** | GPT-Live-1.2 | 3 pages updated, 0 created
+- [2026-12-27] **ingest** | Inkling Interaction | 3 pages updated, 0 created
+- [2026-12-27] **ingest** | Gemini Transcribe | 2 pages updated, 0 created
+- [2026-12-27] **ingest** | Cohere Transcribe 2 | 1 pages updated, 0 created
+- [2026-12-27] **ingest** | MAI-Transcribe-2.5 | 2 pages updated, 0 created
+- [2026-12-27] **ingest** | Claude desktop dictation | 2 pages updated, 0 created
+- [2026-12-27] **ingest** | ChatGPT Intelligent UI | 1 pages updated, 0 created
+- [2026-12-27] **ingest** | Remote Labor Index | 3 pages updated, 2 created
+- [2026-12-27] **ingest** | Artificial Analysis Index v5 | 1 pages updated, 0 created
+- [2026-12-27] **ingest** | Prime Intellect harness comparison | 1 pages updated, 0 created
+- [2026-12-27] **ingest** | SubQ Savant | 1 pages updated, 0 created
+- [2026-12-27] **ingest** | MedGemma 2 | 1 pages updated, 0 created
+- [2026-12-27] **archive** | models/claude-opus-5-5 | replaced by models/claude-opus-5-6
+- [2026-12-27] **archive** | models/claude-sonnet-5-5 | replaced by models/claude-sonnet-5-6
+- [2026-12-27] **archive** | models/gpt-6-2-astra | replaced by models/gpt-6-3-astra
+- [2026-12-27] **archive** | models/gemini-4-argon | replaced by models/gemini-4-carbon
+- [2026-12-27] **archive** | models/kimi-k3 | replaced by models/kimi-k3-1-pro
+- [2026-12-27] **archive** | models/qwen-3-6-35b-a3b | replaced by models/qwen4-35b-a3b
+- [2026-12-27] **archive** | models/qwen-3-6-27b | replaced by models/qwen4-35b-a3b
+- [2026-12-27] **archive** | models/glm-5-3 | replaced by models/glm-5-4
+- [2026-12-27] **archive** | models/mistral-large-4 | replaced by models/mistral-5
+- [2026-12-27] **lint** | refactor state-of/models | coding, open-weight and architecture sections moved to state-of/open-models
+- [2026-12-27] **lint** | refactor tools/gemini | enterprise agent platform and managed agents moved to tools/gemini-enterprise-agent-platform

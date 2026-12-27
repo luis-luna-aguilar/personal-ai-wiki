@@ -41,13 +41,13 @@
 
 - [2026-04-23] Google Cloud Next '26: Gemini 3.1 Pro, Gemini 3.1 Flash Image, Gemma 4, Lyria 3, and Gemini Embedding 2 surfaced as Google's active platform model stack
 - [2026-04-23] Added 'Specialized utility models' subcategory; [OpenAI Privacy Filter](../../models/openai-privacy-filter.md) is the first entry — on-device PII redaction, 1.5B MoE, Apache 2.0
-- [2026-04-23] Added [Qwen 3.6 27B](../../models/qwen-3-6-27b.md) to Coding models; dense 27B beats prior 397B MoE on all coding benchmarks; day-0 open ecosystem support
+- [2026-04-23] Added [Qwen 3.6 27B](../models/qwen-3-6-27b.md) to Coding models; dense 27B beats prior 397B MoE on all coding benchmarks; day-0 open ecosystem support
 - [2026-03-08] Added [GPT-5.4](../models/gpt-5-4.md) under `Frontier multimodal models`; strongest captured March signal for general-purpose reasoning, browsing, and agent work, with Claude still stronger on writing/taste
 - [2026-03-23] Late-March small-model cluster sharpened the affordable coding tier: MiniMax M2.7 looks stronger on practical economics, while Composer 2 graduated from a Cursor-only mention to a real model with benchmark and lineage claims
 - [2026-04-07] Early-April open-weight momentum broadened beyond coding-only releases: Gemma 4 became a notable open multimodal adoption signal; see [Open-weight momentum broadens](../../trends/open-weight-momentum-broadens.md)
 - [2026-04-13] Added [MiniMax M2.7](../models/minimax-m2-7.md) and [GLM-5.1](../models/glm-5-1.md) under `Coding models`; earlier April sources show open coding-model momentum was broader than the later Qwen/Kimi cluster alone
 - [2026-04-08] Mythos / Glasswing cluster suggests a new trend: frontier capability may increasingly be deployed selectively rather than broadly — see [Restricted frontier deployment](../../trends/restricted-frontier-deployment.md)
-- [2026-04-21] Added [Qwen 3.6 35B-A3B](../../models/qwen-3-6-35b-a3b.md) under `Coding models`; practical local-agent baseline on 24GB-class hardware
+- [2026-04-21] Added [Qwen 3.6 35B-A3B](../models/qwen-3-6-35b-a3b.md) under `Coding models`; practical local-agent baseline on 24GB-class hardware
 - [2026-04-21] Anthropic/AWS: 5 GW compute secured, $5B investment, up to $20B more — see [Compute infrastructure as decisive competitive moat](../../trends/compute-infrastructure.md)
 - [2026-04-21] Added [Claude Opus 4.7](../models/claude-opus-4-7.md) — #1 Vision & Document Arena
 - [2026-04-22] Added `Image generation` subcategory; [GPT-Image-2](../../models/gpt-image-2.md) debuts as dominant arena leader by +242 Elo margin on text-to-image; also updates the image-as-spec pattern for coding agents
@@ -128,3 +128,15 @@
 - [2026-10-16] US open-weight push: Meta's Muse Spark Open (816B/42B, AA 39, top US open model) and Reflection Beam 1.0 (501B/23B, Apache 2.0, AA 30) added to Open-weight models, both behind GLM-5.3 (45) and Kimi K3 (44); Mistral Large 4 (AA 38, previewed 2026-10-07, weights pending) added alongside.
 - [2026-10-17] New Decision models section. Jev (TypeSafe, 2026-09-15) started a class of models that return calibrated typed answers instead of text; within a month Cloudflare, OpenAI, Perplexity and Liquid shipped rivals, and Liquid d1-ultra took the top of Artificial Analysis's new Decision Index (65 vs Jev 1.14's 57). ScaleDown (from Specialized utility models) and MedDecider-27B (from the now-removed Domain-specialized models section) moved here.
 - [2026-10-19] Added the "Domain-specialized models" section with MedDecider-27B, a medical decision model that returns calibrated option probabilities without generating text.
+
+## Archived from current page on 2026-12-27
+
+- [2026-10-19] Added ScaleDown to Specialized utility models: four single-task API models (classify, extract, summarize, compress) at $0.05 per 1M input tokens.
+
+## Archived from current page on 2026-12-27
+
+- [2026-10-20] Gemini 3.5 Flash moved from Frontier models to the new Small / fast models section.
+
+## Archived from current page on 2026-12-27
+
+- [2026-10-20] Claude Opus 5.5 and Sonnet 5.5 replace Opus 5 and Sonnet 5 in Frontier models; both launch posts are undated and preceded Haiku 5.5. Opus 5.5 claims Fable 5.1-level work at about 40% below Opus 5's cost; Sonnet 5.5 scores 70.6% on Terminal-Bench 4.0 (Sonnet 5: 10.3%) at unchanged $2/$10 pricing.

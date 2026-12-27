@@ -10,7 +10,7 @@ sources: [claude-haiku-5-5-launch-2026-10-19, ainews-claude-haiku-5-5-2026-10-08
 
 # Claude Haiku 5.5
 
-Anthropic's smallest, fastest and cheapest current Claude model, launched 2026-10-07 at GPT-6 Luna's token price, built for high-volume, cost-sensitive work: summaries, context compaction, database queries, classification, live customer support, browser use, and subagent roles under [Opus 5.5](claude-opus-5-5.md) or [Sonnet 5.5](claude-sonnet-5-5.md).
+Anthropic's smallest, fastest and cheapest current Claude model, launched 2026-10-07 at GPT-6 Luna's token price, built for high-volume, cost-sensitive work: summaries, context compaction, database queries, classification, live customer support, browser use, and subagent roles under [Opus 5.5](../history/models/claude-opus-5-5.md) or [Sonnet 5.5](../history/models/claude-sonnet-5-5.md).
 
 ## Current status (as of 2026-10-10)
 

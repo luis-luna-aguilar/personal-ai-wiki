@@ -15,7 +15,7 @@ AINews' 14 October 2026 issue: Gemini 4 Argon went generally available, with off
 
 ## Influenced pages
 
-- [Gemini 4 Argon](../../models/gemini-4-argon.md) — GA, pricing, evals, reception
+- [Gemini 4 Argon](../../history/models/gemini-4-argon.md) — GA, pricing, evals, reception
 - [Gemini](../../tools/gemini.md) — surfaces, Antigravity, connected apps
 - [State of Models](../../state-of/models.md) — frontier line
 - [State of Cybersecurity](../../state-of/cybersecurity.md) — GA ends the gated phase

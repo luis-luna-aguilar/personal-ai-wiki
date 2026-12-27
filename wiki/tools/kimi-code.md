@@ -4,13 +4,13 @@ type: tool
 domains: [coding, agents]
 subcategory: terminal-coding-agent
 tags: [moonshot-ai, open-source, open-weights]
-as_of: 2026-06-19
-sources: [ainews-frontiercode-june-2026, kimi-goal-mode-creative-agents-2026-06]
+as_of: 2026-12-22
+sources: [ainews-frontiercode-june-2026, kimi-goal-mode-creative-agents-2026-06, kimi-k3-2-flash-blog]
 ---
 
 # Kimi Code
 
-Moonshot AI's open-source coding agent, updated June 2026 with significant new capabilities. Powered by the [Kimi K2.7-Code](../history/models/kimi-k2-7-code.md) open-weight model (superseded July 2026 by [Kimi K3](../models/kimi-k3.md) as Moonshot's flagship; unconfirmed whether this tool itself has moved to K3). Accompanied by a separate desktop agent product, Kimi Work.
+Moonshot AI's open-source coding agent, updated June 2026 with significant new capabilities. Powered by the [Kimi K2.7-Code](../history/models/kimi-k2-7-code.md) open-weight model (superseded July 2026 by [Kimi K3](../history/models/kimi-k3.md) as Moonshot's flagship; unconfirmed whether this tool itself has moved to K3). Accompanied by a separate desktop agent product, Kimi Work.
 
 ## Current status (as of 2026-06-19)
 
@@ -20,6 +20,8 @@ Moonshot AI's open-source coding agent, updated June 2026 with significant new c
 - **ACP support** — Agent Communication Protocol; enables cross-agent coordination
 - **Plugins and IDE integration** — extends beyond CLI to IDE surfaces
 - Powered by Kimi K2.7-Code (1T/32B MoE, 256K context, open-weight)
+
+Newer Moonshot models: [Kimi K3.1 Pro and K3.2 Flash](../models/kimi-k3-1-pro.md); K3.2 Flash is available in Kimi Code (2026-12-22).
 
 ## Kimi Work (companion desktop agent)
 
@@ -46,6 +48,7 @@ Kimi Work is Moonshot's desktop agent product, launched the same week:
 
 ## Recent changes
 
+- [2026-12-22] Kimi K3.2 Flash available in Kimi Code.
 - [2026-06-19] Kimi Work adds Goal Mode for long-running desktop-agent tasks that continue until the objective is reached.
 - [2026-06-09] Major update: 1-line CLI, video-as-context, ACP, plugins, IDE integration
 - [2026-06-09] Kimi Work desktop agent launched alongside: 300 local sub-agents, browser-use, finance tools, persistent memory
@@ -54,3 +57,4 @@ Kimi Work is Moonshot's desktop agent product, launched the same week:
 
 - [AINews — FrontierCode launch (June 9)](../sources/newsletters/ainews-frontiercode-june-2026.md)
 - [Kimi Work Goal Mode and creative desktop agents](../sources/newsletters/kimi-goal-mode-creative-agents-2026-06.md)
+- [Moonshot — Kimi K3.2 Flash tech blog](../sources/articles/kimi-k3-2-flash-blog.md)

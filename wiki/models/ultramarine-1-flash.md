@@ -10,7 +10,7 @@ sources: [paper-instruments-ultramarine-1-flash-2026-10-14, bertgodel-ultramarin
 
 # Ultramarine 1 Flash
 
-Paper Instruments' agentic model for professional knowledge work (finance, law, consulting, operations): Z.ai's open GLM-5.3 Flash (see [GLM-5.3](glm-5-3.md)) with a large reinforcement-learning stage on synthetic tasks graded by rubrics. Its main contribution is a recipe for RL on work that has no single right answer; see [Non-verifiable RL](../concepts/non-verifiable-rl.md).
+Paper Instruments' agentic model for professional knowledge work (finance, law, consulting, operations): Z.ai's open GLM-5.3 Flash (see [GLM-5.3](../history/models/glm-5-3.md)) with a large reinforcement-learning stage on synthetic tasks graded by rubrics. Its main contribution is a recipe for RL on work that has no single right answer; see [Non-verifiable RL](../concepts/non-verifiable-rl.md).
 
 ## Current status (as of 2026-10-14)
 

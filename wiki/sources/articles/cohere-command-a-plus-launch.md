@@ -16,7 +16,7 @@ Cohere's own announcement of Command A+, its first fully open (Apache 2.0) model
 ## Influenced pages
 
 - [Cohere Command A+](../../models/cohere-command-a-plus.md) — new page
-- [State of Models](../../state-of/models.md) — new Open-weight models entry
+- [State of Open-weight and Local Models](../../state-of/open-models.md) — new Open-weight models entry
 - [Open-weight momentum broadens](../../trends/open-weight-momentum-broadens.md) — new bullet on fully-open releases broadening beyond the usual labs
 
 ## Key claims extracted

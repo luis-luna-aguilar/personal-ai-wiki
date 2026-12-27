@@ -13,7 +13,7 @@ domains: [models, coding]
 Free preview of Katie Parrott's paywalled Sonnet 5.5 review; the full review was not read. After a week of testing, Every found Sonnet 5.5's job: a fast, cheap, steerable partner at low and medium effort.
 
 ## Influenced pages
-- [Claude Sonnet 5.5](../../models/claude-sonnet-5-5.md) — hands-on verdict
+- [Claude Sonnet 5.5](../../history/models/claude-sonnet-5-5.md) — hands-on verdict
 
 ## Key claims extracted
 - At low and medium effort: strong for brainstorming, prototyping and design work you steer; at high effort or unattended it overbuilds

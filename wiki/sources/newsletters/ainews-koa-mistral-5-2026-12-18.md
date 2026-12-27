@@ -1,0 +1,22 @@
+---
+title: 'AINews — Koa Decisions, Mistral 5 previews'
+type: source
+source_type: newsletter
+source_file: raw/newsletters/2026-12-18-latent-p-ainews-claude-conjectures.md
+published: 2026-12-18
+ingested: 2026-12-27
+domains: [models]
+---
+
+# AINews — Koa Decisions, Mistral 5 previews
+
+Recap used for decision and Mistral items.
+
+## Influenced pages
+
+- [Decision models](../../concepts/decision-models.md)
+- [Mistral 5 (Flash and Nano previews)](../../models/mistral-5.md)
+
+## Key claims extracted
+
+- Salesforce Koa Decisions debuted first on the Decision Index v2.1 at 81.

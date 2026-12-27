@@ -32,12 +32,12 @@ Scores are % of issues resolved. Higher is better.
 | Model | Variant | Score | As of |
 |---|---|---|---|
 | [Claude Fable 5](../history/models/claude-fable-5.md) | Pro | 80.3% | 2026-07-02 |
-| [Claude Opus 4.8](../history/models/claude-opus-4-8.md) (historical, superseded by [Claude Opus 5](../history/models/claude-opus-5.md), itself since superseded by [Claude Opus 5.5](../models/claude-opus-5-5.md)) | Pro | 69.2% | 2026-06-04 |
-| [Qwen 3.6 27B](../models/qwen-3-6-27b.md) | Verified | 77.2% | 2026-05-01 |
+| [Claude Opus 4.8](../history/models/claude-opus-4-8.md) (historical, superseded by [Claude Opus 5](../history/models/claude-opus-5.md), itself since superseded by [Claude Opus 5.5](../history/models/claude-opus-5-5.md)) | Pro | 69.2% | 2026-06-04 |
+| [Qwen 3.6 27B](../history/models/qwen-3-6-27b.md) | Verified | 77.2% | 2026-05-01 |
 | [MiniMax M3](../models/minimax-m3.md) | Pro | 59.0% | 2026-06-02 |
 | [GPT-5.5](../models/gpt-5-5.md) | Pro | 58.6% | 2026-05-18 |
 | [MAI-Thinking-1](../models/mai-thinking-1.md) | Pro | 53% | 2026-06-03 |
-| [Qwen 3.6 27B](../models/qwen-3-6-27b.md) | Pro | 53.5% | 2026-05-01 |
+| [Qwen 3.6 27B](../history/models/qwen-3-6-27b.md) | Pro | 53.5% | 2026-05-01 |
 | [Composer 2](../history/models/composer-2.md) (historical, superseded by [Composer 2.5](../models/composer-2-5.md)) | Multilingual | 73.7% | 2026-03-23 |
 | [MiniMax M2.7](../history/models/minimax-m2-7.md) (historical) | Pro | 56.22% | 2026-03-22 |
 | [Kimi K2.6](../history/models/kimi-k2-6.md) (historical) | various | SOTA claims | 2026-04-22 |
