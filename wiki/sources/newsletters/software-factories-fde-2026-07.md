@@ -13,6 +13,7 @@ domains: [coding, agents, training]
 AIEWF and Latent Space coverage describes software factories as lifecycle-level systems: agents participate across planning, design, coding, testing, review, deployment, monitoring, and maintenance. Related interviews with Cursor, Warp, and Sierra emphasize FDE and agent-engineering teams that adapt these systems to enterprise workflows rather than selling a generic assistant.
 
 ## Influenced pages
+- [Software factory deployments](../../workflows/software-factory-deployments.md)
 - [Agentic orchestration patterns](../../workflows/agentic-orchestration-patterns.md) — software factory loop pattern
 - [Software factory](../../workflows/software-factory.md) — software factory loop (moved from Agentic orchestration patterns)
 - [AI enablement for software development](../../training/ai-enablement-software-development.md) — FDE/agent-engineer rollout guidance

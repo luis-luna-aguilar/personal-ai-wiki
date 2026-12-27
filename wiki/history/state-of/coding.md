@@ -66,3 +66,7 @@
 ## Archived from current page on 2026-12-27
 
 - [2026-07-14] Windsurf (Cognition) shipped Adaptive model router, transparent per-token pricing in the model picker, and removed daily quota limits for Max users.
+
+## Archived from current page on 2026-12-27
+
+- [2026-07-14] OpenAI folded Codex into a ChatGPT "superapp" (Chat/Work/Codex modes), drawing power-user backlash but reaching an estimated 6-7M users, ~10x growth year-to-date; Anthropic countered with a Claude Code browser, a third Fable 5 access extension, and higher Claude Code limits; Cursor 3.11 added side chats.

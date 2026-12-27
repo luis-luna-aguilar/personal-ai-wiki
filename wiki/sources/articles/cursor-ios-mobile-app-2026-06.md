@@ -14,7 +14,7 @@ domains: [coding, agents]
 Cursor announced a native iOS app public beta for paid users. The app lets users launch always-on cloud agents or control agents running on their computer, with voice input, slash commands, push notifications, Live Activities, diff review, follow-up prompts, and PR merge workflows from mobile.
 
 ## Influenced pages
-- [Cursor](../../tools/cursor.md) — mobile/cloud-agent control
+- [Grok Build (formerly Cursor)](../../tools/grok-build.md) — mobile/cloud-agent control
 - [State of Coding](../../state-of/coding.md) — Cursor entry refresh
 
 ## Key claims extracted

@@ -14,7 +14,7 @@ Coverage of the $60B SpaceX/Cursor all-stock acquisition and the launch of Curso
 
 ## Influenced pages
 
-- [Cursor](../../tools/cursor.md) — acquisition, Origin, jointly trained model
+- [Grok Build (formerly Cursor)](../../tools/grok-build.md) — acquisition, Origin, jointly trained model
 - [Grok Build](../../tools/grok-build.md) — jointly trained model note
 - [State of Coding](../../state-of/coding.md) — Cursor entry updated
 

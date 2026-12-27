@@ -64,3 +64,7 @@ Older recent-change entries spilled from [Claude Code](../../tools/claude-code.m
 ## Archived from current page on 2026-12-27
 
 - [2026-09-19] v2.1.277 reads AGENTS.md when no CLAUDE.md is present, with a config toggle.
+
+## Archived from current page on 2026-12-27
+
+- [2026-09-23] Cloud sessions left research preview (`claude --cloud`, web, mobile, desktop): work continues with the laptop closed on normal plan usage, plus a one-time $100 Pro / $250 Max credit; Projects launched alongside and now also run locally.

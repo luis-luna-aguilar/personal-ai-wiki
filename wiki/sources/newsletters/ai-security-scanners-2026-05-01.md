@@ -15,7 +15,7 @@ AINews reports that Anthropic and Cursor both introduced packaged security-revie
 ## Influenced pages
 
 - [State of Cybersecurity](../../state-of/cybersecurity.md) — expands AI-assisted vulnerability detection beyond Codex Security
-- [Cursor](../../tools/cursor.md) — Cursor Security Review product surface
+- [Grok Build (formerly Cursor)](../../tools/grok-build.md) — Cursor Security Review product surface
 
 ## Key claims extracted
 

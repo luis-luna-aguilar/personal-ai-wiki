@@ -5,7 +5,7 @@ domains: [models, agents, coding, cybersecurity]
 subcategory: frontier-model
 tags: [openai, agentic, closed-source]
 as_of: 2026-12-15
-sources: [openai-introducing-gpt-6-3-astra, openai-gpt-6-3-astra-system-card, aa-gpt-6-3-astra, openai-gpt-6-3-astra-model-guide, openai-persistent-reasoning-guide, ainews-kimi-science-2026-12-15, ainews-gemini-helium-gpt-live-1-2-2026-12-19]
+sources: [openai-introducing-gpt-6-3-astra, openai-gpt-6-3-astra-system-card, aa-gpt-6-3-astra, openai-gpt-6-3-astra-model-guide, openai-persistent-reasoning-guide, ainews-kimi-science-2026-12-15, ainews-gemini-helium-gpt-live-1-2-2026-12-19, bessoussa-gpt-6-3-astra-code-2026-12-13, chatprd-gpt-6-3-astra-2026-12-14]
 ---
 
 # GPT-6.3 Astra
@@ -18,6 +18,7 @@ OpenAI's current flagship, released 2026-12-11. It replaces [GPT-6.2 Astra](../h
 - Artificial Analysis Intelligence Index v5.0.2: 64, one point behind [Claude Fable 5.2](claude-fable-5-2.md) (65), at $6.13 against $26.54 per task. After the v5.1 rescoring: Fable 62, Astra 61.
 - Plus, Pro and Business subscribers get about three times the included usage; Chat and Codex share the allowance.
 - **Persistent mode** runs a task for up to 24 hours. Artificial Analysis scored it 63 at three times the cost of max effort.
+- Early users report unattended bug hunts and cleanups of 5 to 12 hours ([Long-running agent swarms](../workflows/long-running-agent-swarms.md)).
 
 ## How to prompt it
 
@@ -30,6 +31,7 @@ OpenAI advises low or medium effort, fewer guardrails in prompts, a clear defini
 
 ## Recent changes
 
+- [2026-12-14] Early users report multi-hour unattended bug hunts and cleanups.
 - [2026-12-11] Released, replacing GPT-6.2 Astra: native audio and video, persistent mode, about 3x included usage.
 
 ## Sources
@@ -41,3 +43,5 @@ OpenAI advises low or medium effort, fewer guardrails in prompts, a clear defini
 - [OpenAI — Persistent reasoning guide](../sources/articles/openai-persistent-reasoning-guide.md)
 - [AINews — 15 December 2026 recap](../sources/newsletters/ainews-kimi-science-2026-12-15.md)
 - [AINews — Gemini Helium, GPT-Live-1.2, Muse Glimmer 1.5](../sources/newsletters/ainews-gemini-helium-gpt-live-1-2-2026-12-19.md)
+- [Bessoussa — what GPT-6.3 Astra can really do with code](../sources/articles/bessoussa-gpt-6-3-astra-code-2026-12-13.md)
+- [ChatPRD — GPT-6.3 Astra](../sources/articles/chatprd-gpt-6-3-astra-2026-12-14.md)

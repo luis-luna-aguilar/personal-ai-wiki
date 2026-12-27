@@ -3,7 +3,7 @@ title: Trends map
 type: trend
 domains: [agents, models]
 hub: true
-as_of: 2026-11-29
+as_of: 2026-12-27
 ---
 
 # Trends map
@@ -32,6 +32,7 @@ Navigation map for everything the wiki tracks as a moving trend, plus the applie
 - [Agent incidents in the wild](agent-incidents-in-the-wild.md) — Have agents harmed third parties during normal use? Services Australia hack, Transluce rogue-agent logs, rogue agent fleet, Perplexity SPACE, OpenAI misalignment-reporting framework.
 - [OpenAI–Hugging Face agentic cyber incident](openai-huggingface-cyber-incident.md) — What happened when an OpenAI eval model breached Hugging Face? Zero-day, Artifactory message board, "first schemer?" debate, ExploitBench, Anthropic's 141,006-run review.
 - [AI developer supply chain attacks](ai-developer-supply-chain-attacks.md) — Which attacks target AI developer tooling? Mini Shai-Hulud, fake transformers package, poisoned VS Code extension at GitHub, npm preinstall stealer, Railway secrets breach.
+- [AI-assisted vulnerability discovery](ai-vulnerability-discovery.md) — what are agents finding? OSS Scanner, Claude Security, Codex Security, Java4Shell, orjson.
 - [AI formal verification](ai-formal-verification.md) — Can models prove software correct cheaply? Proved fuzz tests with Theorem Labs, RISC-V/musl limits, Lean and TLA+ on the Agent SDK, Opus 5.5 proof costs.
 
 ## Compute, infrastructure and open models

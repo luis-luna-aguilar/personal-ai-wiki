@@ -5,7 +5,7 @@ domains: [coding, agents, cybersecurity, computer-use]
 subcategory: terminal-coding-agent
 tags: [openai, closed-source, agentic]
 as_of: 2026-12-11
-sources: [openai-pro-100, ainews-2026-04-21, openai-codex-ongoing-tasks, coding-agents-review-and-orchestration-march, codex-security-march, codex-updates-april-2026, openai-gpt-5-5-launch, superhuman-2026-04-23, codex-broader-computer-work-2026-04-24, codex-for-work-2026-05-01, symphony-devin-terminal-orchestration-2026-04-28, openai-daybreak-2026-05-13, codex-mobile-may-2026, codex-adoption-ecosystem-2026-05, codex-maxxing-jxnl-2026-05, codex-zoom-mobile-2026-05, codex-general-work-agents-2026-07, every-urge-to-merge-2026-07-14, ainews-devin-fusion-router-moat-2026-07-14, chatgpt-work-launch-2026-08-04, unsloth-desktop-chatgpt-linux-2026-08-12, developersopenaicom-blog-maintaining-software-gpt-6, ainews-codex-cloud-environments-2026-09-30, weinstein-computer-use-180-degrees-2026-09-30, ainews-openai-devday-2026-dots-2026-09-30, every-sam-altman-dots-ultrafast-2026-09-30, ainews-devday-agent-stack-recap-2026-10-01, every-vibe-check-openai-devday-2026-09-29, ainews-openai-capacity-squeeze-codex-pledge-2026-10-06, ainews-codex-windows-sandbox-2026-10-10, openai-cybersecurity-solutions-page, openai-chatgpt-data-agent-2026-09-10, openai-chatgpt-for-sales-2026-11-17, openai-introducing-gpt-6-3-astra]
+sources: [openai-pro-100, ainews-2026-04-21, openai-codex-ongoing-tasks, coding-agents-review-and-orchestration-march, codex-security-march, codex-updates-april-2026, openai-gpt-5-5-launch, superhuman-2026-04-23, codex-broader-computer-work-2026-04-24, codex-for-work-2026-05-01, symphony-devin-terminal-orchestration-2026-04-28, openai-daybreak-2026-05-13, codex-mobile-may-2026, codex-adoption-ecosystem-2026-05, codex-maxxing-jxnl-2026-05, codex-zoom-mobile-2026-05, codex-general-work-agents-2026-07, every-urge-to-merge-2026-07-14, ainews-devin-fusion-router-moat-2026-07-14, chatgpt-work-launch-2026-08-04, unsloth-desktop-chatgpt-linux-2026-08-12, developersopenaicom-blog-maintaining-software-gpt-6, ainews-codex-cloud-environments-2026-09-30, weinstein-computer-use-180-degrees-2026-09-30, ainews-openai-devday-2026-dots-2026-09-30, every-sam-altman-dots-ultrafast-2026-09-30, ainews-devday-agent-stack-recap-2026-10-01, every-vibe-check-openai-devday-2026-09-29, ainews-openai-capacity-squeeze-codex-pledge-2026-10-06, ainews-codex-windows-sandbox-2026-10-10, openai-cybersecurity-solutions-page, openai-chatgpt-data-agent-2026-09-10, openai-chatgpt-for-sales-2026-11-17, openai-introducing-gpt-6-3-astra, codex-cloud-environments-docs-2026-12-27, openaidevs-2127535412822659537-2026-11-30]
 ---
 
 # Codex
@@ -20,6 +20,7 @@ OpenAI's cloud-based agent surface, accessed via CLI, ChatGPT, and mobile. It st
 - Supports subagents, usage-based pricing on Business/Enterprise, and PR code review via ChatGPT subscription ("@codex review this")
 - Mobile app, Remote SSH, CI/CD hooks, and scoped tokens extend it beyond interactive terminal sessions
 - DevDay (2026-09-29): Codex cloud environments keep running with the laptop closed; refreshed CLI with worktrees and `/agents`; Security Cloud; **Ultrafast** mode, up to 8x faster generation (about 300 tok/s) at 6x the price, which SemiAnalysis says runs on NVIDIA GPUs at low batch size, not Cerebras. A Windows sandbox built on Microsoft Execution Containers followed on 2026-10-09. Dots ([ChatGPT dots](chatgpt-dots.md)) hand bug triage, failing builds and PRs to Codex.
+- **Cloud environments (2026-11-30):** publish an environment once, run isolated tasks and hand work from local to cloud; the cloud agent gained a browser and desktop, SSH, OIDC, Tailscale, GitLab and HIPAA support.
 - Dedicated subsystems below: Workspace Agents (shareable team agents), Codex Chronicle (ambient screen memory), and ChatGPT Work's persistent microVM architecture
 
 [GPT-6.3 Astra](../models/gpt-6-3-astra.md) (2026-12-11) is the newest model here: Plus, Pro and Business get about 3x the included usage, shared between Chat and Codex.
@@ -34,33 +35,9 @@ Workspace Agents are shareable, Codex-powered team agents that run in Slack and 
 - Scheduled and background execution push Codex beyond one-off interactive sessions
 - Launch promotion made the feature free through 2026-05-06 for the covered plan tiers
 
-## Usage patterns (jxnl)
+## Usage patterns
 
-**Durable threads + compaction**
-Pinned threads compacted over months accumulate preferences, decisions, and history without recreation cost. Cmd+1–9 jumps to pinned threads. Trade-off: revisited threads are not in cache (higher cost), but continuity is worth it for high-value workstreams.
-
-**Voice input + steering**
-Voice gets unedited thinking into Codex — vague context that's "too annoying to type" is natural to say. Steering: inject instructions after a tool call without waiting for the step to finish; queue up intent while the agent is working, then walk away.
-
-**Heartbeats (thread-local scheduling)**
-Tell a thread "keep an eye on this every few hours" and it schedules itself. A thread can have multiple schedules, run until a condition is met, and adjust cadence. Example: Chief of Staff thread runs every 30 min checking Slack/Gmail, drafting replies; monitor loop crosses tool boundaries (Slack feedback → Remotion render → @computer upload).
-
-**Goals (autonomous task loops)**
-Replace multi-turn prompt chains with a verifiable success criterion. Weak: "implement the plan." Strong: "migrate Rich (Python) to Rust, passing all its unit tests" — the test suite is the oracle. Key insight: "LLMs are exceptionally good at looping until they meet specific goals."
-
-**Memory as files**
-Long-running threads need durable memory outside the conversation. Pattern: Obsidian vault (`AGENTS.md` at root instructs the agent to update relevant pages as it learns). Vault as GitHub repo: diffs become a review surface for memory. Why files: forces compression into a form that survives compaction or thread death.
-
-**$browser / @chrome / @computer distinction**
-- `$browser` — local web surfaces the agent inspects and annotates via JavaScript
-- `@chrome` — signed-in browser state and multiple tabs (e.g., authenticated research sessions)
-- `@computer` — GUI-only work; blocks the app but is the last resort for no-API tasks
-
-**Side panel as work surface**
-Not just a preview pane: it's where the artifact lives and where annotation + action happen simultaneously. Supports Markdown (commentable), spreadsheets (formula render + edits), CSV, PDFs, slides. In-app browser lets the agent see, control, and annotate web surfaces (Storybook, Remotion Studio, Slidev, Streamlit). Key pattern: a plain `index.html` (no server required) is more durable than a Vite app for rapid iteration; agent can update it on a Heartbeat cadence so a fresh artifact waits on return.
-
-**Maintenance passes (OpenAI Core Experimentation, October 2026)**
-OpenAI's own experimentation team runs codebase maintenance through Codex with short, open prompts ("find code that is never reached, prove it, and remove it") rather than hand-built static analysis. The model gathers evidence first (past PRs, Slack threads, project trackers, production profiling) and explains each deletion; anything risky, such as a widely-used "Permanent" feature flag, goes to human review. The team's recipe: start with one small task, compare model and effort settings, fold review comments back into the prompt, then widen to a subdirectory or project. See [GPT-6 Astra](../history/models/gpt-6-astra.md) for the results.
+Durable threads, thread-local scheduling, goals, file memory and OpenAI's maintenance passes are on [Codex practices](../workflows/codex-practices.md).
 
 ## Plans and capacity (as of 2026-10-06)
 
@@ -95,6 +72,7 @@ A detailed independent teardown of Work — the ChatGPT mode OpenAI folded Codex
 ## Recent changes
 
 - [2026-12-11] GPT-6.3 Astra arrives with about 3x included usage.
+- [2026-11-30] Cloud environments gained a browser and desktop, SSH, OIDC, Tailscale, GitLab and HIPAA support; usage patterns moved to [Codex practices](../workflows/codex-practices.md).
 - [2026-11-23] OpenAI's cybersecurity solutions page lists Codex's security surfaces: the Daybreak plugin (scans and patches in Codex, findings stored locally), Daybreak Defense Factory (remote scan-and-patch runs, plus a reference architecture to build your own), PR review, the Codex Security CLI and CI scans, and a TypeScript Codex Security SDK; see [State of Cybersecurity](../state-of/cybersecurity.md).
 - [2026-11-17] ChatGPT for Sales: an OpenAI Sales plugin plus 30+ partner plugins (CRM, prospecting, call notes, deal risk, quoting), enabled workspace-wide by admins; dots can run the same plugins for deal tracking.
 - [2026-10-19] Added OpenAI's maintenance-pass pattern: short evidence-first prompts for dead code, stale experiments and CI cost, run on GPT-6 Astra and GPT-6.1 Sol in Codex.
@@ -103,7 +81,6 @@ A detailed independent teardown of Work — the ChatGPT mode OpenAI folded Codex
 - [2026-09-30] Codex cloud environments keep sessions running with the laptop closed, alongside a refreshed Codex CLI with worktrees and `/agents` (per AINews); see [Agent runtime platforms](../concepts/agent-runtime-platforms.md).
 - [2026-09-30] Computer use in Codex now writes JavaScript that performs many actions per step and reads accessibility trees and the DOM instead of only screenshots; App Shots (double Command press) bring an app's full accessibility representation into a chat. OpenAI says GPT-6.1 Sol runs computer use at ~1/7 of Astra's cost, and the same implementation is now in the Agents API.
 - [2026-09-29] DevDay: Security Cloud, Ultrafast (up to 8x faster at 6x price), Sign in with ChatGPT for partner apps, and plan re-tiering with a new $500 Pro tier.
-- [2026-09-10] Data agent in ChatGPT Work: plain-language analysis and editable dashboards over warehouse data, grounded in semantic layers and per-user permissions; OpenAI says nearly all of its product team and over two-thirds of its GTM organization use it.
 
 ## Sources
 
@@ -140,3 +117,5 @@ A detailed independent teardown of Work — the ChatGPT mode OpenAI folded Codex
 - [OpenAI — Now everyone can put data to work (Data agent in ChatGPT Work)](../sources/articles/openai-chatgpt-data-agent-2026-09-10.md)
 - [OpenAI — Introducing ChatGPT for Sales](../sources/articles/openai-chatgpt-for-sales-2026-11-17.md)
 - [OpenAI — Introducing GPT-6.3 Astra](../sources/articles/openai-introducing-gpt-6-3-astra.md)
+- [OpenAI docs — Codex cloud environments](../sources/articles/codex-cloud-environments-docs-2026-12-27.md)
+- [OpenAI Developers on X — Codex cloud additions](../sources/tweets/openaidevs-2127535412822659537-2026-11-30.md)

@@ -3,8 +3,8 @@ title: Terminal-Bench
 type: benchmark
 domains: [agents, coding]
 tags: [agentic, cli]
-as_of: 2026-11-23
-sources: [agents-evals-deep-research, terminal-bench-science-announcement, ainews-erdos-benchmarks-cluster-2026-05-21, ainews-fable5-june-2026, ainews-glm-52-june-2026, google-io-2026-search-blog, gpt-5-6-sol-preview-launch-2026-06, cohere-command-a-plus-launch, openai-introducing-gpt-6-2-astra-sol]
+as_of: 2026-12-18
+sources: [agents-evals-deep-research, terminal-bench-science-announcement, ainews-erdos-benchmarks-cluster-2026-05-21, ainews-fable5-june-2026, ainews-glm-52-june-2026, google-io-2026-search-blog, gpt-5-6-sol-preview-launch-2026-06, cohere-command-a-plus-launch, openai-introducing-gpt-6-2-astra-sol, batch-384-2026-12-18]
 ---
 
 # Terminal-Bench
@@ -35,6 +35,8 @@ Terminal-Bench has multiple non-comparable variants (2.0, 2.1, Hard); scores bel
 | [Claude Opus 4.8](../history/models/claude-opus-4-8.md) (historical, superseded by [Claude Opus 5](../history/models/claude-opus-5.md), itself since superseded by [Claude Opus 5.5](../history/models/claude-opus-5-5.md)) | Hard | gains reported; no exact score published | 2026-06-04 |
 | [Cohere Command A+](../models/cohere-command-a-plus.md) | Hard | 3% → 25% (vs. Command A Reasoning) | 2026-05-21 |
 
+**Terminal-Bench 4.1 (official leaderboard, as reported 2026-12-18):** [GitHub Copilot](../tools/github-copilot.md) Copilot Fusion 71.21%, Codex with GPT-6.3 Astra at max 68.18%, Fable at max 65.76%. Not comparable with the 2.x rows above.
+
 ## Why it matters
 
 Terminal-Bench is relevant for evaluating terminal-first coding agents, DevOps and system administration agents, and any agent that must operate through a CLI rather than a GUI or structured API.
@@ -59,6 +61,7 @@ Terminal-Bench Science (TB-Science) extends the Terminal-Bench franchise from so
 
 ## Recent changes
 
+- [2026-12-18] Added Terminal-Bench 4.1 leaders: Copilot Fusion 71.21%, Codex with GPT-6.3 Astra 68.18%.
 - [2026-11-23] Terminal-Bench-Science 0.1 results: OpenAI reports GPT-6.2 Astra 9 points above GPT-6 Astra; Anthropic reports Fable 5.2 at 74.6% in Claude Code.
 - [2026-09-06] Repointed Claude Opus 4.8 to its archived page after Claude Opus 5 superseded it; score unchanged, link/label fix only.
 - [2026-07-09] Rebuilt the current-leaderboard section from model pages already citing Terminal-Bench scores, replacing the stale "frontier models below 65%" line with a table grouped by variant (2.0/2.1/Hard).
@@ -75,3 +78,4 @@ Terminal-Bench Science (TB-Science) extends the Terminal-Bench franchise from so
 - [OpenAI — Previewing GPT-5.6 Sol: a next-generation model](../sources/articles/gpt-5-6-sol-preview-launch-2026-06.md)
 - [Introducing Command A+](../sources/articles/cohere-command-a-plus-launch.md)
 - [OpenAI — Introducing GPT-6.2 Astra and Sol](../sources/articles/openai-introducing-gpt-6-2-astra-sol.md)
+- [The Batch issue 384](../sources/newsletters/batch-384-2026-12-18.md)

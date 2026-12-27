@@ -8,3 +8,7 @@
 ## Archived from current page on 2026-12-27
 
 - [2026-10-20] Anthropic OSS Scanner added to vulnerability detection (77 critical / 803 high findings in week one, including curl).
+
+## Archived from current page on 2026-12-27
+
+- [2026-10-21] PHP2Shell: two PHP-engine flaws with pre-auth RCE on major CMSs, found independently via GPT-5.6 Sol (Calif, Patch the Planet) and Gemini 4 Argon (Wiz), disclosed after two months of OpenAI-coordinated remediation; Daybreak for Frontline Defenders ($1B subsidy) added to trusted access.

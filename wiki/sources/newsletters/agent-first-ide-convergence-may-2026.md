@@ -14,7 +14,7 @@ Three major coding tools converged on agent-first desktop UX in the same week: G
 
 ## Influenced pages
 
-- [Cursor](../../tools/cursor.md) — cloud dev environments detail added
+- [Grok Build (formerly Cursor)](../../tools/grok-build.md) — cloud dev environments detail added
 - [State of Coding](../../state-of/coding.md) — GitHub Copilot App and VS Code Agents window added; convergence trend noted
 
 ## Key claims extracted

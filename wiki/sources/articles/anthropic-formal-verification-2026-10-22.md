@@ -14,6 +14,7 @@ domains: [cybersecurity, coding]
 Anthropic's Frontier Red Team, with Theorem Labs, shows Claude producing formal proofs at scale. It converted OSS-Fuzz fuzz tests into specifications over compiled RISC-V binaries and proved them, patching the bugs it found along the way. Anthropic calls it the first large-scale effort to apply AI-driven formal verification to production software at the assembly level, and expects verification to become as practical as fuzzing. Theorem offers to run the pipeline for other open-source projects and publishes a Claude skill to get started.
 
 ## Influenced pages
+- [AI-assisted vulnerability discovery](../../trends/ai-vulnerability-discovery.md)
 - [AI formal verification](../../trends/ai-formal-verification.md) — new trend page built around this result
 - [State of Cybersecurity](../../state-of/cybersecurity.md) — one-line formal-verification pointer under AI-assisted vulnerability detection
 - [Acceptance contracts and test oracles](../../training/acceptance-contracts-and-test-oracles.md) — "proved fuzz tests" oracle

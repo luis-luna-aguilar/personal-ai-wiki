@@ -3,8 +3,8 @@ title: Multiplayer AI
 type: concept
 domains: [agents]
 tags: [collaboration]
-as_of: 2026-10-20
-sources: [multiplayer-ai-manifesto-2026-09-14, anthropic-human-agent-teams-2026-10, every-agent-launch-2026-10-06, every-agent-claude-managed-agents-2026-10-08, every-shared-company-agent-design-2026-10-20]
+as_of: 2026-12-15
+sources: [multiplayer-ai-manifesto-2026-09-14, anthropic-human-agent-teams-2026-10, every-agent-launch-2026-10-06, every-agent-claude-managed-agents-2026-10-08, every-shared-company-agent-design-2026-10-20, github-noodles-preview-2026-12-15]
 ---
 
 # Multiplayer AI
@@ -19,6 +19,7 @@ sources: [multiplayer-ai-manifesto-2026-09-14, anthropic-human-agent-teams-2026-
 - Names Buzz, Claude Tag, QM, Superconductor, and Viktor as platforms it plans to compare against the five principles; the manifesto's own author co-built Superconductor, so treat the comparison-in-progress as vendor-adjacent rather than neutral.
 - **A lab's own operating account.** Anthropic's Education team (Oct 2026) describes "multiplayer agents", agents with their own credentials, memory and skills that work with many people at once inside Slack via [Claude Tag](../tools/claude-tag.md), and four norms its teams adopted: work in public, with access set by a few workspace-wide security boundaries rather than per-document sharing ("if it's not written down and accessible, it doesn't exist" for an agent); keep one roster of humans and agents with named roles, defined in skill files; have humans write a north star and choose which agents may propose new work; and widen autonomy per task type as reliability is shown (see [Agent autonomy and governance](../training/agent-autonomy-and-governance.md)). This is the manifesto's "work with the door open" and "people are not routers" in practice. The post's warning: without shared roles, people run fleets of personal agents on the side, duplicating work and fracturing team context.
 - First production case against the rubric: Every's [Every Agent](../tools/claude-managed-agents.md) (October 2026), one Slack agent the whole company shares. It fits "work with the door open" (Every's argument for the switch is that people learn by watching others' agents in public threads) and "continuously improve" (a corrected workflow is saved as a skill anyone can run). It breaks "stay model-provider-agnostic": built on Claude Managed Agents, it can only run Claude.
+- GitHub is previewing [Noodles](../tools/github-copilot.md) (2026-12-15), a shared space beside the code where people and agents record decisions and prototypes.
 
 ## Design lessons from a shared agent
 
@@ -36,6 +37,7 @@ Two patterns already tracked elsewhere in this wiki are partial implementations 
 
 ## Recent changes
 
+- [2026-12-15] GitHub previews Noodles, a shared space for people and agents.
 - [2026-10-20] Added design lessons from Every's shared company agent: thread etiquette, connection slots, ownership and consent checks in server code, the reversibility test, and the private-by-default migration mistake.
 - [2026-10-10] Added Anthropic's four norms for human-agent teams (work in public, a shared roster with named roles, a human-set north star, autonomy per task type) as a lab's own operating account.
 - [2026-10-08] Added the Every Agent as the first production shared agent scored against the manifesto's principles.
@@ -54,3 +56,4 @@ Two patterns already tracked elsewhere in this wiki are partial implementations 
 - [Every — Introducing the Every Agent](../sources/newsletters/every-agent-launch-2026-10-06.md)
 - [Every — Why We Handed Our Agent's Infrastructure to Anthropic](../sources/newsletters/every-agent-claude-managed-agents-2026-10-08.md)
 - [Every — Why We Replaced Personal Agents With One for the Whole Company](../sources/newsletters/every-shared-company-agent-design-2026-10-20.md)
+- [GitHub Changelog — Noodles technical preview](../sources/articles/github-noodles-preview-2026-12-15.md)

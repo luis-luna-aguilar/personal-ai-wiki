@@ -3,8 +3,8 @@ title: Cost-aware AI task routing
 type: training
 domains: [agents, models]
 tags: [agentic]
-as_of: 2026-11-17
-sources: [task-routing-cost-discipline-2026-05-13, thinking-machines-financial-expert-judgment-2026-07-02, superhuman-bridgewater-thinking-machines-2026-07-02, local-ai-infrastructure-2026-06, token-tightening-ai-finops-2026-06, efficiencymaxxing-model-routing-2026-07, fable-unknowns-routing-2026-07, ubereng-software-factory-2026-08-28, ainews-2026-04-23, every-33-questions-executives-2026-08-28, claudedev-spending-your-effort-2026-09-25, claude-platform-linked-billing-2026-11-17, anthropic-claude-fable-mythos-5-2, reasoning-effort-economics-2026-10, every-burn-more-tokens-2026-09-17, ainews-databricks-astra-sub-budget-2026-09-17]
+as_of: 2026-12-09
+sources: [task-routing-cost-discipline-2026-05-13, thinking-machines-financial-expert-judgment-2026-07-02, superhuman-bridgewater-thinking-machines-2026-07-02, local-ai-infrastructure-2026-06, token-tightening-ai-finops-2026-06, efficiencymaxxing-model-routing-2026-07, fable-unknowns-routing-2026-07, ubereng-software-factory-2026-08-28, ainews-2026-04-23, every-33-questions-executives-2026-08-28, claudedev-spending-your-effort-2026-09-25, claude-platform-linked-billing-2026-11-17, anthropic-claude-fable-mythos-5-2, reasoning-effort-economics-2026-10, every-burn-more-tokens-2026-09-17, ainews-databricks-astra-sub-budget-2026-09-17, which-claude-model-to-build-with-2026-11-09, artificialanlys-2120672485167497335-2026-11-12, zachlloydtweets-2115443494374539635-2026-10-28, harnesstax-2026-12-04, mulletiq-fable-5-2-usage-limits-2026-11-14]
 ---
 
 # Cost-aware AI task routing
@@ -24,6 +24,10 @@ AI cost discipline is moving from token counting to routing work to the cheapest
 - Treat "efficiencymaxxing" as routing discipline, not blanket cost cutting: decompose a workflow, decide which steps actually need frontier reasoning, and move stable low-risk steps to cheaper models, scripts, or fine-tuned specialists.
 - Run token audits by stage for repeated agent workflows. Ask what each stage used, why it was necessary, and whether the difficulty of the step justifies the spend.
 - Change one variable at a time: trim context, rewrite skill instructions, split a step into a subagent, or route a stage to a cheaper model, then rerun and compare quality plus cost.
+- **Default one tier down from the top and move up by model, not only effort.** Anthropic suggests Opus 5.5 at medium as the daily default; Artificial Analysis found Opus 5.5 at xhigh beat Sonnet 5.5 at max at 40% lower cost per task, and Fable 5.2 at max did worse than at high.
+- **Plan with a strong model, execute with a cheap one.** Warp's founder reports cost per PR falling from $80 to $20 with fewer reverts.
+- **Count the harness in the bill.** The same model can cost about twice as much in one coding tool as in another for similar success ([Harness cost](../concepts/harness-cost.md)).
+- **Check subscription value per model.** On Claude plans Fable is drawn from its own weekly meter and runs out about four times faster in value than Opus by one tester's measure ([Fable 5.2](../models/claude-fable-5-2.md)).
 
 ## Evidence from practice
 
@@ -65,6 +69,7 @@ AI cost discipline is becoming an operating function, not just a prompt-writing 
 
 - [2026-11-23] Split the three evidence groups (model and harness selection wins, routing as infrastructure, cost variance and budgeting tradeoffs) out to [Cost-aware routing: evidence from practice](cost-aware-routing-evidence.md); this page keeps the guidance, AI FinOps controls, and failure modes.
 - [2026-11-17] Added a FinOps control for third-party tool spend: Anthropic's linked billing replaces shared API keys with an organization link, per-platform monthly spend limits, and spend visible per platform; the customer's own IP allowlists, encryption keys, and retention settings do not apply to those requests.
+- [2026-11-16] Added model-before-effort, plan-strong/execute-cheap, harness cost and subscription-meter guidance.
 - [2026-10-25] Added escalate-on-checked-failure ("laddering") to the effort control and a max-effort failure mode, from a study showing higher effort loses tasks lower effort solved.
 - [2026-10-19] Merged the "Cost and model routing" proven-patterns group from [Company-wide AI enablement](company-wide-ai-enablement.md): tasteful tokenmaxxing (depth over breadth), route by task novelty, and token allocation as governance (folded into AI FinOps controls); its efficiencymaxxing bullet duplicated this page's Current guidance and was not repeated.
 - [2026-09-25] Added Anthropic's per-task effort rule of thumb (low for in-the-loop sketching, medium for most feature work, high for verification-heavy work, max for fully autonomous hard problems) to the middle-tier FinOps control.
@@ -101,3 +106,8 @@ AI cost discipline is becoming an operating function, not just a prompt-writing 
 - [What Effort Level Should I Choose? — Johns Hopkins, Together AI, Cornell (arXiv)](../sources/papers/reasoning-effort-economics-2026-10.md)
 - [Every — Why You Should Burn More Tokens](../sources/newsletters/every-burn-more-tokens-2026-09-17.md)
 - [AINews — Databricks' Astra rollout and sub-budget](../sources/newsletters/ainews-databricks-astra-sub-budget-2026-09-17.md)
+- [Anthropic — Which Claude model should you build with?](../sources/articles/which-claude-model-to-build-with-2026-11-09.md)
+- [Artificial Analysis on X — effort versus model](../sources/tweets/artificialanlys-2120672485167497335-2026-11-12.md)
+- [Zach Lloyd on X — cost per PR](../sources/tweets/zachlloydtweets-2115443494374539635-2026-10-28.md)
+- [HarnessTax — the cost of coding-agent harnesses (arXiv)](../sources/papers/harnesstax-2026-12-04.md)
+- [MulletIQ — Claude Fable 5.2 usage limits](../sources/articles/mulletiq-fable-5-2-usage-limits-2026-11-14.md)

@@ -15,6 +15,7 @@ Uber Engineering's first-party account (posted by @udaykiran) of how it runs and
 
 ## Influenced pages
 
+- [Software factory deployments](../../workflows/software-factory-deployments.md)
 - [Cost-aware AI task routing](../../training/cost-aware-ai-task-routing.md) — FinOps controls (caching TTL, compaction, reasoning-effort default, spend visibility)
 - [Cost-aware routing: evidence from practice](../../training/cost-aware-routing-evidence.md) — benchmark-driven model selection
 - [Agentic orchestration patterns](../../workflows/agentic-orchestration-patterns.md) — AI Context Graph and Code-mode patterns

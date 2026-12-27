@@ -14,7 +14,7 @@ This source is less important as a feature list than as a statement of interface
 
 ## Influenced pages
 
-- [Cursor](../../tools/cursor.md) — adds earlier evidence for Cursor's supervision-first product shape
+- [Grok Build (formerly Cursor)](../../tools/grok-build.md) — adds earlier evidence for Cursor's supervision-first product shape
 - [Coding](../../state-of/coding.md) — strengthens Cursor's position as the clearest `agentic-coding-workspace` reference point
 - [Agents](../../state-of/agents.md) — supports Cursor's inclusion under `Agent orchestration UIs`
 

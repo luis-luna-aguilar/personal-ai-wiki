@@ -14,6 +14,7 @@ domains: [agents, coding]
 Most harness comparisons test whole products against each other, so nobody learns which part made the difference. This paper (read from its arXiv abstract) fixes one lightweight coding harness and changes one component at a time: planning, the action space (which tools the model gets), and context management. It covers four models on SWE-Bench Verified and Terminal-Bench 2.1, in 176 matched settings.
 
 ## Influenced pages
+- [Agent tool surface: bash vs typed tools](../../concepts/agent-tool-surface.md)
 - [Harness vs model](../../concepts/harness-vs-model.md) — the "bash-capable models don't need predefined tools" condition in the tool-surface subsection
 
 ## Key claims extracted

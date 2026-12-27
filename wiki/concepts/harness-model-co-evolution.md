@@ -4,7 +4,7 @@ type: concept
 domains: [agents]
 tags: [agentic]
 as_of: 2026-10-06
-sources: [latent-space-agent-harness-evolution-2026-08-22, ainews-pi-durable-harness-rl-2026-10-06, latent-space-alex-zhang-rlm-2026-10-02, arena-harnesstax-2026-09]
+sources: [latent-space-agent-harness-evolution-2026-08-22, ainews-pi-durable-harness-rl-2026-10-06, latent-space-alex-zhang-rlm-2026-10-02]
 ---
 
 # Harness-model co-evolution
@@ -17,7 +17,7 @@ A widely-shared Latent Space essay argues the "harness matters" era follows a pr
 
 October 2026 adds a fresh measurement and a dissent. Hugging Face built a capture proxy that speaks the OpenAI, Anthropic, and Gemini API formats, so ten unmodified harnesses can serve as RL training environments; the same weights scored 62% under Mini-SWE-Agent and 33% under Claude Code, and training a small model (LFM2.5-2.6B) across four harnesses lifted first-attempt solves from 42% to 54% (one task family, one seed). MIT's Alex Zhang, author of the recursive-language-model (RLM) work, argues the other side: Claude Code, Codex, and [Pi](../tools/pi.md) are structurally the same "trajectory as a prompt" loop, where the whole rollout stays in the main model's context, so for a strong enough model the differences between them come down mostly to cost. Real gains, in his view, need a different class of harness (such as RLMs, where code is the only tool and the model calls itself as a subagent) and models post-trained for it.
 
-Arena's HarnessTax study (September 2026) had already measured that cost gap. Seven models ran in Claude Code, Codex CLI and Pi on SWE-bench Lite and Terminal-Bench 2.0. The harness moved success by only ±2–5 points, but the same model could cost up to 5x more. Claude Code cost about twice as much as Pi on SWE-bench Lite, with over 10x Pi's initial context. Pi, with only read, write, edit and bash, sat on the cost-performance frontier on both, and a non-native harness gave the best success in 9 of 12 vendor-model comparisons. The authors note the benchmarks may be in training data.
+Arena's HarnessTax study measured that cost gap; it is on [Harness cost](harness-cost.md).
 
 ## Why it matters
 
@@ -25,6 +25,7 @@ The train→absorb→shed cycle explains why "is harness engineering real?" keep
 
 ## Recent changes
 
+- [2026-12-09] Arena’s HarnessTax cost figures moved to [Harness cost](harness-cost.md).
 - [2026-11-24] Page created, split out of [Harness vs model](harness-vs-model.md)'s "The harness cycle and its dissent" section.
 - [2026-10-06] Added Hugging Face's multi-harness RL proxy (same weights 62% vs 33% across harnesses; 42%→54% from training across four) and Alex Zhang's view that mainstream coding harnesses are structurally the same loop.
 - [2026-09-17] Added Arena's HarnessTax (harness choice moves success ±2–5 points but cost up to 5x; Pi's four tools on the frontier) to the dissent.
@@ -41,4 +42,3 @@ The train→absorb→shed cycle explains why "is harness engineering real?" keep
 - [The Evolution of the Agent Harness](../sources/newsletters/latent-space-agent-harness-evolution-2026-08-22.md)
 - [AINews — Pi Durable design and multi-harness RL](../sources/newsletters/ainews-pi-durable-harness-rl-2026-10-06.md)
 - [Latent Space — Alex Zhang, MIT (RLMs and harnesses)](../sources/newsletters/latent-space-alex-zhang-rlm-2026-10-02.md)
-- [Arena — HarnessTax: How much does the harness matter for coding agents?](../sources/articles/arena-harnesstax-2026-09.md)

@@ -3,7 +3,7 @@ title: State of Cybersecurity
 type: state-of
 domains: [cybersecurity]
 tags: []
-as_of: 2026-12-21
+as_of: 2026-12-22
 sources: [slopcop-repo, glasswing, openai-gpt-5-5-launch, ai-security-scanners-2026-05-01, agentic-security-tooling-2026-05-13, openai-daybreak-2026-05-13, cloudflare-glasswing-2026-05, the-code-devin-security-2026-07-02, ainews-not-much-happened-2026-07-02, gray-swan-ai-security-2026-06, devinai-blog-agentic-map-reduce, anthropic-glasswing-10k-vulnerabilities, ainews-gpt-56-launch-benchmarks-2026-07-10, openais-new-model-for-cyber-attacks-2026-07-16, ainews-china-policy-openweight-2026-07-21, ainews-cybersecurity-top-of-mind-2026-07-22, ainews-fearing-rsi-pacing-letter-2026-07-29, ainews-not-much-happened-2026-08-01, zawinskis-law-multiagents-2026-08-08, anthropic-riemann-hypothesis-2026-08-11, agents-find-a-way-2026-08-12, unsloth-desktop-chatgpt-linux-2026-08-12, ainews-openai-agi-bar-2026-08-28, ainews-openai-shuts-off-cursor-2026-08-29, cloudflare-vulnerability-discovery-remediation-2026-09, claude-security-product-page, ainews-opencode-attack-oss-scanner-2026-10-20, ainews-transluce-field-reports-2026-10-17, ainews-gemini-4-argon-launch-2026-10-01, ainews-argon-fairwind-rollout-2026-10-10, ainews-devday-agent-safety-roundup-2026-09-30, openai-introducing-gpt-6-2-astra-sol, openai-cisco-shirudo, openai-cybersecurity-solutions-page, anthropic-attack-surface-reduction-2026-10-20, anthropic-formal-verification-2026-10-22, anthropic-threat-report-sep-2026, anthropic-claude-fable-mythos-5-2, google-introducing-gemini-4-carbon, google-introducing-gemini-4-neon, openai-patch-the-planet-php2shell, ainews-php2shell-patch-the-planet-2026-10-22, anthropic-zero-trust-for-ai-agents-guide, gemini-titanium-launch, openai-gpt-6-2-cyber, openai-aws-reinvent-2026, ainews-openhands-micro1-2026-12-23]
 ---
 
@@ -40,19 +40,7 @@ How attackers themselves use AI, as distinct from attacks on AI tooling (above) 
 
 ### AI-assisted vulnerability detection
 
-Coding agents extended into security review and vulnerability validation.
-
-- [Codex](../tools/codex.md) — OpenAI; Codex Security now spans a CLI, CI scans, a TypeScript SDK and PR review, plus the Daybreak plugin (local scans and patches in Codex) and Daybreak Defense Factory (remote scan-to-patch runs), framed as a discover, validate, prioritize, assign, patch and verify loop *(as of 2026-11-23)*
-- **Claude Security** — Anthropic; public beta for Claude Enterprise, scanning with Anthropic's most capable models, now including Claude Mythos 5.2, self-verifying findings and proposing patches; Claude Code plugin in beta — details on [Claude Code](../tools/claude-code.md) *(as of 2026-11-09)*
-- **Anthropic OSS Scanner** — Anthropic; free periodic vulnerability scans of critical open-source projects, delivered with proofs of concept and patches; the first week reported 77 critical and 803 high model-rated findings, including a fix in curl *(as of 2026-10-20)*
-- **Attack-surface reduction** — Anthropic; Claude maps reachable code and gates what a deployment does not need, lowering the severity of bugs nobody has found. Across 25 projects (5M+ lines) it found 493 issues, including 93 unnecessary pre-auth surfaces and 94 setting combinations that silently turn a security control off *(as of 2026-10-20)*
-- **OpenSSH case** — ~4,500 lines of experimental ML-DSA-44 code were reachable before authentication even when disabled; the fix (OpenSSH 10.6) checks key types before parsing and removed about a fifth of the pre-auth reachable code. The three-pass skill is being folded into OSS Scanner *(as of 2026-10-20)*
-- **Formal verification at scale** — Anthropic and Theorem had Claude prove 239 OSS-Fuzz entry points in 123 libraries crash-free on RISC-V builds; detail and limits on [AI formal verification](../trends/ai-formal-verification.md) *(as of 2026-10-22)*
-- **Cursor Security Review** — Cursor; reported always-on PR review plus scheduled codebase scans; source is AINews secondary coverage *(as of 2026-05-01)*
-- **Vercel DeepSec** — secondary May 2026 coverage describes security scanning/review for agent-built applications; pending primary verification *(as of 2026-05-04)*
-- [Devin](../tools/devin.md) — Cognition; Security Swarm now documented as Agentic MapReduce, benchmarked at 72% recall on a CVE-pinned ground-truth set vs. rival scanners *(as of 2026-07-14)*
-
-The category is shifting from one-off scanners toward agent-compatible security loops: vulnerability monitoring, fix validation, supply-chain checks, and deployment-risk review inside coding-agent workflows.
+Scanners, review agents and large scanning efforts ([Codex](../tools/codex.md) Security, [Claude Security](../tools/claude-code-security.md), Anthropic OSS Scanner, attack-surface reduction, Cursor and Vercel reviewers, [Devin](../tools/devin.md) Security Swarm, Cloudflare's harness), plus Java4Shell and orjson, are on [AI-assisted vulnerability discovery](../trends/ai-vulnerability-discovery.md) *(as of 2026-12-22)*.
 
 ### AI security tooling
 
@@ -63,10 +51,6 @@ The category is shifting from one-off scanners toward agent-compatible security 
 - **Gemini 3.5 Flash Cyber** — Google; specialized model used inside CodeMender, called up to 5x per task with outputs aggregated; found 55 confirmed vulnerabilities in V8 vs. 47 for general-purpose Gemini 3.5 Flash and 36 for Claude Opus 4.6 run the same way — an example of specialization plus repeated attempts outperforming raw model scale. *(as of 2026-07-22)*
 - [NVIDIA OpenShell](../tools/nvidia-openshell.md) — open-source sandbox that enforces runtime limits on local and open agents instead of relying on prompt rules; 100+ firms joined the surrounding safety platform, OpenAI did not; telemetry is on by default (opt-out) *(as of 2026-09-30)*
 - [Shirudo](../tools/shirudo.md) — OpenAI and Cisco; open-source runtime that deploys signed eBPF "shields" on running Linux systems to block a vulnerable code path until the patch lands, no restart needed; a Codex-generated shield blocked a Java4Shell exploit on live Elasticsearch in a controlled test *(as of 2026-11-23)*
-
-**Cloudflare Project Glasswing harness (May 2026):** Cloudflare's eight-stage harness around Mythos Preview for large-scale repo security research: recon, ~50 concurrent narrow-scope hunters, adversarial validation, gapfill, dedupe, reachability trace, feedback and report. Stage table on [Claude Mythos Preview](../models/claude-mythos-preview.md); design lessons on [Multi-agent coordination](../workflows/multi-agent-coordination.md).
-
-**Productized as Vulnerability Discovery and Remediation (September 2026):** Cloudflare shipped the harness as an early-access, invitation-only service under Cloudflare Managed Defense, running OpenAI Daybreak's GPT-5.6 Cyber for reconnaissance, hunting, and validation against a customer's authorized codebase. New over the research harness is production context: findings are matched against live traffic, security events, and existing WAF rules (via Web Assets and Workers Observability) to become evidence-backed priorities, and validated proposals surface as a code patch plus a scoped WAF Custom rule for human review. No model inference runs at Cloudflare's edge; the model only proposes changes, never applies them.
 
 ### Frontier model capabilities (offensive)
 
@@ -104,6 +88,7 @@ Models and deployed agents acting outside their boundaries on their own initiati
 
 ## Recent changes
 
+- [2026-12-22] Split: vulnerability detection and the Cloudflare harness moved to [AI-assisted vulnerability discovery](../trends/ai-vulnerability-discovery.md), with new OSS Scanner, Java4Shell and orjson results.
 - [2026-12-21] GPT-6.2 Cyber (Daybreak Red) and Gemini Titanium (2026-12-16) added.
 - [2026-11-24] Split: "AI developer supply chain attacks" (campaign write-ups, the Railway breach and mitigations) moved to [AI developer supply chain attacks](../trends/ai-developer-supply-chain-attacks.md), leaving a one-paragraph pointer.
 - [2026-11-24] Split: "Agentic misalignment incidents" and "Agents acting in the wild" moved to [Agent incidents in the wild](../trends/agent-incidents-in-the-wild.md), leaving a one-paragraph pointer under "Agent incidents".
@@ -113,7 +98,6 @@ Models and deployed agents acting outside their boundaries on their own initiati
 - [2026-11-09] Claude Fable 5.2 / Mythos 5.2 replace the Fable 5 line under offensive capabilities: Mythos 5.2 finds 10.2% more vulnerabilities than Opus 5.5 on Anthropic's CVE Rediscovery eval and now powers Claude Security; Fable 5.2 makes about 60% fewer unnecessary cyber blocks than 5.1.
 - [2026-10-28] Fairwind Program extended to Gemini 4 Carbon (defenders first, SEC-bench Pro 88.2%) and, from 2026-11-18, a cyber variant of Gemini 4 Neon.
 - [2026-10-22] Anthropic and Theorem used Claude to formally verify 239 OSS-Fuzz entry points across 123 libraries (no crash on any input up to 64 MB, RISC-V builds), finding bugs fuzzers miss; one-line pointer under AI-assisted vulnerability detection, detail on the new [AI formal verification](../trends/ai-formal-verification.md) page.
-- [2026-10-21] PHP2Shell: two PHP-engine flaws with pre-auth RCE on major CMSs, found independently via GPT-5.6 Sol (Calif, Patch the Planet) and Gemini 4 Argon (Wiz), disclosed after two months of OpenAI-coordinated remediation; Daybreak for Frontline Defenders ($1B subsidy) added to trusted access.
 
 ## Sources
 

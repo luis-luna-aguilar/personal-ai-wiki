@@ -4,8 +4,8 @@ type: workflow
 domains: [coding, agents]
 subcategory: agentic-orchestration-patterns
 tags: [anthropic, agentic]
-as_of: 2026-11-16
-sources: [anthropic-claude-code-best-practices-2026-05, claude-code-ultrareview, claudedev-claude-code-team-verification-2026-11-25]
+as_of: 2026-12-18
+sources: [anthropic-claude-code-best-practices-2026-05, claude-code-ultrareview, claudedev-claude-code-team-verification-2026-11-25, claude-auto-mode-default-2026-08-07, rethinking-claude-code-best-practices-2026-12-16, which-claude-model-to-build-with-2026-11-09, claude-code-costs-docs-2026-12-27, claude-code-eval-builder-docs-2026-12-27, latent-p-cs146s-2026-11-08]
 ---
 
 # Claude Code practices
@@ -34,6 +34,8 @@ Anthropic's engineering guidance for getting reliable work out of Claude Code (M
 - The Claude Chrome extension lets Claude take screenshots of the running app to verify visual output
 - Closes the loop between a code change and the rendered result without requiring a human to look
 
+Stanford's CS146S course teaches a similar order: research, then a proposal a person picks, then a plan, then implementation with tests ([AI engineering skills](../training/ai-engineering-skills.md)).
+
 ## How the Claude Code team verifies changes
 
 On the Claude Code team, Claude writes and reviews about 90% of the code. The team's view is that verification loops set how much work can be delegated: without them a person checks everything and can supervise one or two sessions; with them, dozens can run in parallel. Which test types to invest in is on [Acceptance contracts and test oracles](../training/acceptance-contracts-and-test-oracles.md); how the team runs review is on [AI PR and code review](ai-pr-code-review.md).
@@ -56,6 +58,11 @@ On the Claude Code team, Claude writes and reviews about 90% of the code. The te
 - A commit gate can block a commit when the session ran neither `/verify` nor `/code-review`. It has off, observe and enforce modes: observe logs what would have been blocked so false positives can be reviewed before anyone is affected.
 - Under enforce, a commit message can explain why the change wasn't verified, and after two blocks in a session the next commit goes through so Claude doesn't get stuck.
 
+### Permissions, hooks and prompts
+
+- Use auto mode with `deny` rules for irreversible actions and a sandbox for dependencies; a completion hook must exit 2, not 1, to block (details on [Claude Code security](../tools/claude-code-security.md)).
+- Newer models need less forceful prompts: trim rules written for older ones.
+
 ## /ultrareview
 
 Cloud multi-agent code review, introduced in v2.1.86 as a research preview. Unlike `/review` (single-pass, seconds, runs locally), ultrareview launches a fleet of reviewer agents in a remote sandbox that independently reproduces and verifies each finding before reporting it — so results focus on real bugs rather than style suggestions.
@@ -71,8 +78,15 @@ Cloud multi-agent code review, introduced in v2.1.86 as a research preview. Unli
 
 Use `/review` for fast feedback while iterating. Use `/ultrareview` before merging a substantial change when you want a deeper pass with independent verification.
 
+## Models, effort and cost
+
+- Anthropic's guide (2026-11-09) suggests Opus 5.5 at medium effort as the daily default, Sonnet or Haiku for simple tasks, and Fable 5.2 for ambitious projects where it leads Opus agents.
+- `/usage` shows what is draining the plan; subagents inherit the main session's effort unless set in `.claude/agents/`.
+- To test review quality on your own history, `/eval-builder` replays `/code-review` on old PRs that shipped a bug ([Evaluating code reviewers](code-review-evals.md)).
+
 ## Recent changes
 
+- [2026-12-18] Added auto-mode, deny-rule and hook exit-code advice, the model/effort default, subagent effort and `/eval-builder`.
 - [2026-11-16] Added how the Claude Code team verifies changes: a `verify` skill that runs the app, cheap checks before a PR, a three-round hand-off to a person, and a commit gate rolled out in observe mode with per-commit verification stamps.
 - [2026-10-21] Page created, split out of [Claude Code](../tools/claude-code.md): the "Best practices (Anthropic engineering)" and "/ultrareview" sections.
 
@@ -88,3 +102,9 @@ Use `/review` for fast feedback while iterating. Use `/ultrareview` before mergi
 - [Claude Code at scale — Anthropic engineering best practices](../sources/articles/anthropic-claude-code-best-practices-2026-05.md)
 - [Find bugs with ultrareview](../sources/articles/claude-code-ultrareview.md)
 - [How the Claude Code team thinks about verification](../sources/articles/claudedev-claude-code-team-verification-2026-11-25.md)
+- [Claude — Auto mode as the default in Claude Code](../sources/articles/claude-auto-mode-default-2026-08-07.md)
+- [Anthropic — Rethinking Claude Code best practices](../sources/articles/rethinking-claude-code-best-practices-2026-12-16.md)
+- [Anthropic — Which Claude model should you build with?](../sources/articles/which-claude-model-to-build-with-2026-11-09.md)
+- [Claude Code docs — Manage costs](../sources/articles/claude-code-costs-docs-2026-12-27.md)
+- [Claude Code docs — eval-builder](../sources/articles/claude-code-eval-builder-docs-2026-12-27.md)
+- [Latent Space — How Stanford teaches AI-native engineering](../sources/newsletters/latent-p-cs146s-2026-11-08.md)

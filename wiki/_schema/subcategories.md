@@ -18,7 +18,7 @@ Declared slugs: `spec-driven-development`, `agentic-coding-workspace`, `agent-or
 - **Parent domain(s):** coding, agents
 - **Applies to types:** tool
 - **Definition:** Coding tools whose primary UI is built around managing one or more AI coding agents (local and/or cloud), rather than file-centric editing with AI assistance bolted on.
-- **Examples:** [Cursor](../tools/cursor.md)
+- **Examples:** [Cursor (now Grok Build)](../tools/grok-build.md)
 
 ### agent-orchestration
 - **Parent domain(s):** agents

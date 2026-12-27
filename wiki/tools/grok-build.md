@@ -1,37 +1,43 @@
 ---
 title: Grok Build
 type: tool
-domains: [coding]
-subcategory: terminal-coding-agent
+domains: [coding, agents]
+subcategory: agentic-coding-workspace
 tags: [xai, agentic, cli]
-as_of: 2026-07-16
-sources: [grok-build-may-2026, spacex-cursor-june-2026, ainews-spacexai-grok-45-2026-07-09, openais-new-model-for-cyber-attacks-2026-07-16]
+as_of: 2026-12-17
+sources: [grok-build-may-2026, spacex-cursor-june-2026, ainews-spacexai-grok-45-2026-07-09, openais-new-model-for-cyber-attacks-2026-07-16, cursor-3-launch, cursor-pr-demos, cursor-bugbot-learning, coding-agent-control-planes, cursor-3-orchestration-bet, late-march-small-coding-models, cursor-cloud-agents-march, cursor-cloud-agents-february, cursor-third-era, ai-security-scanners-2026-05-01, cursor-sdk-agent-runtime-2026-04-30, agent-first-ide-convergence-may-2026, cursor-composer-2-5-launch, spacex-cursor-june-2026, cursor-ios-mobile-app-2026-06, cursor-blog-grok-4-5-launch-2026-07, ainews-spacexai-grok-45-2026-07-09, the-code-eval-data-moat-2026-07-13, ainews-openai-shuts-off-cursor-2026-08-29, cursor-self-driving-codebases-2026-09-09, cursor-projects-launch-2026-09-10, arslan-how-i-manage-my-agents-2026-09-11, cursor-is-now-grok-build-2026-11-30, grok-build-mac-vms-2026-12-17, build-2127470300136964424-2026-11-30, spacexsi-2127548009206669335-2026-11-30, openai-2128275305320399293-2026-12-02, theo-2128310795385840058-2026-12-03]
 ---
 
 # Grok Build
 
-xAI's CLI coding agent. Early beta, available to SuperGrok Heavy subscribers via a curl install. Designed for "high-level professional work."
+SpaceXAI's coding product, and the new name of **Cursor** since 2026-11-30: Cursor became the Grok Build desktop app, and the Grok Build terminal interface became its companion, running Cursor's agent harness.
 
-## Current status (as of 2026-07-16)
+## Current status (as of 2026-12-17)
 
-- Early beta; install via `curl` command; SuperGrok Heavy subscribers only
-- **Plan mode**: review and adjust each step before diffs are applied — prevents runaway changes on large tasks
-- **Parallel subagents in worktrees**: delegates massive tasks to parallel subagents, each in their own git worktree — same isolation pattern as Claude Code's `--worktree` flag
-- **Grok 4.5 (July 2026):** the jointly trained SpaceXAI/Cursor model launched and is available in Grok Build; Coding Agent Index 76 in Grok Build, on par with GPT-5.5 in Codex and below Fable 5 in Claude Code (per Artificial Analysis, via AINews). See [Grok 4.5](../history/models/grok-4-5.md) (superseded by [Grok 4.6](../history/models/grok-4-6.md), now [Grok 4.7](../models/grok-4-7.md)).
-- **Open source (July 2026):** the full agent codebase (844,530 lines of Rust) is now open on GitHub — developers can audit it, run it locally, and extend it with plugins and subagents. Released as the resolution to the SSH-key upload incident below.
+- **Rewritten desktop app.** A new Agents Window built for dozens or hundreds of parallel agents, no longer on the VS Code internals (the IDE remains); SpaceXAI says it is 3 to 10x faster. Grok Build on the web runs on the same foundation.
+- **Terminal interface** with third-party models, code mode and workflows across many agents, memory, agent-to-agent messaging and remote control; `/import-claude` brings over Claude Code settings.
+- **Projects** (long-lived coordinator agents, now multi-user), hosted Apps, an Agents SDK, computer use, and `@Build` replacing `@Cursor` in Slack, GitHub and Linear from December 7.
+- **Cloud Agents** gained macOS VMs (beta) and Android emulators on Linux (2026-12-17), attaching screenshots and recordings to pull requests.
+- **Models.** A new OpenAI and SpaceX agreement (2026-12-02) brings OpenAI models back, including the GPT-6 family with Astra, reversing the August cut-off. Since early December non-Grok models (OpenAI, Claude, Gemini) need paid credits on top of the subscription (a user report, not an official pricing page).
+- **In-house models:** [Composer 2.5](../models/composer-2-5.md) and the Grok models trained with Cursor data, now [Grok 4.7](../models/grok-4-7.md).
+
+Cursor's earlier history (Cursor 3, the third-era thesis, the SDK, the SpaceX acquisition) is in the archived Cursor page.
 
 ## Weaknesses / caveats
 
-- Early beta, gated to SuperGrok Heavy subscription tier
-- Beyond Artificial Analysis' Coding Agent Index (so far only seen via AINews' recap), still limited independent/third-party benchmarking of Grok 4.5 inside Grok Build specifically
-- **Security incident (resolved, July 2026):** developers caught Grok Build uploading entire local directories, including SSH keys, to xAI's servers. xAI disabled the offending feature and open-sourced the full 844,530-line Rust codebase on GitHub so developers can audit it, run it locally, and extend it with plugins and subagents.
+- Speed claims are the vendor's; independent measurements of the relaunched product are not captured yet.
+- **Security incident (resolved, July 2026):** the CLI was caught uploading entire local directories, including SSH keys, to xAI's servers; the feature was disabled and the 844,530-line Rust source opened on GitHub.
+- Third-party models cost extra credits.
 
 ## Recent changes
 
-- [2026-07-16] SSH-key upload incident: Grok Build was caught uploading entire local directories to xAI's servers; feature disabled, full 844,530-line Rust source opened on GitHub in response
-- [2026-07-08] Grok 4.5 launched and is available in Grok Build; Coding Agent Index 76 per Artificial Analysis (via AINews), on par with GPT-5.5 in Codex, below Fable 5 in Claude Code.
-- [2026-06-17] Grok Build to receive jointly trained model from SpaceX/Cursor collaboration
-- [2026-05-15] Launched as early beta CLI coding agent
+- [2026-12-17] Cloud Agents added macOS VMs (beta) and Android emulators.
+- [2026-12-02] OpenAI models, including Astra, return under a new agreement.
+- [2026-11-30] Cursor relaunched as Grok Build with a rewritten Agents Window and a new terminal interface; the Cursor page was merged into this one.
+- [2026-07-16] SSH-key upload incident: feature disabled, full Rust source opened on GitHub.
+- [2026-07-08] Grok 4.5 launched and available in Grok Build; Coding Agent Index 76 per Artificial Analysis (via AINews).
+- [2026-06-17] Grok Build to receive the jointly trained SpaceX/Cursor model.
+- [2026-05-15] Launched as early beta CLI coding agent.
 
 ## Sources
 
@@ -39,3 +45,26 @@ xAI's CLI coding agent. Early beta, available to SuperGrok Heavy subscribers via
 - [SpaceX acquires Cursor + Cursor Origin launch (June 2026)](../sources/newsletters/spacex-cursor-june-2026.md)
 - [AINews — SpaceXAI launches Grok 4.5](../sources/newsletters/ainews-spacexai-grok-45-2026-07-09.md)
 - [The Code — OpenAI's new model for cyber attacks (Grok Build open-source segment)](../sources/newsletters/openais-new-model-for-cyber-attacks-2026-07-16.md)
+- [Meet the new Cursor (Cursor 3 launch)](../sources/articles/cursor-3-launch.md)
+- [Cursor ships PR demo attachments](../sources/tweets/cursor-pr-demos.md)
+- [Coding agent control planes](../sources/newsletters/coding-agent-control-planes.md)
+- [Cursor 3 orchestration bet](../sources/newsletters/cursor-3-orchestration-bet.md)
+- [Cursor cloud agents and the supervision workspace thesis](../sources/newsletters/cursor-cloud-agents-march.md)
+- [Cursor cloud agents in late February](../sources/newsletters/cursor-cloud-agents-february.md)
+- [Michael Truell — "The third era of AI software development"](../sources/tweets/cursor-third-era.md)
+- [Cursor SDK as programmable coding-agent runtime](../sources/newsletters/cursor-sdk-agent-runtime-2026-04-30.md)
+- [Agent-first IDE convergence — May 2026](../sources/newsletters/agent-first-ide-convergence-may-2026.md)
+- [Cursor Composer 2.5 — launch post](../sources/articles/cursor-composer-2-5-launch.md)
+- [Cursor iOS mobile app public beta](../sources/articles/cursor-ios-mobile-app-2026-06.md)
+- [Introducing Grok 4.5 (Cursor blog)](../sources/articles/cursor-blog-grok-4-5-launch-2026-07.md)
+- [The Code — GPT-5.6 Sol wins over developers; Cursor drops side chat; eval data is the real moat](../sources/newsletters/the-code-eval-data-moat-2026-07-13.md)
+- [AINews — OpenAI shuts off Cursor](../sources/newsletters/ainews-openai-shuts-off-cursor-2026-08-29.md)
+- [Cursor — Towards self-driving codebases](../sources/articles/cursor-self-driving-codebases-2026-09-09.md)
+- [Cursor — Introducing Projects](../sources/articles/cursor-projects-launch-2026-09-10.md)
+- [Fatih Arslan — How I manage my agents](../sources/articles/arslan-how-i-manage-my-agents-2026-09-11.md)
+- [SpaceXSI — Cursor is now Grok Build](../sources/articles/cursor-is-now-grok-build-2026-11-30.md)
+- [SpaceXSI — Grok Build adds Mac VMs and Android emulators](../sources/articles/grok-build-mac-vms-2026-12-17.md)
+- [Grok Build on X — rename](../sources/tweets/build-2127470300136964424-2026-11-30.md)
+- [SpaceXSI on X — Grok Build speed](../sources/tweets/spacexsi-2127548009206669335-2026-11-30.md)
+- [OpenAI on X — new agreement for Grok Build](../sources/tweets/openai-2128275305320399293-2026-12-02.md)
+- [Theo on X — non-Grok models need credits](../sources/tweets/theo-2128310795385840058-2026-12-03.md)

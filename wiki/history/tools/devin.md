@@ -22,3 +22,7 @@ Older recent-change entries spilled from [Devin](../../tools/devin.md).
 ## Archived from current page on 2026-12-27
 
 - [2026-09-09] A Devin Cloud swarm (up to 18 concurrent sessions, 233 total) rebuilt CADO-NFS for GPUs and factored RSA-260 and 2^1277−1.
+
+## Archived from current page on 2026-12-27
+
+- [2026-09-10] SWE-2 replaces SWE-1.7 as Cognition's model: post-trained from Kimi K3, 50.0% FrontierCode 1.1 Main within a point of Fable 5.1 at 64% lower cost.

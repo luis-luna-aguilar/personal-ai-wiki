@@ -14,7 +14,7 @@ Cursor describes Bugbot's shift from purely offline improvement to a live learni
 
 ## Influenced pages
 
-- [Cursor](../../tools/cursor.md) — adds a substantive Bugbot product update and refreshes current status
+- [Grok Build (formerly Cursor)](../../tools/grok-build.md) — adds a substantive Bugbot product update and refreshes current status
 - [Agent improvement loop](../../concepts/agent-improvement-loop.md) — adds a concrete example of a production system turning live feedback into structured agent improvements
 - [Coding](../../state-of/coding.md) — refreshes Cursor's line with the Bugbot signal
 

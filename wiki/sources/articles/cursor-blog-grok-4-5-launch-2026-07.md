@@ -15,7 +15,7 @@ Cursor's official announcement of Grok 4.5, trained jointly with SpaceXAI (xAI p
 
 ## Influenced pages
 - [Grok 4.5](../../history/models/grok-4-5.md) — new model page (later superseded by [Grok 4.6](../../history/models/grok-4-6.md))
-- [Cursor](../../tools/cursor.md) — updated SpaceX-acquisition section to reflect the model's launch
+- [Grok Build (formerly Cursor)](../../tools/grok-build.md) — updated SpaceX-acquisition section to reflect the model's launch
 - [Grok Build](../../tools/grok-build.md) — updated to reflect Grok 4.5's launch and availability
 - [State of Models](../../state-of/models.md) — replaced the Grok 4.20 entry with Grok 4.5
 

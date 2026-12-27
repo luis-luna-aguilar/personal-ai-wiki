@@ -15,7 +15,7 @@ A Cursor engineer's workflow for running a fleet of agents through markdown plan
 
 ## Influenced pages
 - [Multi-agent coordination](../../workflows/multi-agent-coordination.md) — coordinator hub with state in git pattern
-- [Cursor](../../tools/cursor.md) — Project Context, User Context, remote workers, subscriptions detail
+- [Grok Build (formerly Cursor)](../../tools/grok-build.md) — Project Context, User Context, remote workers, subscriptions detail
 - [Multi-agent coordination: evidence from practice](../../workflows/multi-agent-coordination-evidence.md) — coordinator rebuilt from repo
 
 ## Key claims extracted

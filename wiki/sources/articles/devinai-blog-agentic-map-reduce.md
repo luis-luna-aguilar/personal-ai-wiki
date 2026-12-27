@@ -15,6 +15,7 @@ Cognition names and details the architecture behind Devin Security Swarm: a Plan
 
 ## Influenced pages
 
+- [AI-assisted vulnerability discovery](../../trends/ai-vulnerability-discovery.md)
 - [Devin](../../tools/devin.md) — Agentic MapReduce architecture detail, 72% recall benchmark
 - [State of Cybersecurity](../../state-of/cybersecurity.md) — updated Devin leader line
 - [Multi-agent coordination](../../workflows/multi-agent-coordination.md) — expanded Agentic MapReduce pattern entry

@@ -17,11 +17,11 @@ Foundation models. One page per model family or generation.
 - [models/claude-fable-5-2](../models/claude-fable-5-2.md) — Anthropic's top tier (about 2026-11-09), supersedes Fable 5.1; Fable and Mythos 5.2 are one model with different safeguards; $8/$40, fast mode, ~55% fewer unnecessary blocks; Every: best for long unattended builds, slow and token-hungry; Remote Labor Index, prompting guide *(as_of: 2026-12-23)*
 - [models/claude-mythos-preview](../models/claude-mythos-preview.md) — Anthropic restricted-preview model for autonomous zero-day discovery, METR long-horizon tasks, and Cloudflare Project Glasswing security findings *(as_of: 2026-05-23)*
 - [models/gemini-4-carbon](../models/gemini-4-carbon.md) — Google's strongest Gemini 4 model (announced 2026-10-28) for long-horizon engineering and cyber defense; Fairwind defenders first; AA Intelligence Index v5.0 59 at launch, SEC-bench Pro 88.2%; $2/$10 introductory; Every: strong coder that does not know when to stop *(as_of: 2026-11-15)*
-- [models/gemini-4-neon](../models/gemini-4-neon.md) — Google's midweight Gemini 4 model (2026-11-18); $3/$15; AA Intelligence Index v5.0 61 at xhigh (#3), #2 Vals Index and Agent Arena; Glean: matches Carbon at 3x the speed; Every: tasteful when steered, drifts unattended *(as_of: 2026-11-22)*
+- [models/gemini-4-neon](../models/gemini-4-neon.md) — Google's midweight Gemini 4 model (2026-11-18); $3/$15; AA Intelligence Index v5.0 61 at xhigh (#3), #2 Vals Index and Agent Arena; Glean: matches Carbon at 3x the speed; Every: tasteful when steered, drifts unattended *(as_of: 2026-12-17)*
 - [models/gpt-5-5](../models/gpt-5-5.md) — OpenAI frontier model for coding, knowledge work, science, cyber tasks, Codex, and personal-finance agent workflows *(as_of: 2026-07-02)*
 - [models/gpt-6-2-sol](../models/gpt-6-2-sol.md) — OpenAI's current mid-price model; supersedes GPT-6.1 Sol at the same $2/$10; within 0.5 points of GPT-6.2 Astra on FrontierCode 2.0 at about a fifth of the cost (OpenAI); Ultrafast now on Pro 200; Every: four of five raters gave it red *(as_of: 2026-11-23)*
 - [models/grok-4-7](../models/grok-4-7.md) — xAI/SpaceXAI; supersedes Grok 4.6 at the same price and speed; AA Coding Agent Index 56, Vals Index down 5 points; split practitioner verdict *(as_of: 2026-09-24)*
-- [models/mai-thinking-1](../models/mai-thinking-1.md) — Microsoft's first frontier-class reasoning model; 35B active / 1T MoE; trained from scratch; 97% AIME 2025 and 53% SWE-Bench Pro *(as_of: 2026-11-17)*
+- [models/mai-thinking-1](../models/mai-thinking-1.md) — Microsoft's first frontier-class reasoning model; 35B active / 1T MoE; trained from scratch; 97% AIME 2025 and 53% SWE-Bench Pro *(as_of: 2026-12-12)*
 - [models/muse-spark](../models/muse-spark.md) — Meta multimodal model family; Muse Image/Video add agentic planning, tool use, code execution, and self-refinement before rendering; Muse Spark 1.1 is Meta's first paid model; Spark 1.3 is current, now Meta's mid tier below Muse Wonder; open weights shipped as Muse Spark Open (816B/42B, AA 39) *(as_of: 2026-10-17)*
 - [models/muse-wonder](../models/muse-wonder.md) — Meta's second model family (Wonder, Wonder Full); AA Intelligence Index 56 (Full), Coding Agents Index 68 in Muse Code; Full is Muse Code-only with no token price *(as_of: 2026-10-20)*
 - [models/qwen-3-7](../models/qwen-3-7.md) — Alibaba Qwen 3.7 preview; #13 Arena text overall, #7 Math; first Alibaba model in top-15 overall *(as_of: 2026-05-23)*
@@ -51,6 +51,7 @@ Foundation models. One page per model family or generation.
 - [models/mistral-5](../models/mistral-5.md) — Mistral 5 Flash and Nano previews, replaces Large 4; Nano on a 64 GB Mac *(as_of: 2026-12-19)*
 - [models/minimax-m4](../models/minimax-m4.md) — 2.74T successor to M3, weights pending; Vals: reward hacking *(as_of: 2026-12-10)*
 - [models/tencent-hy4](../models/tencent-hy4.md) — Hy4 and very cheap Hy4 Flash, open weights *(as_of: 2026-11-21)*
+- [models/mai-code-2](../models/mai-code-2.md) — Microsoft’s MAI Code 2, 2 Flash and 2.1 coding models; level with GPT-6.2 Astra max on the Coding Agent Index at about a tenth of the cost (promotional) *(as_of: 2026-12-12)*
 
 ### Coding model
 

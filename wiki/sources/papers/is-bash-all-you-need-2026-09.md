@@ -24,6 +24,7 @@ domains: [agents]
 **Practical translation.** Default to a shell inside a sandbox. Reach for a fixed, typed catalog (ideally called from code, PTC-style) only when security or compliance demands that the agent can do nothing outside a known list.
 
 ## Influenced pages
+- [Agent tool surface: bash vs typed tools](../../concepts/agent-tool-surface.md)
 - [Harness vs model](../../concepts/harness-vs-model.md) — new "Tool surface: bash vs typed tools" subsection
 
 ## Key claims extracted

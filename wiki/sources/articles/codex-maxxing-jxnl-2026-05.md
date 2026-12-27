@@ -15,6 +15,7 @@ Jason Liu's (jxnl) essay on using Codex as a general knowledge-work operating lo
 
 ## Influenced pages
 
+- [Codex practices](../../workflows/codex-practices.md)
 - [Codex](../../tools/codex.md) — new Usage patterns section
 
 ## Key claims extracted

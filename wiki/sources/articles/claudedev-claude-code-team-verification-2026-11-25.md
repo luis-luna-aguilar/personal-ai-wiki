@@ -14,6 +14,7 @@ domains: [coding, agents]
 A claude.dev post from Anthropic's Claude Code team, where Claude writes and reviews about 90% of the code, on how to verify agent work with evidence. The first half ranks the tests worth investing in (end-to-end first, then property and differential tests) and the failure modes of flaky and slow tests. The second half describes the team's own process: a `verify` skill that runs the app, the three-round hand-off to a person, checks a change can't modify, a diff-triggered reliability checklist, commit gates rolled out in observe mode, reviewer grading, and turning misses into rules. Published 2026-11-16 (date from claude.com's article listing; the post itself shows none).
 
 ## Influenced pages
+- [Evaluating code reviewers](../../workflows/code-review-evals.md)
 - [Claude Code practices](../../workflows/claude-code-practices.md) — new section on the team's verification process: verify skill, cheap checks first, three-round hand-off, commit gate and verification stamps
 - [Acceptance contracts and test oracles](../../training/acceptance-contracts-and-test-oracles.md) — E2E tests and feature maps, property families, differential-test practice, base-branch check rules, flaky and slow tests
 - [AI PR and code review](../../workflows/ai-pr-code-review.md) — one tuned reviewer, commit-pinned review, reliability checklist, reviewer grading, misses into rules

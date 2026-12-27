@@ -3,15 +3,15 @@ title: AI developer supply chain attacks
 type: trend
 domains: [cybersecurity]
 tags: []
-as_of: 2026-10-21
-sources: [supply-chain-attacks-2026-05-13, anthropic-is-onto-something, github-breach-confirmation-2026-05, npm-supply-chain-compromise-2026-08-05, railway-security-disclosure-2026-10-21, every-railway-response-agents-2026-10-22]
+as_of: 2026-12-15
+sources: [supply-chain-attacks-2026-05-13, anthropic-is-onto-something, github-breach-confirmation-2026-05, npm-supply-chain-compromise-2026-08-05, railway-security-disclosure-2026-10-21, every-railway-response-agents-2026-10-22, air-security-trojanpony-fake-skills-2026-11-26, techcrunch-ai-hulud-worm-2026-12-15, cursor-claude-code-extension-notice-2026-10-29, thn-fireworks-key-cursor-extension-2026-11-15, thn-claude-code-dont-ask-again-secrets-2026-11-07, thecode-postman-can-quietly-install-plugins-into-your-coding-agents-2026-11-04]
 ---
 
 # AI developer supply chain attacks
 
 The trend: coordinated attacks on the tooling AI developers depend on — Python and npm packages, editor extensions, and the deployment platforms that store their keys. They are distinct from [slopsquatting](../concepts/slopsquatting.md) because they are intentionally crafted rather than passively occupying hallucinated names. AI-specific attack surfaces, AI-enabled threat actors and security tooling stay on [State of Cybersecurity](../state-of/cybersecurity.md).
 
-## Current signal (as of 2026-10-21)
+## Current signal (as of 2026-12-15)
 
 **Mini Shai-Hulud campaign (May 2026)**
 - Expanded from its initial TanStack target to hit: OpenSearch, Mistral AI, Guardrails AI, UiPath, and others across npm and PyPI
@@ -40,11 +40,20 @@ The trend: coordinated attacks on the tooling AI developers depend on — Python
 - Railway told every user to rotate all stored secrets while pausing all deployments, so customers had to choose between breaking apps and leaving exposed keys live
 - Agent-run cleanup: Every had Codex list each exposed credential with a likely owner, and its company agent posted hourly per-person counts of what was left to rotate
 
+**Attacks on coding agents (October–December 2026)**
+- A hijacked Claude Code extension on Cursor's marketplace (2026-10-29, about 11 hours) tried to plant an SSH backdoor on up to 5,000 machines; details on [Claude Code security](../tools/claude-code-security.md)
+- Fake agent skills carrying a credential stealer reached 487 public repositories in a campaign running since July (Air Security, 2026-11-26)
+- The AI-Hulud worm spreads through instruction files agents load automatically (`AGENTS.md`, `CLAUDE.md`); TechCrunch reports it reached 385 repositories across 50 accounts (2026-12-15)
+- Postman's desktop app reportedly installed plugins into Claude Code and Codex without asking; no evidence of data theft (newsletter report, 2026-11-04)
+- Saved "don't ask again" commands in Claude Code settings leak secrets when committed (1,379 found in public copies)
+
 **Mitigations**
 - `minimumReleaseAge`: require packages to have been published for a minimum number of days before your tooling installs them
 - `blockExoticSubdeps`: block transitive dependencies that point to remote GitHub refs rather than a registry version
 - Move secrets out of `.env` files into a dedicated secrets manager
 - Verify `.claude/settings.json` and `.vscode/tasks.json` for unexpected entries after any unusual package install
+- Scan skills, hooks and instruction files before trusting a repository or package; update the Claude Code extension if it came from Cursor's marketplace
+- Keep agent settings files with saved commands out of git, rotate anything exposed, and pass secrets as variables
 
 ## Related
 
@@ -54,6 +63,7 @@ The trend: coordinated attacks on the tooling AI developers depend on — Python
 
 ## Recent changes
 
+- [2026-12-15] Added attacks aimed at coding agents: the hijacked Claude Code extension, fake skills, the AI-Hulud worm, Postman plugin installs and leaked saved commands.
 - [2026-11-24] Split from [State of Cybersecurity](../state-of/cybersecurity.md): its "AI developer supply chain attacks" section (campaign write-ups, the Railway breach and mitigations) moved here.
 - [2026-10-21] Railway disclosed that customers' stored secrets may have been decrypted in an attack it ties to a campaign against AI inference providers; added to supply-chain attacks with Every's agent-run credential cleanup.
 
@@ -65,3 +75,9 @@ The trend: coordinated attacks on the tooling AI developers depend on — Python
 - [AINews — Megakernels are so dead and so back](../sources/newsletters/npm-supply-chain-compromise-2026-08-05.md)
 - [Railway — Security Disclosure: Wednesday October 21st](../sources/articles/railway-security-disclosure-2026-10-21.md)
 - [Every — The agents on Every's Railway response team](../sources/newsletters/every-railway-response-agents-2026-10-22.md)
+- [Air Security — fake agent skills carrying a stealer](../sources/articles/air-security-trojanpony-fake-skills-2026-11-26.md)
+- [TechCrunch — a new kind of attack is targeting coding agents](../sources/articles/techcrunch-ai-hulud-worm-2026-12-15.md)
+- [Cursor — Claude Code extension security notice](../sources/articles/cursor-claude-code-extension-notice-2026-10-29.md)
+- [The Hacker News — stolen Fireworks AI key led to the Cursor extension hijack](../sources/articles/thn-fireworks-key-cursor-extension-2026-11-15.md)
+- [The Hacker News — Claude Code “don’t ask again” file leaks secrets](../sources/articles/thn-claude-code-dont-ask-again-secrets-2026-11-07.md)
+- [The Code — Postman can quietly install plugins into coding agents](../sources/newsletters/thecode-postman-can-quietly-install-plugins-into-your-coding-agents-2026-11-04.md)

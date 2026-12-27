@@ -15,6 +15,7 @@ The Code reports that DoorDash released DashBench, a benchmark that replays hist
 
 ## Influenced pages
 
+- [Evaluating code reviewers](../../workflows/code-review-evals.md)
 - [AI PR and code review](../../workflows/ai-pr-code-review.md) - creates a dedicated workflow for pull-request analysis, review execution, historical PR replay, review artifacts, and understanding-preserving review.
 - [Evals for agentic software development](../../training/evals-for-agentic-software-development.md) - keeps broader eval-stack framing and links to the dedicated PR-review workflow.
 - [AI enablement - software development](../../training/ai-enablement-software-development.md) - adds PR review as a first-class enablement workflow.

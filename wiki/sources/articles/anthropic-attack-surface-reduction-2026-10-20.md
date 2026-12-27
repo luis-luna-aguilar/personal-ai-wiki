@@ -14,6 +14,7 @@ domains: [cybersecurity]
 Chris Rohlf previews Anthropic's research into automated attack-surface analysis and reduction. Claude maps the code a deployment exposes and moves what it does not need behind a gate, such as authentication, opt-in or a later protocol state. The argument is that fixing individual bugs scales poorly, while reducing reachability lowers the severity of unknown vulnerabilities, including ones already being exploited, without having to find them.
 
 ## Influenced pages
+- [AI-assisted vulnerability discovery](../../trends/ai-vulnerability-discovery.md)
 - [State of Cybersecurity](../../state-of/cybersecurity.md) — attack-surface reduction and OpenSSH bullets under AI-assisted vulnerability detection
 
 ## Key claims extracted

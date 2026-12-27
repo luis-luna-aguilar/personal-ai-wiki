@@ -140,3 +140,7 @@
 ## Archived from current page on 2026-12-27
 
 - [2026-10-20] Claude Opus 5.5 and Sonnet 5.5 replace Opus 5 and Sonnet 5 in Frontier models; both launch posts are undated and preceded Haiku 5.5. Opus 5.5 claims Fable 5.1-level work at about 40% below Opus 5's cost; Sonnet 5.5 scores 70.6% on Terminal-Bench 4.0 (Sonnet 5: 10.3%) at unchanged $2/$10 pricing.
+
+## Archived from current page on 2026-12-27
+
+- [2026-10-26] GPT-6.1 Terra added to Small / fast models: $1/$5, half GPT-5.6 Terra's price, pitched for computer use and writing; not refreshed in the GPT-6.2 release.

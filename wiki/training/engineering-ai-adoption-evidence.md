@@ -2,8 +2,8 @@
 title: "Engineering AI adoption: evidence from practice"
 type: training
 domains: [coding]
-as_of: 2026-11-25
-sources: [shopify-latent-space-april-2026, ramp-ai-adoption-playbook, garrytan-gstack-repo, lennysan-simonw-interview, agentic-coding-trap-may-2026, stanford-labor-june-2026, shopify-claude-code-bessemer-2026-05, github-kyle-daigle-june-2026, ainews-june-05-2026, cognitioncom-blog-ai-productivity, bun-rust-rewrite-2026-07-16, openais-new-model-for-cyber-attacks-2026-07-16, anthropic-ci-test-impact-analysis-2026-09-14, anthropic-redesigning-source-control-2026-10-15, developersopenaicom-blog-maintaining-software-gpt-6, latent-space-airbnb-inside-out-ai-2026-10-02, spotify-quality-at-higher-velocity-2026-09, ainews-claude-code-90-percent-2026-10-17, anthropic-messages-api-rust-migration-2026-11-25]
+as_of: 2026-12-17
+sources: [shopify-latent-space-april-2026, ramp-ai-adoption-playbook, garrytan-gstack-repo, lennysan-simonw-interview, agentic-coding-trap-may-2026, stanford-labor-june-2026, shopify-claude-code-bessemer-2026-05, github-kyle-daigle-june-2026, ainews-june-05-2026, cognitioncom-blog-ai-productivity, bun-rust-rewrite-2026-07-16, openais-new-model-for-cyber-attacks-2026-07-16, anthropic-ci-test-impact-analysis-2026-09-14, anthropic-redesigning-source-control-2026-10-15, developersopenaicom-blog-maintaining-software-gpt-6, latent-space-airbnb-inside-out-ai-2026-10-02, spotify-quality-at-higher-velocity-2026-09, ainews-claude-code-90-percent-2026-10-17, anthropic-messages-api-rust-migration-2026-11-25, linearb-ai-code-review-bottleneck-2026-11-10, faros-ai-acceleration-whiplash-2026-04-12, latent-p-top-5-ai-dev-trends-2026-2026-12-17, port-shopify-software-factory-2026-12-16]
 ---
 
 # Engineering AI adoption: evidence from practice
@@ -36,6 +36,8 @@ Case studies and data behind [AI enablement — software development](ai-enablem
 - Shopify (May 2026, Bessemer conference, @darkzodchi synthesis): LLM proxy, CLAUDE.md discipline, critique loop, permission config deployed fleet-wide across 23,000 engineers. Reported 20% productivity gain. Strategy-to-execution ratio flipped from 30%/70% (2024) to 70%/30% (2026). Q3 2026 target: 90% autonomous coding.
 - GitHub commit volume (June 2026): 275M AI-generated commits per week in April 2026, on pace for 14B in 2026 vs 1B in 2025. At this scale, CI/CD (GitHub Actions, specifically CPU capacity) is the bottleneck — not model capability or developer willingness.
 - Spotify (September 2026, Spotify Engineering): merged changes more than doubled year over year in August (about 8,100 to 17,000), and quality and optimization work rose from 27% to 31% of the mix (more than twice the absolute quality work) while maintenance fell from 31% to 25%. Monthly incident retrospectives found no case where AI-authored code was a material direct cause, but found that "the volume of change increased faster than some of our verification controls could adapt": an agent-driven dependency upgrade passed checks and failed in production, AI-driven compute scarcity made regional failovers visible to users, and mobile regressions accumulated across individually healthy releases. A rebuilt rework-rate metric (weighted by the age of the code changed) showed no rise while industry code churn rose sharply (FAROS 2026). PR size and complexity are creeping up, and Spotify is deliberately not loosening those thresholds until it knows whether they still signal risk. Spotify's conclusion: AI raised the capacity to produce change, and the next constraint is verifying it. The measurement pattern is on [Evals for agentic software development](evals-for-agentic-software-development.md), the automated-change fixes on [Agentic infrastructure operations](agentic-infrastructure-operations.md).
+- Review is the queue (vendor studies): LinearB, over 8.1M PRs, finds agent PRs wait 5.3x longer for review and 32.7% merge within 30 days against 84.4%; Faros AI finds review time up 441.5% and incidents per PR up 242.7% from low to high AI adoption. How teams respond: [Risk-tiered merge approval](../workflows/risk-tiered-merge-approval.md).
+- Deployment results from Shopify (about 20% overall productivity gain despite very large rewrites), Uber, Gumloop and Snyk are on [Software factory deployments](../workflows/software-factory-deployments.md).
 
 ### Anthropic internal data and infrastructure
 
@@ -52,6 +54,7 @@ Case studies and data behind [AI enablement — software development](ai-enablem
 
 ## Recent changes
 
+- [2026-12-17] Added LinearB and Faros review-queue data and a pointer to company factory deployments.
 - [2026-11-25] Added Anthropic's Messages API Python-to-Rust migration: ~1,800x traffic growth, a partial Rust port that saved only 8–10% CPU, a first version in a week, ~70% less CPU per request and ~20% faster median time to first token, with no downtime.
 - [2026-10-19] Page created, split out of [AI enablement — software development](ai-enablement-software-development.md)'s "Evidence from practice" section; the origin keeps the guidance, patterns, and failure modes this evidence supports.
 - [2026-10-19] Added OpenAI Core Experimentation's GPT-6 maintenance case: 1,400+ merged cleanup PRs, 800k+ lines deleted, a 48% smaller container image, hundreds of stale flags removed, median CI time from ~10 to 4.5 minutes.
@@ -61,7 +64,6 @@ Case studies and data behind [AI enablement — software development](ai-enablem
 - [2026-09-30] Added Spotify's quality review: merged changes doubled year over year, no AI-authored code as a direct incident cause, but change volume outran verification controls; rework rate flat while industry churn rose.
 - [2026-09-14] Added Anthropic's test-impact-analysis CI-scaling case study (25x CI job growth, three successive patches, a three-week stateless redesign, a dedicated Claude Tag monitoring session).
 - [2026-07-16] Added the Bun Zig→Rust rewrite case study: one implementer and two fresh-context adversarial reviewers, pilot-then-scale, ~$165K in tokens.
-- [2026-07-14] Added Cognition's production session-productivity estimator (`r_log = 0.74`) as evidence that hours/dollar-denominated AI engineering ROI measurement is moving from research into deployed practice.
 
 ## See also
 
@@ -90,3 +92,7 @@ Case studies and data behind [AI enablement — software development](ai-enablem
 - [Spotify Engineering — AI Changed How Spotify Builds](../sources/articles/spotify-quality-at-higher-velocity-2026-09.md)
 - [AINews — Claude writes ~90% of Claude Code (Oct 17)](../sources/newsletters/ainews-claude-code-90-percent-2026-10-17.md)
 - [Anthropic — Migrating our Messages API to Rust](../sources/articles/anthropic-messages-api-rust-migration-2026-11-25.md)
+- [LinearB — the AI code review bottleneck](../sources/articles/linearb-ai-code-review-bottleneck-2026-11-10.md)
+- [Faros AI — AI acceleration whiplash](../sources/articles/faros-ai-acceleration-whiplash-2026-04-12.md)
+- [Latent Space — Top 5 AI dev trends 2026](../sources/newsletters/latent-p-top-5-ai-dev-trends-2026-2026-12-17.md)
+- [Port — Shopify’s software factory (third-party compilation)](../sources/articles/port-shopify-software-factory-2026-12-16.md)

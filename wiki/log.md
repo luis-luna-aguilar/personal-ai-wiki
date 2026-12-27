@@ -816,3 +816,18 @@ grep "^- \[" wiki/log.md | tail -20
 - [2026-12-27] **archive** | models/mistral-large-4 | replaced by models/mistral-5
 - [2026-12-27] **lint** | refactor state-of/models | coding, open-weight and architecture sections moved to state-of/open-models
 - [2026-12-27] **lint** | refactor tools/gemini | enterprise agent platform and managed agents moved to tools/gemini-enterprise-agent-platform
+- [2026-12-27] **ingest** | risk-tiered merging and code review | 5 pages updated, 2 created
+- [2026-12-27] **ingest** | Claude Code security and agent attacks | 3 pages updated, 2 created
+- [2026-12-27] **ingest** | harness cost, tool surface and adapters | 3 pages updated, 2 created
+- [2026-12-27] **ingest** | multi-model coding leaders and MAI Code | 4 pages updated, 2 created
+- [2026-12-27] **ingest** | Cursor relaunch as Grok Build | 2 pages updated, 0 created
+- [2026-12-27] **ingest** | Claude, Codex, Gemini and Devin updates | 9 pages updated, 0 created
+- [2026-12-27] **ingest** | model choice, cost and long runs | 7 pages updated, 0 created
+- [2026-12-27] **ingest** | software factories and agent infrastructure | 7 pages updated, 3 created
+- [2026-12-27] **archive** | tools/cursor | replaced by tools/grok-build
+- [2026-12-27] **lint** | refactor ai-pr-code-review | judge calibration, replay, grading and approval policy moved to workflows/code-review-evals and workflows/risk-tiered-merge-approval
+- [2026-12-27] **lint** | refactor claude-code | Claude Security moved to tools/claude-code-security
+- [2026-12-27] **lint** | refactor state-of/cybersecurity | vulnerability detection moved to trends/ai-vulnerability-discovery
+- [2026-12-27] **lint** | refactor tools/codex | usage patterns moved to workflows/codex-practices
+- [2026-12-27] **lint** | refactor concepts/harness-vs-model | tool surface moved to concepts/agent-tool-surface; HarnessTax to concepts/harness-cost
+- [2026-12-27] **lint** | refactor workflows/software-factory | forward-deployed factories moved to workflows/software-factory-deployments

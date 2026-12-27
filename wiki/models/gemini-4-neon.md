@@ -4,8 +4,8 @@ type: model
 domains: [models, coding, cybersecurity]
 subcategory: frontier-model
 tags: [google, closed-source]
-as_of: 2026-11-22
-sources: [google-introducing-gemini-4-neon, every-mini-vibe-check-gemini-4-neon-2026-11-20, every-neon-verdict-recap-2026-11-22]
+as_of: 2026-12-17
+sources: [google-introducing-gemini-4-neon, every-mini-vibe-check-gemini-4-neon-2026-11-20, every-neon-verdict-recap-2026-11-22, devin-neon-vs-opus-2026-12-17, devin-gemini-4-neon-2026-11-18, cognition-2123553121653944391-2026-11-19, valsai-2123168167879147542-2026-11-18]
 ---
 
 # Gemini 4 Neon
@@ -23,6 +23,8 @@ Google DeepMind's midweight Gemini 4 model, launched 2026-11-18 and the newest o
 
 Every's Mini-Vibe Check: with a person steering, Neon shows more taste than any earlier Gemini, made the best Gemini slide deck Every has seen, and is now paired with Opus 5.5 for coding at the keyboard by one Every engineer. Every would pick Neon for work it can steer, Hydrogen for cheaper runs and Carbon for longer builds.
 
+- **Cognition moved much of Devin's work from Opus to Neon (2026-12-17)** after a randomized test on non-enterprise sessions: completion +4.8%, sessions with a merged PR +4.4%, scope-overreach complaints −22.1%, equal merge rate of opened PRs. Opus ran local tests 28% more often and leads on frontend (vendor measurement, largely LLM-judged).
+
 ## Weaknesses / caveats
 
 - Drifts on long, detail-heavy jobs left unattended
@@ -32,6 +34,7 @@ Every's Mini-Vibe Check: with a person steering, Neon shows more taste than any 
 
 ## Recent changes
 
+- [2026-12-17] Cognition’s live test moved much of Devin’s work from Opus to Neon.
 - [2026-11-22] Every's verdict: best for steered work, drifts and burns tokens when left alone.
 - [2026-11-18] Launched at $3/$15; AA Intelligence Index 61 at xhigh, #2 Vals Index, #2 Agent Arena.
 
@@ -40,3 +43,7 @@ Every's Mini-Vibe Check: with a person steering, Neon shows more taste than any 
 - [Google — Introducing Gemini 4 Neon](../sources/articles/google-introducing-gemini-4-neon.md)
 - [Every — Mini-Vibe Check: Gemini 4 Neon](../sources/newsletters/every-mini-vibe-check-gemini-4-neon-2026-11-20.md)
 - [Every — Neon verdict recap](../sources/newsletters/every-neon-verdict-recap-2026-11-22.md)
+- [Devin — Neon vs Opus in a live test](../sources/articles/devin-neon-vs-opus-2026-12-17.md)
+- [Devin — Gemini 4 Neon](../sources/articles/devin-gemini-4-neon-2026-11-18.md)
+- [Cognition on X — Neon](../sources/tweets/cognition-2123553121653944391-2026-11-19.md)
+- [Vals AI on X — Neon](../sources/tweets/valsai-2123168167879147542-2026-11-18.md)

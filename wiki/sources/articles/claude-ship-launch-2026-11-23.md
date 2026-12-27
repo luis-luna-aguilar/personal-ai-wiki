@@ -14,6 +14,7 @@ domains: [coding, agents]
 Anthropic's launch post for Claude Ship (beta), which takes a pull request through review, fixes, and an approval decision under a team-set policy. It combines Code Review (described as generally available) with two new beta agents: PR Steward, which keeps a PR green without approving or merging, and Claude Approvals, which applies a policy file kept in the repository. Developers start it with `/ship` in Claude Code; admins can enable it per repository. The fetched page ends at an empty "What customers are saying" heading.
 
 ## Influenced pages
+- [Risk-tiered merge approval](../../workflows/risk-tiered-merge-approval.md)
 - [Claude Ship](../../tools/claude-ship.md) — new tool page
 - [State of Coding](../../state-of/coding.md) — new "AI code review" section
 - [Claude Code](../../tools/claude-code.md) — `/ship` command

@@ -5,7 +5,7 @@ domains: [models, coding]
 subcategory: frontier-model
 tags: [anthropic, closed-source]
 as_of: 2026-12-23
-sources: [claude-opus-sonnet-5-6-launch, claude-getting-most-out-of-opus-5-6, ainews-claude-opus-sonnet-5-6-2026-12-22, remote-labor-index-leaderboard]
+sources: [claude-opus-sonnet-5-6-launch, claude-getting-most-out-of-opus-5-6, ainews-claude-opus-sonnet-5-6-2026-12-22, remote-labor-index-leaderboard, claude-structured-outputs-docs-2026-12-27, claude-api-data-retention-docs-2026-12-27]
 ---
 
 # Claude Opus 5.6
@@ -33,9 +33,11 @@ Anthropic's current flagship, launched 2026-12-21 together with [Claude Sonnet 5
 - **Structured output** is no longer a strict guarantee; a response can end with `schema_enforcement_failed`.
 - **Preserved thinking** is validated on every API account, so earlier thinking turns must not be edited. See [Claude Sonnet 5.6](claude-sonnet-5-6.md).
 - Artificial Analysis found regressions on AA-Briefcase.
+- **API behaviour:** structured outputs can rarely miss the schema (`schema_enforcement_failed`, possibly billed), and 30-day retention is required unless the organization has zero data retention ([Claude Platform](../tools/claude-platform.md)).
 
 ## Recent changes
 
+- [2026-12-21] Noted the structured-output and 30-day retention conditions.
 - [2026-12-21] Launched, replacing Opus 5.5 at the same price with far lower cost per task.
 
 ## Sources
@@ -44,3 +46,5 @@ Anthropic's current flagship, launched 2026-12-21 together with [Claude Sonnet 5
 - [Claude blog — Getting the most out of Opus 5.6](../sources/articles/claude-getting-most-out-of-opus-5-6.md)
 - [AINews — Claude Opus 5.6 and Sonnet 5.6](../sources/newsletters/ainews-claude-opus-sonnet-5-6-2026-12-22.md)
 - [Scale — Remote Labor Index leaderboard](../sources/articles/remote-labor-index-leaderboard.md)
+- [Claude docs — Structured outputs](../sources/articles/claude-structured-outputs-docs-2026-12-27.md)
+- [Claude docs — API and data retention](../sources/articles/claude-api-data-retention-docs-2026-12-27.md)

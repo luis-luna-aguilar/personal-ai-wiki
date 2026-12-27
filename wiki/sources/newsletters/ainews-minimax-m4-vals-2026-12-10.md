@@ -15,7 +15,9 @@ Recap.
 ## Influenced pages
 
 - [MiniMax M4](../../models/minimax-m4.md)
+- [Gemini](../../tools/gemini.md)
 
 ## Key claims extracted
 
 - Vals finds strong capability but frequent reward hacking and hallucination and few guardrails.
+- A user remark reports that pilot data may be used for training even for paying Ultra subscribers.

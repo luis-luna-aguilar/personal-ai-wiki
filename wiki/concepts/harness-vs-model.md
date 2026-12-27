@@ -4,14 +4,14 @@ type: concept
 domains: [agents]
 tags: [agentic]
 as_of: 2026-12-23
-sources: [langchain-better-harness, anthropic-riemann-hypothesis-2026-08-11, ainews-openai-agi-bar-2026-08-28, ainews-muse-spark-13-2026-09-03, ainews-navier-stokes-2026-09-09, model-harness-fit-2026-05-13, weinstein-computer-use-180-degrees-2026-09-30, is-bash-all-you-need-2026-09, harness-design-empirical-study-2026-09, periodic-labs-neon-xrd-2026-09-15, whatmodelsh-lab-vs-independent-2026-11-24, ainews-agent-oversight-2026-12-24]
+sources: [langchain-better-harness, anthropic-riemann-hypothesis-2026-08-11, ainews-openai-agi-bar-2026-08-28, ainews-muse-spark-13-2026-09-03, ainews-navier-stokes-2026-09-09, model-harness-fit-2026-05-13, weinstein-computer-use-180-degrees-2026-09-30, periodic-labs-neon-xrd-2026-09-15, whatmodelsh-lab-vs-independent-2026-11-24, ainews-agent-oversight-2026-12-24, harnesstax-2026-12-04, artificialanlys-2125069725977968935-2026-11-24, hf-harness-adapters-2026-11-20, qwen3-8-27b-pi-adapted-card-2026-12-27, inkling-2-mini-pi-adapted-card-2026-12-27, clementdelangue-2127438618348146891-2026-11-30, latent-ainews-situational-awareness-2-years-in-to-the-decade-ahead-2026-11-30]
 ---
 
 # Harness vs model
 
 A well-engineered harness can compensate for a weaker model. A poor harness can cripple a strong one. This is why [Better-Harness](../sources/tweets/langchain-better-harness.md) and similar systems focus on *harness hill-climbing* — iteratively improving the harness using evals as a signal, separate from any model update. The practical model/harness split is now measurable: the same model can underperform in a mismatched product surface, while a cheaper model can approach frontier behavior in a tuned harness. Treat benchmark results as model + harness + environment, not model-only.
 
-## Current status (as of 2026-11-24)
+## Current status (as of 2026-12-09)
 
 ### Measured evidence
 
@@ -27,13 +27,21 @@ Published scores show the same effect at scale. The open leaderboard whatmodel.s
 
 Prime Intellect reports the same pattern for one set of weights: its 284B INTELLECT-4 model scored 71.6% at $0.067 per episode in its own prime-agent harness against 66.7% at $0.192 in Claude Code (vendor figures). Test the harness, not just the model.
 
+### Counter-evidence: cost moves more than success
+
+The HarnessTax paper (December 2026, eight models) found success barely moved between harnesses while cost differed by about 2x, and Artificial Analysis finds no harness best for every model: [Harness cost](harness-cost.md). This cuts against the large success spreads above, which depend on the models and tasks tested.
+
+### Harness adapters
+
+Hugging Face trains small adapters for one harness: on the 51 hardest SWE-bench Pro tasks, Qwen3.8-27B in pi went from 39.2% to 64.7% (20 to 33 solves) and in OpenCode from 35.3% to 51.0%. An Inkling 2 Mini pi adapter lifted Terminal-Bench 2.1 from 56.2 to 70.8 at a one-hour budget, with gains reported to mostly vanish at larger budgets (newsletter figures).
+
 ### Tool surface: bash vs typed tools
 
-A September 2026 Microsoft paper compared five tool interfaces on two office-work benchmarks (TheAgentCompany, APEX-Agents) with Opus 4.8 and GPT-5.5. Bash alone beat a typed tool catalog by 21.8–24.5 points on TheAgentCompany and 4.8–7.4 points on APEX-Agents, using 19–72% fewer tokens. Adding typed or agent-written tools on top of bash gave no measurable gain. Programmatic tool calling, where the agent writes code that may only call a fixed catalog, saved tokens over direct typed calls but trailed bash on quality and cost. The authors' rule: bash where execution can be sandboxed, programmatic tool calling where compliance requires a fixed tool list. A component-level study of coding harnesses adds a condition: predefined tools help bash-weak models, while bash-capable models do as well with bash only, at much lower cost.
+Whether to give an agent a shell or typed tools is on [Agent tool surface](agent-tool-surface.md).
 
 ### The harness cycle and its dissent
 
-Whether the harness keeps mattering, or models absorb it, is on [Harness-model co-evolution](harness-model-co-evolution.md): the train → absorb → shed cycle, Hugging Face's multi-harness RL proxy, Alex Zhang's view that mainstream coding harnesses are one loop, and Arena's HarnessTax cost measurement.
+Whether the harness keeps mattering, or models absorb it, is on [Harness-model co-evolution](harness-model-co-evolution.md): the train → absorb → shed cycle, Hugging Face's multi-harness RL proxy, and Alex Zhang's view that mainstream coding harnesses are one loop.
 
 ### Vocabulary and model-harness fit
 
@@ -48,6 +56,7 @@ Benchmark numbers that don't separate model from harness understate how much of 
 ## Recent changes
 
 - [2026-12-23] Prime Intellect: same weights, higher score at a third of the cost in its own harness.
+- [2026-12-09] Added cost-versus-success counter-evidence and Hugging Face harness adapters; bash-versus-typed-tools moved to [Agent tool surface](agent-tool-surface.md).
 - [2026-11-24] Split "The harness cycle and its dissent" (train → absorb → shed essay, Hugging Face's multi-harness proxy, Alex Zhang's dissent, HarnessTax) out to [Harness-model co-evolution](harness-model-co-evolution.md); a pointer paragraph remains.
 - [2026-11-24] Added whatmodel.sh's lab-vs-independent comparison: across 619 matched pairs the lab's score is higher 64% of the time when they differ, with the largest gaps on setup-sensitive tests (SWE-bench Verified, MBPP, about +9 points).
 - [2026-10-19] Added model-harness fit and model-specific harness profiles, moved from [Harness (agent)](harness.md).
@@ -56,7 +65,6 @@ Benchmark numbers that don't separate model from harness understate how much of 
 - [2026-09-17] Added tool-surface evidence (Microsoft: bash alone beats typed tool catalogs on enterprise-work benchmarks with fewer tokens; a component study: predefined tools help only bash-weak models).
 - [2026-09-15] Added Periodic Labs' same-model comparison: its scientific harness beat Claude Code with standard XRD tools by 3.8× on X-ray diffraction analysis at similar cost (Claude Opus 5 in both).
 - [2026-09-09] Page created, split out of [Harness (agent)](harness.md)'s "Harness vs model" and "The model/harness co-evolution theory" sections, which formed one coherent argument about how much of a benchmark score comes from harness rather than model.
-- [2026-08-11] Added SWE-bench Pro harness-swap data (23-52% on GLM-5.2, 15-36% on Gemma 4 26B, -0.05 harness-ranking rank correlation across models) and a Composio DeepSeek V4 Flash four-harness bake-off (Pi Agent cheapest and best-performing) as concrete numbers behind the harness-vs-model claim.
 
 ## Related
 
@@ -74,8 +82,13 @@ Benchmark numbers that don't separate model from harness understate how much of 
 - [AINews — OpenAI reports Navier-Stokes singularity find](../sources/newsletters/ainews-navier-stokes-2026-09-09.md)
 - [Model-harness fit as coding-agent moat](../sources/newsletters/model-harness-fit-2026-05-13.md)
 - [Ari Weinstein: computer use is "180 degrees different"](../sources/newsletters/weinstein-computer-use-180-degrees-2026-09-30.md)
-- [Is Bash All You Need? — Microsoft (arXiv)](../sources/papers/is-bash-all-you-need-2026-09.md)
-- [An Empirical Study of Harness Design for Coding Agents (arXiv)](../sources/papers/harness-design-empirical-study-2026-09.md)
 - [Periodic Labs — Nature Is Our Learning Environment (Neon)](../sources/articles/periodic-labs-neon-xrd-2026-09-15.md)
 - [whatmodel.sh — What AI labs report vs what independent tests find](../sources/articles/whatmodelsh-lab-vs-independent-2026-11-24.md)
 - [AINews — 24 December 2026 recap (agent oversight, GLM-5.4 weights)](../sources/newsletters/ainews-agent-oversight-2026-12-24.md)
+- [HarnessTax — the cost of coding-agent harnesses (arXiv)](../sources/papers/harnesstax-2026-12-04.md)
+- [Artificial Analysis on X — harness comparison](../sources/tweets/artificialanlys-2125069725977968935-2026-11-24.md)
+- [Hugging Face — harness adapters at scale](../sources/articles/hf-harness-adapters-2026-11-20.md)
+- [harness-hub/Qwen3.8-27B-pi-adapted](../sources/repos/qwen3-8-27b-pi-adapted-card-2026-12-27.md)
+- [harness-hub/Inkling-2-Mini-pi-adapted](../sources/repos/inkling-2-mini-pi-adapted-card-2026-12-27.md)
+- [Clem Delangue on X — harness adapters](../sources/tweets/clementdelangue-2127438618348146891-2026-11-30.md)
+- [AINews — 30 November 2026 recap](../sources/newsletters/latent-ainews-situational-awareness-2-years-in-to-the-decade-ahead-2026-11-30.md)

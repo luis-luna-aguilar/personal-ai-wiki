@@ -15,7 +15,7 @@ Cursor's engineering post announcing Composer 2.5, the upgraded version of their
 
 ## Influenced pages
 
-- [Cursor](../../tools/cursor.md) — Composer 2 → 2.5 upgrade, training method, pricing, next model
+- [Grok Build (formerly Cursor)](../../tools/grok-build.md) — Composer 2 → 2.5 upgrade, training method, pricing, next model
 
 ## Key claims extracted
 

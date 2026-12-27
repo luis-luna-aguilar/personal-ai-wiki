@@ -14,7 +14,7 @@ domains: [coding, agents]
 Cursor's launch post for Projects, in beta and rolling out to all users. A Project takes on a feature, migration or full app over months: the user chats with a coordinator agent that directs other agents instead of writing code. The post names three capabilities (cloud by default with local agents when needed, shared context files synced to every agent, and subscriptions to Slack, schedules and PRs) and three internal usage patterns (feature work, migrations, gardening). The page carries no date; 2026-09-10 is inferred from a Cursor engineer's 2026-09-11 post saying it was announced "yesterday" and AINews coverage on 2026-09-12.
 
 ## Influenced pages
-- [Cursor](../../tools/cursor.md) — new Projects section
+- [Grok Build (formerly Cursor)](../../tools/grok-build.md) — new Projects section
 - [Multi-agent coordination: evidence from practice](../../workflows/multi-agent-coordination-evidence.md) — shipped coordinator instance
 - [Multi-agent coordination](../../workflows/multi-agent-coordination.md) — supports the coordinator-hub pattern
 - [State of Coding](../../state-of/coding.md) — Cursor leader line

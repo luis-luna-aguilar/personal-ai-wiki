@@ -11,6 +11,8 @@ One line per page. Back to the [index](../index.md).
 ## Concepts
 
 Ideas and techniques.
+- [concepts/agent-tool-surface](../concepts/agent-tool-surface.md) — bash versus typed tools; Microsoft’s bash study and Freehand *(as_of: 2026-12-07)*
+- [concepts/harness-cost](../concepts/harness-cost.md) — what the harness does to cost per task: HarnessTax, Artificial Analysis, Baseten, system-prompt sizes *(as_of: 2026-12-09)*
 
 ### Agent design (map: agent-design-map)
 
@@ -34,7 +36,7 @@ Ideas and techniques.
 - [concepts/harness](../concepts/harness.md) — scaffolding around an acting model: prompts, tools, recipes, orchestration, environment, evals, controls, security boundaries, design principles, self-modifying harnesses, and live-run recovery; runtime/platform layer split to agent-runtime-platforms *(as_of: 2026-09-09)*
 - [concepts/mcp](../concepts/mcp.md) — open protocol for exposing tools, resources, prompts, and compressed SaaS product surfaces to AI hosts and agents *(as_of: 2026-09-09)*
 - [concepts/model-hardware-standard](../concepts/model-hardware-standard.md) — Anthropic's shared specification for AI agents to discover and safely operate programmable lab and factory devices (standard driver, safety-limit reference file, MCP/CLI/code control); research preview with HHMI Janelia, open-source after safety evaluations *(as_of: 2026-08-27)*
-- [concepts/multiplayer-ai](../concepts/multiplayer-ai.md) — teams working with the same AI agents in shared sessions and shared learnings, instead of siloed private chats; five-principle rubric plus implementation considerations, and design lessons from a shared company agent (thread etiquette, connection slots, permissions in code) *(as_of: 2026-10-20)*
+- [concepts/multiplayer-ai](../concepts/multiplayer-ai.md) — teams working with the same AI agents in shared sessions and shared learnings, instead of siloed private chats; five-principle rubric plus implementation considerations, and design lessons from a shared company agent (thread etiquette, connection slots, permissions in code) *(as_of: 2026-12-15)*
 - [concepts/prompt-injection](../concepts/prompt-injection.md) — AI-specific attack where untrusted content steers a model or agent, especially dangerous when agents combine private context, tools, and action authority *(as_of: 2026-06-22)*
 - [concepts/rl-harness-quality](../concepts/rl-harness-quality.md) — eight failure modes when a harness doubles as an RL training environment; "environment failure rate above 5% is a harness problem, not a model problem"; environment-design choices from a non-verifiable RL run; open RL environments (Xiaomi MiMo) *(as_of: 2026-10-14)*
 - [concepts/spec-driven-development](../concepts/spec-driven-development.md) — SDD concept, three-level taxonomy, and critiques *(as_of: 2026-04-22)*

@@ -4,8 +4,8 @@ type: tool
 domains: [coding, agents]
 subcategory: ai-code-review
 tags: [anthropic, agentic]
-as_of: 2026-11-23
-sources: [claude-ship-launch-2026-11-23]
+as_of: 2026-12-08
+sources: [claude-ship-launch-2026-11-23, anthropic-prs-doubled-code-review-2026-12-08]
 ---
 
 # Claude Ship
@@ -25,6 +25,8 @@ Anthropic's product for everything after a pull request is opened: it reviews th
 
 On Anthropic's Claude Code team, where Claude's review is one layer of a broader process, merged PRs more than doubled from June to September 2026 while the share reverted fell by more than 40%. A product manager there can turn customer feedback into a PR through [Claude Tag](claude-tag.md) and leave Claude Ship to take it through review, fixes, and approval; one documentation fix merged the same evening.
 
+By its own account (2026-12-08), Anthropic built Claude Approvals to make PR approval tunable: deterministic checks plus classifiers that decide when a change needs a person, and re-approval only when the intent or shape of a PR changes. The policy and results are on [Risk-tiered merge approval](../workflows/risk-tiered-merge-approval.md).
+
 ## Weaknesses / caveats
 
 - PR Steward and Claude Approvals are beta; Anthropic notes Claude Ship may miss bugs, security vulnerabilities, or other issues.
@@ -39,8 +41,10 @@ On Anthropic's Claude Code team, where Claude's review is one layer of a broader
 
 ## Recent changes
 
+- [2026-12-08] Anthropic described how it uses Claude Approvals to let low-risk changes merge with no human approval.
 - [2026-11-23] Launched in beta: Code Review (GA) plus PR Steward and Claude Approvals; `/ship` in Claude Code; per-repository admin enablement; Enterprise launch credits.
 
 ## Sources
 
 - [Introducing Claude Ship](../sources/articles/claude-ship-launch-2026-11-23.md)
+- [Anthropic — Our PRs doubled every 45 days](../sources/articles/anthropic-prs-doubled-code-review-2026-12-08.md)

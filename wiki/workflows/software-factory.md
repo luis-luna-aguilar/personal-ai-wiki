@@ -4,8 +4,8 @@ type: workflow
 domains: [agents, coding]
 subcategory: agentic-orchestration-patterns
 tags: [agentic]
-as_of: 2026-11-16
-sources: [gas-city-software-factory-2026-05, aiewf-loops-debate-2026-07-03, software-factories-fde-2026-07, aiewf-2026-five-trends-latentspace, latent-space-pr-not-welcome-2026-09-01, ubereng-software-factory-2026-08-28, composio-anti-slop-software-factory-2026-10-12, rauchg-gdp-ts-2026-10, thorstenball-how-i-work-with-agents-2026-10-25, claude-ai-native-sdlc-playbook-2026-08-21, zachlloyd-software-factory-adoption-2026-11-16]
+as_of: 2026-12-21
+sources: [gas-city-software-factory-2026-05, aiewf-loops-debate-2026-07-03, software-factories-fde-2026-07, aiewf-2026-five-trends-latentspace, latent-space-pr-not-welcome-2026-09-01, ubereng-software-factory-2026-08-28, composio-anti-slop-software-factory-2026-10-12, rauchg-gdp-ts-2026-10, thorstenball-how-i-work-with-agents-2026-10-25, claude-ai-native-sdlc-playbook-2026-08-21, zachlloyd-software-factory-adoption-2026-11-16, lauren-tan-all-code-is-slop-transcript-2026-11-14, gumloop-software-factory-2026-12-27, snyk-software-factory-2026-12-16]
 ---
 
 # Software factory
@@ -55,6 +55,7 @@ Anthropic's AI-native SDLC playbook (also called the agentic SDLC, AI SDLC or ag
   5. **Global end-to-end tests**: Meticulous replays recorded staging and preview sessions for visual diffs; MCPJam tests MCP servers.
   6. **Review bots last among checks**, only for bugs no deterministic check can catch, because their loop is slower and noisier than a lint rule's; a `BUGBOT.md` of house practices turns the bot into an enforced self-review on every PR.
   7. **Fast CI**, because non-engineers work only through preview deployments, so the build is their whole loop (moving to Blacksmith cut some checks by 50-70%).
+- **Enforced rules over longer instructions.** Lauren Tan, shipping about 3,000 agent PRs a month, bans error-prone constructs with lint rules and types, cleans up outdated patterns, and merges most product code without deep human review (reverts about 0.5%). *Source: talk (2026-11-14)*
 - **Then a shared cloud agent.** Only once the repo enforces its own standards does Composio point its internal cloud agent, Zen, at it. Zen is triggered from a Slack message, a Linear issue, a Datadog alert, or a cron job, reads logs, session replays, and tickets through Composio's managed auth, and has merged 1,300+ PRs across Composio's repos since February 2026 (245 in September). *Source: Sarah (@sarahfim), Composio (2026-10-12)*
 
 ### Lifecycle legibility
@@ -66,10 +67,9 @@ Anthropic's AI-native SDLC playbook (also called the agentic SDLC, AI SDLC or ag
 
 - **PRs closed by default, software factories instead.** Several AI-native OSS projects now auto-close external human pull requests rather than reviewing them as code, routing incoming issues through their own agent pipelines instead: Vercel's AI SDK factory (20M+ weekly npm downloads) authors 25-35% of merged PRs and closes 70-80% of issues, four weeks after deployment; Astro's auto-triage system reversed years of unmanageable issue backlog into a routine weekly task; [Flue](../tools/flue.md) goes further, auto-converting every external PR into an issue or discussion. The framing from tldraw's Steve Ruiz and Ghostty's Mitchell Hashimoto: once agents can implement a well-specified issue, a human PR is no longer more valuable than the issue that specifies it — so large OSS projects increasingly limit community contribution to reporting, discussion, and perspective rather than code. *Source: Latent Space, "PRs Not Welcome" (2026-09-01)*
 
-### Forward-deployed factories
+### Deployments
 
-- **FDE work is integration and ROI management.** AI Engineer World's Fair 2026 gave the software-factory/forward-deployed-engineer (FDE) pattern named examples: Sierra's Natalie Meurer described FDE work as managing "all the integrations and all the teams that contribute to the agent"; Cursor's Pauline Brunet framed FDE engagements around a "strict ROI" bar so customers don't turn the agents off after the engagement ends; Warp CEO Zach Lloyd described Oz, a software-factory platform where organizations choose which lifecycle stages to automate and where humans stay in the loop for high-risk changes.
-- **Running a factory efficiently at scale.** Uber frames its internal agent stack as a software factory; its efficiency patterns (an AI Context Graph that grounds agents in a queryable graph of internal systems, and code-mode tool batching) are on [Agentic orchestration patterns](agentic-orchestration-patterns.md).
+Named company results (Shopify, Uber, Gumloop, Snyk) and the forward-deployed examples are on [Software factory deployments](software-factory-deployments.md). Gumloop and Snyk both report agent work getting reliable once team decisions were written down as skills and checks were automated.
 
 ### Adoption
 
@@ -86,6 +86,7 @@ Anthropic's AI-native SDLC playbook (also called the agentic SDLC, AI SDLC or ag
 ## Recent changes
 
 - [2026-11-16] Added "Adoption": Zach Lloyd's (Warp) reframing of engineers as factory designers, the move from personal agent setups to team-owned cloud agent infrastructure (contrasted with Composio's bring-your-own-agent repo), and advice on senior-engineer pushback.
+- [2026-11-14] Added Lauren Tan’s lint-and-types practice; named deployments moved to [Software factory deployments](software-factory-deployments.md).
 - [2026-10-25] Added "Lifecycle legibility" (agents see and act on logs, deploys, rollouts, flags, bug reports, and customer email through SDLC plugins; remote machines over local dev) and Thorsten Ball's dissent on the slop failure mode.
 - [2026-10-19] Added the "make unsafe agent code fail to compile" prerequisite, with gdp-ts as the example.
 - [2026-10-19] Page created, split out of [Agentic orchestration patterns](agentic-orchestration-patterns.md): the dark/light factory, control-layer, software-factory-loop, and PRs-closed-by-default patterns, plus the AI Engineer World's Fair FDE examples.
@@ -116,3 +117,6 @@ Anthropic's AI-native SDLC playbook (also called the agentic SDLC, AI SDLC or ag
 - [Thorsten Ball (@thorstenball) — How I work with Agents](../sources/tweets/thorstenball-how-i-work-with-agents-2026-10-25.md)
 - [Anthropic — The AI-native SDLC playbook](../sources/articles/claude-ai-native-sdlc-playbook-2026-08-21.md)
 - [Zach Lloyd (@zachlloydtweets) — Overcoming challenges in software factory adoption](../sources/tweets/zachlloyd-software-factory-adoption-2026-11-16.md)
+- [Lauren Tan — All code is slop (talk transcript)](../sources/articles/lauren-tan-all-code-is-slop-transcript-2026-11-14.md)
+- [Gumloop — software factory](../sources/articles/gumloop-software-factory-2026-12-27.md)
+- [Snyk — building a software factory](../sources/articles/snyk-software-factory-2026-12-16.md)

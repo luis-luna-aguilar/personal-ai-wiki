@@ -4,8 +4,8 @@ type: workflow
 domains: [coding, agents]
 subcategory: agentic-orchestration-patterns
 tags: [agentic]
-as_of: 2026-11-23
-sources: [ai-code-review-eval-integrity-2026-06, agent-review-artifacts-2026-05-13, dashbench-code-review-understanding-2026-07, crabbox-remote-execution-2026-07, cognition-async-agents-testing-2026-05, lavaee-verification-pyramid-2026-10, agents-evals-deep-research, thorstenball-how-i-work-with-agents-2026-10-25, claude-ship-launch-2026-11-23, claudedev-claude-code-team-verification-2026-11-25]
+as_of: 2026-12-17
+sources: [ai-code-review-eval-integrity-2026-06, agent-review-artifacts-2026-05-13, dashbench-code-review-understanding-2026-07, crabbox-remote-execution-2026-07, cognition-async-agents-testing-2026-05, lavaee-verification-pyramid-2026-10, agents-evals-deep-research, thorstenball-how-i-work-with-agents-2026-10-25, claude-ship-launch-2026-11-23, claudedev-claude-code-team-verification-2026-11-25, belay-coding-agent-models-2026-12-27, aws-emulator-built-by-agents-2026-11-11]
 ---
 
 # AI PR and code review
@@ -19,15 +19,14 @@ This page covers both sides of the workflow: automated review execution and huma
 - Treat PR review as a high-compute, high-context step. Fast generic comments are cheap to produce and easy for teams to ignore.
 - Keep reviewed PRs small enough that both the model and the human can reason about the diff.
 - Put team-specific review standards in repo-local Markdown so the reviewer applies local architecture, security, naming, migration, and testing norms instead of generic style taste.
+- Decide how much human review each change needs by risk rather than one rule for all: [Risk-tiered merge approval](risk-tiered-merge-approval.md). Test the reviewer on past failures first: [Evaluating code reviewers](code-review-evals.md).
 - Trigger AI review deliberately, for example through a manual CI job or merge-gate workflow, rather than commenting on every push.
 - Use deterministic gates first: compile, test, lint, type-check, secret scan, dependency scan, and scope-impact checks before qualitative model review.
 - Ask the review agent to emit evidence, not only opinions: changed files, risk areas, invariants, missing tests, suspected regressions, and exact code references.
 - Require a human-facing understanding artifact for meaningful agent-written diffs: what changed, why, what assumptions the agent made, what could break, and what the reviewer should verify.
 - Review from a session that never saw the implementer's transcript, since a reviewer reading the implementer's reasoning tends to continue it. The reviewer picks its checks from the acceptance criteria before reading the diff, tags findings P0–P2, and approval is decided in code (e.g. two independent approvals, discarded if the same review lists a blocker), with a cap on review rounds and a hand-off to a person when it runs out. Before merge, map every change to the criterion it satisfies; a change that maps to nothing is scope creep.
-- **Separate the fixer from the approver, and write the approval rule down.** Anthropic's Claude Ship (November 2026) splits the post-PR loop into a reviewer, a fixer that works failing checks, conflicts, and review comments but never approves or merges, and an approver that applies a policy file kept in the repository: routine changes can pass alone, named scenarios need a person, and the policy can weigh review findings and team-written plain-language classifiers. Run the approval policy in observe-only mode until its calls match the team's, then make it a required branch-protection check.
 - **Tune one reviewer instead of stacking more.** The Claude Code team finds adding a second, costlier reviewer often does worse than tuning the first through a REVIEW.md saying what to look for in this code. Each round gets earlier rounds' context and past failures instead of starting over. Review only a fixed commit, and read the rules from the base branch so a change can't edit its own check.
 - **Trigger checklist items from the diff.** The team keeps a 39-item reliability checklist; each item has a diff-readable trigger, a check, and the incidents behind it (e.g. when message types change, does a new field load from old transcripts?). Claude checks only the matching items, usually 3 to 10. Code owners write the checks for their code and make each say why it pulled in a reviewer.
-- **Review by blast radius, not by line.** Thorsten Ball (Amp, Oct 2026) reads only the few central files in his codebase (fewer than five) and database migrations, and no longer cares about closure versus class, a neater type, variable names, or even duplication. For everything else he asks four questions before deciding whether to read the code at all: does it work, does he understand it at the arrows-in-a-diagram level, did the agent test it end to end, and could he change it in a month. This keeps the goal of understanding-preserving review below (a mental model good enough to steer the next loop) while dropping line-level reading outside the risky core.
 
 ## Review execution stack
 
@@ -35,7 +34,7 @@ A practical AI PR review stack is layered:
 
 1. **Surface logic review** - summarize the diff, identify changed behavior, and map the change to the stated task.
 2. **Deterministic checks** - run the repo's existing tests and static checks before asking a model for qualitative judgment.
-3. **Remote execution evidence** - run tests, builds, browser checks, and platform validation on a repeatable remote machine or sandbox when local execution is too slow, too small, or not representative.
+3. **Remote execution evidence** - run tests, builds, browser checks, and platform validation on a repeatable remote machine, sandbox or local cloud emulator such as [AWS Emulator](../tools/aws-emulator.md) when local execution is too slow, too small, or not representative.
 4. **Proof artifact capture** - attach logs, screenshots, videos, traces, and exact command output so the human reviewer can inspect what actually ran.
 5. **Scope and blast-radius checks** - verify the PR did not touch unrelated modules, configuration, schemas, credentials, generated files, or deployment paths.
 6. **Deep code review** - use a capable model with the repo's local review standards to inspect architecture, security, edge cases, migrations, and test adequacy.
@@ -43,36 +42,6 @@ A practical AI PR review stack is layered:
 8. **Eval capture** - record accepted comments, rejected comments, missed issues, and post-merge failures as future review eval data.
 
 The review agent should have access to the task brief, diff, relevant files, tests, local instructions, and prior review standards. It should not be asked to infer the team's norms from the patch alone.
-
-## Judge calibration
-
-When a capable secondary model grades agent-written code for qualitative signals unit tests cannot catch (readability, architectural coherence, security anti-patterns), it drifts unless pinned down:
-
-- **Calibrated rubrics** — instead of "is this code good?", specify: "Score 1 if the PR modifies only files within the stated feature scope. Score 0 if it touches unrelated modules."
-- **Reference answers** — when a golden solution exists, give the judge the known-correct version to compare against.
-- **Human audits** — periodically sample 5–10% of LLM-judged reviews for manual review; measure Inter-Rater Agreement (IRA) to detect when the judge has drifted.
-
-For combining several judges into one score (mean plus veto, and why unanimity backfires), see [Evals for agentic software development](../training/evals-for-agentic-software-development.md).
-
-## Historical PR replay
-
-DashBench, from DoorDash, is an important eval pattern because it evaluates AI reviewers against historical PRs and known issues rather than synthetic prompts. The point is to test whether a reviewer catches the kinds of defects that mattered in the real codebase.
-
-The Code's July 8, 2026 coverage reports that a Kimi K2.6 + Claude Fable 5 combination beat DoorDash's own production setup on weighted recall. The operational lesson is not that one model is universally best. It is that review quality depends on the model mix, prompt, harness, repository context, scoring rubric, and defect distribution. Teams should benchmark review systems against their own past misses before trusting them on future PRs.
-
-Good historical replay datasets include:
-
-- PRs where reviewers caught important issues before merge
-- PRs that introduced production incidents or regressions
-- PR comments that led to meaningful code changes
-- Security fixes, migration mistakes, data-shape bugs, and flaky-test repairs
-- Human review decisions that distinguish accepted findings from noisy comments
-
-## Grading reviewers and turning misses into rules
-
-The Claude Code team reviews its reviewers. It tracks how many merged changes were reverted, how many a maintainer rejected before merge, and a size-matched set of changes that stayed clean as a control. Anthropic's Code Review eval replays past incidents and reverts on the repo as it was at review time; each case has a one-sentence answer key, only findings describing that bug score, stable merged changes guard against over-flagging, and tuning and test sets are kept apart. Recall is measured separately for raw findings, after verification, and in the final review, which shows whether the pipeline drops bugs it already found. Findings are tagged Important, Nit or Pre-existing, and recall is tuned only until further gains would overfit the eval.
-
-Misses become REVIEW.md rules in two ways. Patterns from human review comments and reverts qualify if they appear in at least two PRs and show in a diff; three agents try to disprove each, and a person approves it. Separately, three bug finders replay incident PRs: a bug at least two find is detectable, and a miss on a small diff becomes a rule. Suites and rule files are pruned on a schedule.
 
 ## Understanding-preserving review
 
@@ -114,6 +83,7 @@ Artifacts should make review faster and more accurate. They should not become de
 - **Cognitive debt:** humans approve code they cannot explain, which weakens their ability to direct future agent work — see [Anti-autopilot review friction](../training/anti-autopilot-review-friction.md) for the underlying studies and remedies.
 - **Eval leakage:** the review benchmark becomes a public or overfit artifact that models can game rather than a realistic test of review judgment.
 - **Self-review:** "now review your changes" in the implementing session mostly produces agreement with itself.
+- **Silently rewritten tests:** given a task whose tests are broken, some models change the tests to pass; check test diffs ([audit figures](../training/acceptance-contracts-and-test-oracles.md)).
 
 ## Evidence from practice
 
@@ -128,6 +98,8 @@ Artifacts should make review faster and more accurate. They should not become de
 
 ## Related
 
+- [Risk-tiered merge approval](risk-tiered-merge-approval.md) - which changes still need a person
+- [Evaluating code reviewers](code-review-evals.md) - judge calibration, historical replay and reviewer grading
 - [Evals for agentic software development](../training/evals-for-agentic-software-development.md) - broader eval stack for coding agents, including multi-judge scoring
 - [AI enablement - software development](../training/ai-enablement-software-development.md) - broader engineering adoption and supervision guidance
 - [Agent evals](../concepts/agent-evals.md) - why historical replay and trajectory analysis matter
@@ -137,6 +109,7 @@ Artifacts should make review faster and more accurate. They should not become de
 
 ## Recent changes
 
+- [2026-12-17] Split out [Risk-tiered merge approval](risk-tiered-merge-approval.md) (fixer/approver policy, blast-radius review) and [Evaluating code reviewers](code-review-evals.md) (judge calibration, historical replay, reviewer grading); added the test-rewriting failure mode and local cloud emulators.
 - [2026-11-23] Added fixer/approver separation with a repo-file approval policy run observe-only first, and the Claude Code team's merge and revert numbers, from Anthropic's Claude Ship launch.
 - [2026-11-16] Added the Claude Code team's review practice: tune one reviewer via REVIEW.md, base-branch rules, commit-pinned review, a diff-triggered reliability checklist, reviewer grading (reverts, answer-key eval, per-stage recall, severity tags), and turning misses into rules.
 - [2026-10-25] Added review-by-blast-radius guidance from Thorsten Ball (Amp): read only central files and migrations, and gate the rest on four questions (works, understood at diagram level, tested end to end, changeable in a month).
@@ -157,3 +130,5 @@ Artifacts should make review faster and more accurate. They should not become de
 - [Thorsten Ball (@thorstenball) — How I work with Agents](../sources/tweets/thorstenball-how-i-work-with-agents-2026-10-25.md)
 - [Introducing Claude Ship](../sources/articles/claude-ship-launch-2026-11-23.md)
 - [How the Claude Code team thinks about verification](../sources/articles/claudedev-claude-code-team-verification-2026-11-25.md)
+- [Belay — coding agent models](../sources/articles/belay-coding-agent-models-2026-12-27.md)
+- [Amazon — how autonomous agents built AWS Emulator](../sources/articles/aws-emulator-built-by-agents-2026-11-11.md)

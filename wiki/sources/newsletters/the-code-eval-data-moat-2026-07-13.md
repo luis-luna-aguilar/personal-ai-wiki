@@ -15,7 +15,7 @@ The Code's July 13 issue covers GPT-5.6 Sol's strong opening weekend, Cursor's 3
 
 ## Influenced pages
 
-- [Cursor](../../tools/cursor.md) — side chats, transcript search, cloud-agent hooks
+- [Grok Build (formerly Cursor)](../../tools/grok-build.md) — side chats, transcript search, cloud-agent hooks
 - [Codex](../../tools/codex.md) — GPT-5.6 Sol weekend usage / combined Codex+Work user count corroboration
 - [Routing as infrastructure: evidence from practice](../../training/routing-infrastructure-evidence.md) — added the eval-data-as-moat evidence bullet (moved from Cost-aware routing evidence)
 

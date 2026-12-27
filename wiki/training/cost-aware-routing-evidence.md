@@ -3,8 +3,8 @@ title: 'Cost-aware routing: evidence from practice'
 type: training
 domains: [agents, models]
 tags: [agentic]
-as_of: 2026-10-25
-sources: [thinking-machines-financial-expert-judgment-2026-07-02, superhuman-bridgewater-thinking-machines-2026-07-02, efficiencymaxxing-model-routing-2026-07, fable-unknowns-routing-2026-07, ai-cost-spike-token-budgets-2026-08-17, ainews-andrew-ng-ai-engineering-2026-08-25, every-cloning-your-coworkers-2026-08-26, cursor-agent-swarm-economics-2026-09-07, ubereng-software-factory-2026-08-28, developersopenaicom-blog-maintaining-software-gpt-6, claude-haiku-5-5-launch-2026-10-19, ainews-claude-haiku-5-5-2026-10-08, ainews-haiku-5-5-vals-cost-per-test-2026-10-08, ainews-claude-opus-5-5-launch-2026-09-23, ainews-opus-5-5-simplebench-effort-2026-09-25, claudedev-spending-your-effort-2026-09-25, ainews-gpt-6-1-sol-evals-2026-10-01, ainews-cma-flows-agent-teams-2026-10-10, reasoning-effort-economics-2026-10, every-burn-more-tokens-2026-09-17, ainews-databricks-astra-sub-budget-2026-09-17]
+as_of: 2026-11-16
+sources: [thinking-machines-financial-expert-judgment-2026-07-02, superhuman-bridgewater-thinking-machines-2026-07-02, efficiencymaxxing-model-routing-2026-07, fable-unknowns-routing-2026-07, ai-cost-spike-token-budgets-2026-08-17, ainews-andrew-ng-ai-engineering-2026-08-25, every-cloning-your-coworkers-2026-08-26, cursor-agent-swarm-economics-2026-09-07, ubereng-software-factory-2026-08-28, developersopenaicom-blog-maintaining-software-gpt-6, claude-haiku-5-5-launch-2026-10-19, ainews-claude-haiku-5-5-2026-10-08, ainews-haiku-5-5-vals-cost-per-test-2026-10-08, ainews-claude-opus-5-5-launch-2026-09-23, ainews-opus-5-5-simplebench-effort-2026-09-25, claudedev-spending-your-effort-2026-09-25, ainews-gpt-6-1-sol-evals-2026-10-01, ainews-cma-flows-agent-teams-2026-10-10, reasoning-effort-economics-2026-10, every-burn-more-tokens-2026-09-17, ainews-databricks-astra-sub-budget-2026-09-17, zachlloydtweets-2115443494374539635-2026-10-28, microsoft-token-economizer-2026-12-27, mulletiq-fable-5-2-usage-limits-2026-11-14]
 ---
 
 # Cost-aware routing: evidence from practice
@@ -39,11 +39,14 @@ Evidence on routing built as infrastructure (the eval-data moat and Devin Fusion
 - **Agent teams cost more than they usually return.** Vals AI ran GPT-6 Sol and Opus 5.5 on Vibe Code Bench alone and as multi-agent teams: teams cost 1.8–5.1x more, and only Sol at medium effort improved significantly (+7.3 points). Opus ran sequential waves of subagents for no significant gain. Treat a team configuration as something to measure against a single agent on your own task, not a default upgrade; vendors give the same advice (Anthropic and Cognition both say to try multi-agent workflows on a scoped slice first). See [Multi-agent coordination evidence](../workflows/multi-agent-coordination-evidence.md).
 - **A lower list price is not a cheaper task.** Claude Opus 5.5 cut list prices 20% from Opus 5, but at max effort Artificial Analysis measures $5.98 per task against Opus 5's $5.86, because the newer model uses far more tokens; the advertised ~40% saving holds only at default effort. Higher effort can also lower quality: on FrontierCode, xhigh cost 2.8x medium for a 3.2-point lower score. Compare models on cost per completed task at the effort you will actually run. See [Claude Opus 5.5](../history/models/claude-opus-5-5.md).
 - **Per-task cost can fall while token use rises.** Artificial Analysis measured [GPT-6.1 Sol](../history/models/gpt-6-1-sol.md) at $0.72 per Intelligence Index task at max effort, against $1.04 for GPT-6 Sol and $3.26 for GPT-6 Astra, even though 6.1 Sol emits 10–30% more output tokens than its predecessor. The saving comes from fewer turns and a cheaper cache-read price. Compare candidates on measured cost per completed task, not on list price or token counts.
+- **Planner/executor split (Warp, October 2026):** cost per PR from $80 to $20 with fewer reverts. Microsoft's TokenEconomizer reports 18.4–30.9% lower mean cost on SWE-Bench tasks.
+- **Subscription value (MulletIQ, one tester, 2026-11-14):** the $200 Claude plan yielded about $2,500 a week of Opus 5.5 at API prices against about $630–640 of Fable 5.2; other estimates differ.
 
 ## Recent changes
 
 - [2026-11-29] Split: the "Routing as infrastructure" evidence (eval-data moat, Router Index, Databricks, Arkadium, OpenRouter/Glean, AT&T, ScaleDown, decision models, Every Agent) moved to [Routing as infrastructure: evidence from practice](routing-infrastructure-evidence.md), with its four Recent-changes entries; a pointer remains.
 - [2026-11-23] Page created, split out of [Cost-aware AI task routing](cost-aware-ai-task-routing.md)'s "Evidence from practice" section; the origin keeps the guidance, AI FinOps controls, and failure modes this evidence supports.
+- [2026-11-16] Added Warp’s planner/executor cost cut, TokenEconomizer and one tester’s Claude plan value by model.
 - [2026-10-25] Added the Johns Hopkins / Together AI effort study: higher effort loses some lower-effort successes and costs up to 42x on easy tasks; low-first laddering matched or beat fixed top effort.
 - [2026-10-19] Added OpenAI's model/effort comparison on a stale-experiment audit: GPT-6.1 Sol Ultra reached 92% of GPT-6 Astra Ultra's findings at 14% of the API cost.
 - [2026-10-10] Added Vals AI's agent-team study: teams cost 1.8–5.1x more on Vibe Code Bench, with a significant gain only for GPT-6 Sol at medium effort.
@@ -81,3 +84,6 @@ Evidence on routing built as infrastructure (the eval-data moat and Devin Fusion
 - [What Effort Level Should I Choose? — Johns Hopkins, Together AI, Cornell (arXiv)](../sources/papers/reasoning-effort-economics-2026-10.md)
 - [Every — Why You Should Burn More Tokens](../sources/newsletters/every-burn-more-tokens-2026-09-17.md)
 - [AINews — Databricks' Astra rollout and sub-budget](../sources/newsletters/ainews-databricks-astra-sub-budget-2026-09-17.md)
+- [Zach Lloyd on X — cost per PR](../sources/tweets/zachlloydtweets-2115443494374539635-2026-10-28.md)
+- [microsoft/TokenEconomizer](../sources/repos/microsoft-token-economizer-2026-12-27.md)
+- [MulletIQ — Claude Fable 5.2 usage limits](../sources/articles/mulletiq-fable-5-2-usage-limits-2026-11-14.md)

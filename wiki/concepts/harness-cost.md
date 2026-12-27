@@ -1,0 +1,45 @@
+---
+title: Harness cost
+type: concept
+domains: [agents, coding]
+tags: [agentic, cli]
+as_of: 2026-12-09
+sources: [arena-harnesstax-2026-09, harnesstax-2026-12-04, artificialanlys-2125069725977968935-2026-11-24, baseten-2122768212177592359-2026-11-17, nathanhabib1011-2115440923404607622-2026-10-28, omarsar0-2128860130443981000-2026-12-04, arena-2130471768548897149-2026-12-09]
+---
+
+# Harness cost
+
+What the choice of coding harness does to the bill, as distinct from what it does to success rates ([Harness vs model](harness-vs-model.md)).
+
+## Current status (as of 2026-12-09)
+
+- Across the HarnessTax paper's 11,887 runs and eight models, success barely moved between harnesses while cost did: Claude Code cost 2.1x [Pi](../tools/pi.md) on Fable 5 (Terminal-Bench 4.0) with no detectable success difference, Codex subagents tripled cost with no gain, and tools that were never called made up to 31% of Claude Code's cost on short tasks.
+- Artificial Analysis finds no harness best for every model (13 harnesses, two models): Luna did best in Codex, GLM-5.3-Flash in Claude Code.
+- Baseten measured up to a 4.4x spread in cost per passing task across 22 harnesses and five open models.
+- Harness system prompts range from 235 to 11,974 tokens across 30 harnesses.
+
+## The Arena study
+
+Arena's HarnessTax study (September 2026) had already measured that cost gap. Seven models ran in Claude Code, Codex CLI and Pi on SWE-bench Lite and Terminal-Bench 2.0. The harness moved success by only ±2–5 points, but the same model could cost up to 5x more. Claude Code cost about twice as much as Pi on SWE-bench Lite, with over 10x Pi's initial context. Pi, with only read, write, edit and bash, sat on the cost-performance frontier on both, and a non-native harness gave the best success in 9 of 12 vendor-model comparisons. The authors note the benchmarks may be in training data.
+
+## Why it matters
+
+Where success is similar, harness choice is a cost decision: measure cost per passing task on your own work, and remove tools and prompt text that go unused.
+
+## Related
+
+- [Harness vs model](harness-vs-model.md) - success-rate effects of the harness
+- [Cost-aware AI task routing](../training/cost-aware-ai-task-routing.md) - acting on harness cost
+
+## Recent changes
+
+- [2026-12-09] Page created with the HarnessTax paper and Artificial Analysis, Baseten and system-prompt figures; Arena’s HarnessTax study moved from [Harness-model co-evolution](harness-model-co-evolution.md).
+
+## Sources
+- [Arena — HarnessTax: How much does the harness matter for coding agents?](../sources/articles/arena-harnesstax-2026-09.md)
+- [HarnessTax — the cost of coding-agent harnesses (arXiv)](../sources/papers/harnesstax-2026-12-04.md)
+- [Artificial Analysis on X — harness comparison](../sources/tweets/artificialanlys-2125069725977968935-2026-11-24.md)
+- [Baseten on X — 22 harnesses, five open models](../sources/tweets/baseten-2122768212177592359-2026-11-17.md)
+- [nathanhabib1011 on X — harness system prompts](../sources/tweets/nathanhabib1011-2115440923404607622-2026-10-28.md)
+- [omarsar0 on X — HarnessTax summary](../sources/tweets/omarsar0-2128860130443981000-2026-12-04.md)
+- [Arena on X — harness cost](../sources/tweets/arena-2130471768548897149-2026-12-09.md)

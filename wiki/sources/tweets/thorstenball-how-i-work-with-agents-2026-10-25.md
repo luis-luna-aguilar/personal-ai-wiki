@@ -15,6 +15,7 @@ An X Article by Thorsten Ball, an engineer at Amp (Sourcegraph's coding agent), 
 
 ## Influenced pages
 
+- [Risk-tiered merge approval](../../workflows/risk-tiered-merge-approval.md)
 - [AI delegation management](../../training/ai-delegation-management.md) — strongest model, what-not-how, no manual context management, irrefutable proof, agent-built iteration tools, async work and wake-ups
 - [Software factory](../../workflows/software-factory.md) — "Lifecycle legibility" subsection; dissent on the slop failure mode
 - [AI PR and code review](../../workflows/ai-pr-code-review.md) — review by blast radius and four gating questions

@@ -12,8 +12,10 @@ How agents are built and run: the harness around the model, loop and multi-agent
 
 ## Harness design and improvement
 - [Harness (agent)](harness.md) — what wraps a model to make an agent: tools, control layer, permissions, live-run recovery, Effective Feedback Compute, Lilian Weng's harness-engineering essay.
-- [Harness vs model](harness-vs-model.md) — does the harness or the model move scores more? SWE-bench Pro harness spread, bash vs typed tools, Harvey/Baseten RLM, whatmodel.sh, model-harness fit.
-- [Harness-model co-evolution](harness-model-co-evolution.md) — will models absorb the harness? Train → absorb → shed cycle, Arena's HarnessTax cost study, Hugging Face multi-harness RL proxy.
+- [Harness vs model](harness-vs-model.md) — does the harness or the model move scores more? SWE-bench Pro harness spread, harness adapters, Harvey/Baseten RLM, whatmodel.sh, model-harness fit.
+- [Harness-model co-evolution](harness-model-co-evolution.md) — will models absorb the harness? Train → absorb → shed cycle, Hugging Face multi-harness RL proxy.
+- [Harness cost](harness-cost.md) — what does the harness do to the bill? HarnessTax paper and Arena study, Claude Code vs Pi, Baseten, system-prompt sizes.
+- [Agent tool surface](agent-tool-surface.md) — bash or typed tools? Microsoft bash study, programmatic tool calling, Freehand.
 - [Harness evolution research](harness-evolution-research.md) — can a harness evolve itself? Harness², OO-Harness, Agent S4, ByteDance HarnessDev, harness-level forgetting.
 - [Automated harness optimization](automated-harness-optimization.md) — how to hill-climb a harness with evals: LangChain Better-Harness, `/claude-api hillclimb`, self-improving skills, meta-skill loop.
 - [Agent improvement loop](agent-improvement-loop.md) — how to improve agents from traces: online vs offline evals, Bugbot learned rules, LangSmith Engine, SmithDB, eval-suite hygiene, Cline/Kimi K3 run.
@@ -28,6 +30,7 @@ How agents are built and run: the harness around the model, loop and multi-agent
 - [Long-running agent swarms](../workflows/long-running-agent-swarms.md) — lessons from Cursor's multi-day swarms (browser, SQLite in Rust): planner/worker topology, scratchpad rewrites, accepting a steady error rate.
 - [Advisor strategy](../workflows/advisor-strategy.md) — cheap executor that escalates to an Opus advisor: Anthropic's `advisor_20260301` tool, BrowseComp and SWE-bench cost results.
 - [Software factory](../workflows/software-factory.md) — agents across the whole SDLC: dark/light factory, Anthropic's AI-native SDLC playbook, stage hand-off artifacts, control bands, adoption (factory engineers, team-owned agent setups replacing personal cockpits).
+- [Software factory deployments](../workflows/software-factory-deployments.md) — what do companies report? Shopify River, Uber, Gumloop, Snyk, FDE.
 - [Spec-driven development](spec-driven-development.md) — writing a spec before agents code: GitHub Spec-Kit, OpenAI Symphony `SPEC.md`, Ralph Loop, spec-first/anchored/as-source levels, Tessl.
 - [Claude Code dynamic workflows](../tools/claude-code-dynamic-workflows.md) — scripted parallel subagents; `ultracode`, Bun port.
 - [Claude Code Projects](../tools/claude-code-projects.md) — Claude Code's coordinator chat that runs parallel cloud threads; a shipped coordinator-specialist case.
@@ -35,6 +38,9 @@ How agents are built and run: the harness around the model, loop and multi-agent
 ## Coding-agent practice and customization
 - [Claude Code practices](../workflows/claude-code-practices.md) — how to work day to day with Claude Code: context management, verification criteria, explore-plan-code, the Claude Code team's `verify` skill, three-round hand-off, commit gate with observe mode and verification stamps, `/ultrareview`.
 - [AI PR and code review](../workflows/ai-pr-code-review.md) — how to run AI code review that catches real bugs: deterministic gates first, calibrated rubrics, blast-radius review, diff-triggered reliability checklist, REVIEW.md from the base branch, reviewer grading and misses-to-rules, cognitive debt, Claude Ship.
+- [Risk-tiered merge approval](../workflows/risk-tiered-merge-approval.md) — which changes can merge without a person? Claude Approvals, Intercom, Roblox, merge-risk, LinearB.
+- [Evaluating code reviewers](../workflows/code-review-evals.md) — does the reviewer catch our past bugs? DashBench, judge calibration, eval-builder.
+- [Codex practices](../workflows/codex-practices.md) — heartbeats, goals, file memory, maintenance passes.
 - [Agent-generated HTML artifacts](../workflows/agent-generated-html-artifacts.md) — when an agent should output an HTML page instead of Markdown: comparison grids, PR explainers, export paths.
 - [Claude Code Mods](../tools/claude-code-mods.md) — Claude Code's in-process plugin layer (function hooks): built-in mods like `agents-md`, not sandboxed.
 - [gstack](../tools/gstack.md) — Garry Tan's 23-slash-command Claude Code setup acting as a virtual engineering team; the 810× productivity claim.

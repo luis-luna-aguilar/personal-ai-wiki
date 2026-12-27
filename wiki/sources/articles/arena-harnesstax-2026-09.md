@@ -14,6 +14,7 @@ domains: [agents, coding]
 Melissa Pan and co-authors (including Ion Stoica and Matei Zaharia), with Arena, ran 21 model–harness pairs: seven models in Claude Code, Codex CLI and Pi. Each pair did the same 30 sampled tasks from SWE-bench Lite and Terminal-Bench 2.0, three attempts each, at the harness's high effort setting and capped at 100 turns, with costs from one fixed price list. The "harness tax" is paying more for the same quality because of the default harness. The authors say the two open benchmarks may have been seen in training, and results may differ elsewhere.
 
 ## Influenced pages
+- [Harness cost](../../concepts/harness-cost.md)
 - [Harness-model co-evolution](../../concepts/harness-model-co-evolution.md) — HarnessTax paragraph in the dissent section
 
 ## Key claims extracted

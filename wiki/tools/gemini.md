@@ -5,7 +5,7 @@ domains: [models, computer-use, agents]
 subcategory: ai-assistant
 tags: [google, closed-source]
 as_of: 2026-12-21
-sources: [gemini-browser-utility-updates, gemini-deep-research-max, ainews-2026-04-22, gemini-downloadable-files-2026-04-30, gemini-computer-use-aside-2026-06, google-io-2026-search-blog, ainews-google-io-2026, gemini-personal-agent-superhuman-2026-05, ainews-death-of-params-glm-53-2026-08-20, sundarpichai-gemini-35-transcribe-2026-08-26, ainews-argon-ga-aie-nyc-2026-10-14, google-introducing-gemini-4-carbon, google-introducing-gemini-4-hydrogen, google-introducing-gemini-4-neon, gemini-helium-launch, gemini-api-deprecations-2026-12, thecode-gemini-cloud-agents-2026-12-22, thecode-muse-glimmer-1-5-2026-12-21, gemini-live-duplex-1-launch, gemini-transcribe-1-launch, ainews-argon-removed-agy-2026-12-02]
+sources: [gemini-browser-utility-updates, gemini-deep-research-max, ainews-2026-04-22, gemini-downloadable-files-2026-04-30, gemini-computer-use-aside-2026-06, google-io-2026-search-blog, ainews-google-io-2026, gemini-personal-agent-superhuman-2026-05, ainews-death-of-params-glm-53-2026-08-20, sundarpichai-gemini-35-transcribe-2026-08-26, ainews-argon-ga-aie-nyc-2026-10-14, google-introducing-gemini-4-carbon, google-introducing-gemini-4-hydrogen, google-introducing-gemini-4-neon, gemini-helium-launch, gemini-api-deprecations-2026-12, thecode-gemini-cloud-agents-2026-12-22, thecode-muse-glimmer-1-5-2026-12-21, gemini-live-duplex-1-launch, gemini-transcribe-1-launch, ainews-argon-removed-agy-2026-12-02, google-ai-ultra-coding-agents-2026-12-09, officiallogank-2130793015321215148-2026-12-09, _philschmid-2130793413155131898-2026-12-09, ainews-minimax-m4-vals-2026-12-10, julesagent-2115883717705261283-2026-10-29]
 ---
 
 # Gemini
@@ -58,6 +58,8 @@ The significance is productization: Google is putting computer-use primitives in
 - Native Gemini Mac app
 - **Gemini 3.7 Flash cost-efficiency (as of 2026-08-20):** ARC-AGI Prize reports 84.6% on ARC-AGI-2 at $0.25/task and 95.5% on ARC-AGI-1 at $0.12/task; Artificial Analysis separately places it #1 on its AA-AnalystAgent benchmark (spreadsheet/document-heavy quantitative tasks) at $0.54 average cost across 80 tasks
 - **Gemini 3.5 Transcribe (August 2026):** speech-understanding model with multi-speaker intent detection, automatic 85+ language detection, and custom vocabulary adaptation, available via the Gemini API in Google AI Studio and Gemini Enterprise
+- **AI Ultra in outside coding agents (pilot, 2026-12-09 to 2027-01-09):** Gemini 4 works in OpenCode, OpenClaw, Hermes, Amp, Pi and others on personal accounts with a separate monthly quota; before this, subscriptions worked only through Antigravity. A user remark says data may be used for training even for paying subscribers (not in Google's announcement).
+- **Jules** (Google's coding agent) is winding down and folding into Antigravity (2026-10-29).
 
 ## Strengths
 
@@ -75,13 +77,13 @@ The significance is productization: Google is putting computer-use primitives in
 - [2026-12-18] Gemini Helium replaces Hydrogen; Antigravity adds /swarm.
 - [2026-12-16] Gemini Live 1 and Live Duplex 1 launched.
 - [2026-12-15] Argon deprecated: requests route to Gemini 4 Carbon.
+- [2026-12-09] AI Ultra subscriptions work in outside coding agents until 2027-01-09 (pilot).
 - [2026-11-18] Gemini 4 Neon launched as the midweight model at $3/$15; AA Intelligence Index v5.0 61 at xhigh, #2 Vals Index.
 - [2026-11-12] Gemini 4 Hydrogen launched for every tier and Search, replacing Gemini 3.8 Flash at $1.50/$7.50; Orchestrator in Antigravity switches between Carbon and Hydrogen within a session.
+- [2026-10-29] Jules coding agent winding down into Antigravity.
 - [2026-10-28] Gemini 4 Carbon announced as Google's strongest model; Fairwind defenders first, at Argon's $2/$10 introductory price.
 - [2026-10-13] Gemini 4 Argon GA across the API, app, AI Mode, AI Studio and Antigravity; Antigravity coding interface coming to the macOS app; 40+ connected apps.
 - [2026-08-26] Gemini 3.5 Transcribe launched: multi-speaker intent detection, 85+ languages auto-detected, custom vocabulary adaptation for specialized jargon; available via the Gemini API in Google AI Studio and Gemini Enterprise.
-- [2026-08-20] Gemini 3.7 Flash posts strong cost-adjusted benchmarks: 84.6% ARC-AGI-2 at $0.25/task, 95.5% ARC-AGI-1 at $0.12/task, #1 on AA-AnalystAgent at $0.54/task average.
-- [2026-06-25] Gemini 3.5 Flash adds built-in computer use for browser, desktop, and mobile with sensitive-action confirmations and prompt-injection shutdown behavior.
 
 ## Sources
 
@@ -106,3 +108,8 @@ The significance is productization: Google is putting computer-use primitives in
 - [Google — Gemini Live 1 and Live Duplex 1](../sources/articles/gemini-live-duplex-1-launch.md)
 - [Google — Gemini Transcribe 1](../sources/articles/gemini-transcribe-1-launch.md)
 - [AINews — Amazon Ergo; Argon leaves Antigravity](../sources/newsletters/ainews-argon-removed-agy-2026-12-02.md)
+- [Google — AI Ultra in third-party coding agents](../sources/articles/google-ai-ultra-coding-agents-2026-12-09.md)
+- [Logan Kilpatrick on X — Ultra pilot](../sources/tweets/officiallogank-2130793015321215148-2026-12-09.md)
+- [Phil Schmid on X — Ultra pilot](../sources/tweets/_philschmid-2130793413155131898-2026-12-09.md)
+- [AINews — 10 December 2026 recap](../sources/newsletters/ainews-minimax-m4-vals-2026-12-10.md)
+- [Jules on X — winding down](../sources/tweets/julesagent-2115883717705261283-2026-10-29.md)

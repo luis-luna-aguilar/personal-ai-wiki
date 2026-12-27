@@ -15,6 +15,7 @@ The Code summarizes practical AI code-review advice: useful review depends less 
 
 ## Influenced pages
 
+- [Evaluating code reviewers](../../workflows/code-review-evals.md)
 - [Evals for agentic software development](../../training/evals-for-agentic-software-development.md) — adds review and benchmark-integrity guidance.
 - [Agent evals](../../concepts/agent-evals.md) — adds public benchmark leakage caveat.
 - [Agentic orchestration patterns](../../workflows/agentic-orchestration-patterns.md) — adds review-noise failure mode.

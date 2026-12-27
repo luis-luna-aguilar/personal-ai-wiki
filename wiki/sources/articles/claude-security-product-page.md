@@ -13,6 +13,8 @@ domains: [cybersecurity]
 Anthropic's product page confirms Claude Security is now in public beta for Claude Enterprise: it scans a codebase with Claude Mythos 5.1, traces data flows across files to catch multi-component vulnerabilities pattern-matching tools miss, runs every finding through an adversarial verification pass where Claude challenges its own results before surfacing them, and proposes a reviewable patch for each finding rather than just a report. A separate Claude Security plugin for Claude Code is also in beta, running the same scan/validate/patch pipeline locally while keeping code inside the user's own environment. No publish date appears on the page; content reflects the page as fetched 2026-09-09.
 
 ## Influenced pages
+- [AI-assisted vulnerability discovery](../../trends/ai-vulnerability-discovery.md)
+- [Claude Code security](../../tools/claude-code-security.md)
 - [State of Cybersecurity](../../state-of/cybersecurity.md) — upgraded the Claude Security bullet from thinly-sourced (AINews secondary coverage, reported use of Opus 4.7) to primary-source-confirmed public beta on Claude Mythos 5.1, with the adversarial-verification and patch-suggestion detail and the separate Claude Code plugin beta
 - [Claude Code](../../tools/claude-code.md) — Claude Security section: public beta detail and Claude Code plugin (moved from State of Cybersecurity)
 

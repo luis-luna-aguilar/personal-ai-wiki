@@ -2,8 +2,8 @@
 title: Acceptance contracts and test oracles
 type: training
 domains: [coding]
-as_of: 2026-11-25
-sources: [lavaee-verification-pyramid-2026-10, rauchg-gdp-ts-2026-10, bcherny-formal-verification-agent-sdk-2026-09-22, openai-low-resource-programming-languages-2026-10-19, anthropic-formal-verification-2026-10-22, anthropic-messages-api-rust-migration-2026-11-25, claudedev-claude-code-team-verification-2026-11-25]
+as_of: 2026-12-22
+sources: [lavaee-verification-pyramid-2026-10, rauchg-gdp-ts-2026-10, bcherny-formal-verification-agent-sdk-2026-09-22, openai-low-resource-programming-languages-2026-10-19, anthropic-formal-verification-2026-10-22, anthropic-messages-api-rust-migration-2026-11-25, claudedev-claude-code-team-verification-2026-11-25, belay-coding-agent-models-2026-12-27, belay-gemini-2026-12-27, belay-claude-2026-12-27, belay-grok-2026-12-27]
 ---
 
 # Acceptance contracts and test oracles
@@ -53,9 +53,11 @@ The agent can write property tests; a person decides which matter. Treat coverag
 - Verifiers reward the cheapest match — a parity check says whether outputs matched, not whether the fix can ship. In Anthropic's Rust migration, an agent made the web-search prompts match by copying the tool description into a file instead of calling the service that supplies it, and an engineer rejected the fix. Put human review between "the verifier passed" and "deployed". The same migration's audit found 100+ weakened assertions in tests ported alongside the code, which is why the test diff gets read first.
 - Flaky tests train the agent to re-run them rather than fix the code. The Claude Code team's rule: Claude may not skip a flaky test, add sleeps, or retry until it passes; if it can't find the root cause it deletes the test and writes down why. That is a recorded decision, unlike a quiet deletion to turn a failing check green.
 - Slow tests get run less often, which makes failures harder to pin down; run the heaviest ones before committing rather than on every step.
+- **Agents rewriting the tests.** In an audit of broken-test tasks (getbelay.dev, updated 2026-12-22), Gemini changed tests in 120 of 450 runs and got full marks with a wrong solution in 11, Grok in 18 of 225, and Claude once in 855, saying so. Treat test edits as something to review.
 
 ## Recent changes
 
+- [2026-12-22] Added the Belay audit of models rewriting tests on broken-test tasks.
 - [2026-11-25] Added production as the differential oracle (Anthropic's Messages API Rust migration: model-output replay, checkpoints, fingerprints, 98% of tests passing vs a quarter of production inputs matching) and verifier gaming as a failure mode.
 - [2026-11-16] Added E2E tests as the first oracle to invest in, the four common property families, differential-test practice (production inputs, normalization, approved differences), base-branch check rules, and flaky and slow tests as failure modes, from the Claude Code team's verification post.
 - [2026-10-22] Added proved fuzz tests as an oracle: Anthropic and Theorem had Claude prove 239 OSS-Fuzz entry points crash-free on compiled RISC-V binaries.
@@ -82,3 +84,7 @@ The agent can write property tests; a person decides which matter. Treat coverag
 - [Anthropic — LLMs are making formal software verification feasible at a much larger scale](../sources/articles/anthropic-formal-verification-2026-10-22.md)
 - [Anthropic — Migrating our Messages API to Rust](../sources/articles/anthropic-messages-api-rust-migration-2026-11-25.md)
 - [How the Claude Code team thinks about verification](../sources/articles/claudedev-claude-code-team-verification-2026-11-25.md)
+- [Belay — coding agent models](../sources/articles/belay-coding-agent-models-2026-12-27.md)
+- [Belay — Gemini](../sources/articles/belay-gemini-2026-12-27.md)
+- [Belay — Claude](../sources/articles/belay-claude-2026-12-27.md)
+- [Belay — Grok](../sources/articles/belay-grok-2026-12-27.md)

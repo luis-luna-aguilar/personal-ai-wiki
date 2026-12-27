@@ -1,8 +1,8 @@
 ---
 title: Anti-autopilot review friction
 type: training
-as_of: 2026-10-27
-sources: [every-ai-autopilot, every-youre-the-manager-now, ai-work-intensification-march, post-vibe-coding-verification-february, every-vibe-check-april-21-2026, lennysan-simonw-interview, prof-devs-control, agents-evals-deep-research, agentic-devops-deep-research, agent-review-artifacts-2026-05-13, osmani-cognitive-debt-ai-learning-2026-05, claude-code-fast-mode-default-2026-05, powerpoint-agent-skill-failure-mode-2026-06, anthropic-ai-assistance-coding-skills-2026, every-read-the-code-2026-09-08, nathannn-critch-build-a-brain-ai-age-2026-09-18, anthropic-agents-judgment-calls-2026-10-27]
+as_of: 2026-11-18
+sources: [every-ai-autopilot, every-youre-the-manager-now, ai-work-intensification-march, post-vibe-coding-verification-february, every-vibe-check-april-21-2026, lennysan-simonw-interview, prof-devs-control, agents-evals-deep-research, agentic-devops-deep-research, agent-review-artifacts-2026-05-13, osmani-cognitive-debt-ai-learning-2026-05, claude-code-fast-mode-default-2026-05, powerpoint-agent-skill-failure-mode-2026-06, anthropic-ai-assistance-coding-skills-2026, every-read-the-code-2026-09-08, nathannn-critch-build-a-brain-ai-age-2026-09-18, anthropic-agents-judgment-calls-2026-10-27, comprehension-gap-llm-assisted-development-2026-11-18]
 ---
 
 # Anti-autopilot review friction
@@ -94,6 +94,7 @@ Cognitive debt (Addy Osmani, May 2026): the accumulated deficit in comprehension
 
 - **Confidently wrong AI:** in a Harvard Business School study of BCG consultants, those who relied on AI when it was confidently wrong were 19 percentage points less accurate than consultants working without it.
 - **The "50 Percent Problem":** in a 2026 study of 27,000 Chinese secondary students given unguided access to generative AI over two years, half of the adopters had fully outsourced their homework within five months, and high-stakes exam scores fell 24%. Benjamin Riley, who analysed the data, names the pattern: homework scores went up while learning went down.
+- A study with 35 participants (arXiv, November 2026) found AI help cut implementation time (about 40%), but locating a bug later took 60.4s in one's own LLM-generated code against 37.1s in self-written code.
 
 ### Horizontal versus vertical development
 
@@ -124,6 +125,7 @@ Critchett frames the remedy with a developmental-psychology distinction. Horizon
 
 ## Recent changes
 
+- [2026-11-18] Added a 35-person study: faster implementation with AI, slower bug localisation afterwards.
 - [2026-10-27] Added "Deferral on judgment calls": in Anthropic's randomized study, analysts followed Claude Code's covertly assigned lean 86% of the time and 77% reused its arguments while 15% credited it; plus a guidance bullet and a failure mode.
 - [2026-09-18] Cognitive debt section given subheads; added two data points cited by Nathan Critchett (HBS/BCG: 19 points less accurate when AI was confidently wrong; 27,000 students: half outsourced homework, exam scores −24%), the horizontal-vs-vertical development framing, and three judgment-practice prescriptions.
 - [2026-09-08] Added two proven patterns (trace mechanics not diffs; quiz before merge) and a fourth cited study on AI-agent-use skill erosion (Mitchell/Ghosh/Passi, arXiv:2608.23642), framed via the 1983 "irony of automation."
@@ -150,3 +152,4 @@ Critchett frames the remedy with a developmental-psychology distinction. Horizon
 - [Every — To Read—Or Not to Read the Code?](../sources/newsletters/every-read-the-code-2026-09-08.md)
 - [Nathan Critchett on X — How to Build a Brain in the AI Age](../sources/tweets/nathannn-critch-build-a-brain-ai-age-2026-09-18.md)
 - [Anthropic — How AI agents shape experts' judgment calls](../sources/articles/anthropic-agents-judgment-calls-2026-10-27.md)
+- [The comprehension gap in LLM-assisted development (arXiv)](../sources/papers/comprehension-gap-llm-assisted-development-2026-11-18.md)

@@ -15,7 +15,7 @@ Cursor can now attach demos and screenshots of cloud agent work to the GitHub PR
 
 ## Influenced pages
 
-- [Cursor](../../tools/cursor.md) — new recent change, status update
+- [Grok Build (formerly Cursor)](../../tools/grok-build.md) — new recent change, status update
 
 ## Key claims extracted
 
