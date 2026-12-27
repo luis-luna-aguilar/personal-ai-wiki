@@ -22,6 +22,9 @@ MCP Tasks became generally available and Skills over MCP shipped (2026-11-24).
 - [Retrieval and document-parsing models](../../concepts/retrieval-and-document-models.md)
 - [State of Open-weight and Local Models](../../state-of/open-models.md)
 - [T3 Code](../../tools/t3-code.md) — independent review
+- [AI and children: teen modes, schools and toys](../../trends/ai-and-children.md)
+- [State of Creative](../../state-of/creative.md)
+- [AI funding, deals and people moves](../../trends/ai-funding-and-deals.md)
 
 ## Key claims extracted
 
@@ -29,3 +32,6 @@ MCP Tasks became generally available and Skills over MCP shipped (2026-11-24).
 - RL on short tasks generalizes to tasks 2-64x longer; surrogate harness training improves Qwen3.8-27B by 26.9% on long-context tasks.
 - SenseNova-Loop-9B runs 24 of 32 layers twice and beats Qwen3.8-27B on GAIA (69.90 vs 66.99).
 - An independent review found T3 Code's collection limited to metadata.
+- New York banned AI-chatbot toys for five years.
+- Tidal will remove fully AI-generated songs on December 9.
+- Epochal launch, with a reported $100M investment.

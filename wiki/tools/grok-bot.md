@@ -5,7 +5,7 @@ domains: [agents]
 subcategory: agent-orchestration
 tags: [xai, agentic]
 as_of: 2026-12-22
-sources: [ainews-spacexai-grok-46-and-grok-bot-2026-08-13, latent-space-grok-bot-openclaw-2026-09-05, every-grok-47-mini-vibe-check-2026-09-24, 2026-11-11-grok-bot-1-0, 2026-10-27-mattyp-2115111897397628974, 2026-10-29-thecode-p-google-s-new-frontier-model-hunts-bugs-across-codebases, 2026-11-16-x-grok-bot-accounting, 2026-08-11-x-introducing-grok-bot, 2026-10-26-superhuman-k3-1-pro-is-here-plus-dessa-an-eerily-realistic-voice-model, 2026-12-22-grok-home, 2026-12-08-superhuman-p-spacexsi-debuts-grok-university-with-21-total-resources]
+sources: [ainews-spacexai-grok-46-and-grok-bot-2026-08-13, latent-space-grok-bot-openclaw-2026-09-05, every-grok-47-mini-vibe-check-2026-09-24, 2026-11-11-grok-bot-1-0, 2026-10-27-mattyp-2115111897397628974, 2026-10-29-thecode-p-google-s-new-frontier-model-hunts-bugs-across-codebases, 2026-11-16-x-grok-bot-accounting, 2026-08-11-x-introducing-grok-bot, 2026-10-26-superhuman-k3-1-pro-is-here-plus-dessa-an-eerily-realistic-voice-model, 2026-12-22-grok-home, 2026-12-08-superhuman-p-spacexsi-debuts-grok-university-with-21-total-resources, 2026-11-02-grok-data-bot, 2026-11-01-elon-musk-grok-bot-cost]
 ---
 
 # Grok Bot
@@ -22,6 +22,8 @@ xAI's (SpaceXAI) entry into the AI-teammate/multiplayer-agent category, launched
 - **Its own accounting team** (vendor, 2026-11-16): five team bots at SpaceXAI each own a job end to end (provisioning, billing, billing support, cash application, collections) and involve people only for judgment or approval
 - **Price** (as compared on 2026-10-26): needs a premium plan from $30 a month; Claude Duet then needed Pro or Max (from $20), a dot came with OpenAI Pro or Business Premium (from $100), and Muse had a free tier
 - **Grok University** (beta, 2026-12): free courses and guides on Grok Bot and Grok Build
+- **Cost:** Elon Musk wrote that serving Grok Bot was unsustainably high relative to revenue, without figures *(as of 2026-11-01)*
+- **Internal use:** SpaceXAI's data science team estimates its Data Bot handled about 70 hours of work in one week *(as of 2026-11-02)*
 
 ## Hands-on review (as of 2026-09-05)
 
@@ -43,6 +45,7 @@ A new named entrant to the AI-teammate/multiplayer-agent category the wiki alrea
 - [2026-12-22] Added Grok University.
 - [2026-11-16] Added SpaceXAI's own five-bot accounting team and pricing.
 - [2026-11-11] Grok Bot 1.0: proactive work and shared organisation memory, in Slack and Teams.
+- [2026-11-02] Added the serving-cost remark and the internal data bot.
 - [2026-10-29] Encrypted password vault and Apple integrations added.
 - [2026-09-24] Switched to Grok 4.7; Every's mini Vibe Check reports fewer corrections needed.
 - [2026-09-05] Latent Space's five-day hands-on review: near-zero-setup connectors, Bot-as-atomic-unit design, shared-computer/session caveat (org boundary, not security boundary), and a "useful for shallow work, not deep implementation" verdict.
@@ -61,3 +64,5 @@ A new named entrant to the AI-teammate/multiplayer-agent category the wiki alrea
 - [Superhuman: personal agents compared](../sources/newsletters/2026-10-26-superhuman-k3-1-pro-is-here-plus-dessa-an-eerily-realistic-voice-model.md)
 - [Grok University](../sources/articles/2026-12-22-grok-home.md)
 - [Superhuman: Grok University and Muse Charm](../sources/newsletters/2026-12-08-superhuman-p-spacexsi-debuts-grok-university-with-21-total-resources.md)
+- [Giving every team a data scientist with Grok Bot](../sources/articles/2026-11-02-grok-data-bot.md)
+- [Elon Musk on Grok Bot serving cost](../sources/articles/2026-11-01-elon-musk-grok-bot-cost.md)

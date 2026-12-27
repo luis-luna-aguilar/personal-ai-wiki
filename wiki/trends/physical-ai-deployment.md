@@ -4,7 +4,7 @@ type: trend
 domains: [agents]
 tags: [agentic]
 as_of: 2026-12-22
-sources: [physical-ai-deployment-2026-05-13, ainews-openai-agi-bar-2026-08-28, ainews-openai-shuts-off-cursor-2026-08-29, latent-space-dyna-robotics-2026-10-13, model-hardware-standard-research-preview-2026-08-27, 2026-12-22-figure-the-loop, 2026-11-04-xiaomi-humanoid-8-hour-shift, 2026-11-26-xpeng-humanoid-chores, 2026-10-21-tesla-optimus-production, 2026-12-01-china-humanoid-export-controls, 2026-12-03-china-human-robot-rules, 2026-12-10-bfl-acquires-mimic, 2026-11-16-alexkoch_ai-2122404327864348990, 2026-10-21-unitree-h2x, 2026-10-29-agibot-record, 2026-12-03-asylon-agility-release, 2026-12-03-asylon-digit, 2026-10-21-delivery-robot-biometrics, 2026-11-10-ring-drone, 2026-12-08-amazon-delivery-robots, 2026-12-14-kodiak-ikea, 2026-12-17-roobot, 2026-12-08-neuralink-arm, 2026-11-09-caltech-astra, 2026-11-05-mit-robot-memory, 2026-11-25-openmind-neurons, 2026-12-09-amazon-technicians, 2026-12-05-superhuman-p-robotics-special-openmind-puts-the-human-in-humanoid, 2026-12-12-superhuman-p-robotics-special-eric-trump-backed-robot-startup-implodes, 2026-12-19-superhuman-p-robotics-special-physical-intelligence-launches-new-model]
+sources: [physical-ai-deployment-2026-05-13, ainews-openai-agi-bar-2026-08-28, ainews-openai-shuts-off-cursor-2026-08-29, latent-space-dyna-robotics-2026-10-13, model-hardware-standard-research-preview-2026-08-27, 2026-12-22-figure-the-loop, 2026-11-04-xiaomi-humanoid-8-hour-shift, 2026-11-26-xpeng-humanoid-chores, 2026-10-21-tesla-optimus-production, 2026-12-01-china-humanoid-export-controls, 2026-12-03-china-human-robot-rules, 2026-12-10-bfl-acquires-mimic, 2026-11-16-alexkoch_ai-2122404327864348990, 2026-10-21-unitree-h2x, 2026-10-29-agibot-record, 2026-12-03-asylon-agility-release, 2026-12-03-asylon-digit, 2026-10-21-delivery-robot-biometrics, 2026-11-10-ring-drone, 2026-12-08-amazon-delivery-robots, 2026-12-14-kodiak-ikea, 2026-12-17-roobot, 2026-12-08-neuralink-arm, 2026-11-09-caltech-astra, 2026-11-05-mit-robot-memory, 2026-11-25-openmind-neurons, 2026-12-09-amazon-technicians, 2026-12-05-superhuman-p-robotics-special-openmind-puts-the-human-in-humanoid, 2026-12-12-superhuman-p-robotics-special-eric-trump-backed-robot-startup-implodes, 2026-12-19-superhuman-p-robotics-special-physical-intelligence-launches-new-model, 2026-10-28-robotics-imports-proclamation, 2026-10-23-idc-robot-curbs-forecast, 2026-10-31-superhuman-p-robotics-special-unitree-s-first-earnings-report-is-in]
 ---
 
 # Physical AI deployment curve
@@ -56,6 +56,7 @@ The models behind the robots are on [Robot foundation models](robot-foundation-m
 - **China export licences (from 2026-12-29):** needed for heavy, powerful humanoids, certain joints, and related software and technology, including dexterous hands and model training systems. Check this before planning to buy Chinese robot hardware.
 - **China draft rules on human-robot interaction:** robots must remind users they are not human, ask consent before physical contact, and offer one-click disabling of emotional modes (proposal under consultation).
 - **Model Hardware Standard:** Anthropic's research preview of a common driver and safety-limit file so agents can discover and operate lab and factory devices via MCP, CLI or code, with open-source release to follow safety evaluations ([MHS](../concepts/model-hardware-standard.md)); AWS, Tecan, Universal Robots, QIAGEN and Doosan Robotics are building support. Anthropic says Claude's physical reasoning still needs expert oversight.
+- **US robotics imports (2026-10-28):** a Section 232 proclamation found imports of robotics and industrial machinery threaten national security. It orders trade negotiations rather than tariffs for now, with a progress report in 180 days and tariffs or quotas possible if no agreement holds. IDC's model, published before it, puts US humanoid-robot revenue 58% below the pre-restriction baseline by 2030 under US curbs on foreign robots.
 
 ## What to watch
 
@@ -71,16 +72,16 @@ The models behind the robots are on [Robot foundation models](robot-foundation-m
 
 ## Recent changes
 
+- [2026-12-27] Split: robot models moved to [Robot foundation models](robot-foundation-models.md), driving to [Self-driving](self-driving.md).
 - [2026-12-22] Figure's 400-robot fleet-learning facility.
 - [2026-12-19] Added robots in public, showcases, research and Amazon technician jobs; company news moved to [Robotics business](robotics-business.md).
 - [2026-12-10] Black Forest Labs acquires mimic robotics.
 - [2026-12-01] China announces export licences for powerful humanoids from 2026-12-29; draft interaction rules followed.
 - [2026-11-26] XPeng sets humanoid mass production for January 2027; Xiaomi (2026-11-04) showed full factory shifts.
+- [2026-10-28] Added the US robotics-imports proclamation and IDC's humanoid forecast.
 - [2026-10-21] Tesla starts early Optimus production.
 - [2026-10-13] Dyna Robotics: multi-site Din Tai Fung expansion cited as pilot-to-scaled deployment.
 - [2026-08-29] Microduck ($399 open-source biped) sells roughly one unit every 5 seconds at peak.
-- [2026-08-27] Anthropic opened a research preview of the [Model Hardware Standard](../concepts/model-hardware-standard.md).
-- [2026-12-27] Split: robot models moved to [Robot foundation models](robot-foundation-models.md), driving to [Self-driving](self-driving.md).
 
 ## Sources
 
@@ -114,3 +115,6 @@ The models behind the robots are on [Robot foundation models](robot-foundation-m
 - [Robotics Special: OpenMind puts the 'human' in humanoid](../sources/newsletters/2026-12-05-superhuman-p-robotics-special-openmind-puts-the-human-in-humanoid.md)
 - [Robotics Special: Eric Trump-backed robot startup implodes](../sources/newsletters/2026-12-12-superhuman-p-robotics-special-eric-trump-backed-robot-startup-implodes.md)
 - [Robotics Special: Physical Intelligence launches new model](../sources/newsletters/2026-12-19-superhuman-p-robotics-special-physical-intelligence-launches-new-model.md)
+- [Adjusting imports of robotics and industrial machinery](../sources/articles/2026-10-28-robotics-imports-proclamation.md)
+- [IDC on US curbs on foreign robots](../sources/articles/2026-10-23-idc-robot-curbs-forecast.md)
+- [Robotics Special: Unitree''s first earnings report is in](../sources/newsletters/2026-10-31-superhuman-p-robotics-special-unitree-s-first-earnings-report-is-in.md)

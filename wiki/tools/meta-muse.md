@@ -5,7 +5,7 @@ domains: [agents]
 subcategory: ai-assistant
 tags: [meta, agentic, closed-source]
 as_of: 2026-12-17
-sources: [ainews-navier-stokes-2026-09-09, ainews-muse-local-hijack-2026-09-22, ainews-meta-connect-2026-09-24, ainews-muse-wonder-launch-2026-10-13, stripe-agentic-commerce-holiday-2026-11-20, 2026-12-17-muse-realtime-voice, 2026-11-24-techcrunch-meta-brings-its-muse-ai-assistant-directly-into-i, 2026-11-06-aiatmeta-2118768974779634084, 2026-11-07-latent-p-ainews-anthropic-ipo-whither-now, 2026-12-08-meta-muse-charm, 2026-12-08-superhuman-p-spacexsi-debuts-grok-university-with-21-total-resources, 2026-10-31-thecode-p-how-devs-are-using-always-on-personal-agents]
+sources: [ainews-navier-stokes-2026-09-09, ainews-muse-local-hijack-2026-09-22, ainews-meta-connect-2026-09-24, ainews-muse-wonder-launch-2026-10-13, stripe-agentic-commerce-holiday-2026-11-20, 2026-12-17-muse-realtime-voice, 2026-11-24-techcrunch-meta-brings-its-muse-ai-assistant-directly-into-i, 2026-11-06-aiatmeta-2118768974779634084, 2026-11-07-latent-p-ainews-anthropic-ipo-whither-now, 2026-12-08-meta-muse-charm, 2026-12-08-superhuman-p-spacexsi-debuts-grok-university-with-21-total-resources, 2026-10-31-thecode-p-how-devs-are-using-always-on-personal-agents, ainews-minimax-m4-vals-2026-12-10, thebatch-the-batch-issue-383-2026-12-11]
 ---
 
 # Meta Muse
@@ -26,6 +26,7 @@ Meta's consumer personal AI agent, launched 2026-09-08/09: always-on, app-connec
 - **Active Memory and Active Focus** (2026-11-06): Meta reports 2.4x less forgetting of goal-critical information and 67% better recovery when constraints change; Spaces builds persistent apps described in chat
 - **Muse Charm** is $299 (2026-12-08): one button, meeting notes, 5G, up to 24 hours of battery and 12 months of cellular included
 - **Own connectors** (2026-10-31): Muse runs on its own Linux computer and can write a connector for any service with an API
+- **Usage (third-party estimates, December 2026):** 26M monthly users (Sensor Tower, as cited), with day-14 retention up from 22.5% to 32% in two months against ChatGPT's 26.9%; 5.2M daily users as of late November.
 
 ## Why it matters
 
@@ -43,6 +44,7 @@ A useful comparison point against other agent-platform launches the same week â€
 ## Recent changes
 
 - [2026-12-17] Muse Realtime Voice API released.
+- [2026-12-10] Added Sensor Tower usage and retention estimates.
 - [2026-12-08] Muse Charm on sale at $299.
 - [2026-11-24] Muse in Instagram DMs; Active Memory and Focus, Spaces and self-written connectors added.
 - [2026-11-20] Stripe data: daily spend on Link Agent Wallet, the wallet behind Muse purchases, up ~80x since early September across all agents using it.
@@ -65,3 +67,5 @@ A useful comparison point against other agent-platform launches the same week â€
 - [Muse Charm product page](../sources/articles/2026-12-08-meta-muse-charm.md)
 - [Superhuman: Grok University and Muse Charm](../sources/newsletters/2026-12-08-superhuman-p-spacexsi-debuts-grok-university-with-21-total-resources.md)
 - [The Code: how developers use always-on personal agents](../sources/newsletters/2026-10-31-thecode-p-how-devs-are-using-always-on-personal-agents.md)
+- [AINews â€” Vals safety read on MiniMax M4](../sources/newsletters/ainews-minimax-m4-vals-2026-12-10.md)
+- [The Batch 383 â€” studies on AI and learning](../sources/newsletters/thebatch-the-batch-issue-383-2026-12-11.md)

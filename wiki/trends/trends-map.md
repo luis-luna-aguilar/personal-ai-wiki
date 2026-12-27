@@ -21,9 +21,13 @@ Navigation map for everything the wiki tracks as a moving trend, plus the applie
 - [AI-simulated human populations](synthetic-human-simulation.md) — Can models replace focus groups and surveys? Simile AI digital twins, synthetic focus groups, Gallup/CVS customers, Hacker News persona clone at 60%.
 - [AI adoption and productivity data](ai-adoption-and-productivity.md) — Is AI raising output yet? Anthropic Economic Index, Goldman, JPMorganChase SMBs, McKinsey, Adecco, 81K survey.
 - [Employee-built apps](employee-built-apps.md) — Where do apps built by non-engineers run safely? Uber Vibe, Block App Kit, Ramp Glass, Stripe Harbor.
+- [Anthropic's S-1 and IPO](anthropic-ipo.md) — what did Anthropic's filing and listing show? (S-1, ANT, commitments, roadshow)
+- [AI funding, deals and people moves](ai-funding-and-deals.md) — who raised, bought whom or moved? (Sierra, Baseten, Legora, AMD–World Labs, Situational Awareness, Neel Nanda, METR)
 
 ## Safety, security and governance
 - [Safety and security map](safety-and-security-map.md) — alignment, evaluations, governance, frontier access, export controls, security incidents, cyber capabilities and attacks.
+- [AI and children](ai-and-children.md) — how are AI products for minors rated and restricted? (ChatGPT for Teens, Common Sense, FTC COPPA, AI toys)
+- [AI between states](ai-international-policy.md) — China export rules, Busan truce, Mercor, UN autonomous-weapons talks, French data tax
 
 ## Compute, infrastructure and open models
 - [Compute and open models map](compute-and-open-models-map.md) — compute, chips, supply, data centers, open weights and consolidation.

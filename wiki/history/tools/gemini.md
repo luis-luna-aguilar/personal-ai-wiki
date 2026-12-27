@@ -43,3 +43,8 @@
 ## Archived from current page on 2026-12-27
 - [2026-11-12] Gemini 4 Hydrogen launched for every tier and Search, replacing Gemini 3.8 Flash at $1.50/$7.50; Orchestrator in Antigravity switches between Carbon and Hydrogen within a session.
 - [2026-11-12] Added Hydrogen launch details (since replaced by Helium).
+
+## Archived from current page on 2026-12-27
+
+- [2026-11-18] Gemini 4 Neon launched as the midweight model at $3/$15; AA Intelligence Index v5.0 61 at xhigh, #2 Vals Index.
+- [2026-11-17] Gemini Tasks launched free in six countries.

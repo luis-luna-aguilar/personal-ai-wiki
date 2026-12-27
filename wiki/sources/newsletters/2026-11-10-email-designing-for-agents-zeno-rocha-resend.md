@@ -19,3 +19,4 @@ Resend's MCP server grew from about 20 tools or fewer at launch to more than 80.
 ## Key claims extracted
 
 - Resend's MCP server grew from about 20 tools or fewer at launch to more than 80.
+- Resend reports 4.3M users and 120,000 paying customers.

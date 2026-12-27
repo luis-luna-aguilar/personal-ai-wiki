@@ -4,7 +4,7 @@ type: trend
 domains: [agents]
 tags: [agentic, voice]
 as_of: 2026-12-23
-sources: [2026-12-23-heyblue-home, 2026-11-12-superhuman-p-ex-googler-unveils-an-ai-first-phone, 2026-11-02-adamzinebi1-2117300841036353559, 2026-11-03-superhuman-deepseek-s-customization-skills-ramp-up-pressure-on-us-labs, 2026-12-22-abdullababakre-2135406218130956574, 2026-12-23-aina-home, 2026-11-06-superhuman-p-claude-gets-personal-finance-skills, 2026-11-25-theverge-nothing-ear-note-ai-earbuds-reveal, 2026-12-09-tylernchen-2130714493693112459, 2026-12-23-truffle-home, 2026-12-01-superhuman-p-amodei-altman-sound-the-alarm, 2026-12-08-meta-muse-charm]
+sources: [2026-12-23-heyblue-home, 2026-11-12-superhuman-p-ex-googler-unveils-an-ai-first-phone, 2026-11-02-adamzinebi1-2117300841036353559, 2026-11-03-superhuman-deepseek-s-customization-skills-ramp-up-pressure-on-us-labs, 2026-12-22-abdullababakre-2135406218130956574, 2026-12-23-aina-home, 2026-11-06-superhuman-p-claude-gets-personal-finance-skills, 2026-11-25-theverge-nothing-ear-note-ai-earbuds-reveal, 2026-12-09-tylernchen-2130714493693112459, 2026-12-23-truffle-home, 2026-12-01-superhuman-p-amodei-altman-sound-the-alarm, 2026-12-08-meta-muse-charm, 2026-11-13-google-gemini-glasses, 2026-11-27-openai-countersues-apple, 2026-11-27-9to5mac-openai-countersues-apple, 2026-12-18-superhuman-covers-tens-of-thousands-of-potential-scientific-discoveries]
 ---
 
 # AI-first devices
@@ -29,6 +29,12 @@ Hardware built so that an agent, not a set of apps, is the way in: phones, rings
 
 - **Truffle-1** — a $1,999 computer that runs a personal AI locally and tunes its model on your day each night; the first batch ships 31 January and sold out
 
+## Big vendors and disputes (as of 2026-12-18)
+
+- **Google** opened pre-orders for Gemini smart glasses, shipping from 10 December (2026-11-13).
+- **OpenAI** has delayed its first hardware device, rumored to be a smart speaker designed with Jony Ive.
+- **Apple and OpenAI:** Apple sued in July; OpenAI countersued on 2026-11-27, alleging trade-secret theft through rehiring an employee who accessed confidential device plans and pressure on suppliers. Apple denies it.
+
 ## What to watch
 
 Whether these ship on time, how they handle recording other people, and whether phone makers build the same thing in.
@@ -36,6 +42,7 @@ Whether these ship on time, how they handle recording other people, and whether 
 ## Recent changes
 
 - [2026-12-23] Page created from the autumn's AI phone, ring, earbud and desk-computer launches.
+- [2026-12-18] Added Google's glasses, OpenAI's device delay and the Apple–OpenAI countersuit.
 
 ## Sources
 
@@ -51,3 +58,7 @@ Whether these ship on time, how they handle recording other people, and whether 
 - [Truffle-1 product page](../sources/articles/2026-12-23-truffle-home.md)
 - [Amodei & Altman sound the alarm](../sources/newsletters/2026-12-01-superhuman-p-amodei-altman-sound-the-alarm.md)
 - [Muse Charm product page](../sources/articles/2026-12-08-meta-muse-charm.md)
+- [Intelligent eyewear with Gemini](../sources/articles/2026-11-13-google-gemini-glasses.md)
+- [OpenAI countersues Apple](../sources/articles/2026-11-27-openai-countersues-apple.md)
+- [OpenAI countersues Apple, Apple responds](../sources/articles/2026-11-27-9to5mac-openai-countersues-apple.md)
+- [Claude uncovers tens of thousands of potential scientific discoveries](../sources/newsletters/2026-12-18-superhuman-covers-tens-of-thousands-of-potential-scientific-discoveries.md)

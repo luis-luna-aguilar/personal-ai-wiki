@@ -23,6 +23,7 @@ MiniMax-M3.1-Flash on Rubin NVL72 reaches 10.2x total tok/s per chip versus GB30
 - [Decision models](../../concepts/decision-models.md)
 - [Safety evaluation and incident reporting](../../trends/ai-safety-evaluation.md)
 - [Training method research](../../concepts/training-method-research.md)
+- [Anthropic's S-1 and IPO: the first audited frontier-lab accounts](../../trends/anthropic-ipo.md)
 
 ## Key claims extracted
 
@@ -32,3 +33,4 @@ MiniMax-M3.1-Flash on Rubin NVL72 reaches 10.2x total tok/s per chip versus GB30
 - Cloudflare demo: decision models for tool selection and log extraction plus one reasoning call cut six LLM calls to one and about 40K tokens to 1.8K.
 - Microsoft Research's Lazarus study found a small change to model weights could leave an agent normal in routine tests while changing its behavior under particular conditions.
 - KAIST finds stored lessons can make agents fail tasks they would otherwise solve.
+- Bloomberg: the offering is multiple times oversubscribed.

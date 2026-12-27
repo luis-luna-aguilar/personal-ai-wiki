@@ -17,8 +17,10 @@ Adcock says Figure 04 is in full design lock and that its hand alone has more ac
 
 - [Figure](../../robotics/figure.md)
 - [Robotics business](../../trends/robotics-business.md)
+- [Physical AI deployment curve](../../trends/physical-ai-deployment.md)
 
 ## Key claims extracted
 
 - Adcock says Figure 04 is in full design lock and that its hand alone has more actuators than the rest of the robot.
 - Unitree reported $100M third-quarter revenue, up 70%, with profit down 17% on higher research spending.
+- Reports the US robot-import measure and the IDC forecast.

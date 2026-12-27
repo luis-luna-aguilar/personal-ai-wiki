@@ -5,7 +5,7 @@ domains: [models, coding]
 subcategory: open-weight-model
 tags: [moonshot-ai, open-weights, agentic]
 as_of: 2026-12-24
-sources: [kimi-k3-1-pro-blog, kimi-k3-1-pro-model-card, thecode-kimi-k3-1-pro-2026-10-26, vectorlab-kimi-k3-1-2026-10-31, ainews-gemini-helium-gpt-live-1-2-2026-12-19, kimi-k3-2-flash-blog, ainews-agent-oversight-2026-12-24, 2026-10-23-artificialanlys-2113765233462481276, 2026-10-24-latent-p-ainews-kimi-31]
+sources: [kimi-k3-1-pro-blog, kimi-k3-1-pro-model-card, thecode-kimi-k3-1-pro-2026-10-26, vectorlab-kimi-k3-1-2026-10-31, ainews-gemini-helium-gpt-live-1-2-2026-12-19, kimi-k3-2-flash-blog, ainews-agent-oversight-2026-12-24, 2026-10-23-artificialanlys-2113765233462481276, 2026-10-24-latent-p-ainews-kimi-31, 2026-10-24-kimmonismus-2113872950214438955, latent-p-ainews-anthropic-s1-2026-10-27]
 ---
 
 # Kimi K3.1 Pro and K3.2 Flash
@@ -30,11 +30,13 @@ Moonshot AI's current models. K3.1 Pro is a post-training update of [Kimi K3](..
 ## Weaknesses / caveats
 
 - Vector Lab found K3.1 Pro weaker than GPT-6.1 Sol at about three times the cost per task.
+- **Promotion allegation (unverified, 2026-10-24):** posts circulated briefings said to ask promoters not to use the paid-partnership label; they are unauthenticated and no Moonshot response was reported.
 
 ## Recent changes
 
 - [2026-12-22] K3.2 Flash released at $0.30/$1.20.
 - [2026-11-04] K3.1 Pro open weights published.
+- [2026-10-24] Added an unverified undisclosed-promotion allegation.
 - [2026-10-23] Added Artificial Analysis Cyber Index result and the cyber-data removal.
 - [2026-10-23] K3.1 Pro announced, replacing K3.
 
@@ -49,3 +51,5 @@ Moonshot AI's current models. K3.1 Pro is a post-training update of [Kimi K3](..
 - [AINews — 24 December 2026 recap (agent oversight, GLM-5.4 weights)](../sources/newsletters/ainews-agent-oversight-2026-12-24.md)
 - [Artificial Analysis Cyber Index: Kimi K3.1 Pro](../sources/tweets/2026-10-23-artificialanlys-2113765233462481276.md)
 - [(AINews) Kimi 3.1 Pro 104BA-2.8T: Fable-5.1-Class Open Weights narrows Closed-AI lead to 1 month... and Pro Highspeed API with 2-3× speed](../sources/newsletters/2026-10-24-latent-p-ainews-kimi-31.md)
+- [Chubby♨️ (@kimmonismus) on X](../sources/tweets/2026-10-24-kimmonismus-2113872950214438955.md)
+- [Latent Space AINews — Anthropic S-1 and agent research](../sources/newsletters/latent-p-ainews-anthropic-s1-2026-10-27.md)

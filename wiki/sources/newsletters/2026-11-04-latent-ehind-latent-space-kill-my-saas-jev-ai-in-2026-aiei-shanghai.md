@@ -20,6 +20,7 @@ A conference slide from Apsara shows Qwen saying its models stay open source, ci
 - [Local and server inference](../../concepts/local-and-server-inference.md)
 - [Multi-agent coordination: evidence from practice](../../workflows/multi-agent-coordination-evidence.md)
 - [State of Models](../../state-of/models.md)
+- [AI and children: teen modes, schools and toys](../../trends/ai-and-children.md)
 
 ## Key claims extracted
 
@@ -28,3 +29,4 @@ A conference slide from Apsara shows Qwen saying its models stay open source, ci
 - vLLM v0.33.0 delivers 1.5-2x decode gains on GB300; ThunderAgent was merged.
 - ParetoSaddler improves GAIA2 from 56.2% to 62.9% while cutting cost from $0.78 to $0.45 per task.
 - Artificial Analysis Capability Indexes v2.0: Claude Opus 5.5 (max) leads all six; Kimi K3.1 Pro leads open models.
+- Reports that Google will turn off Search for schools that reject AI.

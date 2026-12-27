@@ -15,7 +15,9 @@ On one Sunday OpenRouter users spent more on Google models than on Anthropic's, 
 ## Influenced pages
 
 - [Gemini 4 Neon](../../models/gemini-4-neon.md)
+- [Codex](../../tools/codex.md)
 
 ## Key claims extracted
 
 - On one Sunday OpenRouter users spent more on Google models than on Anthropic's, the first time this year.
+- Codex and ChatGPT Work have over 40 million users, per an account of an OpenAI staff talk.

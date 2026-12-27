@@ -5,7 +5,7 @@ domains: [models, computer-use, agents]
 subcategory: ai-assistant
 tags: [google, closed-source]
 as_of: 2026-12-21
-sources: [gemini-browser-utility-updates, gemini-deep-research-max, ainews-2026-04-22, gemini-downloadable-files-2026-04-30, gemini-computer-use-aside-2026-06, google-io-2026-search-blog, ainews-google-io-2026, gemini-personal-agent-superhuman-2026-05, ainews-death-of-params-glm-53-2026-08-20, sundarpichai-gemini-35-transcribe-2026-08-26, ainews-argon-ga-aie-nyc-2026-10-14, google-introducing-gemini-4-carbon, google-introducing-gemini-4-hydrogen, google-introducing-gemini-4-neon, gemini-helium-launch, gemini-api-deprecations-2026-12, thecode-gemini-cloud-agents-2026-12-22, thecode-muse-glimmer-1-5-2026-12-21, gemini-live-duplex-1-launch, gemini-transcribe-1-launch, ainews-argon-removed-agy-2026-12-02, google-ai-ultra-coding-agents-2026-12-09, officiallogank-2130793015321215148-2026-12-09, _philschmid-2130793413155131898-2026-12-09, ainews-minimax-m4-vals-2026-12-10, julesagent-2115883717705261283-2026-10-29, 2026-11-17-gemini-tasks, 2026-11-19-gemini-use-your-mac, 2026-12-09-gemini-agent-expansion, 2026-12-09-gemini-agent-and-minis-workspace, 2026-12-09-whats-new-gemini-agent-cloud, 2026-12-14-new-gemini-agent-consumer, 2026-11-17-sundarpichai-2122741728247738688, 2026-12-16-geminiapp-2133238511910396355, 2026-11-05-gemini-omni-1-2-flash, 2026-11-12-deepmind-model-cards-gemini-4-hydrogen, 2026-11-12-googledeepmind-2120940338869055788, 2026-11-13-latent-p-ainews-jensen-huang-resigns-after-33-years-leading-nvidia, 2026-10-26-_philschmid-2114773524787187804, 2026-11-23-googledevs-2124936137739542604, 2026-11-23-gemini-api-file-slicing, 2026-11-23-_philschmid-2124929125974450503, 2026-11-24-_philschmid-2125296446459056156, 2026-11-30-googleaistudio-2127481942493037009, 2026-11-30-gemini-api-docs-for-agents, 2026-11-27-_philschmid-2126312943520243885, 2026-11-27-google-gemini-demolab, 2026-11-16-_mohansolo-2122119826575646918, 2026-11-13-gemini-hydrogen-github-copilot, ainews-minimax-m4-aa-2026-12-08, 2026-12-14-coding-harness-ssd-wear-audit, 2026-12-17-googleaistudio-2133673008145498177, 2026-11-11-googleaistudio-2120610219235660183, 2026-10-29-geminiapp-2115845164824711247, 2026-12-21-geminiapp-2134855153945903390, 2026-12-10-blog-gemini-chrome-skills-update, 2026-11-16-blog-ask-maps-holiday-travel-features-2026, 2026-12-01-_mohansolo-2127598572006744189, 2026-12-20-_mohansolo-2134686491343569189, 2026-12-21-antigravity-2135071849931559109]
+sources: [gemini-browser-utility-updates, gemini-deep-research-max, ainews-2026-04-22, gemini-downloadable-files-2026-04-30, google-io-2026-search-blog, ainews-google-io-2026, gemini-personal-agent-superhuman-2026-05, ainews-death-of-params-glm-53-2026-08-20, sundarpichai-gemini-35-transcribe-2026-08-26, ainews-argon-ga-aie-nyc-2026-10-14, google-introducing-gemini-4-carbon, google-introducing-gemini-4-hydrogen, google-introducing-gemini-4-neon, gemini-helium-launch, gemini-api-deprecations-2026-12, thecode-gemini-cloud-agents-2026-12-22, thecode-muse-glimmer-1-5-2026-12-21, gemini-live-duplex-1-launch, gemini-transcribe-1-launch, ainews-argon-removed-agy-2026-12-02, google-ai-ultra-coding-agents-2026-12-09, officiallogank-2130793015321215148-2026-12-09, _philschmid-2130793413155131898-2026-12-09, ainews-minimax-m4-vals-2026-12-10, julesagent-2115883717705261283-2026-10-29, 2026-11-05-gemini-omni-1-2-flash, 2026-11-12-deepmind-model-cards-gemini-4-hydrogen, 2026-11-12-googledeepmind-2120940338869055788, 2026-11-13-latent-p-ainews-jensen-huang-resigns-after-33-years-leading-nvidia, 2026-10-26-_philschmid-2114773524787187804, 2026-11-23-googledevs-2124936137739542604, 2026-11-23-gemini-api-file-slicing, 2026-11-23-_philschmid-2124929125974450503, 2026-11-24-_philschmid-2125296446459056156, 2026-11-30-googleaistudio-2127481942493037009, 2026-11-30-gemini-api-docs-for-agents, 2026-11-27-_philschmid-2126312943520243885, 2026-11-27-google-gemini-demolab, 2026-11-16-_mohansolo-2122119826575646918, 2026-11-13-gemini-hydrogen-github-copilot, ainews-minimax-m4-aa-2026-12-08, 2026-12-14-coding-harness-ssd-wear-audit, 2026-12-17-googleaistudio-2133673008145498177, 2026-11-11-googleaistudio-2120610219235660183, 2026-10-29-geminiapp-2115845164824711247, 2026-12-21-geminiapp-2134855153945903390, 2026-12-10-blog-gemini-chrome-skills-update, 2026-11-16-blog-ask-maps-holiday-travel-features-2026, 2026-12-01-_mohansolo-2127598572006744189, 2026-12-20-_mohansolo-2134686491343569189, 2026-12-21-antigravity-2135071849931559109, 2026-11-30-google-sms-verification-expansion, 2026-11-30-newsfromgoogle-2127222026578563134, 2026-11-30-sundarpichai-2127253022636130380]
 ---
 
 # Gemini
@@ -35,9 +35,7 @@ Enterprise agent building, runtime and governance, and the hosted agents in the 
 
 ### Gemini agent (as of 2026-12-16)
 
-- **Consumer (2026-12-14):** a free always-on agent working from one continuous thread, with proactive pings and iMessage, in the US, Canada, Australia and South Korea. It follows **Gemini Tasks** (2026-11-17, free in the US, Japan, Korea, Canada, Australia and India), which also handles tasks that need a call or a text.
-- **Mac computer use:** launched 2026-11-19 for paid AI Plus, Pro and Ultra subscribers and made free on 2026-12-16 (computer use in English in the US, India, Japan and South Korea); native app connectors for Apple apps in US English.
-- **Workspace (2026-12-09):** a Gemini agent for businesses that runs around the clock, with **minis**, small specialised agents (in preview, optimised for Gemini 4 Neon). Personal Minis act under the user's login; Team Minis get their own email and Drive. Admins can opt in to Claude Opus and Sonnet 5.5; OpenAI models were announced as a preview.
+Google's always-on agent for consumers and businesses, and Gemini's computer use, are on [Gemini agent](gemini-agent.md).
 
 ### Downloadable file generation (as of 2026-04-30)
 
@@ -54,12 +52,6 @@ Google used I/O 2026 to push Gemini toward "agents as the product." Key launches
 - New subscription tier (per AINews): a $100/mo plan was added; Ultra was cut from $250 to $200/mo.
 
 Reception was mixed (per AINews): positive on agentic gains, serving speed, and product integration; Artificial Analysis and several posters flagged the Flash-tier pricing/performance tradeoff and some benchmark caveats.
-
-### Computer use (as of 2026-06-25)
-
-Gemini 3.5 Flash now has computer use as a built-in developer capability across browser, desktop, and mobile workflows. Newsletter coverage describes it as a standardized action interface exposed through the Gemini API, with human confirmation for sensitive actions and automatic shutdown when prompt-injection behavior is detected.
-
-The significance is productization: Google is putting computer-use primitives into a mainstream Gemini model/API path rather than leaving them as a separate demo or bespoke agent environment.
 
 ### Other surfaces and recent capability additions
 
@@ -92,9 +84,11 @@ The significance is productization: Google is putting computer-use primitives in
 
 - Gemini is increasingly a brand spanning multiple distinct products; assistant, research, API and enterprise layers are separate surfaces
 - Deep Research Max benchmark and quality claims here come from Google's own launch post
+- **Account suspensions (2026-11-30):** after a developer's account was disabled, Google said it was a false positive of its anti-hijacking checks, not Antigravity or Gemini use; a policy violation disables only that service, after a warning. From 2026-12-01 far more users can reverse automated locks by SMS.
 
 ## Recent changes
 
+- [2026-12-27] Split: the Gemini agent and computer use moved to [Gemini agent](gemini-agent.md).
 - [2026-12-21] Antigravity mobile apps and wider remote agents, memory and chat import, Chrome skills update, Ask Maps, documents in chat and Managed Agents in AI Studio.
 - [2026-12-18] Gemini Helium replaces Hydrogen; Antigravity adds /swarm.
 - [2026-12-16] Gemini Live 1 and Live Duplex 1 launched.
@@ -103,8 +97,7 @@ The significance is productization: Google is putting computer-use primitives in
 - [2026-12-14] Free consumer Gemini agent with one continuous thread and proactive pings.
 - [2026-12-09] AI Ultra subscriptions work in outside coding agents until 2027-01-09 (pilot).
 - [2026-12-09] Gemini agent and minis for Workspace and business, able to run on Claude or OpenAI models.
-- [2026-11-18] Gemini 4 Neon launched as the midweight model at $3/$15; AA Intelligence Index v5.0 61 at xhigh, #2 Vals Index.
-- [2026-11-17] Gemini Tasks launched free in six countries.
+- [2026-11-30] Added the account-suspension clarification.
 
 ## Sources
 
@@ -112,7 +105,6 @@ The significance is productization: Google is putting computer-use primitives in
 - [Gemini Deep Research and Deep Research Max launch](../sources/articles/gemini-deep-research-max.md)
 - [AINews — 2026-04-22 (GPT-Image-2, Hermes, Deep Research Max)](../sources/newsletters/ainews-2026-04-22.md)
 - [Gemini downloadable file generation](../sources/newsletters/gemini-downloadable-files-2026-04-30.md)
-- [Gemini computer use and Aside agentic browser](../sources/newsletters/gemini-computer-use-aside-2026-06.md)
 - [Google I/O 2026 — AI agents and more (Search blog)](../sources/articles/google-io-2026-search-blog.md)
 - [AINews — Google I/O 2026: Gemini 3.5 Flash, Omni, Spark, Antigravity](../sources/newsletters/ainews-google-io-2026.md)
 - [Superhuman — Gemini becomes your personal agent](../sources/newsletters/gemini-personal-agent-superhuman-2026-05.md)
@@ -134,14 +126,6 @@ The significance is productization: Google is putting computer-use primitives in
 - [Phil Schmid on X — Ultra pilot](../sources/tweets/_philschmid-2130793413155131898-2026-12-09.md)
 - [AINews — 10 December 2026 recap](../sources/newsletters/ainews-minimax-m4-vals-2026-12-10.md)
 - [Jules on X — winding down](../sources/tweets/julesagent-2115883717705261283-2026-10-29.md)
-- [Put Gemini to work for you](../sources/articles/2026-11-17-gemini-tasks.md)
-- [Google gives Gemini the ability to use your Mac for you | TechCrunch](../sources/articles/2026-11-19-gemini-use-your-mac.md)
-- [Bringing the Gemini agent to businesses everywhere](../sources/articles/2026-12-09-gemini-agent-expansion.md)
-- [New Gemini agent integrated in Google Workspace apps | Google Workspace Blog](../sources/articles/2026-12-09-gemini-agent-and-minis-workspace.md)
-- [Whats new with the Gemini agent | Google Cloud Blog](../sources/articles/2026-12-09-whats-new-gemini-agent-cloud.md)
-- [Meet the new Gemini agent, built to stay steps ahead](../sources/articles/2026-12-14-new-gemini-agent-consumer.md)
-- [Sundar Pichai (@sundarpichai) on X](../sources/tweets/2026-11-17-sundarpichai-2122741728247738688.md)
-- [Google Gemini (@GeminiApp) on X](../sources/tweets/2026-12-16-geminiapp-2133238511910396355.md)
 - [Gemini Omni 1.2 Flash: Fast and cost-effective with longer clips](../sources/articles/2026-11-05-gemini-omni-1-2-flash.md)
 - [Gemini 4 Hydrogen](../sources/articles/2026-11-12-deepmind-model-cards-gemini-4-hydrogen.md)
 - [Google DeepMind (@GoogleDeepMind) on X](../sources/tweets/2026-11-12-googledeepmind-2120940338869055788.md)
@@ -168,3 +152,6 @@ The significance is productization: Google is putting computer-use primitives in
 - [Antigravity terms update](../sources/tweets/2026-12-01-_mohansolo-2127598572006744189.md)
 - [Antigravity remote agents for more tiers](../sources/tweets/2026-12-20-_mohansolo-2134686491343569189.md)
 - [Antigravity mobile app](../sources/tweets/2026-12-21-antigravity-2135071849931559109.md)
+- [Google expands SMS verification](../sources/articles/2026-11-30-google-sms-verification-expansion.md)
+- [News from Google (@NewsFromGoogle) on X](../sources/tweets/2026-11-30-newsfromgoogle-2127222026578563134.md)
+- [Sundar Pichai (@sundarpichai) on X](../sources/tweets/2026-11-30-sundarpichai-2127253022636130380.md)

@@ -5,7 +5,7 @@ domains: [voice, agents]
 subcategory: voice-models
 tags: [openai, closed-source, agentic]
 as_of: 2026-12-18
-sources: [gpt-live-launch-2026-07, bfl-flux-3-2026-07-24, chatgpt-voice-mode-vibe-check-2026-08-05, xai-grok-voice-3-2026-10-14, ainews-gpt-live-1-1-2026-10-16, openai-gpt-live-1-2, openai-gpt-live-1-2-model-page, thecode-prime-intellect-endpoint-2026-11-20, ainews-gemini-helium-gpt-live-1-2-2026-12-19, 2026-11-04-juberti-2118101340186698028]
+sources: [gpt-live-launch-2026-07, bfl-flux-3-2026-07-24, chatgpt-voice-mode-vibe-check-2026-08-05, xai-grok-voice-3-2026-10-14, ainews-gpt-live-1-1-2026-10-16, openai-gpt-live-1-2, openai-gpt-live-1-2-model-page, thecode-prime-intellect-endpoint-2026-11-20, ainews-gemini-helium-gpt-live-1-2-2026-12-19, 2026-11-04-juberti-2118101340186698028, 2026-11-19-gpt-live-1-1-model-docs, 2026-11-19-openaidevs-2123506733524136446]
 ---
 
 # GPT-Live
@@ -31,6 +31,7 @@ GPT-Live is OpenAI's full-duplex voice model family for natural human-AI interac
 - 1.1 reached the API on 2026-11-19 at $0.05 per minute.
 - **GPT-Live-1.2** (2026-12-18) can watch a camera or screen while it talks: $0.05/min audio ($3/hr), $0.07/min with video ($4.20/hr), backend model billed separately. τ-Voice 2.0 rose from 80.4% to 89.1%. It is the default in ChatGPT, Codex and Dots. Where the older notes below say the API is pending or video is missing, this section replaces them.
 - **Outbound phone calls** (GA 2026-11-04): a Live voice agent can place calls over any SIP trunk provider, with HD voice and keypad tones.
+- **Standby pricing (2026-11-19):** GPT-Live-1.1 and 1 offer a standby mode billed at $0.02 a minute against $0.05 standard, with an idle timeout of 5–60 seconds.
 
 ## Strengths
 
@@ -53,6 +54,7 @@ OpenAI says GPT-Live adds audio-native safety tests, generated-audio synthetic e
 ## Recent changes
 
 - [2026-12-18] GPT-Live-1.2: live video, in the API and default in ChatGPT, Codex and Dots.
+- [2026-11-19] Added standby pricing.
 - [2026-11-19] GPT-Live-1.1 in the API at $0.05/min.
 - [2026-11-04] Outbound SIP calling became generally available.
 - [2026-10-16] GPT-Live-1.1: multilingual voices and less filler, rolling out to ChatGPT, Codex, and dots; API later. GPT-Live-1 now ranks second on AA's Speech-to-Speech Index (83.2), behind Grok Voice 3.0 (2026-10-14).
@@ -72,3 +74,5 @@ OpenAI says GPT-Live adds audio-native safety tests, generated-audio synthetic e
 - [The Code — hosted model swapped; GPT-Live API](../sources/newsletters/thecode-prime-intellect-endpoint-2026-11-20.md)
 - [AINews — Gemini Helium, GPT-Live-1.2, Muse Glimmer 1.5](../sources/newsletters/ainews-gemini-helium-gpt-live-1-2-2026-12-19.md)
 - [GPT-Live outbound telephony goes GA](../sources/tweets/2026-11-04-juberti-2118101340186698028.md)
+- [GPT-Live-1.1 model page](../sources/articles/2026-11-19-gpt-live-1-1-model-docs.md)
+- [OpenAI Developers (@OpenAIDevs) on X](../sources/tweets/2026-11-19-openaidevs-2123506733524136446.md)

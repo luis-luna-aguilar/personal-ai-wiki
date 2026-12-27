@@ -22,6 +22,7 @@ Artificial Analysis put Flare and Sunburst at #1 and #2 in text-to-image and edi
 - [Open pretraining and model-building](../../concepts/open-model-training.md)
 - [Meta Muse](../../tools/meta-muse.md)
 - [Science, professional and forecasting benchmarks](../../concepts/science-and-knowledge-work-benchmarks.md)
+- [Anthropic's S-1 and IPO: the first audited frontier-lab accounts](../../trends/anthropic-ipo.md)
 
 ## Key claims extracted
 
@@ -31,3 +32,4 @@ Artificial Analysis put Flare and Sunburst at #1 and #2 in text-to-image and edi
 - Muse Spaces builds and maintains persistent apps described in chat.
 - On VIALS-AA, Gemini 4 Carbon leads at 64%.
 - OpenAI BioBasicsBench has 100 wet-lab tasks built with Ligo.
+- Run rate reported above $80B.

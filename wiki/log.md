@@ -999,3 +999,12 @@ grep "^- \[" wiki/log.md | tail -20
 - [2026-12-27] **lint** | refactor state-of/cybersecurity | threat actors and offensive capabilities moved to two trend pages
 - [2026-12-27] **lint** | refactor trends/ai-in-science | self-driving labs moved to trends/self-driving-labs
 - [2026-12-27] **lint** | refactor trends/agent-safety-and-alignment-research, trends/trends-map | third-party evaluation moved to trends/ai-safety-evaluation; safety and security sections moved to trends/safety-and-security-map
+- [2026-12-27] **ingest** | Anthropic S-1 and IPO | 4 pages updated, 1 created
+- [2026-12-27] **ingest** | AI funding, deals, people moves and markets | 0 pages updated, 1 created
+- [2026-12-27] **ingest** | AI and children: teen mode, schools, FTC, toys | 0 pages updated, 1 created
+- [2026-12-27] **ingest** | AI between states: China, Busan, autonomous weapons, data tax | 0 pages updated, 1 created
+- [2026-12-27] **ingest** | Compute earnings, supply, power and chips | 6 pages updated, 0 created
+- [2026-12-27] **ingest** | Governance, safety and security items | 5 pages updated, 0 created
+- [2026-12-27] **ingest** | Gemini agent split, account suspensions and product updates | 12 pages updated, 1 created
+- [2026-12-27] **ingest** | Devices, adoption, labor, voice and creative items | 8 pages updated, 0 created
+- [2026-12-27] **lint** | refactor trends/compute-economics, trends/compute-infrastructure, tools/gemini | S-1 and IPO to trends/anthropic-ipo; compute in orbit to trends/compute-supply-constraints; Gemini agent and computer use to tools/gemini-agent

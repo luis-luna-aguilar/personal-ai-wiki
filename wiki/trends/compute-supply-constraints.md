@@ -1,16 +1,16 @@
 ---
-title: 'Compute supply constraints: prices, memory and data-center opposition'
+title: 'Compute supply: prices, memory, power and data centers'
 type: trend
 domains: [models]
-as_of: 2026-12-09
-sources: [2026-12-09-latent-p-ainews-nano-banana-3-editability-is-all-you-need, samsung-signs-long-term-dram-and-hbm-contracts-2026-10-20, together-ai-preemptible-compute-2026-11-24, semafor-voters-reject-data-centers-2026-11-04, semianalysis-texas-datacenter-permit-directive-2026-10-24, ainews-memory-prices-openai-pause-2026-08-19]
+as_of: 2026-12-21
+sources: [2026-12-09-latent-p-ainews-nano-banana-3-editability-is-all-you-need, samsung-signs-long-term-dram-and-hbm-contracts-2026-10-20, together-ai-preemptible-compute-2026-11-24, semafor-voters-reject-data-centers-2026-11-04, semianalysis-texas-datacenter-permit-directive-2026-10-24, ainews-memory-prices-openai-pause-2026-08-19, 2026-11-30-steph_palazzolo-2127486394515751106, 2026-07-20-together-yc-gpu-cluster, 2025-12-09-boom-superpower-turbines, 2026-12-09-openai-ai-water-electricity, 2026-11-25-fcc-spacex-orbital-data-centers, 2026-12-21-email-how-y-combinator-reinvented-itself-for-ai-jared-friedma, 2026-10-30-sundarpichai-2116214866444943853]
 ---
 
-# Compute supply constraints
+# Compute supply: prices, memory, power and data centers
 
 The trend: compute is getting harder and costlier to obtain, through memory shortages, rising GPU rents and local or state resistance to new data centers. What compute costs the labs and how it trades is on [Compute economics](compute-economics.md); the moat argument is on [Compute infrastructure](compute-infrastructure.md).
 
-## Current status (as of 2026-12-09)
+## Current status (as of 2026-12-11)
 
 ### Prices and memory
 
@@ -18,6 +18,16 @@ The trend: compute is getting harder and costlier to obtain, through memory shor
 - **Memory is pre-sold.** Samsung signed five-year contracts covering all of its HBM and 70% of its DRAM (2026-10-20).
 - **Memory pricing has reversed its usual decline:** 128GB DDR5 kits reportedly cost about 10x their lowest-ever price, hyperscalers have pre-committed most of 2027's global DRAM production, and DRAM is worth over half as much per kilogram as gold (Tom's Hardware, via AINews).
 - **Cheaper tiers appear for interruptible work:** Together AI's preemptible compute is generally available at half the on-demand price.
+
+- **A counter-signal:** one inference provider says multiyear contracts for some advanced NVIDIA chips fell 30–40% in weeks (The Information, 2026-11-30).
+- **Startups still queue:** the Together AI and Y Combinator GPU cluster announced in July was booked almost at once and is limited to YC companies.
+
+### Buildout, power and water
+
+- **Construction:** US data-center construction spending is nearly equal to multifamily housing and about a quarter of single-family (a16z).
+- **Power:** Boom sells gas turbines derived from its supersonic engine work to data centers (announced December 2025, first customer Crusoe).
+- **Water and electricity:** OpenAI reports a median ChatGPT query uses 0.002 mL of water at the data center and 0.91 mL through US electricity generation; March–July averages fell 49% for data-center water and 27% for electricity (company figures).
+- **Orbit:** the FCC approved SpaceX's plan for up to one million data-center satellites, with full deployment allowed to 2040 (2026-11-25). Google's Project Suncatcher prototype booted a TPU in orbit and returned a Gemma response; two satellites are to test distributed computing in 2027.
 
 ### Data-center opposition
 
@@ -31,6 +41,7 @@ The trend: compute is getting harder and costlier to obtain, through memory shor
 
 ## Recent changes
 
+- [2026-12-27] Added contract-price falls, the YC cluster, construction, power, water and orbital capacity (the orbit section came from [Compute infrastructure](compute-infrastructure.md)).
 - [2026-12-09] Page created.
 
 ## Sources
@@ -40,3 +51,10 @@ The trend: compute is getting harder and costlier to obtain, through memory shor
 - [Semafor: voters reject data centers](../sources/articles/semafor-voters-reject-data-centers-2026-11-04.md)
 - [SemiAnalysis: Texas datacenter permit directive](../sources/tweets/semianalysis-texas-datacenter-permit-directive-2026-10-24.md)
 - [AINews — Memory prices up 500% in 12 months](../sources/newsletters/ainews-memory-prices-openai-pause-2026-08-19.md)
+- [Stephanie Palazzolo (@steph_palazzolo) on X](../sources/tweets/2026-11-30-steph_palazzolo-2127486394515751106.md)
+- [Together and Y Combinator GPU cluster](../sources/articles/2026-07-20-together-yc-gpu-cluster.md)
+- [Boom to power AI data centers](../sources/articles/2025-12-09-boom-superpower-turbines.md)
+- [How much water and electricity does AI use](../sources/articles/2026-12-09-openai-ai-water-electricity.md)
+- [FCC approves SpaceX orbital data center constellation](../sources/articles/2026-11-25-fcc-spacex-orbital-data-centers.md)
+- [How Y Combinator Reinvented Itself for AI | Jared Friedman, Y Combinator](../sources/newsletters/2026-12-21-email-how-y-combinator-reinvented-itself-for-ai-jared-friedma.md)
+- [Sundar Pichai (@sundarpichai) on X](../sources/tweets/2026-10-30-sundarpichai-2116214866444943853.md)

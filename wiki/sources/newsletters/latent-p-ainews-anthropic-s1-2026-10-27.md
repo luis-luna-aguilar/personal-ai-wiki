@@ -26,6 +26,8 @@ Latent Space AINews — Anthropic S-1 and agent research (published 2026-10-27).
 - [Mechanistic interpretability](../../concepts/mechanistic-interpretability.md)
 - [Inference efficiency research and serving software](../../concepts/inference-efficiency-research.md)
 - [Training method research](../../concepts/training-method-research.md)
+- [Anthropic's S-1 and IPO: the first audited frontier-lab accounts](../../trends/anthropic-ipo.md)
+- [Kimi K3.1 Pro and K3.2 Flash](../../models/kimi-k3-1-pro.md)
 
 ## Key claims extracted
 
@@ -37,3 +39,4 @@ Latent Space AINews — Anthropic S-1 and agent research (published 2026-10-27).
 - HackBench's best localization F1 is 64.88.
 - Goodfire committed $10M toward a "Human Genome Project for AI" interpretability effort.
 - KV-sharing across loops cuts GPU memory by 66.2%.
+- SemiAnalysis-derived figures: about $9.7B lifetime burn; 85% reported gross margin, about 45% with all compute as cost.

@@ -16,7 +16,7 @@ Newsletter coverage reports Google made computer use a built-in Gemini 3.5 Flash
 ## Influenced pages
 
 - [State of Computer Use](../../state-of/computer-use.md) — adds Gemini computer-use entry and caveated Aside note.
-- [Gemini](../../tools/gemini.md) — adds computer-use capability.
+- [Gemini agent](../../tools/gemini-agent.md) — adds computer-use capability.
 
 ## Key claims extracted
 

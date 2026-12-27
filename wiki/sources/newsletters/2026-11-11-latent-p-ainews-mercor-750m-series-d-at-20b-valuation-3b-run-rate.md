@@ -22,6 +22,7 @@ Apple/Claris is reportedly developing Harbor for local model serving.
 - [AI in Biology](../../trends/ai-in-biology.md)
 - [Mechanistic interpretability](../../concepts/mechanistic-interpretability.md)
 - [Inference efficiency research and serving software](../../concepts/inference-efficiency-research.md)
+- [Anthropic's S-1 and IPO: the first audited frontier-lab accounts](../../trends/anthropic-ipo.md)
 
 ## Key claims extracted
 
@@ -30,3 +31,4 @@ Apple/Claris is reportedly developing Harbor for local model serving.
 - NovaAtom-Lite reports 79.07% on antibody-antigen structure prediction against 47.90% for AlphaFold 3.
 - Goodfire released 1,500 neuron descriptions for Qwen3.6 35B-A3B, and a single weight-space vector was reported to control reward hacking.
 - InfraRSI agents raised training model-FLOPs utilization from 17.4% to 30.0%.
+- Roadshow shows an $81B run rate on October 31 and $17B Q3 revenue, against a reported $10B for OpenAI.

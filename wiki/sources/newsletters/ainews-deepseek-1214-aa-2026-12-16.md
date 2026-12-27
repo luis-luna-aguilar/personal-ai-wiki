@@ -21,6 +21,7 @@ Recap with independent scores.
 - [Agent monitoring](../../trends/agent-monitoring.md) — METR two-year monitorability study
 - [Harness vs model](../../concepts/harness-vs-model.md) — effort and harness spreads in benchmark scores
 - [AI chips and serving hardware](../../trends/ai-chips-and-serving-hardware.md)
+- [AI funding, deals and people moves](../../trends/ai-funding-and-deals.md)
 
 ## Key claims extracted
 
@@ -32,3 +33,4 @@ Recap with independent scores.
 - OpenAI Jalapeño posts up to 17x higher performance per watt than Vera Rubin NVL72 on AgentX.
 - Zyphra ZOE on AWS Trainium2 cut gpt-oss-120b output-token cost by 91%.
 - Google TPU7x improved on vLLM AgentX.
+- All Purpose launched with $180M; Manifest and Hyperagent raised $60M seeds; Genmo co-founders joined Amazon FAR.

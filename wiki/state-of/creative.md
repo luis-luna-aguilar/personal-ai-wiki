@@ -4,7 +4,7 @@ type: state-of
 domains: [creative]
 tags: []
 as_of: 2026-12-24
-sources: [legacy-ai-tools-roadmap-xlsx, genspark-slides, stitch-google, ai-music-commercialization-2026-05-01, claude-creative-tool-connectors-2026-04-29, powerpoint-agent-skill-failure-mode-2026-06, meta-muse-image-video-2026-07, google-io-agents-agents-agents, suno-speech-beta-2026-10, claude-cowork-is-now-claude-2026-09-16, quiverai-arrow-2-launch-2026-09-16, quiverai-arrow-2-announcement-2026-09-16, ainews-bria-fibo-krea-3-image-editing-2026-10-21, ainews-navier-stokes-2026-09-09, ainews-mai-build-june-2026, openai-intelligent-ui, 2026-12-08-nano-banana-3, 2026-11-04-introducing-images-2-6, 2026-11-07-latent-p-ainews-anthropic-ipo-whither-now, 2026-12-09-midjourney-2130759354194518145, 2026-12-12-vectorlab-news-image-generation-renaissance, 2026-12-16-muse-video-2-and-image-2, 2026-10-22-canva-craft, 2026-11-30-latent-p-canva, 2026-10-29-canva-brush, 2026-11-23-canva-mcp-update, 2026-11-23-canva-video-generation, 2026-12-09-ideogram-4-6-dev, 2026-10-15-flux-3-image-klein, undated-minimax-h3-image-model-card, 2026-11-11-thecode-p-minimax-gives-devs-open-weights-for-16mp-images, undated-moss-image, 2026-12-15-lyria-4, undated-magenta-realtime-3-model-card, 2026-12-24-openaidevs-2135893530501685493, 2026-12-23-openai-sound-system-card, 2026-11-17-artificialanlys-2122754535206846610, 2026-11-09-bytedanceseed_-2119720475068920181, 2026-11-09-seedream-5-5, 2026-12-04-skirano-2128907172826288167, 2026-12-04-juice-slop-off, 2026-11-03-prunaai-2117663564487926043, 2026-11-03-pruna-p-h3-image, 2026-12-09-qwen-svg-unified-vision-language-audio-generation-via-pure-c, 2026-09-02-veriphy-agentic-physical-reasoning-for-world-model-evaluatio]
+sources: [legacy-ai-tools-roadmap-xlsx, genspark-slides, stitch-google, ai-music-commercialization-2026-05-01, claude-creative-tool-connectors-2026-04-29, powerpoint-agent-skill-failure-mode-2026-06, meta-muse-image-video-2026-07, google-io-agents-agents-agents, suno-speech-beta-2026-10, claude-cowork-is-now-claude-2026-09-16, quiverai-arrow-2-launch-2026-09-16, quiverai-arrow-2-announcement-2026-09-16, ainews-bria-fibo-krea-3-image-editing-2026-10-21, ainews-navier-stokes-2026-09-09, ainews-mai-build-june-2026, openai-intelligent-ui, 2026-12-08-nano-banana-3, 2026-11-04-introducing-images-2-6, 2026-11-07-latent-p-ainews-anthropic-ipo-whither-now, 2026-12-09-midjourney-2130759354194518145, 2026-12-12-vectorlab-news-image-generation-renaissance, 2026-12-16-muse-video-2-and-image-2, 2026-10-22-canva-craft, 2026-11-30-latent-p-canva, 2026-10-29-canva-brush, 2026-11-23-canva-mcp-update, 2026-11-23-canva-video-generation, 2026-12-09-ideogram-4-6-dev, 2026-10-15-flux-3-image-klein, undated-minimax-h3-image-model-card, 2026-11-11-thecode-p-minimax-gives-devs-open-weights-for-16mp-images, undated-moss-image, 2026-12-15-lyria-4, undated-magenta-realtime-3-model-card, 2026-12-24-openaidevs-2135893530501685493, 2026-12-23-openai-sound-system-card, 2026-11-17-artificialanlys-2122754535206846610, 2026-11-09-bytedanceseed_-2119720475068920181, 2026-11-09-seedream-5-5, 2026-12-04-skirano-2128907172826288167, 2026-12-04-juice-slop-off, 2026-11-03-prunaai-2117663564487926043, 2026-11-03-pruna-p-h3-image, 2026-12-09-qwen-svg-unified-vision-language-audio-generation-via-pure-c, 2026-09-02-veriphy-agentic-physical-reasoning-for-world-model-evaluatio, 2026-11-24-therundownai-2125268812379365780, 2026-11-25-latent-news-gemini-4-neon-marks-gdm-s-full-return-as-a-frontier-lab, 2026-10-23-superhuman-p-black-october-the-internet-is-under-attack]
 ---
 
 # State of Creative
@@ -27,6 +27,7 @@ Video generation, editing, world models and avatars are on [State of Video](vide
 - [Muse Image 2](../tools/muse-video.md): Meta; about $0.01 per image, up to 10 references *(as of 2026-12-17)*
 - **Canva Craft**: Canva's own model; plans layout before rendering, 2K, 55 languages, 3 cents an image *(as of 2026-11-30)*
 - [Arrow 2](../models/arrow-2.md) — QuiverAI; vector model: writes editable SVG graphics rather than raster images (illustrations, diagrams, vectorization, micro-animations); the Arrow 2 Telos tier adds frontier-model refinement for harder briefs *(as of 2026-09-16)*
+- **Stock imagery:** Getty Images began a restructuring to go private after its Shutterstock merger fell through, citing debt, smartphone photography and AI-generated images *(as of 2026-10-23)*
 
 ### Open-weight image models
 
@@ -71,6 +72,7 @@ Changing an existing image from an instruction, rather than generating one from 
 - **Udio** — category anchor alongside Suno; AI-generated music *(as of 2026-05-01)*
 - **ElevenMusic** — ElevenLabs' new entrant to AI music generation *(as of 2026-05-01)*
 - **Magenta RealTime 3**: Google; open 2.3B live model that accompanies audio input on device *(as of 2026-12-09)*
+- **AI-made tracks on streaming:** Tidal said it would remove fully AI-generated songs from 9 December; reported as 43% of submissions over 90 days being fully AI *(as of 2026-11-25)*
 
 ### Sound generation
 
@@ -85,9 +87,9 @@ Changing an existing image from an instruction, rather than generating one from 
 - [2026-12-09] Nano Banana 3 (2026-12-08) replaces Nano Banana 2 and Ideogram 4.6 Dev replaces Ideogram 4.0.
 - [2026-12-09] Added Qwen-SVG and VeriPhy.
 - [2026-12-04] MagicPath Juice-1 design model added.
+- [2026-11-25] Added Tidal's removal of AI-generated songs and Getty's restructuring.
 - [2026-11-17] MAI-Image-2.7 takes #1 on AA image editing, replacing the MAI-Image-2.5 line; Seedream 5.5 and P-H3-Image added.
 - [2026-11-04] GPT-Image-2.6 replaces GPT-Image-2.5.
-- [2026-10-21] Image editing gets an open-weight leader: Bria's Fibo 2.0 (8B, non-commercial weights) tops Artificial Analysis's open-weight editing board; Krea 3 Ultra joins the closed editing top tier at #4–#8 depending on the arena. New AI image editing section gathers them with GPT-Image-2.5 and MAI-Image-2.5; Krea lines merged.
 
 ## Sources
 
@@ -136,3 +138,6 @@ Changing an existing image from an instruction, rather than generating one from 
 - [P-Image-OSS: Turning a SOTA Video Model into an Efficient Open Image Model](../sources/articles/2026-11-03-pruna-p-h3-image.md)
 - [Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation](../sources/papers/2026-12-09-qwen-svg-unified-vision-language-audio-generation-via-pure-c.md)
 - [VeriPhy: Agentic Physical Reasoning for World Model Evaluation and Refinement](../sources/papers/2026-09-02-veriphy-agentic-physical-reasoning-for-world-model-evaluatio.md)
+- [The Rundown AI (@TheRundownAI) on X](../sources/tweets/2026-11-24-therundownai-2125268812379365780.md)
+- [[AINews] Gemini 4 Neon marks GDM's full return as a Frontier Lab](../sources/newsletters/2026-11-25-latent-news-gemini-4-neon-marks-gdm-s-full-return-as-a-frontier-lab.md)
+- [Black October: The internet is under attack](../sources/newsletters/2026-10-23-superhuman-p-black-october-the-internet-is-under-attack.md)

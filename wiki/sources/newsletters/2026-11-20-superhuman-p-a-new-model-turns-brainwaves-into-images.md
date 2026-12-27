@@ -16,7 +16,9 @@ ChatGPT Health rolled out across plan tiers including desktop, dots, Sites and A
 ## Influenced pages
 
 - [ChatGPT](../../tools/chatgpt.md)
+- [Anthropic's S-1 and IPO: the first audited frontier-lab accounts](../../trends/anthropic-ipo.md)
 
 ## Key claims extracted
 
 - ChatGPT Health rolled out across plan tiers including desktop, dots, Sites and Android for US users.
+- First stand-alone US AI lab to list; shares rose about 17% on day one with record retail demand per CNBC sources.

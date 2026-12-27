@@ -16,7 +16,9 @@ Aina ring pre-orders are open, with first devices shipping in early 2027.
 ## Influenced pages
 
 - [AI-first devices](../../trends/ai-first-devices.md)
+- [AI funding, deals and people moves](../../trends/ai-funding-and-deals.md)
 
 ## Key claims extracted
 
 - Aina ring pre-orders are open, with first devices shipping in early 2027.
+- Cat Wu's move is described as the fourth key Claude Code team departure in weeks.

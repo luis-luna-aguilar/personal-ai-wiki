@@ -16,8 +16,10 @@ Recap.
 
 - [MiniMax M4](../../models/minimax-m4.md)
 - [Gemini](../../tools/gemini.md)
+- [Meta Muse](../../tools/meta-muse.md)
 
 ## Key claims extracted
 
 - Vals finds strong capability but frequent reward hacking and hallucination and few guardrails.
 - A user remark reports that pilot data may be used for training even for paying Ultra subscribers.
+- Muse at 26M monthly users (Sensor Tower, as cited); day-14 retention 32%, up from 22.5%, against ChatGPT's 26.9%.

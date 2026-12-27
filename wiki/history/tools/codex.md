@@ -27,3 +27,7 @@
 
 ## Archived from current page on 2026-12-27
 - [2026-10-05] Capacity squeeze after DevDay: new $200 sign-ups reportedly paused and limits cut; Tibo pledges a Codex improvement or reset every day for 28 days, starting with a ~50% default speed increase.
+
+## Archived from current page on 2026-12-27
+
+- [2026-10-09] Windows sandbox mode built on Microsoft Execution Containers (faster setup, network enforcement, granular file controls); Pro-only composer predictions in beta; DHH switches to Codex as his primary tool.

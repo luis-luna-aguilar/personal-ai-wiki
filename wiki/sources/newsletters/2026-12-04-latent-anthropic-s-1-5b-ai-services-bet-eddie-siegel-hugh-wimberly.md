@@ -16,7 +16,9 @@ Ode's CTO: on their evals a single agent with a set of tools outperformed every 
 ## Influenced pages
 
 - [Harness design principles](../../concepts/harness-design-principles.md)
+- [AI funding, deals and people moves](../../trends/ai-funding-and-deals.md)
 
 ## Key claims extracted
 
 - Ode's CTO: on their evals a single agent with a set of tools outperformed every hand-built fixed pipeline.
+- Ode with Anthropic launched in July with $1.5B, about 100 engineers, working in small pods.

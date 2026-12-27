@@ -3,7 +3,7 @@ title: 'AI adoption and productivity data'
 type: trend
 domains: [agents]
 as_of: 2026-12-15
-sources: [anthropic-economic-index-december-2026-2026-12-15, anthropic-economic-index-data-release-december-2026-2026-12-15, goldman-sachs-research-on-ai-investment-2026-08-11, a16z-charts-of-the-week-agents-take-cache-2026-12-11, ai-adoption-is-management, ramp-ai-adoption-playbook, mckinsey-agentic-org, anthropic-81k-economics, karpathy-capability-funnel-2026-10-11, adecco-global-workforce-of-the-future-2026, remote-labor-index-leaderboard, deepmind-economics-of-intelligence-2026-10-29, alexolegimas-2115822019518370172-2026-10-29]
+sources: [anthropic-economic-index-december-2026-2026-12-15, anthropic-economic-index-data-release-december-2026-2026-12-15, goldman-sachs-research-on-ai-investment-2026-08-11, a16z-charts-of-the-week-agents-take-cache-2026-12-11, ai-adoption-is-management, ramp-ai-adoption-playbook, mckinsey-agentic-org, anthropic-81k-economics, karpathy-capability-funnel-2026-10-11, adecco-global-workforce-of-the-future-2026, remote-labor-index-leaderboard, deepmind-economics-of-intelligence-2026-10-29, alexolegimas-2115822019518370172-2026-10-29, 2026-11-23-openworks, 2026-11-23-therundownai-2124939632349794367, 2026-11-03-netflix-ai-discover, 2026-11-24-superhuman-s-back-while-openai-matches-ai-experts-with-business-owners]
 ---
 
 # AI adoption and productivity data
@@ -41,6 +41,8 @@ What surveys and measurements say about how widely companies use AI and what it 
 
 - **[Agents' Last Exam](../benchmarks/agents-last-exam.md):** 1,500+ tasks across 55 occupations; top agents score 2.6% on the hardest tier.
 - **[Remote Labor Index](../benchmarks/remote-labor-index.md):** the share of real freelance projects an agent completes jumped from about 20% to 41% with Claude Fable 5.2, and Claude Opus 5.6 reached 53%.
+- **Help for small businesses:** OpenAI's OpenWorks pilot pays local AI helpers up to $8,000 a month to support small businesses in 20 US communities, mainly restaurants, retailers and service firms (2026-11-23).
+- **Consumer products:** Netflix is rolling out AI Discover, mood-led recommendations in its TV app (2026-11-03).
 
 ## A model of the transition (Google DeepMind)
 
@@ -50,6 +52,7 @@ What surveys and measurements say about how widely companies use AI and what it 
 
 - [2026-12-15] Page created: adoption, productivity and sentiment data moved here from [AI labor-market effects](ai-labor-market-effects.md), with the December Economic Index.
 - [2026-12-23] Remote Labor Index: top score up to 53% (Opus 5.6).
+- [2026-11-23] Added OpenWorks and Netflix AI Discover.
 - [2026-11-19] Added the Adecco Group's 40,500-worker survey: 74% use AI agents at work, AI training participation down to 67%, 96% vs 29% willingness to adapt with and without involvement in work redesign.
 - [2026-10-29] Added DeepMind economic model of four AGI regimes
 - [2026-10-11] Added Karpathy's capability funnel: ~75% barely touched LLMs, ~20% casual free-tier, ~0.2% professional frontier-agent users, ~5,000 with internal access.
@@ -68,3 +71,7 @@ What surveys and measurements say about how widely companies use AI and what it 
 - [Scale — Remote Labor Index leaderboard](../sources/articles/remote-labor-index-leaderboard.md)
 - [Google DeepMind Institute — The Economics of Intelligence](../sources/articles/deepmind-economics-of-intelligence-2026-10-29.md)
 - [Alex Imas on The Economics of Intelligence](../sources/tweets/alexolegimas-2115822019518370172-2026-10-29.md)
+- [OpenWorks](../sources/articles/2026-11-23-openworks.md)
+- [The Rundown AI (@TheRundownAI) on X](../sources/tweets/2026-11-23-therundownai-2124939632349794367.md)
+- [Introducing AI Discover](../sources/articles/2026-11-03-netflix-ai-discover.md)
+- [Jensen's back, while OpenAI matches AI experts with business owners](../sources/newsletters/2026-11-24-superhuman-s-back-while-openai-matches-ai-experts-with-business-owners.md)

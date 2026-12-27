@@ -4,7 +4,7 @@ type: trend
 domains: [models]
 tags: []
 as_of: 2026-12-23
-sources: [ainews-hy4-flash-pricing-2026-11-17, 2026-11-28-latent-p-ainews-inside-the-exploding-coding-data-market, 2026-10-23-semianalysis_-2113445377655373980, 2026-10-22-teortaxestex-2113231526234079543, undated-zagitta-gpu-unlock, 2026-12-18-rapidly-scaling-online-storage-to-serve-over-1-billion-chatg, 2026-10-29-grace-blackwell-needs-a-new-scheduler-27-more-usable-gpus-fr, 2026-10-29-skypilot_org-2115861199632171079, 2026-10-30-baseten-2116232733730934974, 2026-10-30-turbopuffer-2116200545799258119, 2026-11-13-semianalysis_-2121273407488618995, 2026-11-16-vllm_project-2122374424704024701, undated-deepseek-ai-deepinfer, 2026-12-23-what-does-nvidia-s-rubin-mean-for-ai-compute-growth, 2026-10-27-reflection_ai-2115135061293203537, ainews-deepseek-1214-aa-2026-12-16, 2026-10-23-latent-p-ainews-black-october, 2026-12-17-latent-ainews-gemini-titanium-frontier-blue-red-team-cybersecurity, ainews-argon-removed-agy-2026-12-02]
+sources: [ainews-hy4-flash-pricing-2026-11-17, 2026-11-28-latent-p-ainews-inside-the-exploding-coding-data-market, 2026-10-23-semianalysis_-2113445377655373980, 2026-10-22-teortaxestex-2113231526234079543, undated-zagitta-gpu-unlock, 2026-12-18-rapidly-scaling-online-storage-to-serve-over-1-billion-chatg, 2026-10-29-grace-blackwell-needs-a-new-scheduler-27-more-usable-gpus-fr, 2026-10-29-skypilot_org-2115861199632171079, 2026-10-30-baseten-2116232733730934974, 2026-10-30-turbopuffer-2116200545799258119, 2026-11-13-semianalysis_-2121273407488618995, 2026-11-16-vllm_project-2122374424704024701, undated-deepseek-ai-deepinfer, 2026-12-23-what-does-nvidia-s-rubin-mean-for-ai-compute-growth, 2026-10-27-reflection_ai-2115135061293203537, ainews-deepseek-1214-aa-2026-12-16, 2026-10-23-latent-p-ainews-black-october, 2026-12-17-latent-ainews-gemini-titanium-frontier-blue-red-team-cybersecurity, ainews-argon-removed-agy-2026-12-02, 2026-11-09-google-two-new-chips, 2026-11-26-huawei-ai-memory-chip, 2026-10-30-semianalysis_-2116003079950602611, 2026-10-26-stasbekman-2114760013013274697, 2026-12-01-jeffbezos-2127828099622695164, 2026-11-30-steph_palazzolo-2127486394515751106, 2026-11-10-superhuman-p-fable-5-2-is-here-and-almost-agi-says-wharton-professor, latent-space-ainews-november-10-2026-11-10, 2026-11-20-latent-successfully-completes-largest-ipo-in-history-valued-at-1-5t]
 ---
 
 # AI chips and serving hardware
@@ -23,6 +23,7 @@ Which chips and systems train and serve models, and what measurements say about 
 - **Training:** in MLPerf Training v6.1 a GB300 NVL72 trained GPT-OSS-20B in 19.7 minutes, 2.86x faster than H100 (second-hand).
 - **Cluster reliability:** SkyPilot says a 128-rack NVL72 cluster loses a node about every 5 hours; two spares per rack give about 27% more usable capacity.
 - **Consumer cards:** an unofficial kernel module unlocks higher tensor throughput on RTX 20, 30 and 40 cards (one RTX 3090 BF16 60 to 116 TFLOPS), with much smaller real model gains.
+- **Rubin specification cuts:** per-GPU NVLink 6 bandwidth went from 3.6 to 3.0 TB/s (1.8 to 1.5 per direction) and HBM4 from 22 to 19.2 TB/s; SemiAnalysis attributes the link cut to signal integrity, and NVIDIA gave no official explanation.
 
 ## Alternatives
 
@@ -31,6 +32,10 @@ Which chips and systems train and serve models, and what measurements say about 
 - **AWS Trainium2:** Zyphra reports 91% lower output-token cost for gpt-oss-120b with its own engine (second-hand).
 - **Huawei Ascend 950PR:** a third-party reading measured 600W and 325 BF16 TFLOPS, about 44% of an H100. DeepSeek open-sourced DeepInfer, its Ascend inference code; serving V4.1 Flash it reports 277ms median time to first token, 138 tokens a second per stream and RMB 118 of revenue per card-hour.
 - **AMD MI355X:** vLLM with FlyDSL kernels beat Blackwell on MiniMax M3.1 (SemiAnalysis).
+- **Google's next TPUs:** the 8tx (confidential inference) and 8i Max (large memory) are expected in 2027; Bloomberg Intelligence projects TPU sales from $12B this year to over $135B by 2028. OpenAI reportedly plans to buy TPUs (The Information).
+- **AWS Trainium4:** slated for late 2027, targeting 10x the compute and 5x the memory bandwidth of Trainium3 (Amazon's target).
+- **Faster memory:** Samsung's HBM5 raises pin speed from 14 to over 28 Gbps (SemiAnalysis, Hot Chips); a Huawei paper title claims twice the data-pin density of parts Samsung and SK Hynix now mass-produce, with production readiness unclear.
+- **Azure Cobalt 200:** Microsoft's Arm CPU for agent workloads (132 cores), generally available with up to 50% better performance than its predecessor.
 
 ## Running agents and data at scale
 
@@ -64,3 +69,12 @@ Which chips and systems train and serve models, and what measurements say about 
 - [(AINews) Black October](../sources/newsletters/2026-10-23-latent-p-ainews-black-october.md)
 - [(AINews) Gemini Titanium: frontier blue/red team cybersecurity](../sources/newsletters/2026-12-17-latent-ainews-gemini-titanium-frontier-blue-red-team-cybersecurity.md)
 - [AINews — Amazon Ergo; Argon leaves Antigravity](../sources/newsletters/ainews-argon-removed-agy-2026-12-02.md)
+- [Google has two new chips](../sources/articles/2026-11-09-google-two-new-chips.md)
+- [Huawei to unveil AI memory chip](../sources/articles/2026-11-26-huawei-ai-memory-chip.md)
+- [SemiAnalysis (@SemiAnalysis_) on X](../sources/tweets/2026-10-30-semianalysis_-2116003079950602611.md)
+- [Stas Bekman (@StasBekman) on X](../sources/tweets/2026-10-26-stasbekman-2114760013013274697.md)
+- [Jeff Bezos (@JeffBezos) on X](../sources/tweets/2026-12-01-jeffbezos-2127828099622695164.md)
+- [Stephanie Palazzolo (@steph_palazzolo) on X](../sources/tweets/2026-11-30-steph_palazzolo-2127486394515751106.md)
+- [Fable 5.2 is here and \"almost\" AGI, says  Wharton professor](../sources/newsletters/2026-11-10-superhuman-p-fable-5-2-is-here-and-almost-agi-says-wharton-professor.md)
+- [Latent Space: AINews, November 10](../sources/newsletters/latent-space-ainews-november-10-2026-11-10.md)
+- [AINews — security notes: Prime Intellect endpoint swap, European Commission](../sources/newsletters/2026-11-20-latent-successfully-completes-largest-ipo-in-history-valued-at-1-5t.md)

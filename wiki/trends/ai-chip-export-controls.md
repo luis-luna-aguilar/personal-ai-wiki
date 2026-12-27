@@ -3,7 +3,7 @@ title: 'AI chip export controls and diversion'
 type: trend
 domains: [models]
 as_of: 2026-12-23
-sources: [bis-interim-final-rule-on-remote-access-to-advanced-chips-2026-11-19, latent-ainews-situational-awareness-2-years-in-to-the-decade-ahead-2026-11-30, the-national-nvidia-halts-shipments-to-southeast-asia-2026-11-26, epoch-ai-chip-smuggling-through-malaysia-2026-09-17, reuters-relayed-chinese-firms-shift-budgets-to-domestic-chips-2026-12-02, nvidia-announces-ceo-transition-2026-11-12, jensen-huang-is-back-as-nvidia-ceo-2026-11-23, engadget-huang-admits-chips-were-shipped-to-china-2026-12-02, supermicro-and-nvidia-reportedly-face-doj-inquiries-2026-11-12, superhuman-chip-location-tracking-bill-2026-12-23, 2026-11-12-top-chinese-frontier-ai-models-carry-the-fingerprint-of-expo]
+sources: [bis-interim-final-rule-on-remote-access-to-advanced-chips-2026-11-19, latent-ainews-situational-awareness-2-years-in-to-the-decade-ahead-2026-11-30, the-national-nvidia-halts-shipments-to-southeast-asia-2026-11-26, epoch-ai-chip-smuggling-through-malaysia-2026-09-17, reuters-relayed-chinese-firms-shift-budgets-to-domestic-chips-2026-12-02, nvidia-announces-ceo-transition-2026-11-12, jensen-huang-is-back-as-nvidia-ceo-2026-11-23, engadget-huang-admits-chips-were-shipped-to-china-2026-12-02, supermicro-and-nvidia-reportedly-face-doj-inquiries-2026-11-12, superhuman-chip-location-tracking-bill-2026-12-23, 2026-11-12-top-chinese-frontier-ai-models-carry-the-fingerprint-of-expo, 2026-11-30-nvidia-board-replacement-report, 2026-11-25-bis-entity-list-megaspeed]
 ---
 
 # AI chip export controls and diversion
@@ -20,11 +20,13 @@ The trend: US controls now reach remote access to chips and Southeast Asian inte
 - **Why Malaysia.** Epoch AI finds trade data consistent with more than $3B of chips smuggled through Malaysia between April 2024 and June 2025.
 
 - **Chip location tracking.** Both chambers of Congress passed, unanimously, a bill requiring chip makers to track the locations of their chips; it was heading to the President (newsletter report, 2026-12-23).
+- **Entity List (2026-11-25).** BIS added seven entities in Malaysia, Singapore and Thailand, Megaspeed companies among them, over diversion of advanced computing hardware.
 
 ### NVIDIA under scrutiny
 
 - Jensen Huang resigned as President, CEO and director on 2026-11-12, with CFO Colette Kress as interim CEO; the board reinstated him on 2026-11-23 while a committee investigation continued.
 - Huang admitted under oath before Congress that some chips were diverted to China (reported 2026-12-02). Reported DOJ inquiries cover diversion cases involving Supermicro and Megaspeed, plus an antitrust inquiry into NVIDIA.
+- Semafor reports NVIDIA is considering replacing its board (2026-11-30).
 
 ### China's response
 
@@ -39,6 +41,7 @@ The trend: US controls now reach remote access to chips and Southeast Asian inte
 ## Recent changes
 
 - [2026-12-02] Page created.
+- [2026-11-30] Added the Entity List additions and the reported board replacement.
 - [2026-11-12] Added the weight-fingerprint evidence of Blackwell use.
 
 ## Sources
@@ -53,3 +56,5 @@ The trend: US controls now reach remote access to chips and Southeast Asian inte
 - [Supermicro and Nvidia reportedly face DOJ inquiries](../sources/articles/supermicro-and-nvidia-reportedly-face-doj-inquiries-2026-11-12.md)
 - [Superhuman: chip location tracking bill](../sources/newsletters/superhuman-chip-location-tracking-bill-2026-12-23.md)
 - [Top Chinese Frontier AI Models Carry the Fingerprint of Export-Controlled NVIDIA Blackwell GPUs](../sources/articles/2026-11-12-top-chinese-frontier-ai-models-carry-the-fingerprint-of-expo.md)
+- [Nvidia considers replacing board, per Semafor](../sources/articles/2026-11-30-nvidia-board-replacement-report.md)
+- [Additions to the Entity List](../sources/articles/2026-11-25-bis-entity-list-megaspeed.md)

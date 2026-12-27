@@ -23,6 +23,8 @@ Inkling 2 Mini pi adapter lifts Terminal-Bench 2.1 pass@3 at one hour from 56.2 
 - [Robot foundation models](../../trends/robot-foundation-models.md)
 - [OpenRouter](../../tools/openrouter.md)
 - [Inference efficiency research and serving software](../../concepts/inference-efficiency-research.md)
+- [Anthropic's S-1 and IPO: the first audited frontier-lab accounts](../../trends/anthropic-ipo.md)
+- [AI funding, deals and people moves](../../trends/ai-funding-and-deals.md)
 
 ## Key claims extracted
 
@@ -34,3 +36,5 @@ Inkling 2 Mini pi adapter lifts Terminal-Bench 2.1 pass@3 at one hour from 56.2 
 - Gemini 4 Neon usage on OpenRouter grew 524% in a week to 3.15T tokens; users spent more on Google than Anthropic models for the first time in 2026.
 - Embo Cortex is a 35B dense humanoid-control model; Alibaba TTS ranks first in both speech arenas.
 - AsmEvo reports a 1.35x mean and 3.88x peak speedup on KernelBench.
+- Anthropic stock ended its first month at $105.64.
+- Situational Awareness started just over $100M, peaked above $45B and ended November above $10B.

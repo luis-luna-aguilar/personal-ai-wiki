@@ -18,8 +18,11 @@ Muse Wonder $4/$20, Wonder Full $50/month, Muse Spark Open $1.25/$4.15; Spark Op
 - [Muse Wonder](../../models/muse-wonder.md)
 - [Muse Spark](../../models/muse-spark.md)
 - [Reflection Beam](../../models/reflection-beam.md)
+- [AI and children: teen modes, schools and toys](../../trends/ai-and-children.md)
+- [AI funding, deals and people moves](../../trends/ai-funding-and-deals.md)
 
 ## Key claims extracted
 
 - Muse Wonder $4/$20, Wonder Full $50/month, Muse Spark Open $1.25/$4.15; Spark Open license allows commercial use up to $20M revenue.
 - Beam is priced at $0.70/$2.10, 228 tokens per second, and scored 30 on the AA Intelligence Index.
+- OpenAI disputes the Common Sense rating of ChatGPT for Teens.

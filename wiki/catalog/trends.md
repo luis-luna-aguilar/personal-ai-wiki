@@ -14,6 +14,8 @@ Things being watched that haven't solidified yet.
 
 ### Economy, work and business
 
+- [trends/anthropic-ipo](../trends/anthropic-ipo.md) — Anthropic's S-1 and IPO: audited revenue, margins, compute commitments per supplier, roadshow, first trading day, share gift
+- [trends/ai-funding-and-deals](../trends/ai-funding-and-deals.md) — Funding rounds, acquisitions, people moves and market events (Isomorphic, Sierra, Legora, Baseten, AMD–World Labs, Nasdaq selloff, Situational Awareness, Neel Nanda)
 - [trends/agentic-commerce](../trends/agentic-commerce.md) — personal agents as buyers ("B2A"): Stripe Link Agent Wallet spend ~80x Sep–Nov 2026, agent browser traffic 8x, ChatGPT Wallet's tokenized per-purchase approval, merchants blocking vs. writing for agents *(as_of: 2026-12-02)*
 - [trends/agents-and-saas-demand](../trends/agents-and-saas-demand.md) — whether agents erode demand for SaaS: HubSpot new customers halved at 101% NRR, Zhao's build-versus-buy line, SaaS as a team agreement, professionals building their own tools, 80/20 split of AI-built software *(as_of: 2026-11-25)*
 - [trends/agents-reshape-organizations](../trends/agents-reshape-organizations.md) — leverage moves from individual to org as autonomous agents, FDE teams, and deployment services take coordination work; the human-attention bottleneck; top-down vs bottom-up vs reorganizing around AI *(as_of: 2026-11-25)*
@@ -27,6 +29,8 @@ Things being watched that haven't solidified yet.
 
 ### Safety, governance and frontier access
 
+- [trends/ai-and-children](../trends/ai-and-children.md) — AI and children: ChatGPT for Teens rating, school defaults, FTC–Google $1B settlement, New York toy ban
+- [trends/ai-international-policy](../trends/ai-international-policy.md) — AI between states: China export and jobs rules, Busan truce, Mercor, UN autonomous-weapons talks, French data tax
 - [trends/ai-safety-evaluation](../trends/ai-safety-evaluation.md) — safety leaderboards, control-incident frameworks, evaluation awareness, third-party evaluators *(as_of: 2026-12-23)*
 - [trends/ai-enabled-attacks](../trends/ai-enabled-attacks.md) — AI-using threat actors, breaches (Cloud One, SAP, Binance), deepfake fraud, spear phishing *(as_of: 2026-12-19)*
 - [trends/ai-cyber-capabilities](../trends/ai-cyber-capabilities.md) — offensive capability: Mythos, GPT-6.2 Astra, Zero Energy range, Kimi K3.1 Pro, CyberWarBench, 1024-bit RSA *(as_of: 2026-12-21)*
@@ -54,12 +58,12 @@ Things being watched that haven't solidified yet.
 - [trends/ai-chips-and-serving-hardware](../trends/ai-chips-and-serving-hardware.md) — Vera Rubin, Jalapeño, TPU7x, Trainium2, Ascend 950PR, cluster reliability, sandboxes *(as_of: 2026-12-23)*
 - [trends/agent-native-compute](../trends/agent-native-compute.md) — cloud infrastructure purpose-built for agent workloads (sandboxes, RL/eval spikes) as a category distinct from frontier training-compute scale *(as_of: 2026-11-07)*
 - [trends/ai-infrastructure-consolidation](../trends/ai-infrastructure-consolidation.md) — open-model ecosystem infrastructure (hosting, distribution registries) consolidating under large buyers; NVIDIA's ~$13B Hugging Face acquisition and llama.cpp governance risk *(as_of: 2026-11-13)*
-- [trends/compute-economics](../trends/compute-economics.md) — what compute costs the labs and how it trades: OpenAI FY2025 leak, SemiAnalysis subscriber compute costs, Scale "6% Report", Oracle, Anthropic's S-1 and IPO (margins, six-month model shelf life, ~$155B/yr 2028 compute contracts), SF Compute's physically settled GPU order book *(as_of: 2026-12-03)*
+- [trends/compute-economics](../trends/compute-economics.md) — What compute costs the labs and how it trades: OpenAI financials, subscriber compute, Q3 2026 cloud and chip earnings and capex, compute share by country, SF Compute
 - [trends/compute-infrastructure](../trends/compute-infrastructure.md) — frontier compute scale plus inference-system efficiency as competitive moats; open inference serving (DeepInfer economics, TorchTPU, EAGLE-4); outputmaxxing; lab economics and compute markets split to trends/compute-economics *(as_of: 2026-11-14)*
 - [trends/open-weight-momentum-broadens](../trends/open-weight-momentum-broadens.md) — open-weight competition is spreading beyond coding into multimodal, computer-use, long-context, and local-AI infrastructure; October US push (Muse Spark Open, Reflection Beam); sovereignty driver now on trends/model-sovereignty *(as_of: 2026-12-23)*
 - [trends/proprietary-data-becomes-model-moat](../trends/proprietary-data-becomes-model-moat.md) — proprietary operational data and domain evals may become moats, but vertical durability remains a strategic bet; Palantir AutoResearch productizes the data-to-owned-model flywheel and Microsoft's MAI Licensed Weights is the hyperscaler version *(as_of: 2026-11-18)*
 - [trends/ai-chip-export-controls](../trends/ai-chip-export-controls.md) — remote-access licence rule, Southeast Asia shipment halt and smuggling, NVIDIA leadership crisis, Chinese firms shifting to domestic chips, chip location-tracking bill *(as_of: 2026-12-23)*
-- [trends/compute-supply-constraints](../trends/compute-supply-constraints.md) — GPU rent and memory price rises, long-term HBM contracts, preemptible tiers, data-center moratoriums *(as_of: 2026-12-09)*
+- [trends/compute-supply-constraints](../trends/compute-supply-constraints.md) — Compute supply: prices, memory, power and water, orbital capacity, data-center opposition
 - [trends/compute-and-open-models-map](../trends/compute-and-open-models-map.md) — map of compute, chip, data-center and open-model trends *(as_of: 2026-12-27)*
 
 ### Science and mathematics

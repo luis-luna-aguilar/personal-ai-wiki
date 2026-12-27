@@ -16,8 +16,11 @@ Clay rebuilt its agent as a coding-agent harness plus CLI.
 ## Influenced pages
 
 - [Company agent design and deployment](../../training/company-agent-design.md)
+- [Decision models](../../concepts/decision-models.md)
 
 ## Key claims extracted
 
 - Clay rebuilt its agent as a coding-agent harness plus CLI.
 - Legora evaluates agents on a simulated client data room.
+- About 40M companies at about 1,500 tokens each, about $1,500 with a decision model; a napkin estimate.
+- Qualification evals saturated for about a year.

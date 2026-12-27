@@ -16,7 +16,9 @@ Simplexity Robotics unveiled its iX humanoid and raised $100M at a $1.6B valuati
 ## Influenced pages
 
 - [Robotics business](../../trends/robotics-business.md)
+- [AI between states: trade, export rules and weapons talks](../../trends/ai-international-policy.md)
 
 ## Key claims extracted
 
 - Simplexity Robotics unveiled its iX humanoid and raised $100M at a $1.6B valuation.
+- About 100 states wanted a binding treaty on autonomous weapons.

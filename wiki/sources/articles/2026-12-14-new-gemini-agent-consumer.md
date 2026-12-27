@@ -15,7 +15,7 @@ Gemini Tasks (2026-11-17), a Workspace Gemini agent with minis (2026-12-09) and 
 
 ## Influenced pages
 
-- [Gemini](../../tools/gemini.md)
+- [Gemini agent](../../tools/gemini-agent.md)
 - [State of Agents](../../state-of/agents.md)
 - [State of Computer Use](../../state-of/computer-use.md)
 

@@ -22,7 +22,7 @@ The agent-readable web is the shift from one website experience for everyone tow
 - Commerce is the sharpest case. OpenAI's Commerce Partner Playbook (2026-11-13) asks merchants to publish product feeds, recognise signed agent requests through Web Bot Auth rather than block them, and add plugins or WebMCP tools. Copy matters as much as format: in Every's simulated-shopper test the same product sold to a Claude Sonnet shopper 4% of the time with hype copy written for humans and 97% with copy written for AI shoppers. See [Agentic commerce](../trends/agentic-commerce.md).
 - The web is splitting on shopping agents: Cloudflare blocks them by default on pages that carry ads (2026-09-17), Amazon blocks Muse and others, and Walmart welcomes them.
 - **Pricing as Markdown.** Adding `.md` to Resend's pricing URL returns a table an agent reads in one request, instead of a slider made for people.
-- **Two opposite MCP designs.** Resend's server grew from about 20 tools to more than 80, so chat users can do what the dashboard does; Cloudflare's Code Mode server covers its whole API with two tools, `search()` and `execute()`.
+- **Two opposite MCP designs.** Resend's server grew from about 20 tools to more than 80, so chat users can do what the dashboard does (Resend reports 4.3M users, 120,000 of them paying); Cloudflare's Code Mode server covers its whole API with two tools, `search()` and `execute()`.
 
 ## Why it matters
 

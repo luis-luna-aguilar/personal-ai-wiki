@@ -4,7 +4,7 @@ type: trend
 domains: [agents, coding]
 tags: [agentic]
 as_of: 2026-12-23
-sources: [stanford-labor-june-2026, ainews-fable5-june-2026, anthropic-employment-report-2026-10, every-fde-openings-trueup-2026-11-13, anthropic-working-with-ai-2026-11, yahoo-55-of-leaders-regret-ai-cited-layoffs-2026-07-28, linkedin-where-opportunity-is-emerging-2026-10-27, techcrunch-microsoft-offers-buyouts-2026-10-26, a16z-charts-of-the-week-agents-take-cache-2026-12-11]
+sources: [stanford-labor-june-2026, ainews-fable5-june-2026, anthropic-employment-report-2026-10, every-fde-openings-trueup-2026-11-13, anthropic-working-with-ai-2026-11, yahoo-55-of-leaders-regret-ai-cited-layoffs-2026-07-28, linkedin-where-opportunity-is-emerging-2026-10-27, techcrunch-microsoft-offers-buyouts-2026-10-26, a16z-charts-of-the-week-agents-take-cache-2026-12-11, 2026-12-03-email-what-happens-when-everyone-is-a-member-of-technical-sta]
 ---
 
 # AI labor-market effects
@@ -26,6 +26,7 @@ What hiring and employment data say about AI's effect on work: which roles are s
 - **New roles grow:** LinkedIn puts AI Engineer among the 10 fastest-growing jobs in seven major economies and counts about 2 million new AI-related jobs (2026-10-27).
 - **Microsoft** offered voluntary buyouts to about 60,000 employees at vice president level and below in the US, Canada, India and the UK (2026-10-26).
 - **A second explanation for weak entry-level hiring:** researchers argue AI-written applications drown the signal, pushing firms to in-network hiring; more than 40% of new LinkedIn text is classified as AI-written and the online-application share of hiring is down about 18% from its peak. The source that reports this finds remote work and older workers staying put more plausible causes than AI.
+- **Job titles (2026-12-03):** "member of technical staff" is spreading beyond AI labs; LinkedIn data shows people with the title up 38% in 2025 and on track for 58% in 2026.
 
 ## Projected reallocation to 2035
 
@@ -42,6 +43,7 @@ McKinsey Global Institute's ten-year US forecast (about 11 million workers chang
 
 - [2026-12-24] Split the McKinsey 2035 forecast out to [AI workforce reallocation to 2035](ai-workforce-reallocation-2035.md).
 - [2026-12-11] Added layoff regret, LinkedIn job growth, Microsoft buyouts and the application-flood explanation; moved adoption and productivity data to [AI adoption and productivity data](ai-adoption-and-productivity.md).
+- [2026-12-03] Added the spread of the member-of-technical-staff title.
 - [2026-11-25] Added Anthropic's 58-company customer interviews: two-thirds hiring less, two positions eliminated by automation, nine companies cutting (largely offshore) contractors.
 - [2026-11-13] Added TrueUp role data: front-end −51%, iOS −46%, forward-deployed engineer openings 4.6x over a year.
 - [2026-10-19] Page created, split out of [Agents reshape organizations](agents-reshape-organizations.md)'s "Adoption, labor, and economic evidence" subsection, which had grown into its own topic.
@@ -59,3 +61,4 @@ McKinsey Global Institute's ten-year US forecast (about 11 million workers chang
 - [LinkedIn: where opportunity is emerging](../sources/articles/linkedin-where-opportunity-is-emerging-2026-10-27.md)
 - [TechCrunch: Microsoft offers buyouts](../sources/articles/techcrunch-microsoft-offers-buyouts-2026-10-26.md)
 - [a16z Charts of the Week: Agents Take Cache](../sources/articles/a16z-charts-of-the-week-agents-take-cache-2026-12-11.md)
+- [What Happens When Everyone Is a Member of Technical Staff?](../sources/newsletters/2026-12-03-email-what-happens-when-everyone-is-a-member-of-technical-sta.md)

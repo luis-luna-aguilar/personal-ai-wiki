@@ -16,7 +16,9 @@ Fable 5.2 launched.
 ## Influenced pages
 
 - [Claude Fable 5.2 / Mythos 5.2](../../models/claude-fable-5-2.md)
+- [AI chips and serving hardware](../../trends/ai-chips-and-serving-hardware.md)
 
 ## Key claims extracted
 
 - Fable 5.2 launched.
+- Bloomberg Intelligence projects TPU sales from $12B this year to over $135B by 2028.

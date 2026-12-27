@@ -16,7 +16,9 @@ Mistral CEO Arthur Mensch criticised the move; a new MIT software license exclud
 ## Influenced pages
 - [OpenAI frontier-model gating](../../trends/openai-frontier-gating.md)
 - [Restricted frontier deployment](../../trends/restricted-frontier-deployment.md)
+- [AI funding, deals and people moves](../../trends/ai-funding-and-deals.md)
 
 ## Key claims extracted
 - Mistral CEO Arthur Mensch criticised the move; a new MIT software license excluding Anthropic employees got 20,000 GitHub stars
 - Reports show Voyager could come with a nine-figure price tag
+- Nasdaq and NYSE Arca have moved to 23-hour trading days.

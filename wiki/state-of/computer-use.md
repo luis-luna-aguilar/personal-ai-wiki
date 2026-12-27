@@ -30,7 +30,7 @@ Computer use is also broadening into thinner action layers: desktop Electron app
 
 - [Amazon Quick](../tools/amazon-quick.md) — Amazon; desktop work-context assistant that builds a personal knowledge graph from files, calendar, and Slack; integrates with Kiro CLI and Claude Code; caveated — secondary newsletter coverage only, not yet verified against primary Amazon documentation *(as of 2026-04-29)*
 - [Gemini](../tools/gemini.md) — Google; Gemini 3.5 Flash adds built-in computer use across browser, desktop, and mobile with API access, sensitive-action confirmation, and prompt-injection-triggered task shutdown; also generates downloadable files directly from chat *(as of 2026-06-25)*
-- [Gemini agent](../tools/gemini.md) — Google; free Mac background computer use in English in the US, India, Japan and South Korea *(as of 2026-12-16)*
+- [Gemini agent](../tools/gemini-agent.md) — Google; free Mac background computer use in English in the US, India, Japan and South Korea *(as of 2026-12-16)*
 - **Aside** — agentic browser using local on-device browsing history and autofill to act across logged-in websites; benchmark leadership claims remain secondary until primary source is fetched *(as of 2026-06-25)*
 
 **Knowledge-work OS pattern:** Every argues that left-sidebar desktop apps combined with agentic terminals/chat are converging on a common interface shape (Codex, Claude, Cursor). Sticky workflow state across sessions is the emerging switching cost and platform-lock mechanism.

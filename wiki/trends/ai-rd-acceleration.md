@@ -3,8 +3,8 @@ title: AI acceleration of AI research
 type: trend
 domains: [agents, models]
 tags: [anthropic, openai, frontier]
-as_of: 2026-12-15
-sources: [metr-anthropic-rd-acceleration-2026-11-05, 2026-12-15-evidence-from-scaling-agents, 2026-12-15-anthropicai-2132907661876142081, kimmonismus-2114729823033590134-2026-10-26, openai-research-acceleration-2026-11-18, latent-p-ainews-template-substack-style-c0d3c3f9f64c1b07-2026-12-12, metr-evals-2123864981506798012-2026-11-20, scaling01-2123882452938871241-2026-11-20, openai-perplexity-and-intelligence-2026-11-22, mustafasuleyman-2124663594449318173-2026-11-23, anthropic-measuring-capabilities-pacing-2026-12-04, microsoft-frontier-pretraining-2026-10-15, metr-anthropic-ai-rd-acceleration-2026-11-05, openai-research-acceleration-jagged-frontier-2026-11-18, every-metr-ai-2027-ahead-2026-11-13]
+as_of: 2026-12-18
+sources: [metr-anthropic-rd-acceleration-2026-11-05, 2026-12-15-evidence-from-scaling-agents, 2026-12-15-anthropicai-2132907661876142081, kimmonismus-2114729823033590134-2026-10-26, openai-research-acceleration-2026-11-18, latent-p-ainews-template-substack-style-c0d3c3f9f64c1b07-2026-12-12, metr-evals-2123864981506798012-2026-11-20, scaling01-2123882452938871241-2026-11-20, openai-perplexity-and-intelligence-2026-11-22, mustafasuleyman-2124663594449318173-2026-11-23, anthropic-measuring-capabilities-pacing-2026-12-04, microsoft-frontier-pretraining-2026-10-15, metr-anthropic-ai-rd-acceleration-2026-11-05, openai-research-acceleration-jagged-frontier-2026-11-18, every-metr-ai-2027-ahead-2026-11-13, 2026-12-17-openai-pbc-impact-report-2026, ainews-koa-mistral-5-2026-12-18]
 ---
 
 # AI acceleration of AI research
@@ -16,6 +16,8 @@ What is measured, as opposed to claimed, about AI speeding up the work of buildi
 ### Lab and outside assessments
 
 - **METR measures AI-driven acceleration at Anthropic: about 2x (as of 2026-11-05):** After a high-access assessment inside Anthropic (12 August to 29 October), METR concluded Anthropic is likely improving its models on well-specified tasks at about twice its March 2024–October 2025 rate (plausible range 1.3x to 3x). Scores on AECI, Anthropic's version of the Epoch Capabilities Index, have grown 1.9x faster since October 2025, and training-compute growth did not speed up; the measured acceleration is smaller when other labs' models are included, partly because Anthropic's earlier growth lagged the industry frontier. METR attributes perhaps 80% of the current acceleration to Anthropic's own AI use, mostly assistance rather than autonomous work, and found no clear bottleneck for the next 12 months, so further compounding is a significant risk. Anthropic redacted most of the evidence METR found most informative. The AI 2027 authors read the result as putting the world about five months ahead of their forecast. See [METR's assessment](../sources/articles/metr-anthropic-ai-rd-acceleration-2026-11-05.md).
+- **Compute shift at Google (reported 2026-12-18):** the Financial Times reports that Sergey Brin moved compute from Jeff Dean's chip project to Gemini training and recursive self-improvement, and that compute disputes contributed to Dean and Noam Shazeer leaving.
+- **OpenAI's impact report (2026-12-17)** restates the doubling as success on two-to-four-hour research tasks, 23% to 46%; newsletters that say autonomous research itself doubled overstate it.
 - **OpenAI's November report: jagged uplift, acceleration not yet claimed (as of 2026-11-18):** From March to October, agents' success without human help rose from 23% to 46% on two-to-four-hour research tasks and from 13% to 35% on four-to-eight-hour ones, unevenly: 79% for monitoring training runs, 25% for inference code. Median researcher agent use reached $2,400 a day at list prices (90th percentile $23,000). OpenAI's internal capability index has risen 16.4 points a year since August 2025, against Epoch's 14-point trend; OpenAI is still watching for acceleration. People came up with nearly all key ideas behind GPT-6 Astra and GPT-6.2 Astra; GPT-6.2 Astra's pretraining is the first where Codex was credited with insights. See [Research acceleration: The jagged frontier](../sources/articles/openai-research-acceleration-jagged-frontier-2026-11-18.md).
 
 ### Measured speed-up
@@ -40,6 +42,7 @@ What is measured, as opposed to claimed, about AI speeding up the work of buildi
 ## Recent changes
 
 - [2026-12-23] Page created: measured acceleration figures from METR, Anthropic and OpenAI, METR time horizons, and pretraining-loss pacing proposals
+- [2026-12-18] Added Google's reported compute shift and OpenAI's impact-report wording.
 
 ## Sources
 
@@ -56,3 +59,5 @@ What is measured, as opposed to claimed, about AI speeding up the work of buildi
 - [Anthropic — Measuring model capabilities for pacing the frontier](../sources/articles/anthropic-measuring-capabilities-pacing-2026-12-04.md)
 - [Microsoft — frontier pretraining](../sources/articles/microsoft-frontier-pretraining-2026-10-15.md)
 - [Every — METR finding and AI 2027 reaction (Nov 13)](../sources/newsletters/every-metr-ai-2027-ahead-2026-11-13.md)
+- [OpenAI Public Benefit Impact Report 2026](../sources/articles/2026-12-17-openai-pbc-impact-report-2026.md)
+- [AINews — Koa Decisions, Mistral 5 previews](../sources/newsletters/ainews-koa-mistral-5-2026-12-18.md)

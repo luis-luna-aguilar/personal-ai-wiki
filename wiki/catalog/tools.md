@@ -125,6 +125,7 @@ Tools and products built on top of models. One page per tool.
 
 ### Ai assistant
 
+- [tools/gemini-agent](../tools/gemini-agent.md) — Google's always-on Gemini agent (consumer, Workspace, minis, Mac computer use)
 - [tools/databricks](../tools/databricks.md) — enterprise data/AI platform; Genie One (agentic coworker + ontology), Unity AI Gateway (MCP auth + governance), Lakebase (agent-native Postgres) *(as_of: 2026-06-17)*
 - [tools/gemini](../tools/gemini.md) — Gemini umbrella page covering Google's assistant surfaces, enterprise agent platform, artifact generation, computer use, and managed-agent API primitives; Gemini 4 lineup (Carbon, Argon, Neon, Hydrogen) and Antigravity Orchestrator; Gemini Helium, Gemini Live and Transcribe; AI Ultra in outside coding agents, Jules wind-down *(as_of: 2026-12-21)*
 - [tools/gemini-enterprise-agent-platform](../tools/gemini-enterprise-agent-platform.md) — Google's enterprise agent platform (replaces Vertex AI) and Gemini API managed agents *(as_of: 2026-07-08)*

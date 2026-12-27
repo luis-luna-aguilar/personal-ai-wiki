@@ -16,8 +16,10 @@ YC has started post-training open models; the first public result is the Office 
 
 - [AI-simulated human populations](../../trends/synthetic-human-simulation.md)
 - [Engineering AI adoption: evidence from practice](../../training/engineering-ai-adoption-evidence.md) — YC code volume
+- [Compute supply: prices, memory, power and data centers](../../trends/compute-supply-constraints.md)
 
 ## Key claims extracted
 
 - YC has started post-training open models; the first public result is the Office Hours Simulator, running on GLM.
 - YC's codebase was under a million lines at the end of 2025 and passed 4 million lines in nine months.
+- The Together AI and YC GPU cluster was booked almost immediately.
