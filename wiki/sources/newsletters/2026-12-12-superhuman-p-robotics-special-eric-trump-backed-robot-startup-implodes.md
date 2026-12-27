@@ -16,7 +16,11 @@ Waymo is reportedly in talks for a $500M employee share sale at a $140B valuatio
 ## Influenced pages
 
 - [Self-driving](../../trends/self-driving.md)
+- [Robotics business](../../trends/robotics-business.md)
+- [Physical AI deployment](../../trends/physical-ai-deployment.md)
 
 ## Key claims extracted
 
 - Waymo is reportedly in talks for a $500M employee share sale at a $140B valuation.
+- Apple is reportedly targeting 2027 for a HomeView with a nine-inch screen on a robotic arm that follows the user.
+- Amazon's test delivery robots in Austin are four-legged and built by RIVR.

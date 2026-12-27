@@ -4,7 +4,7 @@ type: state-of
 domains: [creative]
 tags: []
 as_of: 2026-12-24
-sources: [legacy-ai-tools-roadmap-xlsx, genspark-slides, stitch-google, ai-music-commercialization-2026-05-01, claude-creative-tool-connectors-2026-04-29, powerpoint-agent-skill-failure-mode-2026-06, meta-muse-image-video-2026-07, google-io-agents-agents-agents, suno-speech-beta-2026-10, claude-cowork-is-now-claude-2026-09-16, quiverai-arrow-2-launch-2026-09-16, quiverai-arrow-2-announcement-2026-09-16, ainews-bria-fibo-krea-3-image-editing-2026-10-21, ainews-navier-stokes-2026-09-09, ainews-mai-build-june-2026, openai-intelligent-ui, 2026-12-08-nano-banana-3, 2026-11-04-introducing-images-2-6, 2026-11-07-latent-p-ainews-anthropic-ipo-whither-now, 2026-12-09-midjourney-2130759354194518145, 2026-12-12-vectorlab-news-image-generation-renaissance, 2026-12-16-muse-video-2-and-image-2, 2026-10-22-canva-craft, 2026-11-30-latent-p-canva, 2026-10-29-canva-brush, 2026-11-23-canva-mcp-update, 2026-11-23-canva-video-generation, 2026-12-09-ideogram-4-6-dev, 2026-10-15-flux-3-image-klein, undated-minimax-h3-image-model-card, 2026-11-11-thecode-p-minimax-gives-devs-open-weights-for-16mp-images, undated-moss-image, 2026-12-15-lyria-4, undated-magenta-realtime-3-model-card, 2026-12-24-openaidevs-2135893530501685493, 2026-12-23-openai-sound-system-card]
+sources: [legacy-ai-tools-roadmap-xlsx, genspark-slides, stitch-google, ai-music-commercialization-2026-05-01, claude-creative-tool-connectors-2026-04-29, powerpoint-agent-skill-failure-mode-2026-06, meta-muse-image-video-2026-07, google-io-agents-agents-agents, suno-speech-beta-2026-10, claude-cowork-is-now-claude-2026-09-16, quiverai-arrow-2-launch-2026-09-16, quiverai-arrow-2-announcement-2026-09-16, ainews-bria-fibo-krea-3-image-editing-2026-10-21, ainews-navier-stokes-2026-09-09, ainews-mai-build-june-2026, openai-intelligent-ui, 2026-12-08-nano-banana-3, 2026-11-04-introducing-images-2-6, 2026-11-07-latent-p-ainews-anthropic-ipo-whither-now, 2026-12-09-midjourney-2130759354194518145, 2026-12-12-vectorlab-news-image-generation-renaissance, 2026-12-16-muse-video-2-and-image-2, 2026-10-22-canva-craft, 2026-11-30-latent-p-canva, 2026-10-29-canva-brush, 2026-11-23-canva-mcp-update, 2026-11-23-canva-video-generation, 2026-12-09-ideogram-4-6-dev, 2026-10-15-flux-3-image-klein, undated-minimax-h3-image-model-card, 2026-11-11-thecode-p-minimax-gives-devs-open-weights-for-16mp-images, undated-moss-image, 2026-12-15-lyria-4, undated-magenta-realtime-3-model-card, 2026-12-24-openaidevs-2135893530501685493, 2026-12-23-openai-sound-system-card, 2026-11-17-artificialanlys-2122754535206846610, 2026-11-09-bytedanceseed_-2119720475068920181, 2026-11-09-seedream-5-5, 2026-12-04-skirano-2128907172826288167, 2026-12-04-juice-slop-off, 2026-11-03-prunaai-2117663564487926043, 2026-11-03-pruna-p-h3-image]
 ---
 
 # State of Creative
@@ -20,7 +20,9 @@ Video generation, editing, world models and avatars are on [State of Video](vide
 ### AI image generation
 
 - [Nano Banana 3](../models/nano-banana-3.md): Google; layered, step-by-step editing and SVG output, from $0.034 per 1K image; AA #4 text-to-image *(as of 2026-12-12)*
-- [GPT-Image-2.6](../models/gpt-image-2-6.md): OpenAI; Flare and Sunburst lead Artificial Analysis generation and editing; GIF and SVG output *(as of 2026-11-07)*
+- [GPT-Image-2.6](../models/gpt-image-2-6.md): OpenAI; Flare and Sunburst lead Artificial Analysis generation; GIF and SVG output *(as of 2026-11-07)*
+- **MAI-Image-2.7**: Microsoft; #1 on Artificial Analysis image editing at launch, $34.82 per 1,000 images ($10.24 Flash) *(as of 2026-11-17)*
+- **Seedream 5.5**: ByteDance; editing stable over 100 rounds, transparent-background output, better small text *(as of 2026-11-09)*
 - **Midjourney V9**: live previews, 4K upscaler, edit model, thinking mode; no API *(as of 2026-12-12)*
 - [Muse Image 2](../tools/muse-video.md): Meta; about $0.01 per image, up to 10 references *(as of 2026-12-17)*
 - **Canva Craft**: Canva's own model; plans layout before rendering, 2K, 55 languages, 3 cents an image *(as of 2026-11-30)*
@@ -33,13 +35,15 @@ Video generation, editing, world models and avatars are on [State of Video](vide
 - **MiniMax-H3-Image**: about 16 MP, up to 16 reference images; community licence *(as of 2026-11-11)*
 - **MOSS-Image**: 5B base model for text rendering and layout, built for fine-tuning *(as of 2026-12-09)*
 
+- **P-H3-Image** (PrunaAI): a faster, 7x smaller image model cut from MiniMax H3; 4 MP in 2.6 s (vendor); licence excludes the US and EU without MiniMax permission *(as of 2026-11-03)*
+
 ### AI image editing
 
 Changing an existing image from an instruction, rather than generating one from scratch. Ranks differ by leaderboard (Artificial Analysis, LMArena single- vs multi-image editing).
 
-- [GPT-Image-2.6 Sunburst](../models/gpt-image-2-6.md): OpenAI; AA top two for editing, Arena #3 *(as of 2026-11-07)*
+- **MAI-Image-2.7**: Microsoft; took #1 on AA image editing from the GPT-Image line *(as of 2026-11-17)*
+- [GPT-Image-2.6 Sunburst](../models/gpt-image-2-6.md): OpenAI; AA top two at launch, Arena #3 *(as of 2026-11-07)*
 - [Nano Banana 3](../models/nano-banana-3.md): #1 on AA for reasoning-dependent edits *(as of 2026-12-12)*
-- [MAI-Image-2.5](../models/mai-thinking-1.md) — Microsoft; #2 on the Image Edit Arena (1401) at launch *(as of 2026-06-03)*
 - **Bria Fibo 2.0** — Bria; 8B open-weight family (Dev text-to-image, distilled Edit Turbo); Artificial Analysis' leading open-weight editing model; weights non-commercial (commercial use needs a Bria agreement); API $32 per 1,000 images. Newsletter coverage only *(as of 2026-10-21)*
 - **Krea** — Krea 3 Ultra is a closed editing model ranked #4–#8 by board (AA #5; LMArena #4 multi-image, #8 single-image), 2K only, $0.27 per 2K edit; Krea 2 Raw / Turbo are open-weight generation checkpoints (undistilled for fine-tuning, distilled for speed). Newsletter coverage only *(as of 2026-10-21)*
 
@@ -55,6 +59,7 @@ Changing an existing image from an instruction, rather than generating one from 
 - **Adobe Firefly AI Assistant** — Adobe assistant that executes multi-step creative tasks across Premiere, Photoshop, InDesign, and other Adobe apps, with expansion planned to ChatGPT, Claude, Gemini, Copilot, and Slack. Current evidence is newsletter coverage only *(as of 2026-06-19)*
 - **Figma Agent** — Figma; a native, in-canvas design agent (released 2026-05-20) that edits directly inside the canvas, built on a mix of Gemini Flash, Claude Sonnet, and Figma's own fine-tuned models; solves the blank-page problem for first-pass exploration but detail fidelity is weak per Every's hands-on review *(as of 2026-05-20)*
 - [Impeccable](../tools/impeccable.md) — open-source design-agent skill system; encodes domain vocabulary, exact levels of control, and reusable evaluation language so agents make design decisions more reliably rather than one-shot prompting *(as of 2026-07-02)*
+- **Juice-1** (MagicPath): 27B design model used directly or as a plugin for coding agents; 92% slop-free pages against 67% for the next best, on its own unverified benchmark *(as of 2026-12-04)*
 - **Canva**: its MCP server is generally available, so agents can create and edit designs, images and video in Canva; Brush edits designs for Pro users *(as of 2026-11-23)*
 
 ### AI music generation
@@ -76,11 +81,11 @@ Changing an existing image from an instruction, rather than generating one from 
 - [2026-12-18] ChatGPT Intelligent UI added to UI generation.
 - [2026-12-15] Lyria 4 adds Google to music generation.
 - [2026-12-09] Nano Banana 3 (2026-12-08) replaces Nano Banana 2 and Ideogram 4.6 Dev replaces Ideogram 4.0.
+- [2026-12-04] MagicPath Juice-1 design model added.
+- [2026-11-17] MAI-Image-2.7 takes #1 on AA image editing, replacing the MAI-Image-2.5 line; Seedream 5.5 and P-H3-Image added.
 - [2026-11-04] GPT-Image-2.6 replaces GPT-Image-2.5.
 - [2026-10-21] Image editing gets an open-weight leader: Bria's Fibo 2.0 (8B, non-commercial weights) tops Artificial Analysis's open-weight editing board; Krea 3 Ultra joins the closed editing top tier at #4–#8 depending on the arena. New AI image editing section gathers them with GPT-Image-2.5 and MAI-Image-2.5; Krea lines merged.
 - [2026-10-20] Suno opened Speech (beta), billed as the first audio model that generates voice and music together as one track.
-- [2026-09-16] Claude Design moved into Claude conversations as Anthropic merged chat and Cowork, launching Claude Docs and Claude Slides beside it (all beta on paid plans).
-- [2026-09-16] QuiverAI released [Arrow 2](../models/arrow-2.md) and Arrow 2 Telos, vector-graphics models that output editable SVGs, with a rebuilt app and a developer API platform.
 
 ## Sources
 
@@ -120,3 +125,10 @@ Changing an existing image from an instruction, rather than generating one from 
 - [google/magenta-realtime-3 · Hugging Face](../sources/repos/undated-magenta-realtime-3-model-card.md)
 - [OpenAI Developers (@OpenAIDevs) on X](../sources/tweets/2026-12-24-openaidevs-2135893530501685493.md)
 - [Sound System Card - OpenAI Deployment Safety Hub](../sources/articles/2026-12-23-openai-sound-system-card.md)
+- [Artificial Analysis (@ArtificialAnlys) on X](../sources/tweets/2026-11-17-artificialanlys-2122754535206846610.md)
+- [ByteDance Seed (@ByteDanceSeed_) on X](../sources/tweets/2026-11-09-bytedanceseed_-2119720475068920181.md)
+- [Seedream 5.5](../sources/articles/2026-11-09-seedream-5-5.md)
+- [Pietro Schirano (@skirano) on X](../sources/tweets/2026-12-04-skirano-2128907172826288167.md)
+- [Juice-1 Design Benchmark - Slop Off](../sources/articles/2026-12-04-juice-slop-off.md)
+- [Pruna AI (@PrunaAI) on X](../sources/tweets/2026-11-03-prunaai-2117663564487926043.md)
+- [P-Image-OSS: Turning a SOTA Video Model into an Efficient Open Image Model](../sources/articles/2026-11-03-pruna-p-h3-image.md)

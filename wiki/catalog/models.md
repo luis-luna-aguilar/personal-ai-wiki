@@ -70,7 +70,7 @@ Foundation models. One page per model family or generation.
 ### Image generation model
 
 - [models/cosmos-3](../models/cosmos-3.md) — NVIDIA; Mixture-of-Transformers (autoregressive reasoner + diffusion generator); Nano 16B / Super 64B; #1 open-weight Text-to-Image and Image-to-Video *(as_of: 2026-06-02)*
-- [models/gpt-image-2-6](../models/gpt-image-2-6.md) — OpenAI image model (Images 2.6); Flare and Sunburst API variants, GIF and SVG; supersedes GPT-Image-2 and 2.5 *(as_of: 2026-11-07)*
+- [models/gpt-image-2-6](../models/gpt-image-2-6.md) — OpenAI image model (Images 2.6); Flare and Sunburst API variants, GIF and SVG; supersedes GPT-Image-2 and 2.5 *(as_of: 2026-11-17)*
 - [models/ideogram-4-6](../models/ideogram-4-6.md) — Ideogram open-weight 9.3B generation and editing; small-business commercial licence; supersedes Ideogram 4.0 *(as_of: 2026-12-09)*
 - [models/nano-banana-3](../models/nano-banana-3.md) — Google image model: layered editing, SVG, 8K; supersedes Nano Banana 2; covers Nano Banana 2.1 price *(as_of: 2026-12-12)*
 

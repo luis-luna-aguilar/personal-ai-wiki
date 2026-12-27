@@ -5,7 +5,7 @@ domains: [models, coding]
 subcategory: frontier-model
 tags: [microsoft, closed-source]
 as_of: 2026-12-12
-sources: [ainews-mai-build-june-2026, satya-nadella-no-priors-june-2026, ainews-spacexai-grok-46-and-grok-bot-2026-08-13, mai-licensed-weights-2026-11-17, microsoft-mai-code-2-2026-11-17]
+sources: [ainews-mai-build-june-2026, satya-nadella-no-priors-june-2026, ainews-spacexai-grok-46-and-grok-bot-2026-08-13, mai-licensed-weights-2026-11-17, microsoft-mai-code-2-2026-11-17, 2026-11-17-artificialanlys-2122754535206846610]
 ---
 
 # MAI-Thinking-1
@@ -40,7 +40,7 @@ Microsoft's first frontier-class reasoning model, launched at Build 2026. The he
 |---|---|---|---|
 | MAI-Thinking-1 | 35B active / 1T MoE | 97% AIME 2025, 53% SWE-Pro | Reasoning, flagship |
 | MAI-Code-1-Flash | 5B active / 137B MoE | 51% SWE-Pro | GitHub Copilot, VS Code |
-| MAI-Image-2.5 | — | #2 Image Edit Arena (1401) | Image editing |
+| MAI-Image-2.7 | — | #1 AA Image Editing (2026-11-17) | Image generation and editing; follows MAI-Image-2.5 |
 
 Newer MAI coding models, MAI Code 2 and MAI Code 2 Flash (announced 2026-11-17), are the base for Microsoft's MAI Licensed Weights, which lets enterprises fine-tune and run MAI weights in their own Azure; see [Proprietary data becomes model moat](../trends/proprietary-data-becomes-model-moat.md). Their figures are on [MAI Code 2 / 2.1](mai-code-2.md).
 
@@ -50,6 +50,7 @@ Microsoft's audio models (MAI-Transcribe for speech recognition, MAI-Voice for t
 
 - [2026-12-12] MAI Code 2 and 2.1 got their own page.
 - [2026-11-23] MAI-Transcribe and MAI-Voice rows moved off the family table to their own page, [MAI-Transcribe and MAI-Voice](mai-transcribe-voice.md).
+- [2026-11-17] MAI-Image-2.7 replaced MAI-Image-2.5 in the family: #1 on AA image editing.
 - [2026-11-17] MAI Licensed Weights announced at Ignite, built on MAI Code 2 and Code 2 Flash; customers fine-tune and run the weights in their own Azure.
 - [2026-08-13] Reached general availability in Azure AI Foundry; Microsoft (Finbarr Timbers) specifically soliciting feedback on tool-use behavior
 - [2026-06-03] Launched at Microsoft Build 2026; initial benchmarks and tech report
@@ -61,3 +62,4 @@ Microsoft's audio models (MAI-Transcribe for speech recognition, MAI-Voice for t
 - [AINews — SpaceXAI Grok 4.6 and Grok Bot (MAI-Thinking-1 Foundry GA)](../sources/newsletters/ainews-spacexai-grok-46-and-grok-bot-2026-08-13.md)
 - [Microsoft AI — MAI Licensed Weights: Frontier performance you control](../sources/articles/mai-licensed-weights-2026-11-17.md)
 - [Microsoft AI — MAI Code 2 and MAI Code 2 Flash](../sources/articles/microsoft-mai-code-2-2026-11-17.md)
+- [Artificial Analysis (@ArtificialAnlys) on X](../sources/tweets/2026-11-17-artificialanlys-2122754535206846610.md)

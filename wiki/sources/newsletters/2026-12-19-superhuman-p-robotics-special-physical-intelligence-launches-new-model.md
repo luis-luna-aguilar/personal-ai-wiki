@@ -16,7 +16,10 @@ Physical Intelligence has reportedly raised $1.5B at a $20.6B valuation; its hor
 ## Influenced pages
 
 - [Physical Intelligence](../../robotics/physical-intelligence.md)
+- [Physical AI deployment](../../trends/physical-ai-deployment.md)
 
 ## Key claims extracted
 
 - Physical Intelligence has reportedly raised $1.5B at a $20.6B valuation; its horizon figures come from 10,000 company-run trials.
+- Kodiak's driverless IKEA route is 219 miles of Texas highway.
+- Hyprlabs plans a 40-robot US pilot of Roobot in 2027.

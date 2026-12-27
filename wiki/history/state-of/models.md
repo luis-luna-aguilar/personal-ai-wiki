@@ -149,3 +149,8 @@
 ## Archived from current page on 2026-12-27
 
 - [2026-11-09] Claude Fable 5.2 / Mythos 5.2 replace Fable 5.1 / Mythos 5.1 in Frontier models: $8/$40 (was $10/$50), up to 30% faster output, and Anthropic confirms Fable and Mythos are one model with different safeguards. Every's testers rate it the best model for long unattended builds but slow and costly.
+
+## Archived from current page on 2026-12-27
+
+- [2026-11-18] Gemini 4 Carbon (announced 2026-10-28, AA Intelligence Index v5.0 59) and Gemini 4 Neon ($3/$15, AA 61 at xhigh) added to Frontier models beside Argon; Gemini 4 Hydrogen ($1.50/$7.50, launched 2026-11-12) replaces Gemini 3.5 Flash in Small / fast models.
+- [2026-11-17] MAI-Image-2.7 takes #1 on AA image editing.

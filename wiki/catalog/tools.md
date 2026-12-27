@@ -165,7 +165,7 @@ Tools and products built on top of models. One page per tool.
 - [tools/dream-machine](../tools/dream-machine.md) — Luma's generative-video surface for creation and editing workflows *(as_of: 2026-04-22)*
 - [tools/flux-3](../tools/flux-3.md) — Black Forest Labs image and video family: FLUX 3 Image Klein (open), 3.1 Image and Video, mimic robotics acquisition *(as_of: 2026-12-10)*
 - [tools/runway](../tools/runway.md) — generative-video company moving from editing (Aleph 2.0) into real-time world models (GWM Worlds 2, interface world model) and robotics simulation (GWM Robotics) *(as_of: 2026-11-18)*
-- [tools/seedance-2-5](../tools/seedance-2-5.md) — ByteDance Seed's multimodal audio-video generation product, current version (successor to Seedance 2.0); animates faces in ElevenLabs' Chimera template *(as_of: 2026-10-21)*
+- [tools/seedance-2-5](../tools/seedance-2-5.md) — ByteDance Seed's multimodal audio-video generation product, current version (successor to Seedance 2.0); animates faces in ElevenLabs' Chimera template *(as_of: 2026-10-28)*
 - [tools/muse-video](../tools/muse-video.md) — Meta Muse Video 2 and Muse Image 2: 30 s clips, per-second API price *(as_of: 2026-12-17)*
 - [tools/seedance-2-6](../tools/seedance-2-6.md) — ByteDance video model in flagship and Flash versions; follows Seedance 2.5 *(as_of: 2026-12-23)*
 

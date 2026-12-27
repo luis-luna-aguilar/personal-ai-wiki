@@ -74,7 +74,8 @@ Things being watched that haven't solidified yet.
 
 ### Physical AI
 
-- [trends/physical-ai-deployment](../trends/physical-ai-deployment.md) — robots outside the lab: factory and fleet deployments, humanoid production, China rules, hardware standard *(as_of: 2026-12-22)*
+- [trends/physical-ai-deployment](../trends/physical-ai-deployment.md) — robots outside the lab: factory and fleet deployments, humanoid production, robots in public, showcases and research, China rules, hardware standard *(as_of: 2026-12-22)*
+- [trends/robotics-business](../trends/robotics-business.md) — robot company listings, funding, big-tech entries and trouble: Agility, Zipline, Genesis AI, Foundation, OpenAI, Anthropic, Apple *(as_of: 2026-12-12)*
 - [trends/robot-foundation-models](../trends/robot-foundation-models.md) — models that drive robots, open robot models, chat models as controllers, simulators and robot benchmarks *(as_of: 2026-12-16)*
 - [trends/self-driving](../trends/self-driving.md) — robotaxis, driverless consumer cars, open driver assistance *(as_of: 2026-12-15)*
 - [trends/observed-model-misbehavior](../trends/observed-model-misbehavior.md) — misbehaviour seen in training and use: update-aware reasoning, concealment, sabotage claims *(as_of: 2026-12-16)*

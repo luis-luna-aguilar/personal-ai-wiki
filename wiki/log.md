@@ -982,3 +982,7 @@ grep "^- \[" wiki/log.md | tail -20
 - [2026-12-27] **ingest** | AI-first phones, rings, earbuds and desk computers | 0 pages updated, 1 created
 - [2026-12-27] **lint** | refactor concepts/agent-memory | writing, dreaming and harmful-memory material moved to concepts/agent-memory-writing
 - [2026-12-27] **lint** | refactor concepts/company-brain | production examples moved to concepts/company-brain-implementations
+- [2026-12-27] **ingest** | image and design models (MAI-Image-2.7, Seedream 5.5, P-H3-Image, Juice-1) | 5 pages updated, 0 created
+- [2026-12-27] **ingest** | video, avatar and live-vision releases (I2V board, Viggle Remake, Mischief, Archon, Atmee, AURA, Runway, Span-03) | 4 pages updated, 0 created
+- [2026-12-27] **ingest** | robotics business (listings, raises, big-tech robotics, Foundation, SoftBank-ABB) | 1 page updated, 1 created
+- [2026-12-27] **ingest** | robots in public, showcases, research, defence and jobs | 2 pages updated, 0 created

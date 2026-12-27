@@ -11,7 +11,8 @@ as_of: 2026-12-27
 Navigation map for robots, self-driving and the applied use-case pages. Other moving trends are on the [Trends map](trends-map.md).
 
 ## Physical AI
-- [Physical AI deployment curve](physical-ai-deployment.md) — How far along are robots outside the lab? Figure's Loop, Xiaomi and XPeng factories, Tesla Optimus, China export licences, Microduck, Model Hardware Standard.
+- [Physical AI deployment curve](physical-ai-deployment.md) — How far along are robots outside the lab? Figure's Loop, Xiaomi and XPeng factories, Tesla Optimus, China export licences, Microduck, Model Hardware Standard, Kodiak driverless freight, delivery robots, Ring drone, Neuralink arm, Tau Robotics, Unitree H2-X, AgiBot.
+- [Robotics business](robotics-business.md) — Who is raising, listing or struggling? Agility, Unitree, Zipline, Bedrock, Genesis AI Eno, Foundation, OpenAI and Anthropic robotics, Apple, Samsung, SoftBank-ABB.
 - [Robot foundation models](robot-foundation-models.md) — What drives the robots? π1, Gemini Robotics 2.5, GR00T 2, Praxis-1, TurboVLA, Ora, RoboDojo, RoboQuest, AA-Robotics-Sim, RoboUniverse.
 - [Self-driving](self-driving.md) — Where are robotaxis and driver assistance? Waymo, Tesla Cybercab, openpilot, Alpamayo.
 - [Figure](../robotics/figure.md) — What is Figure claiming? The Loop, Helix 2.5, Figure 04.
