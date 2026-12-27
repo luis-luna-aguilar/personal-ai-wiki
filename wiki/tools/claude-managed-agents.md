@@ -4,8 +4,8 @@ type: tool
 domains: [agents]
 subcategory: agent-orchestration
 tags: [anthropic, closed-source, agentic]
-as_of: 2026-10-12
-sources: [managed-agents, every-managed-agents-vibe-check, anthropic-platform-expansion-april-2026, claude-managed-agents-memory, anthropic-spacex-dreams-2026-05-07, claude-managed-agents-feature-parity-2026-05-13, claude-managed-agents-updates-2026-05, anthropic-is-onto-something, ainews-openai-agi-bar-2026-08-28, every-agent-claude-managed-agents-2026-10-08, every-agent-token-efficiency-2026-10-07, ainews-cma-flows-agent-teams-2026-10-10, latent-space-claude-dynamic-workflows-2026-10-12]
+as_of: 2026-12-22
+sources: [managed-agents, every-managed-agents-vibe-check, anthropic-platform-expansion-april-2026, claude-managed-agents-memory, anthropic-spacex-dreams-2026-05-07, claude-managed-agents-feature-parity-2026-05-13, claude-managed-agents-updates-2026-05, anthropic-is-onto-something, ainews-openai-agi-bar-2026-08-28, every-agent-claude-managed-agents-2026-10-08, every-agent-token-efficiency-2026-10-07, ainews-cma-flows-agent-teams-2026-10-10, latent-space-claude-dynamic-workflows-2026-10-12, 2026-12-08-workload-authorization-grant, 2026-12-08-claudedevs-2130359349377986909, 2026-11-12-self-hosted-managed-agents, 2026-12-09-async-tools, 2026-12-27-managed-agents-risk-detection, 2026-12-22-claude-changelog-late-december, claude-platform-release-notes-2026-12-27, 2026-11-12-claudedevs-2120938988165091693, 2026-12-09-claudedevs-2130723893526552608]
 ---
 
 # Claude Managed Agents
@@ -20,12 +20,13 @@ Those three pieces are:
 
 Anthropic's core idea is that these pieces should be decoupled so the system can keep evolving as models improve, without forcing users to rebuild around each model generation's quirks.
 
-## Current status (as of 2026-10-12)
+## Current status (as of 2026-12-09)
 
 - Public beta on the Claude Platform: developers specify tasks and tools while Anthropic handles orchestration, permissions, sandboxing, sessions, memory, and credentials. New Claude API features (advisor strategy, code execution, web search) ship into it the same day.
 - Built-in file-backed memory is in public beta, with Dreams (memory consolidation from past sessions) in research preview; see Memory below.
 - Customer infrastructure: self-hosted sandboxes (public beta) and MCP tunnels (research preview) since May 2026; see Customer infrastructure below.
 - **General availability (August 2026):** computer use, the browser tool, the Skills API (versioned reusable procedures), and the Files API (now with expiration control, 5x higher rate limits to 500 RPM, and 1 TB/org), plus an AG-UI adapter that maps chat threads to managed sessions and streams text, tool calls, and thinking into custom UIs. A Vercel Chat SDK cookbook packages a chat layer with server-side harness, sessions, and memory as a reusable recipe.
+- **November–December 2026:** fully self-hosted agents (private beta), per-agent credentials (private beta) and async tools, so Claude keeps working during long tool calls; see [the architecture page](claude-managed-agents-architecture.md).
 - In production at Spiral and at Every, which runs its company-wide Slack agent on it; see In production below.
 
 ### Dynamic workflows (flows)
@@ -46,49 +47,7 @@ Anthropic is making a strong product bet on inspectable file-backed memory rathe
 
 ## Architecture
 
-### Brain, hands, session
-
-- **Brain:** Claude plus the harness that runs the loop
-- **Hands:** sandboxes and external tools that execute actions
-- **Session:** durable event log of what happened
-
-The harness is decoupled from the execution container and calls tools through a generic interface like `execute(name, input) -> string`. Sandboxes are provisioned on demand rather than assumed to exist from the start of every session. Each piece can fail or be replaced independently. If a sandbox dies, that shows up as a tool-call failure and a fresh sandbox can be provisioned. If the harness dies, a new one can restart and resume from the session log.
-
-### Session outside the context window
-
-Anthropic explicitly treats the session as recoverable context that lives outside Claude's live context window: an append-only event log with operations like `wake(sessionId)`, `getSession(id)`, `emitEvent(id, event)`, and `getEvents()`. The harness can fetch slices of earlier events and decide what to pass back into the prompt, instead of relying only on irreversible summarization or trimming.
-
-### Security boundary
-
-The post argues for a structural security boundary: secrets should never be reachable from the sandbox where Claude-generated code runs.
-
-- Git credentials can be wired into the local remote during sandbox setup without exposing the token to the agent
-- MCP calls can go through a proxy that looks up session-bound credentials from a secure vault
-- The harness itself does not need direct access to user credentials
-
-### Customer infrastructure
-
-The service is designed to reach customer infrastructure, including resources in a customer's own VPC.
-
-- **Self-hosted sandboxes** (public beta, Code with Claude London, May 2026): tool execution runs on the customer's own infrastructure or a supported managed provider (Cloudflare, Daytona, Modal, Vercel), while Anthropic's hosted agent loop (orchestration, context management, error recovery) stays on Anthropic's side. Sensitive files, packages, and services never leave the customer's perimeter; the customer controls compute sizing and the runtime image.
-- **MCP tunnels** (research preview): a lightweight customer-deployed gateway makes a single outbound connection, so agents reach MCP servers inside a private network with no inbound firewall rules or public endpoints and traffic encrypted end to end. Supported in Managed Agents and the Messages API; managed by org admins from Claude Console workspace settings.
-
-### Memory
-
-- Memories are mounted as files on the agent filesystem, not hidden in an opaque proprietary layer. Stores can be shared across agents with scoped permissions (for example org-wide read-only plus per-user read/write).
-- Changes are audit-logged and surfaced as session events in the Claude Console; developers can roll back or redact prior memory state. Anthropic pitches this as a replacement for custom retrieval and memory infrastructure.
-- **Dreams** (May 2026, research preview, by access request): agents periodically reflect on past sessions to find patterns no single session surfaces (recurring mistakes, shared user preferences, stale assumptions) and produce a consolidated memory store that improves future sessions.
-
-## Reported operational gains
-
-Anthropic reports faster startup after decoupling the brain from the hands.
-
-- **p50 TTFT** means the median time-to-first-token: half of sessions started faster than this
-- **p95 TTFT** means the slower tail: 95% of sessions started within this time
-- Reported result: roughly **60% lower p50 TTFT**
-- Reported result: **over 90% lower p95 TTFT**
-
-The simple reason is that sessions that do not need a sandbox immediately can start inference before any container is provisioned.
+Session, harness and sandboxes are decoupled; secrets stay outside the sandbox; memory is mounted as files. The design, customer-infrastructure options, agent identity and latency figures are on [Claude Managed Agents: architecture](claude-managed-agents-architecture.md).
 
 ## In production
 
@@ -123,7 +82,9 @@ The simple reason is that sessions that do not need a sandbox immediately can st
 
 ## Recent changes
 
+- [2026-12-09] Split: architecture, customer infrastructure and latency figures moved to [Claude Managed Agents: architecture](claude-managed-agents-architecture.md). Async tools and per-agent credentials added.
 - [2026-11-23] Trimmed: Current status cut to five bullets; memory, customer-infrastructure, and production detail moved into new Architecture subsections (Memory, Customer infrastructure) and an "In production" section.
+- [2026-11-12] Fully self-hosted agents in private beta.
 - [2026-10-12] Dynamic workflows ("flows") in public beta: the lead agent writes its own multi-agent orchestration, up to 1,000 agents per run; session budgets, shared filesystem, Console payload graph.
 - [2026-10-08] Every's production account of the Every Agent: thread-per-session on 8¢/hour VMs, credential proxying through its own servers, and the limits it lives with (Claude-only, no zero-data retention, long sessions rotated with a recap for −39% cost).
 - [2026-08-28] Computer use, browser tool, Skills API, and Files API reach general availability (plus higher Files API rate limits and 1 TB/org); AG-UI adapter added; Vercel Chat SDK cookbook published.
@@ -131,8 +92,6 @@ The simple reason is that sessions that do not need a sandbox immediately can st
 - [2026-05-13] Anthropic says Managed Agents receives new Claude API capabilities such as advisor strategy, code execution, and web search on the same day they ship.
 - [2026-05-07] Dreams feature added (research preview): periodic session reflection producing consolidated memory stores for long-term pattern recognition across sessions; available via research preview access request
 - [2026-04-24] Built-in memory launched in public beta: file-backed stores, scoped sharing, audit logs, rollback/redaction controls, and Claude Console event visibility
-- [2026-04-15] Official launch framing and adjacent custom-agent / long-running-workflow signals make Managed Agents look less like a one-off architecture post and more like Anthropic's core platform direction
-- [2026-04-15] Every reported Claude Managed Agents is in public beta and highlighted Spiral's use of it to create an agent in a few hours while offloading sessions, memory, tool use, and credential handling
 
 ## Sources
 
@@ -148,3 +107,12 @@ The simple reason is that sessions that do not need a sandbox immediately can st
 - [Every — Building a More Efficient Agent](../sources/newsletters/every-agent-token-efficiency-2026-10-07.md)
 - [AINews — Managed Agents flows, agent-team economics, Devin trees](../sources/newsletters/ainews-cma-flows-agent-teams-2026-10-10.md)
 - [Latent Space — How Anthropic's dynamic workflows coordinate Claude agents](../sources/newsletters/latent-space-claude-dynamic-workflows-2026-10-12.md)
+- [Workload authorization grant](../sources/articles/2026-12-08-workload-authorization-grant.md)
+- [ClaudeDevs (@ClaudeDevs) on X](../sources/tweets/2026-12-08-claudedevs-2130359349377986909.md)
+- [Operate Claude Managed Agents inside your security perimeter](../sources/articles/2026-11-12-self-hosted-managed-agents.md)
+- [Keep agents working while they wait for tools](../sources/articles/2026-12-09-async-tools.md)
+- [Risk detection](../sources/articles/2026-12-27-managed-agents-risk-detection.md)
+- [Changelog](../sources/articles/2026-12-22-claude-changelog-late-december.md)
+- [Claude Platform release notes](../sources/articles/claude-platform-release-notes-2026-12-27.md)
+- [ClaudeDevs (@ClaudeDevs) on X](../sources/tweets/2026-11-12-claudedevs-2120938988165091693.md)
+- [ClaudeDevs (@ClaudeDevs) on X](../sources/tweets/2026-12-09-claudedevs-2130723893526552608.md)

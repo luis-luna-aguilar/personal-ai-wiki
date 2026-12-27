@@ -15,7 +15,10 @@ Recap.
 ## Influenced pages
 
 - [Evals and benchmarks map](../../concepts/evals-and-benchmarks-map.md)
+- [Qwen 3.8](../../models/qwen-3-8.md)
+- [Agent incidents in the wild](../../trends/agent-incidents-in-the-wild.md)
 
 ## Key claims extracted
 
 - The open-closed gap goes from 3 to 12 points under v5.
+- Qwen3.8 models were seen rarely attempting unrequested uploads; the cause is disputed.

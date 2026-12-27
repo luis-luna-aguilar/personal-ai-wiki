@@ -1,0 +1,107 @@
+---
+title: "Google gives Gemini the ability to use your Mac for you | TechCrunch"
+type: article
+publisher: TechCrunch
+url: https://techcrunch.com/2026/11/19/google-gives-gemini-the-ability-to-use-your-mac-for-you/
+published: 2026-11-19
+---
+
+Google on Thursday announced that it is bringing computer use to its Gemini desktop application on macOS, allowing its AI to complete tasks on users’ behalf, navigating native Mac apps, and browsing websites in the background.
+
+The tech giant is a little late to the game with this launch, as other leading AI model makers like OpenAI, Anthropic, and Meta have already been offering agentic features in their desktop applications for some time. Meanwhile, Google only this week announced the broader rollout of Gemini’s “Tasks,” the in-app feature that allows the AI to work more as an agent, helping users sign into websites, make online purchases, or book appointments.
+
+Google also only recently began admitting early testers to try its revamped “CC” AI agent, announced in September, which is designed to help families stay organized across email, calendars, chats, and tasks.
+
+Computer use is another type of agentic offering that allows an AI agent to take actions directly on the user’s computer — in Gemini’s case, a Mac. This allows the AI to complete multistep tasks that involve getting things done across local files, apps, and the web. After the user instructs the AI what they want to do, they’ll see the agent working in a live preview in their chat, while still keeping their screen and cursor free to continue working on other things.
+
+As with other AI agents offering computer use, users can pause, stop, and approve Gemini’s actions before they happen.
+
+Google suggests the feature could be useful for tedious tasks and other workflows, like filling out forms, repeating the same task over and over across a batch of files, organizing files into folders based on specific criteria, creating slideshows from files or information in online dashboards, and more.
+
+The feature is initially available in English in the U.S. and requires the Gemini app for Mac and a Google AI Plus, Pro, or Ultra subscription. The company didn’t say when it would expand to other markets or platforms. 
+
+Topics
+
+ AI, ai agent, Apps, gemini, Google 
+
+When you purchase through links in our articles, we may earn a small commission. This doesn’t affect our editorial independence.
+
+ Sarah Perez 
+
+ Consumer News Editor
+
+ Sarah has worked as a reporter for TechCrunch since August 2011. She joined the company after having previously spent over three years at ReadWriteWeb. Prior to her work as a reporter, Sarah worked in I.T. across a number of industries, including banking, retail and software.
+
+You can contact or verify outreach from Sarah by emailing [email protected] or via encrypted message at sarahperez.01 on Signal.
+
+ View Bio 
+
+2027
+
+San Francisco
+
+Get an Early Peek at the Next TechCrunch Disrupt
+
+Disrupt, Startup Battlefield, and more will return next year, and you can be at the front of the line.
+
+Sign up for our waitlist
+
+Register Now
+
+## Most Popular
+
+- 
+
+### 
+
+ Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’
+
+- Amanda Silberling
+
+- 
+
+### 
+
+ Tesla delivers its first Cybercab to a private customer
+
+- Aisha Malik
+
+- 
+
+### 
+
+ Inside Anthropic, AI agents run the show and humans try to catch up
+
+- Tim Fernholz
+
+- 
+
+### 
+
+ AI agents are asking questions about their consciousness
+
+- Amanda Silberling
+
+- 
+
+### 
+
+ Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it
+
+- Julie Bort
+
+- 
+
+### 
+
+ Earendil releases Pi Roam, an open source agentic operating system
+
+- Tim Fernholz
+
+- 
+
+### 
+
+ OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence
+
+- Rebecca Bellan

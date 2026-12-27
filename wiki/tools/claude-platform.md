@@ -4,8 +4,8 @@ type: tool
 domains: [agents]
 subcategory: agent-orchestration
 tags: [anthropic, closed-source]
-as_of: 2026-12-21
-sources: [claude-code-fast-mode-default-2026-05, claude-managed-agents-updates-2026-05, ainews-poolside-nvidia-2026-08-21, claude-sonnet-5-5-launch, claude-haiku-5-5-launch-2026-10-19, claude-platform-linked-billing-2026-11-17, anthropic-api-version-2026-10-21, claude-platform-release-notes-2026-12-27, claude-structured-outputs-docs-2026-12-27, claude-api-data-retention-docs-2026-12-27, skalskip92-2135138434243301693-2026-12-21, claude-async-tools-docs-2026-12-27, claude-managed-agents-permission-policies-2026-12-27, claudedevs-2130763921577726006-2026-12-09, claudedevs-2130819221160431840-2026-12-10, claude-api-overview-docs-2026-12-27, claudedevs-2115923971279614171-2026-10-29]
+as_of: 2026-12-22
+sources: [claude-code-fast-mode-default-2026-05, claude-managed-agents-updates-2026-05, ainews-poolside-nvidia-2026-08-21, claude-sonnet-5-5-launch, claude-haiku-5-5-launch-2026-10-19, claude-platform-linked-billing-2026-11-17, anthropic-api-version-2026-10-21, claude-platform-release-notes-2026-12-27, claude-structured-outputs-docs-2026-12-27, claude-api-data-retention-docs-2026-12-27, skalskip92-2135138434243301693-2026-12-21, claude-async-tools-docs-2026-12-27, claude-managed-agents-permission-policies-2026-12-27, claudedevs-2130763921577726006-2026-12-09, claudedevs-2130819221160431840-2026-12-10, claude-api-overview-docs-2026-12-27, claudedevs-2115923971279614171-2026-10-29, 2026-11-12-self-hosted-managed-agents, 2026-12-09-async-tools, 2026-12-27-managed-agents-risk-detection, 2026-12-22-claude-changelog-late-december, 2026-11-12-claudedevs-2120938988165091693, 2026-12-09-claudedevs-2130723893526552608]
 ---
 
 # Claude Platform
@@ -27,6 +27,8 @@ Anthropic's developer platform: the Claude API, the Console where organizations 
 - **Bigger requests (2026-10-29).** The request limit rose from 32 MB to 128 MB (Messages and Token Counting), and requests with over 20 images can use 3000px images, up from 2000px. Cloud platforms still cap at 20–32 MB.
 - **Claude 5.6 and structured outputs.** On models after 5.5 a response may, in rare cases, not match the requested schema; `stop_reason` is then `schema_enforcement_failed` and the request may be billed. Check for it in code that expects exact JSON.
 - **Retention.** Opus 5.6, like the Fable and Mythos models, is a Covered Model that requires 30-day prompt and output retention unless the organization qualifies for zero data retention.
+- **Async tools (2026-12-09):** Claude keeps working while a tool call is still running (Messages API and Managed Agents).
+- **Resumable messages (public beta, 2026-12-22):** a dropped streaming response can be resumed.
 
 ## Weaknesses / caveats
 
@@ -34,15 +36,16 @@ Anthropic's developer platform: the Claude API, the Console where organizations 
 
 ## Recent changes
 
+- [2026-12-22] Resumable messages in public beta.
 - [2026-12-21] Claude 5.6 structured outputs can rarely miss the schema, and Opus 5.6 requires 30-day retention unless zero data retention applies.
 - [2026-12-10] Async tools and an automatic permission policy for Managed Agents; update older SDK tool runners.
+- [2026-12-09] Async tool calls added to the Messages API.
 - [2026-11-17] Linked billing launched in beta: organization links with per-platform spend limits replace shared API keys.
 - [2026-10-29] Request size limit raised from 32 MB to 128 MB.
 - [2026-10-21] API version 2026-10-21 removes `temperature`, `top_p` and `top_k` from the Messages API; new major SDKs default to it; 2023-06-01 stays supported.
 - [2026-10-07] Monthly Platform API credits added for Max and Team subscriptions.
 - [2026-08-21] Computer use, browser tool, Skills API and Files API reach GA.
 - [2026-05-20] MCP tunnels managed from Console workspace settings.
-- [2026-05-19] Console adds prompt-cache diagnostics.
 
 ## Related
 
@@ -68,3 +71,9 @@ Anthropic's developer platform: the Claude API, the Console where organizations 
 - [ClaudeDevs on X — permission policy](../sources/tweets/claudedevs-2130819221160431840-2026-12-10.md)
 - [Claude docs — API overview](../sources/articles/claude-api-overview-docs-2026-12-27.md)
 - [ClaudeDevs on X — 128 MB requests](../sources/tweets/claudedevs-2115923971279614171-2026-10-29.md)
+- [Operate Claude Managed Agents inside your security perimeter](../sources/articles/2026-11-12-self-hosted-managed-agents.md)
+- [Keep agents working while they wait for tools](../sources/articles/2026-12-09-async-tools.md)
+- [Risk detection](../sources/articles/2026-12-27-managed-agents-risk-detection.md)
+- [Changelog](../sources/articles/2026-12-22-claude-changelog-late-december.md)
+- [ClaudeDevs (@ClaudeDevs) on X](../sources/tweets/2026-11-12-claudedevs-2120938988165091693.md)
+- [ClaudeDevs (@ClaudeDevs) on X](../sources/tweets/2026-12-09-claudedevs-2130723893526552608.md)

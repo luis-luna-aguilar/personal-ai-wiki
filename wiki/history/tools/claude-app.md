@@ -3,3 +3,8 @@
 ## Archived from current page on 2026-05-19
 
 - [2026-04-21] Live Artifacts shipped for connected dashboards, trackers, and reports
+
+## Archived from current page on 2026-12-27
+
+- [2026-04-21] Added late-March framing: Cowork is positioned as a VM-backed, local-first delegated desktop workflow, not only an April artifact surface
+- [2026-02-25] Cowork added scheduled tasks, making recurring delegated work first-class before the later Dispatch / Channels / Live Artifacts expansion

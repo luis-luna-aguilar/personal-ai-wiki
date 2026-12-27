@@ -26,3 +26,7 @@ Older recent-change entries spilled from [Devin](../../tools/devin.md).
 ## Archived from current page on 2026-12-27
 
 - [2026-09-10] SWE-2 replaces SWE-1.7 as Cognition's model: post-trained from Kimi K3, 50.0% FrontierCode 1.1 Main within a point of Fable 5.1 at 64% lower cost.
+
+## Archived from current page on 2026-12-27
+
+- [2026-09-11] Fusion reaches Devin Desktop and CLI; with SWE-2 as sidekick it cuts cost 11–46% across five benchmarks; Cognition argues for pricing per task, not per token.

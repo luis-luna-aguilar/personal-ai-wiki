@@ -22,10 +22,10 @@ Foundation models. One page per model family or generation.
 - [models/gpt-6-2-sol](../models/gpt-6-2-sol.md) — OpenAI's current mid-price model; supersedes GPT-6.1 Sol at the same $2/$10; within 0.5 points of GPT-6.2 Astra on FrontierCode 2.0 at about a fifth of the cost (OpenAI); Ultrafast now on Pro 200; Every: four of five raters gave it red *(as_of: 2026-11-23)*
 - [models/grok-4-7](../models/grok-4-7.md) — xAI/SpaceXAI; supersedes Grok 4.6 at the same price and speed; AA Coding Agent Index 56, Vals Index down 5 points; split practitioner verdict *(as_of: 2026-09-24)*
 - [models/mai-thinking-1](../models/mai-thinking-1.md) — Microsoft's first frontier-class reasoning model; 35B active / 1T MoE; trained from scratch; 97% AIME 2025 and 53% SWE-Bench Pro *(as_of: 2026-12-12)*
-- [models/muse-spark](../models/muse-spark.md) — Meta multimodal model family; Muse Image/Video add agentic planning, tool use, code execution, and self-refinement before rendering; Muse Spark 1.1 is Meta's first paid model; Spark 1.3 is current, now Meta's mid tier below Muse Wonder; open weights shipped as Muse Spark Open (816B/42B, AA 39) *(as_of: 2026-10-17)*
+- [models/muse-spark](../models/muse-spark.md) — Meta multimodal model family; Muse Image/Video add agentic planning, tool use, code execution, and self-refinement before rendering; Muse Spark 1.1 is Meta's first paid model; Spark 1.3 is current, now Meta's mid tier below Muse Wonder; open weights shipped as Muse Spark Open (816B/42B, AA 39) *(as_of: 2026-11-09)*
 - [models/muse-wonder](../models/muse-wonder.md) — Meta's second model family (Wonder, Wonder Full); AA Intelligence Index 56 (Full), Coding Agents Index 68 in Muse Code; Full is Muse Code-only with no token price *(as_of: 2026-10-20)*
 - [models/qwen-3-7](../models/qwen-3-7.md) — Alibaba Qwen 3.7 preview; #13 Arena text overall, #7 Math; first Alibaba model in top-15 overall *(as_of: 2026-05-23)*
-- [models/qwen-3-8](../models/qwen-3-8.md) — Alibaba's flagship; Qwen3.8-Max ships in full at 2.4T/~95B active; #4 Frontend Code Arena; open weights promised for Max + 27B sibling; license reportedly restricts US/EU/UK/Korea *(as_of: 2026-09-01)*
+- [models/qwen-3-8](../models/qwen-3-8.md) — Alibaba's flagship; Qwen3.8-Max ships in full at 2.4T/~95B active; #4 Frontend Code Arena; open weights promised for Max + 27B sibling; license reportedly restricts US/EU/UK/Korea *(as_of: 2026-11-16)*
 - [models/claude-opus-5-6](../models/claude-opus-5-6.md) — Anthropic flagship (2026-12-21), replaces Opus 5.5 at $4/$20; #1 AA Intelligence Index; low effort beats 5.5 max; 30-day retention, research reroutes *(as_of: 2026-12-23)*
 - [models/claude-sonnet-5-6](../models/claude-sonnet-5-6.md) — Anthropic middle tier, replaces Sonnet 5.5 at $2/$10; preserved thinking on all accounts *(as_of: 2026-12-21)*
 - [models/gpt-6-3-astra](../models/gpt-6-3-astra.md) — OpenAI flagship, replaces 6.2 Astra; native audio/video, persistent mode, Respecting Warnings regression *(as_of: 2026-12-15)*
@@ -78,13 +78,13 @@ Foundation models. One page per model family or generation.
 
 - [models/claude-haiku-5-5](../models/claude-haiku-5-5.md) — Anthropic's cheapest/fastest small model (launched 2026-10-07); ~75% cheaper per token than Haiku 4.5 but heavy token use per task; AA Intelligence Index 43, ahead of GPT-6 Luna; for subagent, compaction and high-volume work *(as_of: 2026-10-10)*
 - [models/gpt-6-1-terra](../models/gpt-6-1-terra.md) — OpenAI's fast, low-cost tier between GPT-6.2 Sol and GPT-6 Luna (2026-10-26); $1/$5, half GPT-5.6 Terra's price; pitched for computer use and writing; 50.3% Terminal-Bench 4.0 per OpenAI; Every skipped a Vibe Check *(as_of: 2026-10-29)*
-- [models/gpt-6-luna](../models/gpt-6-luna.md) — OpenAI's cheapest GPT-6 tier (launched 2026-09-22); $0.10/$0.50, about half GPT-5.6 Luna's price; powers the Decisions API; matched on price by Claude Haiku 5.5 *(as_of: 2026-10-08)*
+- [models/gpt-6-luna](../models/gpt-6-luna.md) — OpenAI's cheapest GPT-6 tier (launched 2026-09-22); $0.10/$0.50, about half GPT-5.6 Luna's price; powers the Decisions API; matched on price by Claude Haiku 5.5 *(as_of: 2026-11-16)*
 - [models/muse-ember](../models/muse-ember.md) — Meta cheap, fast tool-calling and routing model; 1.1 at $0.07/$0.35 *(as_of: 2026-12-12)*
 - [models/liquid-lfm3](../models/liquid-lfm3.md) — six ~2B on-device models for phones and browsers *(as_of: 2026-10-27)*
 
 ### Utility model
 
-- [models/mai-transcribe-voice](../models/mai-transcribe-voice.md) — Microsoft AI's audio model families, separate from MAI-Thinking-1: MAI-Transcribe-2-Streaming (#1 AA streaming STT accuracy, ~100ms partials, 60 langs) and MAI-Voice-2.1 / 2.1-Flash TTS (23 langs, cross-language cloned voices) *(as_of: 2026-10-01)*
+- [models/mai-transcribe-voice](../models/mai-transcribe-voice.md) — Microsoft AI's audio model families, separate from MAI-Thinking-1: MAI-Transcribe-2-Streaming (#1 AA streaming STT accuracy, ~100ms partials, 60 langs) and MAI-Voice-2.1 / 2.1-Flash TTS (23 langs, cross-language cloned voices) *(as_of: 2026-12-04)*
 - [models/openai-privacy-filter](../models/openai-privacy-filter.md) — OpenAI open-weight MoE for on-device PII detection and redaction; 1.5B-total / 50M-active; Apache 2.0 *(as_of: 2026-10-19)*
 
 ### other subcategories

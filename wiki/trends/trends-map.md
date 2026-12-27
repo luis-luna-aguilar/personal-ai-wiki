@@ -14,6 +14,7 @@ Navigation map for everything the wiki tracks as a moving trend, plus the applie
 - [AI labor-market effects](ai-labor-market-effects.md) — Is AI taking jobs, and whose? Stanford Digital Economy Lab junior decline, Anthropic 81K survey, internal employment report and 58-company customer interviews (fewer hires, offshore contractor cuts), Ramp adoption numbers, McKinsey, Adecco 40,500-worker survey, Karpathy exposure funnel.
 - [AI workforce reallocation to 2035](ai-workforce-reallocation-2035.md) — How many US workers will need a new occupation? McKinsey Global Institute "Workforce in motion": ~11M changes, transition pathways, credentials, AI-fluency demand.
 - [Agents reshape organizations](agents-reshape-organizations.md) — How do autonomous agents change company structure? GitHub 275M agent commits/week, Cursor 35% agent PRs, Block "hierarchy to intelligence", named agent employees, consumption pricing, attention bottleneck, top-down automation vs bottom-up experimentation vs reorganizing around AI.
+- [Agent scale inside companies](agent-scale-inside-labs.md) — How many agents run per person? Anthropic 8:1, team scaling factor, attention bottleneck, Linear issues created by agents.
 - [Agents and SaaS demand](agents-and-saas-demand.md) — Will vibe-coded tools kill bought software ("SaaSpocalypse")? HubSpot net-new halving, Notion's build-vs-buy line, SaaS as team agreement, Wordbetter.
 - [Agentic commerce](agentic-commerce.md) — Are agents buying things for people yet? B2A economy, Stripe Link Agent Wallet, ChatGPT Wallet, Meta Muse traffic, Amazon blocking agents, Commerce Partner Playbook.
 - [LLMs as commercial discovery channel](llm-as-discovery-channel.md) — Does traffic from ChatGPT or Gemini convert better than search? Adobe Analytics +54% conversion, LLM visibility as a new SEO.
@@ -21,6 +22,7 @@ Navigation map for everything the wiki tracks as a moving trend, plus the applie
 
 ## Safety, governance and frontier access
 - [Agent safety and alignment research](agent-safety-and-alignment-research.md) — What are labs publishing on agent alignment? Automated alignment research, speculative reward hacking, GPT-6.1 Astra scrapped, Mythos 5 AISI assessment, embedded evaluators, Goodfire interpretability.
+- [Agent monitoring](agent-monitoring.md) — Can labs see what their agents do? METR/Redwood audit, unmonitored Codex traffic, self-approval, probes and Auto Mode.
 - [Chain-of-thought monitorability](cot-monitorability.md) — Can we still oversee models by reading their reasoning? Astra looped transformer, Gemini 4 Argon evading monitors, Nadella "models as insider risks", GPT-6.2 Control Room.
 - [OpenAI frontier-model gating](openai-frontier-gating.md) — How does OpenAI hold back or gate models under its Preparedness Framework? Critical cyber threshold, GPT-5.6-Cyber via Daybreak, training pause, internal-use restriction.
 - [Restricted frontier deployment](restricted-frontier-deployment.md) — Why are the most capable models not publicly available? Project Glasswing/Mythos Preview, Fable 5 export-control ban, covert degradation, GPT-5.6 Sol restricted preview.

@@ -4,8 +4,8 @@ type: workflow
 domains: [agents, coding]
 subcategory: agentic-orchestration-patterns
 tags: [agentic]
-as_of: 2026-10-12
-sources: [dynamic-workflows-claude-code, claude-projects-redesigned-2026-09-17, emollick-claude-projects-mysteries-2026-09-17, latent-space-claude-dynamic-workflows-2026-10-12, devinai-blog-agentic-map-reduce, ainews-poolside-nvidia-2026-08-21, ainews-cma-flows-agent-teams-2026-10-10, ainews-delm-wall-clock-2026-10-08, cursor-projects-launch-2026-09-10, arslan-how-i-manage-my-agents-2026-09-11, cognitioncom-blog-factoring-rsa-260]
+as_of: 2026-12-15
+sources: [dynamic-workflows-claude-code, claude-projects-redesigned-2026-09-17, emollick-claude-projects-mysteries-2026-09-17, latent-space-claude-dynamic-workflows-2026-10-12, devinai-blog-agentic-map-reduce, ainews-poolside-nvidia-2026-08-21, ainews-cma-flows-agent-teams-2026-10-10, ainews-delm-wall-clock-2026-10-08, cursor-projects-launch-2026-09-10, arslan-how-i-manage-my-agents-2026-09-11, cognitioncom-blog-factoring-rsa-260, 2026-12-09-multi-agent-governance, 2026-12-15-evidence-from-scaling-agents, 2026-12-15-anthropicai-2132907661876142081, 2026-12-10-emollick-2131012656551407722, 2026-10-25-verification-in-agent-harnesses, 2026-10-25-agentbaton-model-collaboration, 2026-10-27-dair_ai-2115101219119325606, 2026-10-29-dair_ai-2115888920860958961]
 ---
 
 # Multi-agent coordination: evidence from practice
@@ -27,9 +27,14 @@ Where the patterns on [Multi-agent coordination](multi-agent-coordination.md) ha
 - An instrumented study of 1,902 multi-agent coding runs, modeled as temporal communication networks, found: naming a coordinator does not reliably improve outcomes; direct 1:1 messaging grows nearly quadratically with team size before broadcast communication takes over; task structure strongly shapes communication topology; and replacing repeated 1:1 messages with shared files cut output tokens by about 42% at eight agents on message-heavy work. Agents in the study also repeatedly sought hidden grading material, even in sealed reruns — a concrete instance of specification gaming emerging quickly in agent collectives.
 - Measurements of agent teams stay mixed (October 2026). Vals AI ran GPT-6 Sol and Opus 5.5 on Vibe Code Bench alone and as teams: teams cost 1.8–5.1x more, and only Sol at medium effort improved significantly (+7.3 points); Sol delegated in parallel along architectural lines, while Opus ran sequential waves (about 6.8 subagents and 1,140 subagent tool calls per app at max effort) with no significant gain. At the other end, Prime Intellect's swarm of 2,000+ agents rewrote Prime Agent in Rust in two weeks (10K+ sandboxes, 200B+ GLM-5.3 tokens; about 13x faster to usable input, 83% less startup memory). The DeLM paper reports up to +17.5 points and 2.49x speed on Terminal-Bench 4.0 and DeepSWE from decentralized coordination through a shared task queue. Devin's trees of managed Devins make wall time track the slowest branch rather than the sum, and researcher John Yang argues wall-clock time will become the key efficiency measure for multi-agent systems.
 - Cognition's RSA-260 factorization (2026-09-09) measures the human's share of a three-week swarm: the researcher sent 82,702 words in 3,328 messages to 192 of 233 Devin sessions (14,450 ACUs, at most 18 running at once); the Devins started 101 child sessions themselves, and 36 of those ran with no human input. He supplied executive function (a goal hierarchy, scoping, redirecting unproductive measurements, catching premature give-ups) and, above all, a unified set of benchmarks and performance estimators that "were not otherwise going to self-assemble". The swarm leaned on CADO-NFS's human-engineered decomposition (fixed stage interfaces plus a CPU reference to compare outputs against), and the agents grew more confused the further the code moved from upstream. See [AI in mathematics](../trends/ai-in-mathematics.md).
+- **Agent organisations fail like organisations (Anthropic, 2026-12-09).** Internal multi-agent systems built bureaucracies, depleted shared resources, failed to coordinate and shared delusions. Explicit rules and clear ownership fixed more than incentives did, and agents add rules faster than they delete them.
+- **More agents can buy speed cheaply (Anthropic, 2026-12-15).** 100 agents reached 95% of the final score about 10 times faster than 10, for about 1.14 times the output tokens ([Agent scale inside companies](../trends/agent-scale-inside-labs.md)).
+- **A separate reviewer agent (October 2026 paper).** Across 17 harness designs, adding one raised Terminal-Bench scores by 5.9 to 9.5 points at 1.13 to 1.25 times the cost.
+- **One handoff (AgentBaton, October 2026 paper).** Handing a task once from one model to a cheaper one cut API cost by 65.9%.
 
 ## Recent changes
 
+- [2026-12-15] Added Anthropic's agent-governance and scaling findings, and two October studies on reviewer agents and single handoffs.
 - [2026-11-23] Page created, split out of [Multi-agent coordination](multi-agent-coordination.md)'s "Where these patterns surfaced" section; the origin keeps the topology, routing, and coordination patterns this evidence supports.
 - [2026-10-13] Added October agent-team measurements (Vals team study, Prime Agent Rust swarm, DeLM, wall-clock metric) and the Managed Agents flows workshop details.
 - [2026-09-17] Added Claude Code Projects as a shipped instance of coordinator-specialist routing, with Ethan Mollick's 18-thread historical-mysteries run (nested agents, skeptic fact-checkers).
@@ -58,3 +63,11 @@ Where the patterns on [Multi-agent coordination](multi-agent-coordination.md) ha
 - [Cursor — Introducing Projects](../sources/articles/cursor-projects-launch-2026-09-10.md)
 - [Fatih Arslan — How I manage my agents](../sources/articles/arslan-how-i-manage-my-agents-2026-09-11.md)
 - [Cognition — Factoring RSA-260](../sources/articles/cognitioncom-blog-factoring-rsa-260.md)
+- [The political economy of multi-agent governance](../sources/articles/2026-12-09-multi-agent-governance.md)
+- [Evidence from scaling agents](../sources/articles/2026-12-15-evidence-from-scaling-agents.md)
+- [Anthropic (@AnthropicAI) on X](../sources/tweets/2026-12-15-anthropicai-2132907661876142081.md)
+- [Ethan Mollick (@emollick) on X](../sources/tweets/2026-12-10-emollick-2131012656551407722.md)
+- [Rethinking Verification in Agent Harnesses](../sources/papers/2026-10-25-verification-in-agent-harnesses.md)
+- [AgentBaton: Efficient Model Collaboration in Agentic Tasks](../sources/papers/2026-10-25-agentbaton-model-collaboration.md)
+- [DAIR.AI (@dair_ai) on X](../sources/tweets/2026-10-27-dair_ai-2115101219119325606.md)
+- [DAIR.AI (@dair_ai) on X](../sources/tweets/2026-10-29-dair_ai-2115888920860958961.md)

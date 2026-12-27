@@ -12,3 +12,7 @@
 ## Archived from current page on 2026-12-27
 
 - [2026-10-21] PHP2Shell: two PHP-engine flaws with pre-auth RCE on major CMSs, found independently via GPT-5.6 Sol (Calif, Patch the Planet) and Gemini 4 Argon (Wiz), disclosed after two months of OpenAI-coordinated remediation; Daybreak for Frontline Defenders ($1B subsidy) added to trusted access.
+
+## Archived from current page on 2026-12-27
+
+- [2026-10-22] Anthropic and Theorem used Claude to formally verify 239 OSS-Fuzz entry points across 123 libraries (no crash on any input up to 64 MB, RISC-V builds), finding bugs fuzzers miss; one-line pointer under AI-assisted vulnerability detection, detail on the new [AI formal verification](../../trends/ai-formal-verification.md) page.

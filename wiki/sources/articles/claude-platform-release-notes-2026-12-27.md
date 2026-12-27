@@ -15,7 +15,10 @@ Release notes for the Claude API, including Opus 5.6, Sonnet 5.6 and structured-
 ## Influenced pages
 
 - [Claude Platform](../../tools/claude-platform.md)
+- [Claude Managed Agents](../../tools/claude-managed-agents.md)
+- [Claude Managed Agents: architecture](../../tools/claude-managed-agents-architecture.md)
 
 ## Key claims extracted
 
 - Release notes for the Claude API, including Opus 5.6, Sonnet 5.6 and structured-output behaviour.
+- Fully self-hosted Claude Managed Agents in private beta; async tools; resumable messages (public beta, 2026-12-22).

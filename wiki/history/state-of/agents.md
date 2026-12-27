@@ -101,3 +101,8 @@
 
 - [2026-10-09] Added [Harness²](../../tools/harness2.md) to Agent frameworks: Google's open-source recursive harnessing framework, frozen weights, up to +11.5 points on WorkBuddy-Bench.
 - [2026-10-12] Claude Managed Agents dynamic workflows ("flows") enter public beta: the lead agent writes its own orchestration program, up to 1,000 subagents per run; Devin shipped the same pattern as Dynamic Workflows a day later.
+
+## Archived from current page on 2026-12-27
+
+- [2026-10-21] Added [Claude Duet](../../tools/claude-duet.md) to Agent orchestration: Anthropic's always-on personal agent (research preview on Opus 5.5), joining ChatGPT dots, Grok Bot and Meta Muse.
+- [2026-10-19] Added [Helix Foundry](../../tools/helix-foundry.md) to Knowledge platforms: HelixDB's local-first data workspace that joins a company's data sources into one graph and answers with SQL cited to versioned snapshots.

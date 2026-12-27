@@ -4,8 +4,8 @@ type: workflow
 domains: [agents, coding]
 subcategory: agentic-orchestration-patterns
 tags: [agentic]
-as_of: 2026-11-25
-sources: [loopcraft-june-2026, aiewf-loops-debate-2026-07-03, claude-code-getting-started-with-loops-2026-06-30, what-the-hell-is-a-loop-anyway, andy-matuschak-agent-loop-tempo-2026-07, every-compound-engineering-upgrade-2026-05, aiewf-2026-five-trends-latentspace, claude-fold-subagents-single-loop-2026-10, anthropic-messages-api-rust-migration-2026-11-25]
+as_of: 2026-12-11
+sources: [loopcraft-june-2026, aiewf-loops-debate-2026-07-03, claude-code-getting-started-with-loops-2026-06-30, what-the-hell-is-a-loop-anyway, andy-matuschak-agent-loop-tempo-2026-07, every-compound-engineering-upgrade-2026-05, aiewf-2026-five-trends-latentspace, claude-fold-subagents-single-loop-2026-10, anthropic-messages-api-rust-migration-2026-11-25, 2026-12-08-unhobbling-agent-harnesses, 2026-11-13-building-always-on-agents, 2026-12-10-ship-the-experience-not-the-org-chart, 2026-12-08-claudedevs-2130377920824877172, 2026-12-11-sierraplatform-2131275065513984188]
 ---
 
 # Agent loop design
@@ -53,6 +53,12 @@ The target design:
 
 Migrate one subagent at a time, starting with the most-used, tightly coupled pairs, by turning its prompt into a skill and its API calls into tools. Compare which tasks flipped, not only the score, and run each task more than once: in Anthropic's sample support agent, one fold broke a working process in only one run of two. Keep a subagent only for measured context bloat, parallel throwaway contexts, or tool-selection conflicts, and split by context, not by problem type. Anthropic ships a migration kit, the `/claude-api build-eval`, `prompt-audit` (flags rules written for older models), `hillclimb` and `cost-optimize` skills, and `/skill-doctor` (cost and usage per skill).
 
+## Always-on agents and harness habits
+
+- **Always-on agents need more than a loop.** Anthropic's guide (2026-11-13) builds them from an event inbox, timers, memory, permissions and an outbox for actions.
+- **Unhobble the harness.** Anthropic published harness anti-patterns, with a skill that checks for them (2026-12-08): scaffolding written for weaker models can hold newer ones back.
+- **One briefed agent over a sub-agent per department.** Sierra argues for a single agent that loads each department's rules and tools when needed, rather than sub-agents mirroring the org chart (vendor view, 2026-12-10).
+
 ## Where these patterns surfaced
 
 - Satya Nadella's June 2026 X essay (60M views) frames the loop as the primary product: build a learning loop where human capital and token capital compound, not just pick the best model.
@@ -62,6 +68,7 @@ Migrate one subagent at a time, starting with the most-used, tightly coupled pai
 
 ## Recent changes
 
+- [2026-12-10] Added always-on agent building blocks, harness anti-patterns and Sierra's single-agent argument.
 - [2026-11-25] Added "verification loops at three speeds" from Anthropic's Messages API Rust migration: a sandboxed inner loop, an outer production check, a memory loop, and human review at the seam.
 - [2026-10-24] Added "Folding subagents into one loop": Anthropic Applied AI's single-agent-with-skills design, the 30–50 tool ceiling with tool search, and one-at-a-time migration with flipped-task diffs.
 - [2026-10-19] Merged the Claude Code loop-taxonomy table (trigger, stop condition, primitive, best fit per loop type) and Anthropic's loop and code-quality guidance from [Claude Code](../tools/claude-code.md); folded the duplicate "where surfaced" bullet into it.
@@ -90,3 +97,8 @@ Migrate one subagent at a time, starting with the most-used, tightly coupled pai
 - [5 Trends That Defined AI Engineering at World's Fair 2026 — Latent Space](../sources/newsletters/aiewf-2026-five-trends-latentspace.md)
 - [Claude — Building agents: When to fold subagents into your main agent loop](../sources/articles/claude-fold-subagents-single-loop-2026-10.md)
 - [Anthropic — Migrating our Messages API to Rust](../sources/articles/anthropic-messages-api-rust-migration-2026-11-25.md)
+- [Unhobbling agent harnesses / claude.dev Blog](../sources/articles/2026-12-08-unhobbling-agent-harnesses.md)
+- [Building always-on agents: agentic AI architecture](../sources/articles/2026-11-13-building-always-on-agents.md)
+- [Ship the experience not the org chart](../sources/articles/2026-12-10-ship-the-experience-not-the-org-chart.md)
+- [ClaudeDevs (@ClaudeDevs) on X](../sources/tweets/2026-12-08-claudedevs-2130377920824877172.md)
+- [Sierra (@SierraPlatform) on X](../sources/tweets/2026-12-11-sierraplatform-2131275065513984188.md)

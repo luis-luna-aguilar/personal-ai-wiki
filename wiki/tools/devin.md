@@ -5,14 +5,14 @@ domains: [coding, agents, cybersecurity]
 subcategory: terminal-coding-agent
 tags: [cognition]
 as_of: 2026-12-17
-sources: [devin-auto-triage-2026-05, the-code-devin-security-2026-07-02, ainews-not-much-happened-2026-07-02, devinai-blog-agentic-map-reduce, cognitioncom-blog-devin-fusion, cognitioncom-blog-ai-productivity, the-code-spacexai-drops-grok-45-2026-07-09, ainews-devin-fusion-router-moat-2026-07-14, cognition-devin-outposts-2026-07-21, devinai-blog-introducing-devin-oncall, cognition-agent-memory-repo-2026-10, ainews-devin-dreaming-2026-10-06, devin-cloud-in-your-terminal-2026-09-21, ainews-cma-flows-agent-teams-2026-10-10, devin-dynamic-workflows-docs-2026-10, devinai-bots, cognitioncom-blog-factoring-rsa-260, cognition-swe-2-2026-09-10, cognition-local-fusion-2026-09-11, cognition-aws-sca-2026-09-15, cognition-code-scans-2026-09-16, cognition-swe-2-1, devin-neon-vs-opus-2026-12-17]
+sources: [devin-auto-triage-2026-05, the-code-devin-security-2026-07-02, ainews-not-much-happened-2026-07-02, devinai-blog-agentic-map-reduce, cognitioncom-blog-devin-fusion, cognitioncom-blog-ai-productivity, the-code-spacexai-drops-grok-45-2026-07-09, ainews-devin-fusion-router-moat-2026-07-14, cognition-devin-outposts-2026-07-21, devinai-blog-introducing-devin-oncall, cognition-agent-memory-repo-2026-10, ainews-devin-dreaming-2026-10-06, devin-cloud-in-your-terminal-2026-09-21, ainews-cma-flows-agent-teams-2026-10-10, devin-dynamic-workflows-docs-2026-10, devinai-bots, cognitioncom-blog-factoring-rsa-260, cognition-swe-2-2026-09-10, cognition-local-fusion-2026-09-11, cognition-aws-sca-2026-09-15, cognition-code-scans-2026-09-16, cognition-swe-2-1, devin-neon-vs-opus-2026-12-17, 2026-12-27-factory-workstreams-docs, 2026-12-14-devin-outcomes-and-budgets, 2026-12-27-devin-outcomes-docs, 2026-12-27-factory-workstreams-product, 2026-12-14-cognition-2132539722706956389, 2026-12-15-factory-2132899014794490058, 2026-12-16-thecode-p-factory-drops-always-on-agent-teams]
 ---
 
 # Devin
 
 Cognition's autonomous coding agent, initially positioned as one of the first "fully autonomous software engineer" agents. Now expanding into persistent operational roles: [Devin Oncall](devin-oncall.md) (generally available October 2026) investigates and mitigates production alerts and incidents, succeeding Auto-Triage (May 2026), Cognition's first always-on deployment; [Devin Bots](devin-bots.md) (November 2026) run teams of Devins as persistent AI teammates. Cognition valued at $25B (May 2026).
 
-## Current status (as of 2026-11-23)
+## Current status (as of 2026-12-14)
 
 ### Devin Bots
 
@@ -22,14 +22,13 @@ Cognition's autonomous coding agent, initially positioned as one of the first "f
 
 - **Devin Oncall (GA, October 2026):** investigates alerts and bug reports, diagnoses production incidents and mitigates them through Responders (successor to Auto-Triage) and Incidents, with a separate review agent; 100% end-to-end on SREGym-Lite. Details on its own page, [Devin Oncall](devin-oncall.md).
 
-### Security Swarm, Code Scans and Agentic MapReduce
+### Outcomes
 
-- **Security Swarm:** parallel agents fan out across a codebase for vulnerability discovery, validation, patching, and PR generation
-- Security Swarm aggregates findings, reproduces each issue in a sandbox, validates exploitability, then writes a patch for review
-- **Agentic MapReduce (the architecture behind Security Swarm):** a Plan agent studies the repo and authors deterministic "selectors" (Tree-sitter queries, symbol/type queries, import-graph traversals, lexical patterns); the selectors run over every file with no model in the loop (Shard), producing a bounded, inspectable work queue instead of an open-ended search; one fresh Devin session per batch investigates its shard in parallel (Map); a Reducer session dedupes findings and composes cross-shard attack chains, e.g. an unauthenticated ID leak plus an ID-gated RCE becoming one P0 (Reduce); a final Verify stage reproduces each serious finding in a sandboxed session against a running build and marks it Confirmed, False Positive, or Inconclusive
-- Benchmarked against a CVE-pinned ground-truth set (GitHub Advisory Database, each pinned to the commit before its fix, dozens of cases across 12+ languages and vulnerability classes): Security Swarm reports **72% recall**, ahead of other scanners tested in the same eval, at a fraction of their cost
-- Cognition claims the system finds more verified vulnerabilities at 30% lower cost than rivals; treat both this and the 72% recall figure as vendor-reported until independently verified, though the CVE-pinned methodology is more rigorous than a bare cost claim
-- **Code Scans (2026-09-16, `/scan`):** the same Agentic MapReduce engine pointed at any stated goal, not only security: slow paths and N+1 queries, untested flows, dead code and stale feature flags, WCAG accessibility, or a team's own coding standards. Devin helps scope what counts as a finding, reports, and opens the PRs. On the Dioxus repo it cut debug build time from 58.6s to 21.0s (64%) across 22 crates.
+- **Devin Outcomes (2026-12-14):** give Devin a metric, a baseline and a budget and let it work toward the number over days. Cognition reports $7.8M a year in cloud savings and CI time cut from 13 minutes to 4 on its own uses (vendor figures).
+
+### Security
+
+Security Swarm, Code Scans and Devin Red Teaming are on [Devin security](devin-security.md).
 
 ### Fusion, productivity measurement, and models
 
@@ -69,20 +68,19 @@ Since December 2026 much of Devin's work runs on [Gemini 4 Neon](../models/gemin
 
 Devin's parent/child structure, which [Devin Oncall](devin-oncall.md) applies to production alerts, extends into enterprise security work through Security Swarm, and Cognition has now named and documented the underlying pattern as [Agentic MapReduce](../workflows/multi-agent-coordination.md): deterministic selection guarantees whole-repo coverage, parallel bounded workers keep cost proportional to relevant code rather than repo size, and a reasoning Reduce step connects findings that isolated workers couldn't see on their own. Devin Fusion applies a different multi-model idea — [sidekick harnesses](../workflows/multi-agent-coordination.md), contrasted with the [Advisor strategy](../workflows/advisor-strategy.md) pattern by keeping both models' contexts persistently cached instead of paying a cache-miss cost per escalation. The productivity estimator is a production instance of [dollar/hours-denominated agent evals](../concepts/economic-agent-evals.md).
 
-**SWE-2.1 (2026-11-24)** also gained in security: 80 on ExploitBench, against Claude Opus 5.5 at 91 and GPT-6.2 Sol at 100 (Cognition).
 
 ## Recent changes
 
 - [2026-12-17] Much of Devin’s work moved from Opus to Gemini 4 Neon after a live test.
+- [2026-12-14] Devin Outcomes added (metric, baseline, budget).
+- [2026-12-07] Split: security products moved to [Devin security](devin-security.md), which adds Devin Red Teaming.
 - [2026-11-24] Devin Oncall (Responders, Incidents, review agent, context layers, SREGym-Lite and customer results) split out to its own page, [Devin Oncall](devin-oncall.md).
 - [2026-11-24] SWE-2.1: ExploitBench 80.
 - [2026-11-23] [Devin Bots](devin-bots.md) launched: persistent AI teammates that split a goal across parallel Devin sessions on separate VMs, reachable by text, Slack or phone; own page.
 - [2026-10-13] Devin Dynamic Workflows: deterministic Python orchestration of Devin sessions with record-and-replay resume; Devins can also spawn trees of managed Devins.
 - [2026-10-06] Devin Dreaming (overnight memory prune-and-link) launched; storage format open-sourced as Agent Memory Repo.
 - [2026-09-21] Devin Cloud in the terminal: `devin --cloud`, two-way `/handoff` between the local CLI and a cloud VM, `/open web|desktop`, `--resume`, and `devin ssh` into the agent's VM.
-- [2026-09-16] Code Scans (`/scan`): Agentic MapReduce audits toward any goal (performance, dead code, accessibility, team standards); Dioxus debug build 58.6s → 21.0s. Devin also runs cloud VMs on macOS and Windows as well as Linux.
 - [2026-09-15] AWS Strategic Collaboration Agreement: Devin on AWS Marketplace and deployable single-tenant in a customer-chosen region inside a dedicated VPC.
-- [2026-09-11] Fusion reaches Devin Desktop and CLI; with SWE-2 as sidekick it cuts cost 11–46% across five benchmarks; Cognition argues for pricing per task, not per token.
 
 ## Sources
 
@@ -109,3 +107,10 @@ Devin's parent/child structure, which [Devin Oncall](devin-oncall.md) applies to
 - [Cognition — Introducing Code Scans (X thread)](../sources/tweets/cognition-code-scans-2026-09-16.md)
 - [Cognition — Introducing SWE-2.1](../sources/articles/cognition-swe-2-1.md)
 - [Devin — Neon vs Opus in a live test](../sources/articles/devin-neon-vs-opus-2026-12-17.md)
+- [Workstreams](../sources/articles/2026-12-27-factory-workstreams-docs.md)
+- [Outcomes and Budgets | Devin](../sources/articles/2026-12-14-devin-outcomes-and-budgets.md)
+- [Devin Outcomes - Devin Docs](../sources/articles/2026-12-27-devin-outcomes-docs.md)
+- [Factory workstreams product](../sources/articles/2026-12-27-factory-workstreams-product.md)
+- [Cognition (@cognition) on X](../sources/tweets/2026-12-14-cognition-2132539722706956389.md)
+- [Factory (@factory) on X](../sources/tweets/2026-12-15-factory-2132899014794490058.md)
+- [Factory drops always-on agent teams](../sources/newsletters/2026-12-16-thecode-p-factory-drops-always-on-agent-teams.md)

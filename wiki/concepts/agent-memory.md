@@ -4,7 +4,7 @@ type: concept
 domains: [agents]
 tags: [agentic, knowledge-cluster]
 as_of: 2026-11-24
-sources: [agent-memory-without-vector-db, memory-vs-context-rot-february, agent-memory-systems-layer-2026-06, minteval-paper-2026-05, ainews-erdos-benchmarks-cluster-2026-05-21, cognition-agent-memory-repo-2026-10, ainews-devin-dreaming-2026-10-06, anthropic-components-of-agent-memory-2026-11, asymptote-labs-agent-beacon]
+sources: [agent-memory-without-vector-db, memory-vs-context-rot-february, agent-memory-systems-layer-2026-06, minteval-paper-2026-05, ainews-erdos-benchmarks-cluster-2026-05-21, cognition-agent-memory-repo-2026-10, ainews-devin-dreaming-2026-10-06, anthropic-components-of-agent-memory-2026-11, asymptote-labs-agent-beacon, 2026-10-22-naive-rag-vs-agentic-memory, 2026-10-21-memorytax-agent-memory, 2026-11-18-grepmem-forget-freely-grep-later, 2026-10-23-omarsar0-2113635562578178147, 2026-10-22-omarsar0-2113272925558305191, 2026-11-20-dair_ai-2123768329810903053]
 ---
 
 # Agent memory
@@ -24,6 +24,7 @@ Memory layer, memory system, long-term agent memory. "Ghost memory" is not an al
 - A-TMA-style "ghost memory" work highlights a concrete failure mode: stale and current facts can be retrieved together, causing long-running assistants to act on outdated state.
 - ReContext and BlockSearch-style work suggests some memory failures are inference-time evidence-use problems, not only storage problems.
 - MINTEval (arXiv, 2026-05) gives independent benchmark evidence for this: across 7 systems (vanilla long-context LLMs, RAG, and memory-augmented agent frameworks) evaluated on long, interference-heavy contexts (state tracking, multi-turn dialogue, Wikipedia revisions, GitHub commits — averaging 138.8k tokens, up to 1.8M), average accuracy is only 27.9% (best system 33.4%, per AINews' recap of the authors' thread), with accuracy degrading further as the number of intervening updates increases.
+- **Plain search over raw history is a strong baseline (October–November 2026 papers).** Retrieval plus reranking over unmodified history won 6 of 7 benchmark and model settings, with ingestion of 0.3 hours against 3.2 to 27 on BEAM-1M. On one 419-turn conversation, Pi with Opus 5.5 searching the raw history scored 99% at under half the cost of full context. GrepMem's append-only log with regex search scored 95–97% on ContextBench against at most 21% for methods that summarise and discard. Try this before buying an elaborate memory system.
 
 ## Why it matters
 
@@ -56,6 +57,7 @@ Anthropic's "The components of agent memory" (November 2026) separates writing n
 
 - [2026-11-24] Added cross-harness memory: [Beacon](../tools/beacon.md) turns session traces from 20+ coding harnesses into human-approved, shared knowledge.
 - [2026-11-24] Split: "Context editing and persistent state" (mutable state, ContextPilot, the trace → knowledge-store → skill ablation, deletion-only compaction) moved to [Context editing](context-editing.md); a pointer stays here.
+- [2026-11-18] Added three studies where plain search over raw history beat elaborate memory systems.
 - [2026-11-07] Added "How agents write memory, and dreaming" from Anthropic's memory evals: salience by model generation, purpose-not-rules prompting, dreaming as correction and promotion, Claude Code auto memory's 200-line / 25 KB load.
 - [2026-10-06] Added Cognition's Agent Memory Repo (git-and-markdown memory format, one sourced fact per line, `MEMORY.md` index) and Devin Dreaming (overnight prune-and-link pass).
 - [2026-09-09] Terminology reorganization: added the `## Also called` alias line, dated the Current-status stamp, and rewrote the Related lines to agree with the new [Knowledge architectures](knowledge-architectures.md) hub (this page previously described itself as "retrieval mechanics" on one page and as a "lifecycle system" on another).
@@ -86,3 +88,9 @@ Anthropic's "The components of agent memory" (November 2026) separates writing n
 - [AINews — Devin Dreaming and Agent Memory Repo](../sources/newsletters/ainews-devin-dreaming-2026-10-06.md)
 - [Anthropic — The components of agent memory](../sources/articles/anthropic-components-of-agent-memory-2026-11.md)
 - [Asymptote-Labs/agent-beacon (GitHub)](../sources/repos/asymptote-labs-agent-beacon.md)
+- [Is Complex Agentic Memory Always Needed? Naive RAG Is Stronger Than We Thought](../sources/papers/2026-10-22-naive-rag-vs-agentic-memory.md)
+- [MemoryTax: The Bitter Lesson of Agent Memory](../sources/papers/2026-10-21-memorytax-agent-memory.md)
+- [Forget Freely, Grep Later:Lossless, Index-Free Memory for Long-Horizon LLM Agents](../sources/papers/2026-11-18-grepmem-forget-freely-grep-later.md)
+- [elvis (@omarsar0) on X](../sources/tweets/2026-10-23-omarsar0-2113635562578178147.md)
+- [elvis (@omarsar0) on X](../sources/tweets/2026-10-22-omarsar0-2113272925558305191.md)
+- [DAIR.AI (@dair_ai) on X](../sources/tweets/2026-11-20-dair_ai-2123768329810903053.md)

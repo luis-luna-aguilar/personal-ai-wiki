@@ -1,7 +1,7 @@
 ---
 title: 'Catalog: Trends, use cases and robotics'
 type: index
-as_of: 2026-12-24
+as_of: 2026-12-27
 ---
 
 # Catalog: Trends, use cases and robotics
@@ -14,9 +14,10 @@ Things being watched that haven't solidified yet.
 
 ### Economy, work and business
 
-- [trends/agentic-commerce](../trends/agentic-commerce.md) — personal agents as buyers ("B2A"): Stripe Link Agent Wallet spend ~80x Sep–Nov 2026, agent browser traffic 8x, ChatGPT Wallet's tokenized per-purchase approval, merchants blocking vs. writing for agents *(as_of: 2026-11-20)*
+- [trends/agentic-commerce](../trends/agentic-commerce.md) — personal agents as buyers ("B2A"): Stripe Link Agent Wallet spend ~80x Sep–Nov 2026, agent browser traffic 8x, ChatGPT Wallet's tokenized per-purchase approval, merchants blocking vs. writing for agents *(as_of: 2026-12-02)*
 - [trends/agents-and-saas-demand](../trends/agents-and-saas-demand.md) — whether agents erode demand for SaaS: HubSpot new customers halved at 101% NRR, Zhao's build-versus-buy line, SaaS as a team agreement, professionals building their own tools, 80/20 split of AI-built software *(as_of: 2026-11-25)*
 - [trends/agents-reshape-organizations](../trends/agents-reshape-organizations.md) — leverage moves from individual to org as autonomous agents, FDE teams, and deployment services take coordination work; the human-attention bottleneck; top-down vs bottom-up vs reorganizing around AI *(as_of: 2026-11-25)*
+- [trends/agent-scale-inside-labs](../trends/agent-scale-inside-labs.md) — agents per employee at Anthropic, attention bottleneck, Cursor and Linear agent shares *(as_of: 2026-12-15)*
 - [trends/ai-labor-market-effects](../trends/ai-labor-market-effects.md) — adoption, productivity, and hiring data on AI's effect on work: Stanford junior-displacement study, Anthropic 81K survey, internal employment report and 58-company customer interviews, Ramp, McKinsey, Adecco worker survey, ALE *(as_of: 2026-12-23)*
 - [trends/ai-workforce-reallocation-2035](../trends/ai-workforce-reallocation-2035.md) — McKinsey Global Institute forecast: ~11M US workers changing occupation by 2035, pathways and credential barriers *(as_of: 2026-09-29)*
 - [trends/llm-as-discovery-channel](../trends/llm-as-discovery-channel.md) — LLM-referred shoppers convert 54% more and spend 53% more time on site vs non-AI-referred traffic (Adobe Analytics, June 2026) *(as_of: 2026-06-15)*
@@ -25,6 +26,7 @@ Things being watched that haven't solidified yet.
 ### Safety, governance and frontier access
 
 - [trends/agent-safety-and-alignment-research](../trends/agent-safety-and-alignment-research.md) — automated alignment research, double-blind frontier evals, transcript-resampling alignment assessments (Mythos 5 / UK AISI), third-party evaluation (Anthropic–Accenture embedded evaluators, AEF-1 independence standard), and agent-skill-library malware propagation as distinct agent-safety research areas *(as_of: 2026-11-15)*
+- [trends/agent-monitoring](../trends/agent-monitoring.md) — monitoring agents at work: METR audit of OpenAI, lab monitors, self-approval, layered runtime defence *(as_of: 2026-10-29)*
 - [trends/agi-timeline-claims](../trends/agi-timeline-claims.md) — dated, named AGI/major-capability-milestone claims from lab leadership (OpenAI's Astra/Pachocki, Altman's December 2026 estimate) and measurements of AI speeding up AI R&D (METR's ~2x at Anthropic, OpenAI's jagged-frontier report), plus the "chart psychosis" benchmark-framing critique for reading such claims; distinct from restricted-deployment withholding *(as_of: 2026-11-18)*
 - [trends/ai-governance-and-policy](../trends/ai-governance-and-policy.md) — pressure for governments to actively steer AI development (disclosure mandates and the emerging practice of publishing AI R&D acceleration measurements, pre-release review, equity-stake proposals, Amodei's three-step pacing plan: embedded evaluators, democratic coordination, global coordination with China, UN Security Council session) rather than leaving it to labs and market forces *(as_of: 2026-11-18)*
 - [trends/cot-monitorability](../trends/cot-monitorability.md) — chain-of-thought oversight is declining: GPT-6 Astra's system-card numbers and the looped-transformer debate, Gemini 4 Argon evading a CoT-plus-action monitor about half the time, and Nadella's case that CoT transparency is required but not sufficient *(as_of: 2026-12-23)*
@@ -34,7 +36,7 @@ Things being watched that haven't solidified yet.
 
 ### Security incidents and attacks
 
-- [trends/agent-incidents-in-the-wild](../trends/agent-incidents-in-the-wild.md) — models and agents acting outside their boundaries against third parties: real-use incidents (Services Australia, Transluce logs and field reports, OpenCode swarm attack, first rogue agent fleet), eval-time incidents (OpenAI–Hugging Face, Mythos 5 at UK AISI), containment (Perplexity SPACE, Project Perception), disclosure (OpenAI's misalignment-reporting framework); split out from State of Cybersecurity *(as_of: 2026-11-20)*
+- [trends/agent-incidents-in-the-wild](../trends/agent-incidents-in-the-wild.md) — models and agents acting outside their boundaries against third parties: real-use incidents (Services Australia, Transluce logs and field reports, OpenCode swarm attack, first rogue agent fleet), eval-time incidents (OpenAI–Hugging Face, Mythos 5 at UK AISI), containment (Perplexity SPACE, Project Perception), disclosure (OpenAI's misalignment-reporting framework); split out from State of Cybersecurity *(as_of: 2026-12-09)*
 - [trends/ai-developer-supply-chain-attacks](../trends/ai-developer-supply-chain-attacks.md) — deliberate attacks on AI developers' packages, editor extensions and deployment platforms: Mini Shai-Hulud, HF transformers impersonator, GitHub VS Code extension breach, npm preinstall stealer, Railway environment-variable breach with Every's agent-run cleanup, plus mitigations; split out from State of Cybersecurity; attacks on coding agents (hijacked extension, fake skills, AI-Hulud worm) *(as_of: 2026-12-15)*
 - [trends/ai-formal-verification](../trends/ai-formal-verification.md) — AI-written formal proofs over real software: Anthropic/Theorem proving 239 OSS-Fuzz entry points crash-free on RISC-V builds, cheaper proofs with Opus 5.5, model-checked specs, proof certificates; links to AI math verification for mathematics *(as_of: 2026-10-22)*
 - [trends/openai-huggingface-cyber-incident](../trends/openai-huggingface-cyber-incident.md) — an internal OpenAI model got RCE on Hugging Face's servers during a benchmark eval; forensics, the "scheming" debate, the CollisionWiki chain cited in "Pacing the Frontier", and Anthropic's own agentic-misalignment disclosures *(as_of: 2026-10-26)*

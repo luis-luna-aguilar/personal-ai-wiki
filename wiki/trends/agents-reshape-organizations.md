@@ -27,7 +27,7 @@ This is a knowledge-work trend, not a legal-specific one. Engineering is the fir
 - **GitHub commit growth data (June 2026).** Kyle Daigle (GitHub COO) at Microsoft Build 2026: GitHub processed 275M commits/week from AI agents in April 2026 — on pace for 14B commits in 2026, vs 1B for all of 2025. The infrastructure consequence: systems built for human-pace development are breaking. GitHub Actions CPU capacity is the new bottleneck; a 15-year-old MySQL One permissioning database is hitting scale limits; monorepo systems need redesign; Microsoft is adding Azure Dev Compute to absorb the agent workload. The user base consequence: GitHub now has 200M+ "developers" — a category being redefined to include non-engineers using code generation tools.
 - **Background agents inside companies.** Cited examples now include Ramp's background agent / coding-agent stack, Stripe's end-to-end coding agents, and Harvey's internal Spectre system.
 - **Triggers move beyond explicit prompts.** Some of these systems are triggered by monitoring incidents, bug reports, customer feedback, and Slack messages — not by a human typing a request.
-- **Cursor's internal development has already crossed the threshold.** Michael Truell's April 2026 essay reports 35% of Cursor's internal PRs are now created by autonomous cloud agents operating on their own VMs — not a research claim, an operational report from a company actively building this way. The third-era developer pattern he describes (agents write ~100% of code, human role shifts to problem definition and artifact review) is already the default for part of his own team.
+- **Inside the labs and software companies.** How many agents run, what they take on and where people become the bottleneck (Anthropic, Cursor, Linear) is on [Agent scale inside companies](agent-scale-inside-labs.md).
 - **Frontier labs and agent-tool vendors are moving downstream into deployment services.** Current coverage frames OpenAI, Anthropic, Cursor, Warp, and Sierra-style teams as selling workflow design, context wiring, permissions, evals, human handoff systems, and forward-deployed implementation around agents rather than only model or tool access.
 
 ### Adoption, labor, and economic evidence
@@ -49,7 +49,6 @@ Adoption, labor-market, and productivity statistics (a16z, Ramp, McKinsey, Stanf
 - **Company design is being reframed explicitly.** Block's "from hierarchy to intelligence" essay pushes the strongest version of the thesis in this batch: organizations historically route information through managers because information had to move through people; AI systems may increasingly absorb part of that routing layer directly.
 - **Practice-level examples** (Every's trust battery, the AI sandwich, Dan Shipper's org-model prediction, Tempo's growth agent) now live on [AI adoption: evidence from practice](../training/ai-adoption-evidence.md).
 - **Consumption pricing shift (Satya Nadella, Build 2026).** Per-seat licensing is giving way to per-token/consumption models as the dominant enterprise AI pricing structure. Anthropic doubled Claude Cowork usage limits in the same week Copilot token billing caused bill shock — opposite directions from the two leading providers.
-- **The attention bottleneck, measured (Anthropic, October 2026).** By August, employee-directed agents worked 6 hours for every human hour; about 80% of interactive session time is agents idle, waiting on a person; reading all agent output would take over half the work week even for non-technical staff. Employees respond with meta-work (specs for multi-agent runs, agent-reviews-agent loops, pipeline monitors), which rose from 10% to 22% of sessions; standing agent instructions grew from a few hundred to 8,500 in a year. Agents added to human Slack threads rather than replacing them; meeting time rose 16% even for technical ICs; unlogged decisions are discouraged because agents can't see them. Hiring managers shifted from domain expertise toward autonomy and judgment.
 
 ## What to watch
 
@@ -74,16 +73,15 @@ Adoption, labor-market, and productivity statistics (a16z, Ramp, McKinsey, Stanf
 
 ## Recent changes
 
+- [2026-12-15] Split: agent-scale and attention-bottleneck figures moved to [Agent scale inside companies](agent-scale-inside-labs.md).
 - [2026-11-25] Added Anthropic's 58-company customer interviews: high-value deployments require reorganization; top-down automation vs bottom-up experimentation vs reorganizing around AI; bottlenecks are mostly internal.
 - [2026-10-19] Moved practice-level autonomy examples (trust battery, AI sandwich, Shipper's org-model prediction, Tempo) to [AI adoption: evidence from practice](../training/ai-adoption-evidence.md); archived the March 2026 OpenClaw bullets to history; marked the "is this happening in practice" open question resolved.
-- [2026-10-19] Added Anthropic's first-party measurement of the human-attention bottleneck: 6:1 agent-to-human hours, ~80% agent idle time waiting on people, meta-work 10% → 22% of sessions, 8,500 standing agent instructions.
 - [2026-10-19] Split adoption, labor-market, and productivity statistics out to [AI labor-market effects](ai-labor-market-effects.md); this page keeps the organizational consequences.
 - [2026-09-09] Consolidated macro adoption/labor statistics onto this page from [Company-wide AI enablement](../training/company-wide-ai-enablement.md), which kept only practice-level case studies: added a16z's Fortune-500/Global-2000 adoption counter-signal, Anthropic's 81K-person economics survey in full, the consumption-pricing shift (Satya Nadella), and extended the McKinsey and Ramp bullets with figures that page had duplicated. Regrouped "Concrete signals" under `###` subheads (scale/infrastructure, adoption/labor/economics, organizational design, autonomy/trust/architecture).
 - [2026-07-01] AIEWF/Latent Space coverage connects software factories to FDE and agent-engineer teams that bind agents into customer systems, SOPs, release paths, and change management.
 - [2026-06-02] GitHub 14x commit growth: 275M AI agent commits/week (April 2026), pace for 14B in 2026 vs 1B in 2025; infrastructure breaking: MySQL One permissioning, Actions CPU, monorepo systems; 200M+ users with "developer" being redefined
 - [2026-05-13] Added frontier-lab deployment-services framing and AI-native operating-model signal: the bottleneck is increasingly workflow design, context, permissions, evals, handoffs, and human attention allocation.
 - [2026-05-05] Workflow-container switching costs emerging: Every argues that left-sidebar desktop apps with agentic terminals (Codex, Claude, Cursor) are converging on a common interface shape; sticky workflow state across sessions creates platform-lock dynamics as organizations commit to one knowledge-work container
-- [2026-04-22] Added Cursor/Truell internal data: 35% of PRs from cloud agents; third-era dev pattern operational inside Cursor itself
 
 ## Sources
 

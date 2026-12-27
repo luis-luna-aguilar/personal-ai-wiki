@@ -3,15 +3,15 @@ title: Model Context Protocol
 type: concept
 domains: [agents]
 tags: [anthropic]
-as_of: 2026-09-09
-sources: [anthropic-mcp, legacy-ai-tools-roadmap-xlsx, anthropic-mcp-deployment-surfaces, openai-chatgpt-mcp-surfaces, anthropic-mcp-production-systems, agent-ready-saas-mcp-2026-06, mcp-2026-07-28-stateless-rc, anthropic-acquires-stainless, google-io-agents-agents-agents, ainews-all-model-labs-are-now-agent-labs, amd-acquires-taalas-2026-08-07, ainews-andrew-ng-ai-engineering-2026-08-25, lovable-future-of-saas-2026-08-26, cloudflare-os-launch-2026-09-07, femke-plantinga-company-brains-2026-08-27, cerebras-knowledge-base]
+as_of: 2026-12-08
+sources: [anthropic-mcp, legacy-ai-tools-roadmap-xlsx, anthropic-mcp-deployment-surfaces, openai-chatgpt-mcp-surfaces, anthropic-mcp-production-systems, agent-ready-saas-mcp-2026-06, mcp-2026-07-28-stateless-rc, anthropic-acquires-stainless, google-io-agents-agents-agents, ainews-all-model-labs-are-now-agent-labs, amd-acquires-taalas-2026-08-07, ainews-andrew-ng-ai-engineering-2026-08-25, lovable-future-of-saas-2026-08-26, cloudflare-os-launch-2026-09-07, femke-plantinga-company-brains-2026-08-27, cerebras-knowledge-base, 2026-12-08-workload-authorization-grant, 2026-12-08-claudedevs-2130359349377986909, 2026-12-07-interoperable-context-letter, 2026-10-22-donating-agent-skills, 2026-11-24-claudedevs-2125289794871963935, 2026-10-22-claudedevs-2113328526413996100, 2026-10-22-ben_burtenshaw-2113298265857007801, 2026-10-23-claudedevs-2113698001889927608, 2026-11-25-latent-news-gemini-4-neon-marks-gdm-s-full-return-as-a-frontier-lab]
 ---
 
 # Model Context Protocol
 
 Model Context Protocol, usually shortened to MCP, is an open protocol for exposing tools, resources, and prompts to AI hosts and agents through a standard interface. Anthropic introduced it, but the practical significance is broader: MCP turns many bespoke agent integrations into a reusable connector layer.
 
-## Current status (as of 2026-09-09)
+## Current status (as of 2026-12-08)
 
 - Originated by Anthropic as an open standard for connecting assistants to external systems
 - Increasingly treated as shared infrastructure rather than a vendor-specific feature
@@ -27,6 +27,9 @@ Model Context Protocol, usually shortened to MCP, is an open protocol for exposi
 
 - **Lovable's "capabilities" pivot (August 2026)** repositions Lovable toward a per-organization orchestrating agent — see [Company brain](company-brain.md) for this pattern in full, including Cloudflare OS and a 9-implementation survey that converged on the same architecture.
 - **Enterprise-managed MCP auth.** Anthropic rolled out enterprise-managed authentication for MCP connectors, centralizing authorization through the org's identity provider so end users no longer perform per-tool OAuth for connectors like Asana, Atlassian, Figma, Notion, Slack, and Supabase — moving MCP connector auth from a per-user click-through into IT-governed infrastructure.
+- **Agent identity (2026-12-08):** the Workload Authorization Grant lets each agent reach a server with its own short-lived OAuth credential; the Datadog and PostHog MCP servers support it, according to the launch material.
+- **Second birthday (2026-11-24):** MCP Tasks (long-running server operations) is generally available, Skills over MCP shipped, and File Uploads is next; Claude has 10,000+ connectors. Claude Code added Tasks and Elicitations first on 2026-10-23.
+- **Interoperable context (2026-12-07):** Notion, Nvidia, Microsoft and OpenAI announced an effort for instructions, plugins and skills that work across AI tools.
 
 ## Why it matters
 
@@ -44,6 +47,8 @@ Model Context Protocol, usually shortened to MCP, is an open protocol for exposi
 
 ## Recent changes
 
+- [2026-12-08] Per-agent credentials (Workload Authorization Grant) supported by some MCP servers.
+- [2026-11-24] MCP Tasks generally available and Skills over MCP shipped.
 - [2026-09-09] Cerebras's internal knowledge base confirms the narrow-tool MCP design pattern (small, LLM-free, composable tools; client owns orchestration) with a second production example alongside Stainless's guidance.
 - [2026-09-07] Split the "company brain" pattern (Lovable's capabilities pivot, plus Cloudflare OS and a 9-implementation survey) out into its own page, [Company brain](company-brain.md), now that three independent examples share the same architecture.
 - [2026-08-26] Lovable pivots toward a "company brain" model: published apps expose discrete functions as MCP-callable capabilities, with credentials held server-side by a connector gateway rather than exposed to generated app code — a large, funded production example of MCP compressing a SaaS surface for agents.
@@ -70,3 +75,12 @@ Model Context Protocol, usually shortened to MCP, is an open protocol for exposi
 - [Cloudflare — Cloudflare OS: an open platform for agents, apps, and work](../sources/articles/cloudflare-os-launch-2026-09-07.md)
 - [Femke Plantinga on X — 9 company-brain architectures compared](../sources/tweets/femke-plantinga-company-brains-2026-08-27.md)
 - [Cerebras — How We Built Our Knowledge Base](../sources/articles/cerebras-knowledge-base.md)
+- [Workload authorization grant](../sources/articles/2026-12-08-workload-authorization-grant.md)
+- [ClaudeDevs (@ClaudeDevs) on X](../sources/tweets/2026-12-08-claudedevs-2130359349377986909.md)
+- [Interoperable Context](../sources/articles/2026-12-07-interoperable-context-letter.md)
+- [Donating Agent Skills to the Agentic AI Foundation](../sources/articles/2026-10-22-donating-agent-skills.md)
+- [ClaudeDevs (@ClaudeDevs) on X](../sources/tweets/2026-11-24-claudedevs-2125289794871963935.md)
+- [ClaudeDevs (@ClaudeDevs) on X](../sources/tweets/2026-10-22-claudedevs-2113328526413996100.md)
+- [Ben Burtenshaw (@ben_burtenshaw) on X](../sources/tweets/2026-10-22-ben_burtenshaw-2113298265857007801.md)
+- [ClaudeDevs (@ClaudeDevs) on X](../sources/tweets/2026-10-23-claudedevs-2113698001889927608.md)
+- [(AINews) Gemini 4 Neon marks GDM's full return as a Frontier Lab](../sources/newsletters/2026-11-25-latent-news-gemini-4-neon-marks-gdm-s-full-return-as-a-frontier-lab.md)

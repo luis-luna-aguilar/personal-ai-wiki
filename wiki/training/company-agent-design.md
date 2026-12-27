@@ -2,8 +2,8 @@
 title: Company agent design and deployment
 type: training
 domains: [agents]
-as_of: 2026-07-29
-sources: [every-four-agents, agent-coworkers-operating-pattern, ai-native-product-building-lessons-late-march, openclaw-operating-pattern-march, openclaw-operating-pattern-february, claude-code-product-management-2026-05-01, codex-general-work-agents-2026-07, slack-agent-native-os-2026-07-29]
+as_of: 2026-12-15
+sources: [every-four-agents, agent-coworkers-operating-pattern, ai-native-product-building-lessons-late-march, openclaw-operating-pattern-march, openclaw-operating-pattern-february, claude-code-product-management-2026-05-01, codex-general-work-agents-2026-07, slack-agent-native-os-2026-07-29, 2026-12-27-infrastructure-slows-agent-builds, 2026-12-09-mardehaym-2130668540495864295, 2026-12-15-ambricken-2132880941995413784, 2026-09-15-clay-agent-plugin-changelog, 2026-10-19-legora-parallel-agent-evals, 2026-11-26-latent-p-how-clay-builds-gtm-agents-jeff-barg-head-of-ai, 2026-11-02-latent-p-building-ai-for-lawyers-jacob-lauritzen-cto-of-legora]
 ---
 
 # Company agent design and deployment
@@ -23,10 +23,14 @@ Guidance for whoever builds and runs a company's internal agents: how to define 
 - **Start with one durable personal agent role.** Early OpenClaw onboarding guidance reinforces that adoption is easier when each person starts with one persistent, messaging-native agent with a bounded job before expanding into a larger swarm of helpers
 - **Agent-to-agent collaboration in shared channels.** Every's March OpenClaw reporting showed personal agents explaining failures to each other, broadcasting to groups, and operating as named participants in team communication
 - **Proof-based status rules.** A practical reliability pattern from the OpenClaw cluster: agents should not say "done" or "working on it" without concrete evidence such as a process ID, file path, URL, or command output
+- **Build on mock data while access is pending.** Anthropic's field engineers find data access and tool servers, not the agent, delay projects; start with 20 to 50 real evaluation cases. Have someone run a security review before launch.
+- **Give the agent your own command line.** Clay rebuilt its agent as a coding-agent harness (Pi) driving the Clay CLI in a cloud sandbox; usage splits about evenly between it and outside harnesses (first-party account).
+- **Test on simulated client data.** Legora cannot see customer files, so it evaluates on a simulated 10,000-file data room with 10 to 20 known failure modes; a new model moved citation accuracy from about 70% to 99% (first-party account). It keeps few primitives, such as tabular review with source citations.
 
 ## Recent changes
 
 - [2026-12-24] Page created, split out of [Company-wide AI enablement](company-wide-ai-enablement.md)'s "Agent design and deployment surface" section.
+- [2026-12-14] Added mock-data start, CLI-driven agents and testing on simulated client data.
 - [2026-07-29] Added thread-per-task chat orchestration pattern: chat channels/threads mapped directly onto agent session lifecycle; two independent implementations (Every's Claude Home Base, Block's Buzz) converged on the same shape in the same week.
 - [2026-07-01] Codex/Claude Code coverage expands terminal/workspace agents beyond engineering into inbox, CRM, healthcare coordination, writing, and knowledge-work workflows.
 
@@ -40,3 +44,10 @@ Guidance for whoever builds and runs a company's internal agents: how to define 
 - [Claude Code for product-management workflows](../sources/newsletters/claude-code-product-management-2026-05-01.md)
 - [Codex and Claude Code as general-purpose work agents](../sources/newsletters/codex-general-work-agents-2026-07.md)
 - [What If Slack Was Your AI Command Center](../sources/newsletters/slack-agent-native-os-2026-07-29.md)
+- [Infrastructure slows agent builds](../sources/articles/2026-12-27-infrastructure-slows-agent-builds.md)
+- [Mark Ajzenstadt (@mardehaym) on X](../sources/tweets/2026-12-09-mardehaym-2130668540495864295.md)
+- [Alexander Bricken (@ambricken) on X](../sources/tweets/2026-12-15-ambricken-2132880941995413784.md)
+- [Clay Agent Plugin (CLI & API)](../sources/articles/2026-09-15-clay-agent-plugin-changelog.md)
+- [How Legora runs 2,000 parallel agent evals on Modal Sandboxes | Modal Customers](../sources/articles/2026-10-19-legora-parallel-agent-evals.md)
+- [How Clay Builds GTM Agents — Jeff Barg, Head of AI ](../sources/newsletters/2026-11-26-latent-p-how-clay-builds-gtm-agents-jeff-barg-head-of-ai.md)
+- [Building AI for Lawyers - Jacob Lauritzen, CTO of Legora ](../sources/newsletters/2026-11-02-latent-p-building-ai-for-lawyers-jacob-lauritzen-cto-of-legora.md)

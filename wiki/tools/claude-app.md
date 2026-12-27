@@ -5,7 +5,7 @@ domains: [agents]
 subcategory: agent-orchestration
 tags: [anthropic, agentic]
 as_of: 2026-12-17
-sources: [claude-cowork-launch, aakash-gupta-cowork, claude-design-launch, claude-productivity-surfaces, anthropic-desktop-agent-expansion-late-march, anthropic-persistent-workflow-surfaces-february, awsai-cowork-bedrock-2026-04-23, claude-cowork-mobile-2026-07, claude-cowork-is-now-claude-2026-09-16, claudeai-cowork-chat-merge-2026-09-16, claude-for-manufacturing-2026-11-12, claude-talk-instead-of-type]
+sources: [claude-cowork-launch, aakash-gupta-cowork, claude-design-launch, claude-productivity-surfaces, anthropic-desktop-agent-expansion-late-march, anthropic-persistent-workflow-surfaces-february, awsai-cowork-bedrock-2026-04-23, claude-cowork-mobile-2026-07, claude-cowork-is-now-claude-2026-09-16, claudeai-cowork-chat-merge-2026-09-16, claude-for-manufacturing-2026-11-12, claude-talk-instead-of-type, 2026-11-10-claude-sheets-whiteboards-connectors, 2026-11-10-claudeai-2120206365759094857, 2026-11-12-claude-meetings, 2026-11-12-claudeai-2120973994191094179, 2026-11-24-artifacts-install-as-app, 2026-12-27-claude-code-team-uses-artifacts, 2026-11-24-claudedevs-2125315491522650299, 2026-12-17-claudedevs-2133640119160598638]
 ---
 
 # Claude app
@@ -25,6 +25,12 @@ Formerly Claude Cowork (a separate app until 2026-09-16); Anthropic still uses "
 - **Carry-over.** Existing Cowork chats, projects, artifacts, connectors, and skills stay where users left them.
 
 **Voice (2026-12-17):** Quick Write (beta) takes dictation in almost any desktop program on Mac, Windows and Linux, on free and paid plans. Spoken live translation (beta) runs on phones for Pro, Max and Ultra. Dictation covers 60 languages (was 23) and voice mode 50 (was 15), and voice mode can run tasks.
+
+## Working surfaces (as of 2026-11-24)
+
+- **Sheets, Whiteboards and Data (2026-11-10):** built as artifacts; Claude Data (formerly Dashboards) is generally available and Sheets and Whiteboards are in beta on paid plans. Connected tools can open in full inside a chat (MCP Apps).
+- **Claude Meetings (beta, 2026-11-12):** Team and Enterprise, Google Meet first. Claude joins as a visible participant, takes notes, and builds docs and whiteboards while people talk.
+- **Artifacts as desktop apps (beta, 2026-11-24):** installable on Mac and Windows on all plans, with connectors and notifications. Guidance on keeping them alive is on [Agent-generated HTML artifacts](../workflows/agent-generated-html-artifacts.md).
 
 ## Cowork capabilities (as of 2026-07-08)
 
@@ -64,14 +70,15 @@ Cowork also did not appear from nowhere. The earlier Claude for Word beta sugges
 ## Recent changes
 
 - [2026-12-17] Quick Write desktop dictation, live translation, more voice languages.
+- [2026-11-24] Artifacts installable as desktop apps (beta).
 - [2026-11-12] Claude for Manufacturing launched: 17-skill plugin for plant teams (quoting, failed-inspection investigation, breakdown diagnosis, sourcing, Fusion design comparison, production reporting) with Autodesk Fusion, Infor, Microsoft 365, and Oracle NetSuite connectors; every skill ends in human review; Infor writes via Infor's own plugin under the user's permissions; Team and Enterprise plans.
+- [2026-11-12] Claude Meetings (beta) joins Google Meet calls.
+- [2026-11-10] Claude Data generally available; Sheets and Whiteboards in beta.
 - [2026-10-23] Unified Claude (chat plus Cowork) generally available for Claude Enterprise.
 - [2026-09-16] Cowork and chat merged into one Claude app (Pro/Max rollout over several weeks); Claude Docs and Claude Slides launched and Claude Design moved into conversations, all three in beta on paid plans; existing Cowork work carried over. Page renamed from Claude Cowork to Claude app on 2026-11-23.
 - [2026-07-08] Cowork beta expands to web/mobile for Max subscribers; scheduled tasks can run while the user's computer is closed; Fable 5 access extended through 2026-07-12.
 - [2026-05-14] Claude for Small Business and Claude for Legal launched: 27 combined one-click agentic workflows on Cowork, with QuickBooks/PayPal/DocuSign integrations; first direct vertical automation product push
 - [2026-04-23] AWS Bedrock public research preview: Cowork now available via Bedrock, keeping prompts, files, and model responses within the customer's AWS account
-- [2026-04-21] Added late-March framing: Cowork is positioned as a VM-backed, local-first delegated desktop workflow, not only an April artifact surface
-- [2026-02-25] Cowork added scheduled tasks, making recurring delegated work first-class before the later Dispatch / Channels / Live Artifacts expansion
 
 ## Sources
 
@@ -87,3 +94,11 @@ Cowork also did not appear from nowhere. The earlier Claude for Word beta sugges
 - [Claude (@claudeai) — Claude Cowork and chat are merging into one Claude](../sources/tweets/claudeai-cowork-chat-merge-2026-09-16.md)
 - [Claude for Manufacturing: AI plugin for plant teams](../sources/articles/claude-for-manufacturing-2026-11-12.md)
 - [Claude — Talk instead of type](../sources/articles/claude-talk-instead-of-type.md)
+- [Working with Claude Sheets, Whiteboards, and Interactive Connectors](../sources/articles/2026-11-10-claude-sheets-whiteboards-connectors.md)
+- [Claude (@claudeai) on X](../sources/tweets/2026-11-10-claudeai-2120206365759094857.md)
+- [Introducing Claude Meetings, now in beta](../sources/articles/2026-11-12-claude-meetings.md)
+- [Claude (@claudeai) on X](../sources/tweets/2026-11-12-claudeai-2120973994191094179.md)
+- [Turn artifacts into Mac and Windows apps](../sources/articles/2026-11-24-artifacts-install-as-app.md)
+- [Claude code team uses artifacts](../sources/articles/2026-12-27-claude-code-team-uses-artifacts.md)
+- [ClaudeDevs (@ClaudeDevs) on X](../sources/tweets/2026-11-24-claudedevs-2125315491522650299.md)
+- [ClaudeDevs (@ClaudeDevs) on X](../sources/tweets/2026-12-17-claudedevs-2133640119160598638.md)

@@ -831,3 +831,18 @@ grep "^- \[" wiki/log.md | tail -20
 - [2026-12-27] **lint** | refactor tools/codex | usage patterns moved to workflows/codex-practices
 - [2026-12-27] **lint** | refactor concepts/harness-vs-model | tool surface moved to concepts/agent-tool-surface; HarnessTax to concepts/harness-cost
 - [2026-12-27] **lint** | refactor workflows/software-factory | forward-deployed factories moved to workflows/software-factory-deployments
+- [2026-12-27] **ingest** | Agent computer use: Skydive, open desktop tools, Siri AI | 6 pages updated, 2 created
+- [2026-12-27] **ingest** | Always-on agents: Claude Duet, ChatGPT dots, Gemini agent, Grok Bot, 1Password | 9 pages updated, 0 created
+- [2026-12-27] **ingest** | ChatGPT usage pool and Claude app surfaces | 6 pages updated, 0 created
+- [2026-12-27] **ingest** | Agent scale, coordination and verification studies | 5 pages updated, 1 created
+- [2026-12-27] **ingest** | Agent identity, MCP and Agent Skills | 6 pages updated, 0 created
+- [2026-12-27] **ingest** | Agent attacks, leaks, incidents and monitoring | 7 pages updated, 1 created
+- [2026-12-27] **ingest** | Agent memory, context, caching and harness practice | 9 pages updated, 0 created
+- [2026-12-27] **ingest** | Managed and long-running agents, Devin | 8 pages updated, 2 created
+- [2026-12-27] **ingest** | Company agent building practice | 3 pages updated, 0 created
+- [2026-12-27] **ingest** | Decision models and agentic commerce | 5 pages updated, 0 created
+- [2026-12-27] **lint** | refactor tools/claude-managed-agents | design and latency sections moved to tools/claude-managed-agents-architecture
+- [2026-12-27] **lint** | refactor tools/devin | security products moved to tools/devin-security
+- [2026-12-27] **lint** | refactor trends/agents-reshape-organizations | agent-scale material moved to trends/agent-scale-inside-labs
+- [2026-12-27] **lint** | refactor trends/agent-safety-and-alignment-research | monitoring material moved to trends/agent-monitoring
+- [2026-12-27] **lint** | refactor state-of/agents | infrastructure subcategories moved to state-of/agent-infrastructure

@@ -5,7 +5,7 @@ domains: [agents]
 subcategory: agent-orchestration
 tags: [openai]
 as_of: 2026-11-23
-sources: [openai-flex-processing, legacy-ai-tools-roadmap-xlsx, openai-background-mode-docs-2026-11]
+sources: [openai-flex-processing, legacy-ai-tools-roadmap-xlsx, openai-background-mode-docs-2026-11, 2026-11-17-ollama-2122531964154712541, 2026-11-18-semianalysis_-2122853999506260021, 2026-10-30-arena-2116186548588929328, 2026-11-18-openaidevs-2123188195202617408]
 ---
 
 # OpenAI discounted async processing
@@ -21,6 +21,7 @@ Flex processing (retired for new models).
 - Flex (`service_tier: flex`) remains for models released before GPT-6.2; GPT-6.2 Astra and Sol and later models do not offer it.
 - The replacement is a background request (`background: true`) with `background_options.completion_window` set to `2h` (30% below Standard token rates) or `8h` (40% below). OpenAI targets completion inside the window and retries capacity errors itself. The default `soonest` window has no discount.
 - Discounted windows are in public beta on GPT-6.2 Astra, GPT-6.2 Sol, GPT-6.1 Terra and GPT-6 Luna.
+- OpenAI's Responses API discounts jobs that can wait by 30–40% (announced 2026-11-18).
 
 ## Current guidance
 
@@ -42,9 +43,14 @@ Flex processing (retired for new models).
 
 - [2026-11-23] Renamed from "Flex processing" (`workflows/flex-processing.md`) now that most of the page covers its replacement.
 - [2026-11-23] New models from GPT-6.2 launch without Flex; added Responses API background mode with discounted `2h`/`8h` completion windows (30%/40% off) as the replacement, plus continuation IDs, webhooks and limits.
+- [2026-11-18] Responses API discount of 30–40% for delayable jobs confirmed.
 
 ## Sources
 
 - [OpenAI Flex processing guide](../sources/articles/openai-flex-processing.md)
 - [AI Tools & Roadmap legacy workbook](../sources/notes/legacy-ai-tools-roadmap-xlsx.md)
 - [OpenAI API docs — Background mode](../sources/articles/openai-background-mode-docs-2026-11.md)
+- [ollama (@ollama) on X](../sources/tweets/2026-11-17-ollama-2122531964154712541.md)
+- [SemiAnalysis (@SemiAnalysis_) on X](../sources/tweets/2026-11-18-semianalysis_-2122853999506260021.md)
+- [Arena.ai (@arena) on X](../sources/tweets/2026-10-30-arena-2116186548588929328.md)
+- [OpenAI Developers (@OpenAIDevs) on X](../sources/tweets/2026-11-18-openaidevs-2123188195202617408.md)

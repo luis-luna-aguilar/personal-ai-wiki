@@ -3,8 +3,8 @@ title: Forward-deployed engineering (FDE)
 type: training
 domains: [agents]
 tags: [agentic]
-as_of: 2026-11-19
-sources: [fde-race-may-2026, eng-leadership-openai-fde-2026-09-14, eugenalpeza-fde-boom-product-gap-2026-09-29, every-fde-openings-trueup-2026-11-13, every-ode-field-evidence-2026-11-11, every-rollouts-fail-on-people-2026-11-19, latent-space-ganesh-fde-best-practices-2026-09-12]
+as_of: 2026-12-15
+sources: [fde-race-may-2026, eng-leadership-openai-fde-2026-09-14, eugenalpeza-fde-boom-product-gap-2026-09-29, every-fde-openings-trueup-2026-11-13, every-ode-field-evidence-2026-11-11, every-rollouts-fail-on-people-2026-11-19, latent-space-ganesh-fde-best-practices-2026-09-12, 2026-12-27-infrastructure-slows-agent-builds, 2026-12-09-mardehaym-2130668540495864295, 2026-12-15-ambricken-2132880941995413784]
 ---
 
 # Forward-deployed engineering (FDE)
@@ -52,6 +52,7 @@ The authors' implication for deployment leaders: FDE capacity buys the first tra
 
 - **Ode (November 2026).** Hugh Wimberly, a staff engineer at Ode, which Every describes as the enterprise AI services firm Anthropic launched with Blackstone and Hellman & Friedman, reports no layoffs across six client projects. At one B2B company, onboarding a new customer took up to ~100 hours, mostly clicking through a UI; an agent cut it to ~30, and cheaper onboarding opened a segment that could not previously afford the service, so the team wants more staff. At an accounting client, the direction is agents searching clients' financial records for new opportunities, moving accountants toward advisory work. Some offshore jobs that consisted of repetitive clicking did go, and his clients chose to change rather than having it imposed.
 - **Rollouts fail on people, not models.** Wimberly and Anthropic's Jeremy Hadfield (Thesis: 2027): automate the part of the job people dislike first and let them watch it work; at one client, 20-year veterans ignored the assistant until new hires outpaced them with it.
+- **Infrastructure, not the agent, stalls projects (Anthropic, 2026-12-14).** 14 of 15 of its forward-deployed engineers said required infrastructure was missing at the start: data access took about five months on one project, production MCP servers about two on another. Start on mock data with 20 to 50 real evaluation cases, put an MCP gateway in front that switches between snapshot and live data, and give reviewers a transcript screen.
 
 ## Telling a real FDE role from a relabelled one
 
@@ -65,6 +66,7 @@ This agrees with OpenAI's "make yourself unneeded" norm above and with the produ
 
 ## Recent changes
 
+- [2026-12-14] Added Anthropic's field evidence that agent projects stall on data access and tool servers.
 - [2026-11-19] Added role-demand data (FDE openings 4.6x; front-end −51%, iOS −46%), field evidence from Ode (onboarding ~100 → ~30 hours, no layoffs across six clients; rollouts fail on people), and Vinoo Ganesh's test for a real FDE role (nouns and verbs, product output, report to product, not sales).
 - [2026-10-19] Page created, split out of [Company-wide AI enablement](company-wide-ai-enablement.md)'s "Forward-deployed engineer (FDE) model" section.
 - [2026-09-29] Added "The product-gap argument" (Eugen Alpeza, Edra): FDE work as translation operators could own, ContextOps, executable coverage, the escalation-to-procedure learning loop, and the case against fine-tuning on company history.
@@ -86,3 +88,6 @@ This agrees with OpenAI's "make yourself unneeded" norm above and with the produ
 - [Every — Ode field evidence from Thesis: 2027](../sources/newsletters/every-ode-field-evidence-2026-11-11.md)
 - [Every — AI rollouts fail on people, not models](../sources/newsletters/every-rollouts-fail-on-people-2026-11-19.md)
 - [Latent Space — The Rise of the Forward Deployed Engineer (Vinoo Ganesh)](../sources/newsletters/latent-space-ganesh-fde-best-practices-2026-09-12.md)
+- [Infrastructure slows agent builds](../sources/articles/2026-12-27-infrastructure-slows-agent-builds.md)
+- [Mark Ajzenstadt (@mardehaym) on X](../sources/tweets/2026-12-09-mardehaym-2130668540495864295.md)
+- [Alexander Bricken (@ambricken) on X](../sources/tweets/2026-12-15-ambricken-2132880941995413784.md)

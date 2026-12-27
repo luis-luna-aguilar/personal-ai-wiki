@@ -3,8 +3,8 @@ title: Zero Trust for AI agents
 type: training
 domains: [cybersecurity, agents]
 tags: [agentic]
-as_of: 2026-05-27
-sources: [anthropic-zero-trust-for-ai-agents-guide]
+as_of: 2026-12-08
+sources: [anthropic-zero-trust-for-ai-agents-guide, 2026-12-08-workload-authorization-grant, 2026-12-08-claudedevs-2130359349377986909]
 ---
 
 # Zero Trust for AI agents
@@ -18,6 +18,7 @@ How security architects and platform engineers secure the agents their organizat
 - **Static API keys are a known gap, not a starting point.** Rotating a key that can be grepped out of a lockfile barely slows a model-assisted attacker. Treat embedded keys and shared service-account passwords as already compromised.
 - **Least agency, not only least privilege.** OWASP's term: restrict what each tool may do, how often and where. A database tool gets read-only queries, an email summarizer cannot send or delete.
 - **Size security to the blast radius**, the damage done if the agent is compromised. An agent with read access to one database has a small one; one with cloud admin rights has an enormous one.
+- **Give each agent its own short-lived credential.** The Workload Authorization Grant (WAG, proposed 2026-12-08) is an OAuth-based draft for the IETF by Anthropic, Defakto, Okta, OpenAI and Ping Identity: each agent gets a traceable credential instead of a shared API key, so one can be identified or cut off. Public beta in Claude Tag, private beta in Claude Managed Agents; Defakto supports it and Okta is building support.
 
 ## Threats and their mitigations
 
@@ -97,6 +98,7 @@ The guide maps controls to Claude Code features: deny-by-default permissions and
 
 ## Recent changes
 
+- [2026-12-08] Added the Workload Authorization Grant: per-agent short-lived credentials instead of shared API keys.
 - [2026-05-27] Page created from Anthropic's Zero Trust for AI agents guide: threat table, three tiers (Foundation, Enterprise, Advanced), eight-phase workflow and defensive operations.
 
 ## Related
@@ -109,3 +111,5 @@ The guide maps controls to Claude Code features: deny-by-default permissions and
 ## Sources
 
 - [Anthropic — Zero Trust for AI agents (guide)](../sources/papers/anthropic-zero-trust-for-ai-agents-guide.md)
+- [Workload authorization grant](../sources/articles/2026-12-08-workload-authorization-grant.md)
+- [ClaudeDevs (@ClaudeDevs) on X](../sources/tweets/2026-12-08-claudedevs-2130359349377986909.md)

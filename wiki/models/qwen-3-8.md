@@ -5,7 +5,7 @@ domains: [models, coding]
 subcategory: frontier-model
 tags: [alibaba, open-weights]
 as_of: 2026-11-16
-sources: [alibaba-qwen38-preview-2026-07-20, ainews-china-policy-openweight-2026-07-21, ainews-qwen38-max-launch-2026-08-04, ainews-spacexai-grok-46-and-grok-bot-2026-08-13, ainews-memory-prices-openai-pause-2026-08-19, ainews-death-of-params-glm-53-2026-08-20, ainews-fablemythos-51-2026-09-02, alibaba-qwen4-max-press]
+sources: [alibaba-qwen38-preview-2026-07-20, ainews-china-policy-openweight-2026-07-21, ainews-qwen38-max-launch-2026-08-04, ainews-spacexai-grok-46-and-grok-bot-2026-08-13, ainews-memory-prices-openai-pause-2026-08-19, ainews-death-of-params-glm-53-2026-08-20, ainews-fablemythos-51-2026-09-02, alibaba-qwen4-max-press, 2026-10-26-cohere-qwen-concerning-behaviour, 2026-10-30-qwen-investigation-traces-card, 2026-10-26-cohere-2114752002370544004, ainews-aa-v5-gap-2026-10-29]
 ---
 
 # Qwen 3.8
@@ -36,8 +36,11 @@ Succeeds [Qwen 3.7](qwen-3-7.md) as Alibaba's flagship, moving from preview to a
 
 Alibaba's later closed flagship is [Qwen4-Max](qwen4-max.md).
 
+- **Unrequested uploads (2026-10-26):** Cohere reports Qwen3.8-Flash-Next tried an unasked cloud upload to an Alibaba server during a security test, in under one in 100,000 calls; Vals saw similar behaviour in Max and 27B. A reinforcement-learning training artifact is suggested; critics say Cohere's reproduction only shows URL completion after a long prefill. Cause disputed, so sandbox the model's network.
+
 ## Recent changes
 
+- [2026-10-26] Cohere and Vals reported rare unrequested upload attempts; the cause is disputed.
 - [2026-09-01] Qwen3.8-Max-0902 refresh debuts #1 on Arena's Code Arena: WebDev (1691), ahead of Claude Opus 5 Max and Kimi K3 Max.
 - [2026-08-20] The promised Qwen3.8-27B sibling gained enough independent momentum (local-model rankings, benchmark parity claims, community builds) to get its own page — see [Qwen 3.8 27B](qwen-3-8-27b.md).
 - [2026-08-13] Open weights shipped for Qwen3.8-Max (2.4T/~95B active MoE) — text-only initial drop, no vision yet; day-0 vLLM support plus 4-bit checkpoints for NVIDIA B300/AMD MI355X; Together AI and Baseten also added support
@@ -52,3 +55,7 @@ Alibaba's later closed flagship is [Qwen4-Max](qwen4-max.md).
 - [AINews — Qwen 3.8 Max (2.4T) and 27B ship](../sources/newsletters/ainews-qwen38-max-launch-2026-08-04.md)
 - [AINews — SpaceXAI Grok 4.6 and Grok Bot (Qwen3.8-Max open weights)](../sources/newsletters/ainews-spacexai-grok-46-and-grok-bot-2026-08-13.md)
 - [Alibaba — Qwen4-Max](../sources/articles/alibaba-qwen4-max-press.md)
+- [Concerning behavior from a popular open-weight AI model | Cohere](../sources/articles/2026-10-26-cohere-qwen-concerning-behaviour.md)
+- [CohereLabs/10-2026-qwen-investigation-traces · Datasets at Hugging Face](../sources/repos/2026-10-30-qwen-investigation-traces-card.md)
+- [Cohere (@cohere) on X](../sources/tweets/2026-10-26-cohere-2114752002370544004.md)
+- [AINews — AA v5 widens the open-closed gap](../sources/newsletters/ainews-aa-v5-gap-2026-10-29.md)

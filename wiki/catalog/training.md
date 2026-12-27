@@ -1,7 +1,7 @@
 ---
 title: 'Catalog: Training'
 type: index
-as_of: 2026-12-24
+as_of: 2026-12-27
 ---
 
 # Catalog: Training
@@ -15,21 +15,21 @@ Practical guidance for teaching teams and businesses to use AI well.
 ### Leaders and company-wide rollout
 
 - [training/agent-autonomy-and-governance](../training/agent-autonomy-and-governance.md) — eval-gated autonomy ladder (levels 0–5), humans in vs. above the loop, and Every's 10-level adoption/fluency model (Levels 9–10: simulation, multiverse), governance patterns: promotion after reliability, trust batteries, ownership split, read/write split under the user's own permissions, workflow-level measurement, external certification and insurance (AIUC-1) *(as_of: 2026-11-12)*
-- [training/ai-adoption-evidence](../training/ai-adoption-evidence.md) — practice-level case studies behind company-wide enablement (including Airbnb's support automation and Everest reuse), autonomy and org-architecture cases (Claudie trust battery, AI sandwich, Shipper's org-model prediction, Tempo), and reorganizing-around-AI cases from Anthropic's customer interviews *(as_of: 2026-11-25)*
-- [training/company-agent-design](../training/company-agent-design.md) — designing and deploying a company's internal agents: role-first design, handbooks, messaging-native and thread-per-task patterns, terminal agents for non-engineers *(as_of: 2026-07-29)*
+- [training/ai-adoption-evidence](../training/ai-adoption-evidence.md) — practice-level case studies behind company-wide enablement (including Airbnb's support automation and Everest reuse), autonomy and org-architecture cases (Claudie trust battery, AI sandwich, Shipper's org-model prediction, Tempo), and reorganizing-around-AI cases from Anthropic's customer interviews *(as_of: 2026-11-26)*
+- [training/company-agent-design](../training/company-agent-design.md) — designing and deploying a company's internal agents: role-first design, handbooks, messaging-native and thread-per-task patterns, terminal agents for non-engineers *(as_of: 2026-12-15)*
 - [training/company-wide-ai-enablement](../training/company-wide-ai-enablement.md) — operating patterns for broad AI adoption: leadership expectations, process re-engineering, large-enterprise politics and risk runway, 5-step executive rollout, platform and onboarding patterns, and failure modes; governance, cost routing, and FDE split out *(as_of: 2026-11-26)*
-- [training/forward-deployed-engineering](../training/forward-deployed-engineering.md) — FDE model for deployment and GTM leaders: frontier labs embedding engineers in customers (Anthropic/Blackstone JV, OpenAI Deployment Company, Google, Salesforce), role-demand data, OpenAI's FDE org in practice, Ode field evidence, the product-gap counter-thesis (ContextOps, executable coverage), and how to tell a real FDE role (report to product, not sales) *(as_of: 2026-11-19)*
+- [training/forward-deployed-engineering](../training/forward-deployed-engineering.md) — FDE model for deployment and GTM leaders: frontier labs embedding engineers in customers (Anthropic/Blackstone JV, OpenAI Deployment Company, Google, Salesforce), role-demand data, OpenAI's FDE org in practice, Ode field evidence, the product-gap counter-thesis (ContextOps, executable coverage), and how to tell a real FDE role (report to product, not sales) *(as_of: 2026-12-15)*
 
 ### Engineering teams
 
-- [training/agent-skill-methodology](../training/agent-skill-methodology.md) — evals-first method for writing maintainable agent skills with natural triggers, principles, production lessons, pruning, portable domain judgment, blind control/treatment usage checks, and benchmark evidence (SkillsBench, SWE-Skills-Bench, Skill Lift, retrieval actual-use effect) *(as_of: 2026-10-26)*
+- [training/agent-skill-methodology](../training/agent-skill-methodology.md) — evals-first method for writing maintainable agent skills with natural triggers, principles, production lessons, pruning, portable domain judgment, blind control/treatment usage checks, and benchmark evidence (SkillsBench, SWE-Skills-Bench, Skill Lift, retrieval actual-use effect) *(as_of: 2026-12-16)*
 - [training/agentic-infrastructure-operations](../training/agentic-infrastructure-operations.md) — safe operating patterns for infrastructure agents: read-only diagnosis, propose-only plans, approval-gated mutations, sandboxing, and post-deploy verification *(as_of: 2026-10-19)*
 - [training/ai-coding-vocabulary](../training/ai-coding-vocabulary.md) — shared language for agentic coding: model vs harness vs agent vs context vs session vs environment *(as_of: 2026-08-20)*
 - [training/ai-enablement-software-development](../training/ai-enablement-software-development.md) — engineering-specific AI adoption guidance: critique loops, fleet configuration, rollout patterns, PR review workflows, software-factory scaling, and CI/CD bottlenecks; case evidence on a separate page *(as_of: 2026-11-16)*
 - [training/ai-engineering-skills](../training/ai-engineering-skills.md) — four-skill taxonomy (building/deploying AI apps, SWE fundamentals, using coding agents, shaping the build) from Andrew Ng's DeepLearning.AI relaunch, evidence-gathered from 10,000+ job postings *(as_of: 2026-11-08)*
 - [training/ai-native-product-building](../training/ai-native-product-building.md) — practical guidance for the post-vibe-coding bottleneck shift *(as_of: 2026-06-16)*
 - [training/engineering-ai-adoption-evidence](../training/engineering-ai-adoption-evidence.md) — engineering AI adoption case studies and scale data: Shopify, Ramp, Airbnb (60% AI-authored code, 1.6x PR throughput), Garry Tan, Simon Willison, StrongDM, Lars Faye, GitHub commit volume, Anthropic RSI, CI scaling, and Scion source control, Cognition's productivity estimator, Bun's Zig→Rust rewrite, Anthropic's Messages API Python→Rust migration *(as_of: 2026-12-17)*
-- [training/zero-trust-for-ai-agents](../training/zero-trust-for-ai-agents.md) — Anthropic's Zero Trust framework for deployed agents: OWASP threat table with mitigations (tool poisoning, confused deputy, memory/RAG poisoning), Foundation/Enterprise/Advanced control tiers, eight-phase implementation workflow, Agentic SOAR and AI-triaged alert queues, Claude Code control mapping *(as_of: 2026-05-27)*
+- [training/zero-trust-for-ai-agents](../training/zero-trust-for-ai-agents.md) — Anthropic's Zero Trust framework for deployed agents: OWASP threat table with mitigations (tool poisoning, confused deputy, memory/RAG poisoning), Foundation/Enterprise/Advanced control tiers, eight-phase implementation workflow, Agentic SOAR and AI-triaged alert queues, Claude Code control mapping *(as_of: 2026-12-08)*
 
 ### Everyday chat users and writers
 

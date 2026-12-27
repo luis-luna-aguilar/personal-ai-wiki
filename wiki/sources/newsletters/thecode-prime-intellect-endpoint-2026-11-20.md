@@ -16,6 +16,7 @@ Issue used for the endpoint attack and GPT-Live.
 
 - [GPT-Live](../../tools/gpt-live.md)
 - [Agent incidents in the wild](../../trends/agent-incidents-in-the-wild.md)
+- [AI developer supply chain attacks](../../trends/ai-developer-supply-chain-attacks.md)
 
 ## Key claims extracted
 

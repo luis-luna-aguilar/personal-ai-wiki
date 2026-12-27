@@ -3,8 +3,8 @@ title: Agent skill methodology
 type: training
 domains: [agents]
 tags: [perplexity, agentic]
-as_of: 2026-10-26
-sources: [perplexity-agent-skill-methodology-2026-05-12, agent-html-artifacts-2026-05-13, agent-skills-context-evals-2026-05-13, skill-engineering-impeccable-2026-07-02, vercel-agents-new-software-2026-07-03, autoresearch-agent-recipes-2026-07, powerpoint-agent-skill-failure-mode-2026-06, gpt-56-raising-concerns-2026-07-15, case-against-skills-2026-07-16, swe-skills-bench-2026-07, wayfinder-skill-2026-08-20, every-cloning-your-coworkers-2026-08-26, skills-and-plugin-packaging-late-march, harness-engineering-early-april, googlecloudtech-adk-2-orchestration-patterns, ainews-andrew-ng-ai-engineering-2026-08-25, ainews-openai-shuts-off-cursor-2026-08-29, ainews-muse-spark-13-2026-09-03, claude-api-build-eval-hillclimb, thorstenball-how-i-work-with-agents-2026-10-25]
+as_of: 2026-12-16
+sources: [perplexity-agent-skill-methodology-2026-05-12, agent-html-artifacts-2026-05-13, agent-skills-context-evals-2026-05-13, skill-engineering-impeccable-2026-07-02, vercel-agents-new-software-2026-07-03, autoresearch-agent-recipes-2026-07, powerpoint-agent-skill-failure-mode-2026-06, gpt-56-raising-concerns-2026-07-15, case-against-skills-2026-07-16, swe-skills-bench-2026-07, wayfinder-skill-2026-08-20, every-cloning-your-coworkers-2026-08-26, skills-and-plugin-packaging-late-march, harness-engineering-early-april, googlecloudtech-adk-2-orchestration-patterns, ainews-andrew-ng-ai-engineering-2026-08-25, ainews-openai-shuts-off-cursor-2026-08-29, ainews-muse-spark-13-2026-09-03, claude-api-build-eval-hillclimb, thorstenball-how-i-work-with-agents-2026-10-25, 2026-12-07-interoperable-context-letter, 2026-10-22-donating-agent-skills, 2026-11-24-claudedevs-2125289794871963935, 2026-10-22-claudedevs-2113328526413996100, 2026-10-22-ben_burtenshaw-2113298265857007801, 2026-10-23-claudedevs-2113698001889927608, 2026-11-25-latent-news-gemini-4-neon-marks-gdm-s-full-return-as-a-frontier-lab, 2026-11-04-recursa-skill-repository, 2026-11-01-skills-from-verified-traces, 2026-12-27-zep-agent-skills, 2026-11-05-omarsar0-2118361955991978126, 2026-11-05-theturingpost-2118396559104885073, 2026-12-06-email-let-your-agent-learn-on-the-job, 2026-12-16-email-vibe-shift-your-agents-need-to-get-persistent]
 ---
 
 # Agent skill methodology
@@ -20,6 +20,9 @@ The core problem: skills written as long procedures become stale, redundant, or 
 - Cross-harness skills should avoid tool-specific assumptions unless the skill is explicitly packaged for one runtime.
 - Share skills, not just code: reusable skills package the fuzzy operating judgment that teams want many agents to inherit. The architecture that follows is "thin harness, fat skills, fat code" — fuzzy human-like judgment goes into reusable skills, deterministic work into code, and the harness itself stays small and legible.
 - "Skill" does not mean the same thing everywhere: some ecosystems package reference-heavy technical instructions, others package more open-ended problem-solving approaches. Say which kind a skill is.
+- **Skills are a shared standard.** Anthropic donated Agent Skills to the Agentic AI Foundation (2026-10-22); 70+ platforms integrate it, and a technical committee with Anthropic, Google, Microsoft, OpenAI and others governs it. Write skills to the standard, not to one host.
+- **Do the job once, then save it as a skill.** Work the task by hand with the agent, then have it turn what was learned into a skill teammates' agents can run, rather than designing the skill from a plan (which tends to over-engineer it). Write in the line it may not cross, such as sending an email without approval.
+- **Turn corrections into shared rules.** Write each correction as "When ___, do ___" and keep it where teammates' agents read it before starting.
 
 ## Proven patterns
 
@@ -97,6 +100,8 @@ Every's head of operations, Arielle Shipper, keeps a standing "self-improve" ski
 - Impeccable coverage shows the same pattern applied to design agents: encode design vocabulary and constraints as reusable skills rather than relying on one-shot taste prompts.
 - The instruction layer is a real quality lever: a T3 Code team reported that fine-tuning its `agents.md`/`claude.md` instruction files measurably improved pull-request quality, with the largest gain coming from better PR names and descriptions rather than the underlying code generation (late August 2026).
 - **Training priors can override the skill.** Hill-climbing Anthropic's claude-api skill against a docs-derived eval took it from 66% to 88%. Adding eight missing features and fixing C#/Java type tables got it to 77%. Sorting the remaining failures by cause then showed the skill already had the right content, but Claude kept writing older API shapes it remembered from training (fixed-budget extended thinking instead of adaptive thinking, old web-search and web-fetch tool versions). A "remembered form → current form" table near the top of the skill fixed most of it. The same sort exposed tasks whose graders contradicted the docs, which were fixed rather than climbed against.
+- Every ran a conference with a four-person team and a shared agent whose tasks became skills: signing speakers, announcements, slide decks and attendee email, with sends gated on approval (first-party account). Its Compound Packs are shared folders of such rules.
+- Skills distilled from agent traces raised scores in November 2026 work: Recursa from 30% to 55%, Zep by 4.5 to 18.8 points (authors' own results).
 
 ## What the benchmarks say
 
@@ -116,16 +121,16 @@ The SkillsBench harness is open-source, so a team can run these same comparisons
 
 ## Recent changes
 
+- [2026-12-16] Added save-the-job-as-a-skill practice, shared "When ___, do ___" rules and evidence on skills distilled from traces.
 - [2026-10-26] Added the claude-api skill hill-climb (66% → 88%): a model can ignore current guidance in favour of training priors; a remembered-to-current mapping table near the top fixed it.
 - [2026-10-25] Added step 9, a blind control/treatment check on whether agents actually use `AGENTS.md` files, skills, and docs (Thorsten Ball, Amp).
+- [2026-10-22] Agent Skills donated to the Agentic AI Foundation.
 - [2026-10-19] Merged in skill material from two over-long pages: from [Agentic orchestration patterns](../workflows/agentic-orchestration-patterns.md), "share skills, not just code", "thin harness, fat skills, fat code", composable progressive disclosure, and the note that "skill" means different things across ecosystems; from [Harness (agent)](../concepts/harness.md), NVIDIA's Skill Lift metric, the Retrieval-Invoked Actual-Use Effect paper, and T3 Code's instruction-file fine-tuning result.
 - [2026-08-26] Added a personal self-improve-skill pattern (Arielle Shipper, Every): feed the agent feedback on a mistake, then run a skill that proposes a targeted edit to the agent's own operating instructions — the same compounding mechanism as team-facing skills, run by one person on their own workflow.
 - [2026-08-20] Added /wayfinder: a map/persistent-decisions + per-session-ticket pattern for planning work under uncertainty, plus "leading words"/ubiquitous-language as a terminology-design principle (Matt Pocock).
 - [2026-07-16] Added SWE-Skills-Bench (distinct from SkillsBench): 49 skills tested against real repos, 39 with zero effect, average +1.2% gain, 7 real winners (up to +30%), 3 regressions (up to -10%) from version-mismatched guidance. Added a keep/retest/retire skill-audit pattern.
 - [2026-07-15] Added SkillsBench findings: self-written skills score worse than no skills; short skills beat exhaustive documentation; loading every available skill underperforms a few relevant ones; skill regressions are invisible without a head-to-head comparison ("polish hides the damage").
 - [2026-07-03] Vercel eve interview and Impeccable coverage reinforced skills as a current-knowledge and domain-judgment layer across agent harnesses.
-- [2026-07-01] Added agent recipes as portable bundles of instructions, evals, failure history, and signal-processing logic.
-- [2026-06-29] Presentation automation added as a high-context skill example where reliable output requires supporting files, scripts, references, and review loops.
 
 ## Open questions
 
@@ -161,3 +166,17 @@ The SkillsBench harness is open-source, so a team can run these same comparisons
 - [AINews — Muse Spark 1.3 matches GPT-5.6-Sol](../sources/newsletters/ainews-muse-spark-13-2026-09-03.md)
 - [Anthropic — Automating eval design and hillclimbing with Claude](../sources/articles/claude-api-build-eval-hillclimb.md)
 - [Thorsten Ball (@thorstenball) — How I work with Agents](../sources/tweets/thorstenball-how-i-work-with-agents-2026-10-25.md)
+- [Interoperable Context](../sources/articles/2026-12-07-interoperable-context-letter.md)
+- [Donating Agent Skills to the Agentic AI Foundation](../sources/articles/2026-10-22-donating-agent-skills.md)
+- [ClaudeDevs (@ClaudeDevs) on X](../sources/tweets/2026-11-24-claudedevs-2125289794871963935.md)
+- [ClaudeDevs (@ClaudeDevs) on X](../sources/tweets/2026-10-22-claudedevs-2113328526413996100.md)
+- [Ben Burtenshaw (@ben_burtenshaw) on X](../sources/tweets/2026-10-22-ben_burtenshaw-2113298265857007801.md)
+- [ClaudeDevs (@ClaudeDevs) on X](../sources/tweets/2026-10-23-claudedevs-2113698001889927608.md)
+- [(AINews) Gemini 4 Neon marks GDM's full return as a Frontier Lab](../sources/newsletters/2026-11-25-latent-news-gemini-4-neon-marks-gdm-s-full-return-as-a-frontier-lab.md)
+- [Recursa: Toward Recursively Self-Improving Foundation Model Systems](../sources/papers/2026-11-04-recursa-skill-repository.md)
+- [Learning by Doing: Autonomously Compiling and Curating Agent Skills from Verified Traces](../sources/papers/2026-11-01-skills-from-verified-traces.md)
+- [Zep Agent Skills: Agents that learn from experience](../sources/articles/2026-12-27-zep-agent-skills.md)
+- [elvis (@omarsar0) on X](../sources/tweets/2026-11-05-omarsar0-2118361955991978126.md)
+- [Turing Post (Ksenia Se) (@TheTuringPost) on X](../sources/tweets/2026-11-05-theturingpost-2118396559104885073.md)
+- [Let Your Agent Learn on the Job](../sources/newsletters/2026-12-06-email-let-your-agent-learn-on-the-job.md)
+- [Vibe Shift: Your Agents Need to Get Persistent](../sources/newsletters/2026-12-16-email-vibe-shift-your-agents-need-to-get-persistent.md)

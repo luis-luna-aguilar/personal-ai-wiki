@@ -3,8 +3,8 @@ title: State of Agents
 type: state-of
 domains: [agents]
 tags: []
-as_of: 2026-11-24
-sources: [cursor-3-launch, advisor-strategy, stripe-cli, managed-agents, agentic-thinking-lin, curiosity-driven-imagination, openai-agents-sdk-evolution, ainews-2026-04-21, ainews-2026-04-22, claude-cowork-launch, every-managed-agents-vibe-check, claude-design-launch, orca-homepage, anthropic-platform-expansion-april-2026, coding-agent-control-planes, claude-productivity-surfaces, open-agent-orchestration-late-march, proof-agent-native-documents, cursor-cloud-agents-march, cursor-cloud-agents-february, google-adk, openai-deep-research, gemini-deep-research-max, futurehouse-homepage, uipath-maestro-introduction, anthropic-mcp, google-a2a, legacy-ai-tools-roadmap-xlsx, microsoft-foundry-agents-2026, google-cloud-next-2026, superhuman-2026-04-23, awsai-cowork-bedrock-2026-04-23, microsoft-copilot-agent-mode-office, claude-managed-agents-memory, agentic-devops-deep-research, agent-infrastructure-harness-2026-05-01, codex-for-work-2026-05-01, ai-managed-orchestration-local-browser-agents-2026-04-28, inference-inflection-agent-runtime-2026-04-30, persistent-cloud-computers-agents-2026-05-01, production-agent-orchestration-2026-04-29, hermes-openclaw-persistent-agents-2026-05-11, metr-long-horizon-2026-05-12, thinking-machines-interaction-2026-05-12, frontier-labs-deployment-services-2026-05-13, multica-repo, notion-external-agents-api-may-2026, langchain-interrupt-may-2026, devin-auto-triage-2026-05, papercliping, ainews-june-06-2026, vercel-agents-new-software-2026-07-03, ainews-not-much-happened-2026-07-02, the-code-devin-security-2026-07-02, claude-tag-slack-agent-2026-06, claude-cowork-mobile-2026-07, gemini-managed-agents-2026-07, kimi-goal-mode-creative-agents-2026-06, railway-agent-native-cloud-2026-05-20, daytona-giving-agents-computers-2026-05-21, modal-agent-experience-2026-07-08, ainews-new-ai-infra-unicorns-2026-05-22, chatgpt-work-launch-2026-08-04, ainews-spacexai-grok-46-and-grok-bot-2026-08-13, mastra-ai-mastra-2026-09-09, deeplethe-utopia-2026-09-09, expand-fetch-launch-2026-10, harness2-recursive-harnessing-2026-10, devinai-blog-introducing-devin-oncall, helixdb-helix-foundry-2026-10-19, ainews-pi-10-pi-durable-2026-10-02, latent-space-stacklok-mecatl-2026-10-07, ainews-meta-connect-2026-09-24, every-copilot-seat-in-org-chart-2026-09-25, ainews-openai-devday-2026-dots-2026-09-30, every-chatgpt-operating-system-dots-2026-10-04, latent-space-claude-dynamic-workflows-2026-10-12, claude-cowork-is-now-claude-2026-09-16, claudeai-cowork-chat-merge-2026-09-16, digitalocean-managed-agents-public-preview-2026-09-22, fabio-rovai-open-ontologies-2026-10-28, palantir-autoresearch-fine-tuning-ontology-2026-10-24, devinai-bots, vercel-board-launch-2026-11-18, asymptote-labs-agent-beacon, anthropic-introducing-claude-duet-2026-10-21]
+as_of: 2026-12-16
+sources: [cursor-3-launch, advisor-strategy, stripe-cli, managed-agents, agentic-thinking-lin, curiosity-driven-imagination, openai-agents-sdk-evolution, ainews-2026-04-21, ainews-2026-04-22, claude-cowork-launch, every-managed-agents-vibe-check, claude-design-launch, orca-homepage, anthropic-platform-expansion-april-2026, coding-agent-control-planes, claude-productivity-surfaces, open-agent-orchestration-late-march, proof-agent-native-documents, cursor-cloud-agents-march, cursor-cloud-agents-february, google-adk, openai-deep-research, gemini-deep-research-max, futurehouse-homepage, uipath-maestro-introduction, anthropic-mcp, google-a2a, legacy-ai-tools-roadmap-xlsx, microsoft-foundry-agents-2026, google-cloud-next-2026, superhuman-2026-04-23, awsai-cowork-bedrock-2026-04-23, microsoft-copilot-agent-mode-office, claude-managed-agents-memory, agentic-devops-deep-research, agent-infrastructure-harness-2026-05-01, codex-for-work-2026-05-01, ai-managed-orchestration-local-browser-agents-2026-04-28, inference-inflection-agent-runtime-2026-04-30, persistent-cloud-computers-agents-2026-05-01, production-agent-orchestration-2026-04-29, hermes-openclaw-persistent-agents-2026-05-11, metr-long-horizon-2026-05-12, thinking-machines-interaction-2026-05-12, frontier-labs-deployment-services-2026-05-13, multica-repo, notion-external-agents-api-may-2026, langchain-interrupt-may-2026, devin-auto-triage-2026-05, papercliping, ainews-june-06-2026, vercel-agents-new-software-2026-07-03, ainews-not-much-happened-2026-07-02, the-code-devin-security-2026-07-02, claude-tag-slack-agent-2026-06, claude-cowork-mobile-2026-07, gemini-managed-agents-2026-07, kimi-goal-mode-creative-agents-2026-06, railway-agent-native-cloud-2026-05-20, daytona-giving-agents-computers-2026-05-21, modal-agent-experience-2026-07-08, ainews-new-ai-infra-unicorns-2026-05-22, chatgpt-work-launch-2026-08-04, ainews-spacexai-grok-46-and-grok-bot-2026-08-13, mastra-ai-mastra-2026-09-09, deeplethe-utopia-2026-09-09, expand-fetch-launch-2026-10, harness2-recursive-harnessing-2026-10, devinai-blog-introducing-devin-oncall, helixdb-helix-foundry-2026-10-19, ainews-pi-10-pi-durable-2026-10-02, latent-space-stacklok-mecatl-2026-10-07, ainews-meta-connect-2026-09-24, every-copilot-seat-in-org-chart-2026-09-25, ainews-openai-devday-2026-dots-2026-09-30, every-chatgpt-operating-system-dots-2026-10-04, latent-space-claude-dynamic-workflows-2026-10-12, claude-cowork-is-now-claude-2026-09-16, claudeai-cowork-chat-merge-2026-09-16, digitalocean-managed-agents-public-preview-2026-09-22, fabio-rovai-open-ontologies-2026-10-28, palantir-autoresearch-fine-tuning-ontology-2026-10-24, devinai-bots, vercel-board-launch-2026-11-18, asymptote-labs-agent-beacon, anthropic-introducing-claude-duet-2026-10-21, 2026-12-10-claude-duet-waitlist-lifted, 2026-12-10-claudeai-2131090969177334183, 2026-11-24-email-google-s-neon-is-great-on-a-short-leash, 2026-12-02-dots-to-more-people, 2026-12-02-openai-2128136924430991456, 2026-11-17-gemini-tasks, 2026-11-19-gemini-use-your-mac, 2026-12-09-gemini-agent-expansion, 2026-12-09-gemini-agent-and-minis-workspace, 2026-12-09-whats-new-gemini-agent-cloud, 2026-12-14-new-gemini-agent-consumer, 2026-11-17-sundarpichai-2122741728247738688, 2026-12-16-geminiapp-2133238511910396355, 2026-12-27-chatgpt-chat-and-work-together, 2026-11-02-chatgpt-merging-chat-work-tabs, 2026-12-14-chatgpt-2132537083780825269, 2026-11-30-aws-quick-ai-native-tools, 2026-11-17-ignite-2026-live-news, 2026-11-16-perplexity-monitor-api, 2026-11-06-perplexity-teammates-local-voice, 2026-11-17-satyanadella-2122793040058442116, 2026-12-01-superhuman-p-amodei-altman-sound-the-alarm, 2026-12-04-superhuman-p-sabi-unveils-brain-llm-a-thought-reading-model, 2026-11-18-superhuman-p-tuesday-trifecta-3-ai-giants-ship-upgrades-on-the-same-day, 2026-11-03-siri-ai-open-to-developers, 2026-11-08-siri-ai-agentic-rumor]
 ---
 
 # State of Agents
@@ -23,15 +23,18 @@ Platforms, surfaces, and patterns for running, supervising, or routing AI agents
 
 - [Claude app](../tools/claude-app.md) (formerly Claude Cowork) — Anthropic; delegated knowledge-work agent, merged with chat into one Claude app (Pro/Max rollout from 2026-09-16, Enterprise GA 2026-10-23): long-running and scheduled work from any conversation, with Claude Docs, Slides, and Design in the same thread *(as of 2026-10-23)*
 - [Kimi Work](../tools/kimi-code.md) — Moonshot AI desktop agent companion to Kimi Code; Goal Mode keeps work running until a user-defined objective is reached, with progress tracking and redirection *(as of 2026-06-19)*
+- [Gemini agent](../tools/gemini.md) — Google; always-on agent in two forms: a free consumer one with a single thread and proactive pings (US, Canada, Australia, South Korea), and a round-the-clock Workspace one with specialised "minis" that can also run on Claude or OpenAI models *(as of 2026-12-14)*
 - [Claude Tag](../tools/claude-tag.md) — Anthropic; Slack-native multiplayer agent product where Claude joins selected channels as a named participant with chosen channel/tool/data/codebase access, async thread work, and in-channel team review *(as of 2026-06-24)*
-- [Claude Duet](../tools/claude-duet.md) — Anthropic; proactive personal agent app on Opus 5.5 (research preview, US Pro/Max/Ultra waitlist): morning brief, tasks run in its own cloud VM, approval before sending, paying or signing; 6,000+ connectors *(as of 2026-10-21)*
-- [Codex](../tools/codex.md) (ChatGPT Work) — OpenAI; Work runs on the Codex harness inside a persistent cloud microVM and connects to Slack, email, Drive, calendars, CRMs, and a 1,000+-entry plugin directory; reportedly crossed 10M users (with Codex) three weeks after its July 9 launch, and OpenAI has confirmed Work will merge into regular Chat by year-end *(as of 2026-08-04)*
+- [Claude Duet](../tools/claude-duet.md) — Anthropic; proactive personal agent on Opus 5.5, generally available on Pro, Max, Ultra and Team in 150+ countries (not the EEA, UK or Switzerland); starts Claude Code sessions, asks before important actions *(as of 2026-12-10)*
+- [Codex](../tools/codex.md) (ChatGPT Work) — OpenAI; Work runs on the Codex harness inside a persistent cloud microVM and connects to Slack, email, Drive, calendars, CRMs, and a 1,000+-entry plugin directory; reportedly crossed 10M users (with Codex) three weeks after its July 9 launch, and since 2026-12-14 Chat and Work are one experience sharing one usage pool with Codex *(as of 2026-12-14)*
 - [Grok Bot](../tools/grok-bot.md) — xAI/SpaceXAI; "AI teammates with their own cloud computers" launched alongside Grok 4.6; tool/service login, Slack and GitHub Actions monitoring, scheduled routines, bot-spawning *(as of 2026-08-13)*
-- [ChatGPT dots](../tools/chatgpt-dots.md) — OpenAI; always-on GPT-6 Astra agents, each with its own Linux cloud computer, 4,000+ connectors, Slack/Teams presence and do-alone / ask-first / never rules; early reviews find it useful but unreliable *(as of 2026-10-04)*
+- [ChatGPT dots](../tools/chatgpt-dots.md) — OpenAI; always-on GPT-6 Astra agents, each with its own Linux cloud computer, 4,000+ connectors, Slack/Teams presence and do-alone / ask-first / never rules; on Plus and up worldwide, including Europe; early reviews find it useful but unreliable *(as of 2026-12-02)*
 - [Devin Bots](../tools/devin-bots.md) — Cognition; engineering-focused AI teammates that split a goal across parallel Devin sessions, each on its own VM, until the PRs are mergeable; reachable by text, Slack or phone, with schedules, triggers and bot-to-bot handoff *(as of 2026-11-23)*
 - [Meta Muse](../tools/meta-muse.md) — Meta; free consumer personal agent on Muse Spark 1.3 with its own email address, Mac computer use, 1,500+ connectors and glasses integration; passed ChatGPT in the App Store *(as of 2026-09-24)*
+- [Perplexity Computer](../tools/perplexity-computer.md) Teammates, [Copilot Workspaces](../tools/microsoft-copilot.md) and [Amazon Quick](../tools/amazon-quick.md) documents — shared surfaces where people and agents work side by side *(as of 2026-11-30)*
 - [Orca](../tools/orca.md) — open-source desktop surface for supervising multiple coding agents across isolated worktrees, with live status, diff review, and CI visibility *(as of 2026-04-21)*
 - [Claude Managed Agents](../tools/claude-managed-agents.md) — Anthropic's hosted runtime; separates session, harness, sandbox, and file-backed memory; self-hosted sandboxes and MCP tunnels; dynamic workflows ("flows", public beta) let a lead agent write its own orchestration across up to 1,000 subagents *(as of 2026-10-12)*
+- [Claude Managed Agents: architecture](../tools/claude-managed-agents-architecture.md) — self-hosted options, memory and agent identity for the runtime above *(as of 2026-12-09)*
 - [Claude Platform](../tools/claude-platform.md) — Anthropic's developer platform; linked billing (beta) replaces shared API keys with per-platform spend limits *(as of 2026-11-17)*
 - [Microsoft Copilot](../tools/microsoft-copilot.md) — Microsoft; one Copilot app (Home, Code, Autopilot) since September 2026; Autopilot agents are named, persistent, and sit in the org chart under their owner, with enterprise permissions as both safeguard and blocker *(as of 2026-09-25)*
 - [Microsoft Foundry Hosted Agents](../tools/microsoft-foundry-agents.md) — Microsoft; hosted runtime with per-session VM isolation, persistent filesystems, Entra Agent ID governance, MCP Toolbox, and multi-framework support *(as of 2026-04-23)*
@@ -41,6 +44,7 @@ Platforms, surfaces, and patterns for running, supervising, or routing AI agents
 - [Vercel Board](../tools/vercel-board.md) — Vercel; experimental headless task board for agent fleets across harnesses: claims with leases, task dependencies, watchers, Slack/GitHub two-way sync, per-board grants; v0's factory on it merges over 50% of PRs *(as of 2026-11-18)*
 - [Advisor strategy](../workflows/advisor-strategy.md) — small executor drives the loop, escalates to a frontier advisor only when stuck; +2.7% SWE-bench Multilingual at −11.9% cost vs. the frontier model alone, externally validated by Harvey on legal tasks *(as of 2026-06-29)*
 - [Devin](../tools/devin.md) — Cognition; parent/child fan-out across products: Oncall Responders (successor to Auto-Triage) dispatch fresh-context investigations from an alert stream, and Security Swarm (Agentic MapReduce) applies the same pattern to vulnerability discovery and fix PRs *(as of 2026-10-19)*
+- [Siri AI](../tools/siri-ai.md) — Apple; developer preview letting Siri act inside apps through App Intents; not yet available to users *(as of 2026-11-03)*
 
 ### Agent frameworks
 
@@ -65,33 +69,9 @@ Longer-horizon research agents that plan, search, read, synthesize, and return m
 - [OpenAI Deep Research](../tools/openai-deep-research.md) — OpenAI's productized deep research agent; available via ChatGPT and API *(as of 2026-04-22)*
 - [Gemini Deep Research](../tools/gemini-deep-research.md) — Gemini Deep Research and Deep Research Max; most fully benchmarked public implementation (93.3% DeepSearchQA, 85.9% BrowseComp on Max tier); MCP support for internal data *(as of 2026-04-22)*
 
-### Agent web data extraction
+### Agent infrastructure
 
-APIs that fetch, clean, and extract web pages for agents, so agents read sites that don't serve agent-native formats. See [Agent-readable web](../concepts/agent-readable-web.md) for the publisher side.
-
-- [Expand Fetch](../tools/expand-fetch.md) — URL → Markdown via a trained page-reading model (Iris), plus hidden-JSON extraction, citable snapshots, Crawl and WebSync; vendor-run benchmark puts it ahead of Exa and Firecrawl *(as of 2026-10-14)*
-
-### Agentic DevOps
-
-Agent-compatible infrastructure tools and control planes for provisioning, diagnosing, operating, and verifying live systems through repeatable, auditable interfaces.
-
-- [Stripe CLI](../tools/stripe-cli.md) — early provisioning/control-plane example: provision services across providers, sync credentials back to the environment, and manage upgrades or billing from a CLI designed for humans or agents *(as of 2026-04-09)*
-- [Kagent](../tools/kagent.md) — Kubernetes-native agent runtime / governance layer with MCP tool servers, tracing, and human-in-the-loop control *(as of 2026-04-24)*
-- [K8sGPT](../tools/k8sgpt.md) — Kubernetes diagnosis and triage surface that turns cluster problems into agent-usable plain-English context *(as of 2026-04-24)*
-- [Skyflo](../tools/skyflo.md) — approval-gated AI control layer for Kubernetes and CI/CD; strongest current example of explicit mutate-with-approval ops design *(as of 2026-04-24)*
-- [Checkly](../tools/checkly.md) — outside-in post-deploy verification via synthetic monitoring and Playwright-based checks *(as of 2026-04-24)*
-- [Devin](../tools/devin.md) — Cognition; [Devin Oncall](../tools/devin-oncall.md) (GA) investigates and mitigates production alerts and incidents with a review agent and per-org memory and skills; 100% end-to-end on SREGym-Lite *(as of 2026-10-19)*
-
-### Agent sandbox / compute infrastructure
-
-Managed compute providers whose core product is execution environments purpose-built for agents: instant-start, stateful, isolated sandboxes and agent-operable cloud primitives that scale from zero to tens of thousands of concurrent instances for background-agent and RL/eval workloads. See [Agent-native compute infrastructure](../trends/agent-native-compute.md) for the trend view.
-
-- [Daytona](../tools/daytona.md) — bare-metal sandboxes on its own scheduler; ~60ms startup, 50K sandboxes in ~75s, largest customer ~850K/day; RL/eval now ~50% of usage; Windows/macOS computer-use sandboxes in progress *(as of 2026-05-22)*
-- [Modal](../tools/modal.md) — serverless AI cloud reframing from developer to "agent experience"; 100K-sandbox RL rollouts, sidecars, 17-cloud capacity pool; $355M Series C *(as of 2026-07-08)*
-- [Railway](../tools/railway.md) — bare-metal deployment platform with copy-on-write production forks, progressive rollouts, and a CLI-first agent interface *(as of 2026-05-20)*
-- [E2B](../tools/e2b.md) — isolated sandbox runtime for AI agents; disposable Linux VMs exposed as a programmable execution layer via SDK; command execution, SSH/terminal access, persistence/snapshots, BYOC deployment *(as of 2026-04-24)*
-- [DigitalOcean Managed Agents](../tools/digitalocean-managed-agents.md) — public preview; runs your own harness (Claude Code, Codex CLI, OpenCode) in pausable Firecracker microVMs billed on active CPU, with an MCP gateway that keeps credentials out of the sandbox *(as of 2026-09-22)*
-- [NVIDIA OpenShell](../tools/nvidia-openshell.md) — NVIDIA; open-source, self-run runtime sandbox for local and open agents rather than a managed provider; 100+ firms joined its safety platform; telemetry on by default *(as of 2026-09-30)*
+Sandboxes and compute ([Daytona](../tools/daytona.md), [Modal](../tools/modal.md), [Railway](../tools/railway.md), [E2B](../tools/e2b.md), [DigitalOcean Managed Agents](../tools/digitalocean-managed-agents.md)), agentic DevOps ([Devin Oncall](../tools/devin-oncall.md), [Kagent](../tools/kagent.md) and others) and web data extraction are on [State of Agent infrastructure](agent-infrastructure.md).
 
 ### Agent-native documents
 
@@ -125,13 +105,42 @@ Platforms built to support literature-driven or discovery-oriented scientific wo
 
 ## Recent changes
 
+- [2026-12-14] Added the [Gemini agent](../tools/gemini.md), Google's always-on agent for consumers and Workspace.
+- [2026-12-14] Split: sandbox infrastructure, agentic DevOps and web data extraction moved to [State of Agent infrastructure](agent-infrastructure.md).
+- [2026-11-30] Added shared human-and-agent work surfaces from Amazon, Microsoft and Perplexity.
 - [2026-11-24] Added [Beacon](../tools/beacon.md) to Knowledge platforms: Asymptote Labs' open-source memory layer shared across 20+ coding harnesses.
 - [2026-11-23] Added [Devin Bots](../tools/devin-bots.md) to Agent orchestration, joining Grok Bot, Claude Tag and ChatGPT dots in the AI-teammate category: a persistent Bot splits a goal across parallel Devin sessions and brings only approvals, blockers and decisions back to the user.
 - [2026-11-18] Added [Vercel Board](../tools/vercel-board.md) to Agent orchestration: Vercel's experimental headless coordination layer where agents from different harnesses claim leased tasks, wait on dependencies and sync with Slack and GitHub.
+- [2026-11-03] Added [Siri AI](../tools/siri-ai.md) developer preview.
 - [2026-10-28] Added [Open Ontologies](../tools/open-ontologies.md) to Knowledge platforms: open-source plan/apply/rollback for production ontologies, with derivation certificates an auditor can re-check offline.
 - [2026-10-24] Added [Palantir AutoResearch](../tools/palantir-autoresearch.md) to Autonomous research agents: post-training on an institution's own Foundry records, with datasets and weights kept as licensable assets.
 - [2026-10-23] Claude Cowork merged with chat into one Claude app (Pro/Max from 2026-09-16, Enterprise GA 2026-10-23); its leader line now points to the renamed [Claude app](../tools/claude-app.md) page.
-- [2026-10-21] Added [Claude Duet](../tools/claude-duet.md) to Agent orchestration: Anthropic's always-on personal agent (research preview on Opus 5.5), joining ChatGPT dots, Grok Bot and Meta Muse.
-- [2026-10-19] Added [Helix Foundry](../tools/helix-foundry.md) to Knowledge platforms: HelixDB's local-first data workspace that joins a company's data sources into one graph and answers with SQL cited to versioned snapshots.
-- [2026-10-19] Devin added to Agentic DevOps: Devin Oncall (GA) investigates and mitigates production incidents, 100% end-to-end on SREGym-Lite; the Agent orchestration line now names Oncall Responders as Auto-Triage's successor.
-- [2026-10-14] Added `Agent web data extraction` subcategory with [Expand Fetch](../tools/expand-fetch.md): agent-oriented fetch API with trained Markdown (Iris) and hidden-JSON (X-Ray) models; vendor-run MDBench 74.1% vs Exa 55.3%, Firecrawl 27.2%.
+
+## Sources
+
+- [Work has a new rhythm with Claude Duet](../sources/articles/2026-12-10-claude-duet-waitlist-lifted.md)
+- [Claude (@claudeai) on X](../sources/tweets/2026-12-10-claudeai-2131090969177334183.md)
+- [Google's Neon Is Great… On a Short Leash](../sources/newsletters/2026-11-24-email-google-s-neon-is-great-on-a-short-leash.md)
+- [Bringing dots to more people in ChatGPT](../sources/articles/2026-12-02-dots-to-more-people.md)
+- [OpenAI (@OpenAI) on X](../sources/tweets/2026-12-02-openai-2128136924430991456.md)
+- [Put Gemini to work for you](../sources/articles/2026-11-17-gemini-tasks.md)
+- [Google gives Gemini the ability to use your Mac for you | TechCrunch](../sources/articles/2026-11-19-gemini-use-your-mac.md)
+- [Bringing the Gemini agent to businesses everywhere](../sources/articles/2026-12-09-gemini-agent-expansion.md)
+- [New Gemini agent integrated in Google Workspace apps | Google Workspace Blog](../sources/articles/2026-12-09-gemini-agent-and-minis-workspace.md)
+- [Whats new with the Gemini agent | Google Cloud Blog](../sources/articles/2026-12-09-whats-new-gemini-agent-cloud.md)
+- [Meet the new Gemini agent, built to stay steps ahead](../sources/articles/2026-12-14-new-gemini-agent-consumer.md)
+- [Sundar Pichai (@sundarpichai) on X](../sources/tweets/2026-11-17-sundarpichai-2122741728247738688.md)
+- [Google Gemini (@GeminiApp) on X](../sources/tweets/2026-12-16-geminiapp-2133238511910396355.md)
+- [Bringing Chat and Work together in ChatGPT | OpenAI Help Center](../sources/articles/2026-12-27-chatgpt-chat-and-work-together.md)
+- [OpenAI is finally merging ChatGPT's Chat and Work tabs | TechCrunch](../sources/articles/2026-11-02-chatgpt-merging-chat-work-tabs.md)
+- [ChatGPT (@ChatGPT) on X](../sources/tweets/2026-12-14-chatgpt-2132537083780825269.md)
+- [AWS Quick’s new AI-native productivity tools transform how work gets done](../sources/articles/2026-11-30-aws-quick-ai-native-tools.md)
+- [Microsoft Ignite 2026 | Live News](../sources/articles/2026-11-17-ignite-2026-live-news.md)
+- [Introducing Perplexity’s Monitor API](../sources/articles/2026-11-16-perplexity-monitor-api.md)
+- [Teammates, fully local Computer on Mac, and Voice mode](../sources/articles/2026-11-06-perplexity-teammates-local-voice.md)
+- [Satya Nadella (@satyanadella) on X](../sources/tweets/2026-11-17-satyanadella-2122793040058442116.md)
+- [Amodei & Altman sound the alarm](../sources/newsletters/2026-12-01-superhuman-p-amodei-altman-sound-the-alarm.md)
+- [Sabi unveils Brain-LLM, a thought-reading model](../sources/newsletters/2026-12-04-superhuman-p-sabi-unveils-brain-llm-a-thought-reading-model.md)
+- [Tuesday Trifecta: 3 AI giants ship upgrades on the same day](../sources/newsletters/2026-11-18-superhuman-p-tuesday-trifecta-3-ai-giants-ship-upgrades-on-the-same-day.md)
+- [Siri AI is now open to all developers](../sources/articles/2026-11-03-siri-ai-open-to-developers.md)
+- [Siri AI Rumored to Become 'More Like an Agent' as Early as Next Year](../sources/articles/2026-11-08-siri-ai-agentic-rumor.md)

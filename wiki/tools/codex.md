@@ -4,8 +4,8 @@ type: tool
 domains: [coding, agents, cybersecurity, computer-use]
 subcategory: terminal-coding-agent
 tags: [openai, closed-source, agentic]
-as_of: 2026-12-11
-sources: [openai-pro-100, ainews-2026-04-21, openai-codex-ongoing-tasks, coding-agents-review-and-orchestration-march, codex-security-march, codex-updates-april-2026, openai-gpt-5-5-launch, superhuman-2026-04-23, codex-broader-computer-work-2026-04-24, codex-for-work-2026-05-01, symphony-devin-terminal-orchestration-2026-04-28, openai-daybreak-2026-05-13, codex-mobile-may-2026, codex-adoption-ecosystem-2026-05, codex-maxxing-jxnl-2026-05, codex-zoom-mobile-2026-05, codex-general-work-agents-2026-07, every-urge-to-merge-2026-07-14, ainews-devin-fusion-router-moat-2026-07-14, chatgpt-work-launch-2026-08-04, unsloth-desktop-chatgpt-linux-2026-08-12, developersopenaicom-blog-maintaining-software-gpt-6, ainews-codex-cloud-environments-2026-09-30, weinstein-computer-use-180-degrees-2026-09-30, ainews-openai-devday-2026-dots-2026-09-30, every-sam-altman-dots-ultrafast-2026-09-30, ainews-devday-agent-stack-recap-2026-10-01, every-vibe-check-openai-devday-2026-09-29, ainews-openai-capacity-squeeze-codex-pledge-2026-10-06, ainews-codex-windows-sandbox-2026-10-10, openai-cybersecurity-solutions-page, openai-chatgpt-data-agent-2026-09-10, openai-chatgpt-for-sales-2026-11-17, openai-introducing-gpt-6-3-astra, codex-cloud-environments-docs-2026-12-27, openaidevs-2127535412822659537-2026-11-30]
+as_of: 2026-12-18
+sources: [openai-pro-100, ainews-2026-04-21, openai-codex-ongoing-tasks, coding-agents-review-and-orchestration-march, codex-security-march, codex-updates-april-2026, openai-gpt-5-5-launch, superhuman-2026-04-23, codex-broader-computer-work-2026-04-24, codex-for-work-2026-05-01, symphony-devin-terminal-orchestration-2026-04-28, openai-daybreak-2026-05-13, codex-mobile-may-2026, codex-adoption-ecosystem-2026-05, codex-maxxing-jxnl-2026-05, codex-zoom-mobile-2026-05, codex-general-work-agents-2026-07, every-urge-to-merge-2026-07-14, ainews-devin-fusion-router-moat-2026-07-14, chatgpt-work-launch-2026-08-04, unsloth-desktop-chatgpt-linux-2026-08-12, developersopenaicom-blog-maintaining-software-gpt-6, ainews-codex-cloud-environments-2026-09-30, weinstein-computer-use-180-degrees-2026-09-30, ainews-openai-devday-2026-dots-2026-09-30, every-sam-altman-dots-ultrafast-2026-09-30, ainews-devday-agent-stack-recap-2026-10-01, every-vibe-check-openai-devday-2026-09-29, ainews-openai-capacity-squeeze-codex-pledge-2026-10-06, ainews-codex-windows-sandbox-2026-10-10, openai-cybersecurity-solutions-page, openai-chatgpt-data-agent-2026-09-10, openai-chatgpt-for-sales-2026-11-17, openai-introducing-gpt-6-3-astra, codex-cloud-environments-docs-2026-12-27, openaidevs-2127535412822659537-2026-11-30, 2026-12-14-meet-skydive, 2026-12-27-skydive-help-mac-windows, 2026-12-18-chatgpt-2134029835479499198, 2026-12-27-chatgpt-chat-and-work-together, 2026-11-02-chatgpt-merging-chat-work-tabs, 2026-12-14-chatgpt-2132537083780825269]
 ---
 
 # Codex
@@ -21,6 +21,8 @@ OpenAI's cloud-based agent surface, accessed via CLI, ChatGPT, and mobile. It st
 - Mobile app, Remote SSH, CI/CD hooks, and scoped tokens extend it beyond interactive terminal sessions
 - DevDay (2026-09-29): Codex cloud environments keep running with the laptop closed; refreshed CLI with worktrees and `/agents`; Security Cloud; **Ultrafast** mode, up to 8x faster generation (about 300 tok/s) at 6x the price, which SemiAnalysis says runs on NVIDIA GPUs at low batch size, not Cerebras. A Windows sandbox built on Microsoft Execution Containers followed on 2026-10-09. Dots ([ChatGPT dots](chatgpt-dots.md)) hand bug triage, failing builds and PRs to Codex.
 - **Cloud environments (2026-11-30):** publish an environment once, run isolated tasks and hand work from local to cloud; the cloud agent gained a browser and desktop, SSH, OIDC, Tailscale, GitLab and HIPAA support.
+- **Skydive (2026-12-14):** near real-time voice or text computer use in the desktop app; see [OpenAI Skydive](openai-skydive.md).
+- **One usage pool (2026-12-14):** ChatGPT Chat and Work merged into one experience. Instant text chats are unlimited; higher reasoning modes, which can use the built-in browser and cloud computer, share one allowance with Codex, which drew complaints about limits. Codex stays a separate experience.
 - Dedicated subsystems below: Workspace Agents (shareable team agents), Codex Chronicle (ambient screen memory), and ChatGPT Work's persistent microVM architecture
 
 [GPT-6.3 Astra](../models/gpt-6-3-astra.md) (2026-12-11) is the newest model here: Plus, Pro and Business get about 3x the included usage, shared between Chat and Codex.
@@ -67,10 +69,11 @@ A detailed independent teardown of Work — the ChatGPT mode OpenAI folded Codex
 - The Plugin Directory has scaled past 1,000 plugins (apps, skills, app templates) but has a real discovery gap: Work doesn't suggest an installed-but-relevant plugin for a task, even when the user names the target service directly.
 - **Data agent (2026-09-10):** a "Data" plugin, called as `@Data`, answers business questions over company data (Redshift, BigQuery, Snowflake, Databricks, ClickHouse, MongoDB, Datadog, plus Drive and SharePoint files). It reads definitions from semantic layers ([Semantic layer](../concepts/semantic-layer.md)), enforces each user's table, row and column permissions, builds editable shared dashboards (also inside Tableau, Power BI, Sigma, ThoughtSpot, Omni and Oracle BI) and acts through connected tools after approval.
 - **ChatGPT for Sales (2026-11-17):** an OpenAI Sales plugin with seller skills (account lists, call briefs, follow-ups, pipeline-risk review) plus 30+ new or expanded partner plugins: CRM (Salesforce, HubSpot, Attio), prospecting (Apollo, Clay), call notes (Gong, Granola), deal risk (Backstory, Rox) and quoting (Docusign, ServiceNow CPQ). Business and Enterprise admins enable it under Plugins and can install it by default. Same function-pack shape as [Astra for Law](astra-for-law.md) and ChatGPT for Accounting ([State of Finance](../state-of/finance.md)).
-- Three weeks after the July 9 launch, Work plus Codex had reportedly crossed 10 million users; Greg Brockman has confirmed Work and regular Chat will merge into one product by the end of 2026.
+- Three weeks after the July 9 launch, Work plus Codex had reportedly crossed 10 million users; Chat and Work became one experience from 2026-12-14 (Pro first, then Plus and Business).
 
 ## Recent changes
 
+- [2026-12-14] ChatGPT Chat and Work merged, with one usage allowance shared with Codex; Skydive computer use launched in the desktop app.
 - [2026-12-11] GPT-6.3 Astra arrives with about 3x included usage.
 - [2026-11-30] Cloud environments gained a browser and desktop, SSH, OIDC, Tailscale, GitLab and HIPAA support; usage patterns moved to [Codex practices](../workflows/codex-practices.md).
 - [2026-11-23] OpenAI's cybersecurity solutions page lists Codex's security surfaces: the Daybreak plugin (scans and patches in Codex, findings stored locally), Daybreak Defense Factory (remote scan-and-patch runs, plus a reference architecture to build your own), PR review, the Codex Security CLI and CI scans, and a TypeScript Codex Security SDK; see [State of Cybersecurity](../state-of/cybersecurity.md).
@@ -80,7 +83,6 @@ A detailed independent teardown of Work — the ChatGPT mode OpenAI folded Codex
 - [2026-10-05] Capacity squeeze after DevDay: new $200 sign-ups reportedly paused and limits cut; Tibo pledges a Codex improvement or reset every day for 28 days, starting with a ~50% default speed increase.
 - [2026-09-30] Codex cloud environments keep sessions running with the laptop closed, alongside a refreshed Codex CLI with worktrees and `/agents` (per AINews); see [Agent runtime platforms](../concepts/agent-runtime-platforms.md).
 - [2026-09-30] Computer use in Codex now writes JavaScript that performs many actions per step and reads accessibility trees and the DOM instead of only screenshots; App Shots (double Command press) bring an app's full accessibility representation into a chat. OpenAI says GPT-6.1 Sol runs computer use at ~1/7 of Astra's cost, and the same implementation is now in the Agents API.
-- [2026-09-29] DevDay: Security Cloud, Ultrafast (up to 8x faster at 6x price), Sign in with ChatGPT for partner apps, and plan re-tiering with a new $500 Pro tier.
 
 ## Sources
 
@@ -119,3 +121,9 @@ A detailed independent teardown of Work — the ChatGPT mode OpenAI folded Codex
 - [OpenAI — Introducing GPT-6.3 Astra](../sources/articles/openai-introducing-gpt-6-3-astra.md)
 - [OpenAI docs — Codex cloud environments](../sources/articles/codex-cloud-environments-docs-2026-12-27.md)
 - [OpenAI Developers on X — Codex cloud additions](../sources/tweets/openaidevs-2127535412822659537-2026-11-30.md)
+- [Meet Skydive](../sources/articles/2026-12-14-meet-skydive.md)
+- [Using Skydive on Mac and Windows | OpenAI Help Center](../sources/articles/2026-12-27-skydive-help-mac-windows.md)
+- [ChatGPT (@ChatGPT) on X](../sources/tweets/2026-12-18-chatgpt-2134029835479499198.md)
+- [Bringing Chat and Work together in ChatGPT | OpenAI Help Center](../sources/articles/2026-12-27-chatgpt-chat-and-work-together.md)
+- [OpenAI is finally merging ChatGPT's Chat and Work tabs | TechCrunch](../sources/articles/2026-11-02-chatgpt-merging-chat-work-tabs.md)
+- [ChatGPT (@ChatGPT) on X](../sources/tweets/2026-12-14-chatgpt-2132537083780825269.md)

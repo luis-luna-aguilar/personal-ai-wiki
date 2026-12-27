@@ -4,8 +4,8 @@ type: workflow
 domains: [agents]
 subcategory: agent-orchestration
 tags: [anthropic, agentic]
-as_of: 2026-06-29
-sources: [advisor-strategy, ainews-ideogram-june-2026, cognitioncom-blog-devin-fusion]
+as_of: 2026-10-29
+sources: [advisor-strategy, ainews-ideogram-june-2026, cognitioncom-blog-devin-fusion, 2026-10-25-verification-in-agent-harnesses, 2026-10-25-agentbaton-model-collaboration, 2026-10-27-dair_ai-2115101219119325606, 2026-10-29-dair_ai-2115888920860958961]
 ---
 
 # Advisor strategy
@@ -65,12 +65,17 @@ Harvey benchmarked the hybrid pattern on legal task completion. Results are Harv
 
 Cognition's Devin Fusion critiques per-call escalation tools like this one: querying a second model per call means that model's context isn't shared in a cacheable way, so every advisor invocation pays a full, uncached price. The [sidekick pattern](../workflows/multi-agent-coordination.md) avoids this by running both models as persistent, separately-cached agents for the whole session. The tradeoff: sidekick needs a harness built for two parallel long-running agents, while the advisor tool is a single API primitive addable to an existing single-agent loop.
 
+## A single handoff as the simpler alternative
+
+An October 2026 paper (AgentBaton) reports that handing a task over just once between a stronger and a cheaper model cut API cost by 65.9%, without per-step escalation.
+
 ## Related
 
 - [Agents](../state-of/agents.md)
 
 ## Recent changes
 
+- [2026-10-25] Added AgentBaton: one handoff between models cut API cost 65.9%.
 - [2026-06-29] Added contrast with Cognition's sidekick multi-model harness pattern, which avoids the advisor tool's per-call cache-miss cost by keeping both models' contexts persistently cached.
 - [2026-06-04] Harvey external validation: GLM 5.1 + Opus 4.7 advisor achieves 18% vs 14% all-pass on legal tasks at $368 vs $954/100 tasks; SFT Kimi K2.6 reaches 15% at 11x lower cost
 - [2026-04-09] First content for this page, from Anthropic's "The advisor strategy" launch post and the concurrent release of the `advisor_20260301` server-side tool.
@@ -80,3 +85,7 @@ Cognition's Devin Fusion critiques per-call escalation tools like this one: quer
 - [The advisor strategy — Claude blog](../sources/articles/advisor-strategy.md)
 - [AINews — Ideogram 4, Reve 2 (June)](../sources/newsletters/ainews-ideogram-june-2026.md)
 - [Devin Fusion: Frontier Performance at 35% Lower Cost](../sources/articles/cognitioncom-blog-devin-fusion.md)
+- [Rethinking Verification in Agent Harnesses](../sources/papers/2026-10-25-verification-in-agent-harnesses.md)
+- [AgentBaton: Efficient Model Collaboration in Agentic Tasks](../sources/papers/2026-10-25-agentbaton-model-collaboration.md)
+- [DAIR.AI (@dair_ai) on X](../sources/tweets/2026-10-27-dair_ai-2115101219119325606.md)
+- [DAIR.AI (@dair_ai) on X](../sources/tweets/2026-10-29-dair_ai-2115888920860958961.md)

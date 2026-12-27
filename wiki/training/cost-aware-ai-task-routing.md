@@ -4,7 +4,7 @@ type: training
 domains: [agents, models]
 tags: [agentic]
 as_of: 2026-12-09
-sources: [task-routing-cost-discipline-2026-05-13, thinking-machines-financial-expert-judgment-2026-07-02, superhuman-bridgewater-thinking-machines-2026-07-02, local-ai-infrastructure-2026-06, token-tightening-ai-finops-2026-06, efficiencymaxxing-model-routing-2026-07, fable-unknowns-routing-2026-07, ubereng-software-factory-2026-08-28, ainews-2026-04-23, every-33-questions-executives-2026-08-28, claudedev-spending-your-effort-2026-09-25, claude-platform-linked-billing-2026-11-17, anthropic-claude-fable-mythos-5-2, reasoning-effort-economics-2026-10, every-burn-more-tokens-2026-09-17, ainews-databricks-astra-sub-budget-2026-09-17, which-claude-model-to-build-with-2026-11-09, artificialanlys-2120672485167497335-2026-11-12, zachlloydtweets-2115443494374539635-2026-10-28, harnesstax-2026-12-04, mulletiq-fable-5-2-usage-limits-2026-11-14]
+sources: [task-routing-cost-discipline-2026-05-13, thinking-machines-financial-expert-judgment-2026-07-02, superhuman-bridgewater-thinking-machines-2026-07-02, local-ai-infrastructure-2026-06, token-tightening-ai-finops-2026-06, efficiencymaxxing-model-routing-2026-07, fable-unknowns-routing-2026-07, ubereng-software-factory-2026-08-28, ainews-2026-04-23, every-33-questions-executives-2026-08-28, claudedev-spending-your-effort-2026-09-25, claude-platform-linked-billing-2026-11-17, anthropic-claude-fable-mythos-5-2, reasoning-effort-economics-2026-10, every-burn-more-tokens-2026-09-17, ainews-databricks-astra-sub-budget-2026-09-17, which-claude-model-to-build-with-2026-11-09, artificialanlys-2120672485167497335-2026-11-12, zachlloydtweets-2115443494374539635-2026-10-28, harnesstax-2026-12-04, mulletiq-fable-5-2-usage-limits-2026-11-14, 2026-11-17-ollama-2122531964154712541, 2026-11-18-semianalysis_-2122853999506260021, 2026-10-30-arena-2116186548588929328, 2026-11-18-openaidevs-2123188195202617408]
 ---
 
 # Cost-aware AI task routing
@@ -32,6 +32,8 @@ AI cost discipline is moving from token counting to routing work to the cheapest
 ## Evidence from practice
 
 Named model and harness comparisons (Bridgewater and Thinking Machines, Spiral, OpenAI's stale-experiment audit, Anthropic's Haiku 5.5 tier split and effort analysis), routing built as infrastructure (eval data as the moat, Databricks, Arkadium, OpenRouter and Glean, AT&T, ScaleDown, decision models, the Every Agent), and cost-variance cases (Every's Sol spike, cost-normalized benchmarks, Cursor's agent swarm, Uber, Opus 5.5 and GPT-6.1 Sol per-task cost, Vals AI's agent-team study) now live on [Cost-aware routing: evidence from practice](cost-aware-routing-evidence.md).
+
+- **Caching dominates agent cost.** SemiAnalysis: 1.8% of requests going uncached made up about 15% of spend; Arena (26K sessions): without caching, agent tasks cost 3.6 times more. Check that nothing changing, such as a timestamp, sits in the system prompt.
 
 ## AI FinOps controls
 
@@ -68,6 +70,7 @@ AI cost discipline is becoming an operating function, not just a prompt-writing 
 ## Recent changes
 
 - [2026-11-23] Split the three evidence groups (model and harness selection wins, routing as infrastructure, cost variance and budgeting tradeoffs) out to [Cost-aware routing: evidence from practice](cost-aware-routing-evidence.md); this page keeps the guidance, AI FinOps controls, and failure modes.
+- [2026-11-18] Added cache-miss cost figures.
 - [2026-11-17] Added a FinOps control for third-party tool spend: Anthropic's linked billing replaces shared API keys with an organization link, per-platform monthly spend limits, and spend visible per platform; the customer's own IP allowlists, encryption keys, and retention settings do not apply to those requests.
 - [2026-11-16] Added model-before-effort, plan-strong/execute-cheap, harness cost and subscription-meter guidance.
 - [2026-10-25] Added escalate-on-checked-failure ("laddering") to the effort control and a max-effort failure mode, from a study showing higher effort loses tasks lower effort solved.
@@ -111,3 +114,7 @@ AI cost discipline is becoming an operating function, not just a prompt-writing 
 - [Zach Lloyd on X — cost per PR](../sources/tweets/zachlloydtweets-2115443494374539635-2026-10-28.md)
 - [HarnessTax — the cost of coding-agent harnesses (arXiv)](../sources/papers/harnesstax-2026-12-04.md)
 - [MulletIQ — Claude Fable 5.2 usage limits](../sources/articles/mulletiq-fable-5-2-usage-limits-2026-11-14.md)
+- [ollama (@ollama) on X](../sources/tweets/2026-11-17-ollama-2122531964154712541.md)
+- [SemiAnalysis (@SemiAnalysis_) on X](../sources/tweets/2026-11-18-semianalysis_-2122853999506260021.md)
+- [Arena.ai (@arena) on X](../sources/tweets/2026-10-30-arena-2116186548588929328.md)
+- [OpenAI Developers (@OpenAIDevs) on X](../sources/tweets/2026-11-18-openaidevs-2123188195202617408.md)

@@ -4,8 +4,8 @@ type: workflow
 domains: [agents, coding]
 subcategory: agentic-orchestration-patterns
 tags: [agentic]
-as_of: 2026-12-14
-sources: [cursor-self-driving-codebases-2026-09-09, cursor-agent-swarm-economics-2026-09-07, cursor-scaling-long-running-coding-2026-09-09, bessoussa-gpt-6-3-astra-code-2026-12-13, chatprd-gpt-6-3-astra-2026-12-14, codex-long-running-work-docs-2026-12-27]
+as_of: 2026-12-16
+sources: [cursor-self-driving-codebases-2026-09-09, cursor-agent-swarm-economics-2026-09-07, cursor-scaling-long-running-coding-2026-09-09, bessoussa-gpt-6-3-astra-code-2026-12-13, chatprd-gpt-6-3-astra-2026-12-14, codex-long-running-work-docs-2026-12-27, 2026-12-16-email-vibe-shift-your-agents-need-to-get-persistent, 2026-12-27-factory-workstreams-docs, 2026-12-14-devin-outcomes-and-budgets, 2026-12-27-devin-outcomes-docs, 2026-12-27-factory-workstreams-product, 2026-12-14-cognition-2132539722706956389, 2026-12-15-factory-2132899014794490058, 2026-12-16-thecode-p-factory-drops-always-on-agent-teams]
 ---
 
 # Long-running agent swarms
@@ -25,6 +25,8 @@ Case-study lessons from running hundreds of coding agents together for days with
 - **Freshness mechanisms for long-running agents.** To stop agents drifting over multi-day runs, Cursor's browser harness: rewrites (not appends to) a shared `scratchpad.md` file each cycle; has individual agents self-summarize on hitting context limits; adds explicit self-reflection/alignment reminders to system prompts; and explicitly encourages agents to pivot and challenge their own prior assumptions rather than defend them. *Source: Cursor, "Towards self-driving codebases"* Cursor's first post lists what was still unsolved: planners should wake up when their tasks complete to plan the next step, agents occasionally run far too long, and periodic fresh starts are still needed to fight drift and tunnel vision. *Source: Cursor, "Scaling long-running autonomous coding"*
 - **Constraints over instructions, concrete ranges over vague scope.** Two prompting lessons from running a harness at extreme scale: (1) only instruct on what the model doesn't already know — multi-agent collaboration mechanics, project-specific deploy/test process — and treat the model like "a brilliant new hire who knows engineering but not your codebase"; negative constraints ("no TODOs, no partial implementations") outperform positive reminders ("remember to finish implementations") because they define a boundary rather than competing for attention with the rest of the task. (2) Vague quantity language collapses to a conservative default — "generate many tasks" produces a small, safe number — while concrete ranges ("generate 20-100 tasks") reliably convey that ambitious, wide-scope output is wanted. *Source: Cursor, "Towards self-driving codebases"*
 - Early GPT-6.3 Astra users report unattended runs of 5 to 12 hours: one CTO's bug hunt across 20 repositories ran 5h18m with 101 of 109 bugs confirmed (73 found by no other run), and a ChatPRD founder's 12-hour run used 70 subagents in a cleanup that removed nearly 250K lines.
+- **Set an end time and steer halfway.** Every compared five long GPT-6.3 Astra persistent runs: the four unsteered ones produced about 50% less brand-new material in the second half; the one steered late, with a new goal, kept about two thirds. Persistent jobs burn the usage allowance fast (one team's observation, 2026-12-16).
+- **Goals with a metric and a budget.** Three vendors now run long work against a measurable target: [Factory](https://factory.com/product/workstreams) Workstreams (an orchestrator plus cloud agents for days to months; a quoted customer saw 20% more merged PRs), [Devin](../tools/devin.md) Outcomes (metric, baseline and budget) and OpenAI's Agents API Outcomes, with retention from 1 minute to 30 days.
 
 ## Design principles
 
@@ -33,6 +35,7 @@ Case-study lessons from running hundreds of coding agents together for days with
 
 ## Recent changes
 
+- [2026-12-16] Added steer-halfway evidence and metric-and-budget goals from Factory, Cognition and OpenAI.
 - [2026-12-14] Early GPT-6.3 Astra reports of 5 to 12 hour unattended bug hunts and cleanups.
 - [2026-10-19] Page created, split out of [Multi-agent coordination](multi-agent-coordination.md)'s "Coordination mechanics and case studies" section, which keeps the general patterns (Agentic MapReduce, sidekick harness, scripted subagent orchestration, Field Guide).
 - [2026-09-09] Added detail from Cursor's first swarm post, "Scaling long-running autonomous coding": the optimistic-concurrency step and its risk-aversion failure, browser and migration run sizes, model choice by role, and open problems.
@@ -54,3 +57,11 @@ Case-study lessons from running hundreds of coding agents together for days with
 - [Bessoussa — what GPT-6.3 Astra can really do with code](../sources/articles/bessoussa-gpt-6-3-astra-code-2026-12-13.md)
 - [ChatPRD — GPT-6.3 Astra](../sources/articles/chatprd-gpt-6-3-astra-2026-12-14.md)
 - [OpenAI docs — long-running work](../sources/articles/codex-long-running-work-docs-2026-12-27.md)
+- [Vibe Shift: Your Agents Need to Get Persistent](../sources/newsletters/2026-12-16-email-vibe-shift-your-agents-need-to-get-persistent.md)
+- [Workstreams](../sources/articles/2026-12-27-factory-workstreams-docs.md)
+- [Outcomes and Budgets | Devin](../sources/articles/2026-12-14-devin-outcomes-and-budgets.md)
+- [Devin Outcomes - Devin Docs](../sources/articles/2026-12-27-devin-outcomes-docs.md)
+- [Factory workstreams product](../sources/articles/2026-12-27-factory-workstreams-product.md)
+- [Cognition (@cognition) on X](../sources/tweets/2026-12-14-cognition-2132539722706956389.md)
+- [Factory (@factory) on X](../sources/tweets/2026-12-15-factory-2132899014794490058.md)
+- [Factory drops always-on agent teams](../sources/newsletters/2026-12-16-thecode-p-factory-drops-always-on-agent-teams.md)

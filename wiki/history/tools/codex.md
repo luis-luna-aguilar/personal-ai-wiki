@@ -16,3 +16,7 @@
 ## Archived from current page on 2026-12-27
 
 - [2026-09-10] Data agent in ChatGPT Work: plain-language analysis and editable dashboards over warehouse data, grounded in semantic layers and per-user permissions; OpenAI says nearly all of its product team and over two-thirds of its GTM organization use it.
+
+## Archived from current page on 2026-12-27
+
+- [2026-09-29] DevDay: Security Cloud, Ultrafast (up to 8x faster at 6x price), Sign in with ChatGPT for partner apps, and plan re-tiering with a new $500 Pro tier.

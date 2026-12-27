@@ -4,8 +4,8 @@ type: workflow
 domains: [agents, coding]
 subcategory: agentic-orchestration-patterns
 tags: [agentic]
-as_of: 2026-05-13
-sources: [agent-html-artifacts-2026-05-13]
+as_of: 2026-12-17
+sources: [agent-html-artifacts-2026-05-13, 2026-11-24-artifacts-install-as-app, 2026-12-27-claude-code-team-uses-artifacts, 2026-11-24-claudedevs-2125315491522650299, 2026-12-17-claudedevs-2133640119160598638]
 ---
 
 # Agent-generated HTML artifacts
@@ -18,6 +18,8 @@ Single-file HTML artifacts are useful when an agent needs to make work reviewabl
 - Keep Markdown for durable notes, source summaries, versioned instructions, and compact knowledge that should diff cleanly.
 - End interactive artifacts with an export path: copy as Markdown, JSON, prompt text, config diff, or issue list.
 - Treat generated HTML as a review surface, not automatically as production UI.
+- **Decide how long it must live (Claude Code team, 2026-12-16).** A living artifact (tracker, dashboard) gets a named owner or a scheduled task and live connector data with the last refresh shown; an ephemeral one (meeting or review brief) is discarded once acted on, keeping the prompt or layout if reusable.
+- **Limits to design for:** connector calls run on each viewer's own connectors by default, and stored data is capped at 100MB by default. Claude artifacts can also be installed as desktop apps (beta).
 
 ## Patterns
 
@@ -40,3 +42,7 @@ Single-file HTML artifacts are useful when an agent needs to make work reviewabl
 ## Sources
 
 - [Thariq on HTML artifacts for Claude Code](../sources/tweets/agent-html-artifacts-2026-05-13.md)
+- [Turn artifacts into Mac and Windows apps](../sources/articles/2026-11-24-artifacts-install-as-app.md)
+- [Claude code team uses artifacts](../sources/articles/2026-12-27-claude-code-team-uses-artifacts.md)
+- [ClaudeDevs (@ClaudeDevs) on X](../sources/tweets/2026-11-24-claudedevs-2125315491522650299.md)
+- [ClaudeDevs (@ClaudeDevs) on X](../sources/tweets/2026-12-17-claudedevs-2133640119160598638.md)
