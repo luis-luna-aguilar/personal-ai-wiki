@@ -139,10 +139,10 @@ let eps=[];const replies={};
 function checklist(){
   const rows=[];let left=0,minutes=0;
   for(const e of eps){
-    if(!e.reply)continue;
+    if(!e.reply&&!e.ingested)continue;
     const r=replies[e.id],label=e.kind||e.title;
     for(const c of e.ingested||[])rows.push({e,label,n:c.n,name:c.name,state:'done'});
-    (e.chapters||[e]).forEach((c,i)=>{
+    (e.chapters||(e.reply?[e]:[])).forEach((c,i)=>{
       const n=e.chapters?num(c,i):0,ok=r&&(r.approved||(r.chapters||[]).includes(n));
       rows.push({e,label,n,i,name:c.name||e.title,m:c.minutes,state:ok?'approved':'todo'});
       if(!ok){left++;minutes+=Number(c.minutes)||0}
