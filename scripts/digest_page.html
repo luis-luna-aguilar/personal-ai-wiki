@@ -33,6 +33,13 @@ textarea{width:100%;min-height:130px;font:16px/1.5 inherit;font-family:inherit;p
 #back,#fwd{flex:0 0 74px;padding:0}
 #toggle{flex:1;font-size:26px;font-weight:800;background:var(--topink);color:var(--top);border-color:var(--topink)}
 body.playing-bar{padding-bottom:calc(132px + env(safe-area-inset-bottom,0px))}
+#list{padding:28px max(18px,calc(50vw - 340px));border-bottom:2px solid var(--line)}
+#list p{font-weight:600}
+#list ul{list-style:none;margin:0;padding:0}
+#list li{border-top:1px solid var(--line)}
+#list li>*{font-size:16px;display:flex;gap:12px;width:100%;min-height:44px;align-items:center;padding:8px 0;border:0;border-radius:0;text-align:left;font-weight:400;line-height:1.3}
+#list li b{flex:0 0 1.4em;text-align:center}
+#list li.done{opacity:.6}
 [hidden]{display:none!important}
 </style></head><body>
 <header>
@@ -43,6 +50,11 @@ body.playing-bar{padding-bottom:calc(132px + env(safe-area-inset-bottom,0px))}
   <audio id="audio" controls preload="none" hidden></audio>
   <div class="row" id="speeds" role="group" aria-label="Playback speed" hidden></div>
 </header>
+<section id="list" hidden>
+  <h2>Catch-up checklist</h2>
+  <p id="left"></p>
+  <ul id="todo"></ul>
+</section>
 <section id="reply" hidden>
   <h2>Your reply</h2>
   <p>Approve everything, or tap the box and dictate notes by item number. Items you don't mention count as approved only if you say so.</p>
@@ -64,9 +76,11 @@ const SPEEDS=[1,1.15,1.3,1.5],savedSpeed=()=>{const s=Number(keep('speed'))||1;r
 const setSpeed=s=>{audio.playbackRate=audio.defaultPlaybackRate=s;keep('speed',String(s));for(const b of $('speeds').children)b.setAttribute('aria-pressed',b.dataset.s===String(s))};
 for(const s of SPEEDS){const b=document.createElement('button');b.textContent=s+'×';b.dataset.s=s;b.onclick=()=>setSpeed(s);$('speeds').append(b)}
 const chapters=()=>ep&&ep.chapters||null, cur=()=>chapters()?chapters()[ch]:ep;
-const mark=()=>[...$('chapters').children].forEach((b,i)=>{b.textContent=(done.includes(i+1)?'✓ ':'')+(i+1)+'. '+ep.chapters[i].name+(ep.chapters[i].minutes?' · '+ep.chapters[i].minutes+' min':'');b.setAttribute('aria-pressed',i===ch)});
-const show=r=>{done=r&&r.chapters||done;if(chapters())mark();state.textContent=r?(r.approved&&!r.text?'Approved.':(done.length?'Approved chapters: '+done.join(', ')+'. ':'')+(r.text?'Saved: “'+r.text+'”':''))+' It will be applied in the next run. You can still change it.':''};
-const where=()=>{if(ep&&ep.audio!==false&&audio.currentTime>0)keep('pos-'+ep.id,JSON.stringify({c:ch,t:Math.floor(audio.currentTime)}))};
+// A chapter keeps its own number after others have been added to the wiki and removed.
+const num=(c,i)=>c.n||i+1;
+const mark=()=>[...$('chapters').children].forEach((b,i)=>{b.textContent=(done.includes(num(ep.chapters[i],i))?'✓ ':'')+num(ep.chapters[i],i)+'. '+ep.chapters[i].name+(ep.chapters[i].minutes?' · '+ep.chapters[i].minutes+' min':'');b.setAttribute('aria-pressed',i===ch)});
+const show=r=>{done=r&&r.chapters||done;if(chapters())mark();const open=done.filter(n=>!(ep.ingested||[]).some(c=>c.n===n));state.textContent=r?(r.approved&&!r.text?'Approved.':(open.length?'Approved chapters: '+open.join(', ')+'. ':'')+(r.text?'Saved: “'+r.text+'”':''))+' It will be applied in the next run. You can still change it.':''};
+const where=()=>{if(ep&&ep.audio!==false&&audio.currentTime>0)keep('pos-'+ep.id,JSON.stringify({n:chapters()?num(cur(),ch):0,t:Math.floor(audio.currentTime)}))};
 function play(i,t,go){
   ch=i;blob=false;audio.pause();audio.removeAttribute('src');$('text').replaceChildren();
   const c=cur(),txt=c===ep?ep.text:c.text+(ep.text?'\n\n'+ep.text:'');
@@ -86,7 +100,7 @@ const clock=s=>Math.floor(s/60)+':'+String(Math.floor(s%60)).padStart(2,'0');
 const label=()=>{
   $('toggle').textContent=audio.paused?'▶ Play':'❚❚ Pause';
   const t=resume||audio.currentTime||0;
-  $('pos').textContent=(chapters()?'Chapter '+(ch+1)+' · ':'')+clock(t)+(audio.duration?' of '+clock(audio.duration):'');
+  $('pos').textContent=(chapters()?'Chapter '+num(cur(),ch)+' · ':'')+clock(t)+(audio.duration?' of '+clock(audio.duration):'');
 };
 const toggle=()=>{
   if(!ep||!cur().audio)return;
@@ -112,14 +126,52 @@ async function save(approved,one){
   if(!approved&&!one&&!text){state.textContent='Write or dictate your notes first.';notes.focus();return}
   if(!db){state.textContent='Replies are not available in this view. Open the page on claude.ai while signed in.';return}
   busy=true;$('approve').disabled=$('send').disabled=$('one').disabled=true;state.textContent='Saving…';
-  const list=one&&!done.includes(ch+1)?[...done,ch+1].sort((a,b)=>a-b):done;
+  const n=chapters()?num(cur(),ch):0,list=one&&!done.includes(n)?[...done,n].sort((a,b)=>a-b):done;
   const r={episode:ep.id,approved,text,chapters:list,at:new Date().toISOString()};
-  try{await db.doc('replies/'+ep.id).set(r);keep('draft-'+ep.id,null);show(r)}
+  try{await db.doc('replies/'+ep.id).set(r);keep('draft-'+ep.id,null);replies[ep.id]=r;show(r);checklist()}
   catch(e){state.textContent='Not saved: '+(e&&e.message||'unknown error')+'. Your text is still in the box.'}
   busy=false;$('approve').disabled=$('send').disabled=$('one').disabled=false;
 }
 $('approve').onclick=()=>save(true);$('send').onclick=()=>save(false);$('one').onclick=()=>save(false,true);
 notes.oninput=()=>ep&&keep('draft-'+ep.id,notes.value);
+// Everything still to listen to and approve, across episodes, with what is already in the wiki.
+let eps=[];const replies={};
+function checklist(){
+  const rows=[];let left=0,minutes=0;
+  for(const e of eps){
+    if(!e.reply)continue;
+    const r=replies[e.id],label=e.kind||e.title;
+    for(const c of e.ingested||[])rows.push({e,label,n:c.n,name:c.name,state:'done'});
+    (e.chapters||[e]).forEach((c,i)=>{
+      const n=e.chapters?num(c,i):0,ok=r&&(r.approved||(r.chapters||[]).includes(n));
+      rows.push({e,label,n,i,name:c.name||e.title,m:c.minutes,state:ok?'approved':'todo'});
+      if(!ok){left++;minutes+=Number(c.minutes)||0}
+    });
+  }
+  $('list').hidden=!rows.length;
+  $('left').textContent=left?left+' left to listen and approve, '+Math.round(minutes)+' minutes at 1×.':'Nothing left to approve.';
+  $('todo').replaceChildren(...rows.map(x=>{
+    const li=document.createElement('li'),el=document.createElement(x.state==='done'?'span':'button'),mark=document.createElement('b'),t=document.createElement('span');
+    li.className=x.state;mark.textContent=x.state==='done'?'✓':x.state==='approved'?'●':'○';
+    t.textContent=x.label+(x.n?' '+x.n+'. ':': ')+x.name+(x.state==='done'?' · in the wiki':(x.m?' · '+x.m+' min':'')+(x.state==='approved'?' · approved, not in the wiki yet':''));
+    el.append(mark,t);li.append(el);
+    if(x.state!=='done')el.onclick=async()=>{if(ep!==x.e)await open(x.e);if(x.e.chapters)play(x.i,0,false);scrollTo(0,0)};
+    return li;
+  }));
+}
+// Keep the phone's screen on while audio plays, and for five minutes after a pause so resuming is one tap.
+let lock=null,asking=false,off=0;
+async function awake(){
+  clearTimeout(off);
+  if(lock||asking||!navigator.wakeLock)return;
+  asking=true;
+  try{lock=await navigator.wakeLock.request('screen');lock.addEventListener('release',()=>{lock=null})}catch{}
+  asking=false;
+}
+const sleepLater=()=>{clearTimeout(off);off=setTimeout(()=>{lock&&lock.release().catch(()=>{});lock=null},300000)};
+audio.addEventListener('play',awake);
+audio.addEventListener('pause',sleepLater);
+addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'&&!audio.paused)awake()});
 const load=async f=>{try{const r=await fetch(f,{cache:'no-store'});return r.ok?await r.json():null}catch{return null}};
 async function open(e){
   if(ep&&busy)return;
@@ -130,7 +182,8 @@ async function open(e){
   $('chapters').replaceChildren();$('chapters').hidden=$('one').hidden=!e.chapters;
   (e.chapters||[]).forEach((c,i)=>{const b=document.createElement('button');b.onclick=()=>play(i,0,true);$('chapters').append(b)});
   let at={};try{at=JSON.parse(keep('pos-'+e.id))||{}}catch{}
-  play(e.chapters&&e.chapters[at.c]?at.c:0,at.t||0);
+  const i=(e.chapters||[]).findIndex((c,i)=>num(c,i)===at.n);
+  play(i<0?0:i,i<0&&e.chapters?0:at.t||0);
   $('reply').hidden=!e.reply;
   if(!e.reply)return;
   notes.value=keep('draft-'+e.id)||'';
@@ -148,7 +201,12 @@ audio.addEventListener('error',async()=>{ // some phones need the whole file fir
   const all=(await Promise.all(['episode.json','vibe.json','backlog.json','newsletters.json'].map(load))).filter(Boolean);
   if(!all.length){$('when').textContent='No episode could be loaded. Reload the page to try again.';return}
   if(all.length>1){$('tabs').hidden=false;for(const e of all){const b=document.createElement('button');b.textContent=e.kind||e.title;b.dataset.id=e.id;b.onclick=()=>open(e);$('tabs').append(b)}}
-  open(all[0]);
+  eps=all;checklist();
+  await open(all[0]);
+  db=db||(window.claude?await claude.use('db'):null);
+  if(!db)return;
+  await Promise.all(all.filter(e=>e.reply).map(async e=>{try{const s=await db.doc('replies/'+e.id).get();if(s.exists)replies[e.id]=s.data()}catch{}}));
+  checklist();
 })();
 }
 </script></body></html>
