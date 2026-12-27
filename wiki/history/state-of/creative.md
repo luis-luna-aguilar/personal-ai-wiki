@@ -15,3 +15,7 @@
 ## Archived from current page on 2026-12-27
 
 - [2026-06-29] Every's PowerPoint analysis adds a caution for slide agents: polished enterprise decks require supporting skills, scripts, references, and review loops.
+
+## Archived from current page on 2026-12-27
+
+- [2026-07-08] Meta launched Muse Image into Meta AI, Instagram Stories, and WhatsApp and previewed Muse Video; AINews describes an agentic generation loop with planning, tool use, code execution, and self-refinement.

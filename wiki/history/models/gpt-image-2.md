@@ -8,6 +8,8 @@ as_of: 2026-09-08
 sources: [ainews-2026-04-22, ainews-navier-stokes-2026-09-09]
 ---
 
+**Replaced by [gpt-image-2-6](../../models/gpt-image-2-6.md) on 2026-12-27:** GPT-Image-2.6 is OpenAI's newer image model: 50% faster, with GIF and SVG output, and ranked above it.
+
 # GPT-Image-2
 
 OpenAI's image generation model, launched April 22, 2026 as "ChatGPT Images 2.0." Available simultaneously in ChatGPT, the Codex CLI, and the public API as `gpt-image-2`. First-day #1 in all three Chatbot Arena image categories by a wide margin.
@@ -36,5 +38,5 @@ AINews's editorial framing: image generation is becoming a front end for coding 
 
 ## Sources
 
-- [AINews — 2026-04-22 (GPT-Image-2, Hermes, Deep Research Max)](../sources/newsletters/ainews-2026-04-22.md)
-- [AINews — OpenAI reports Navier-Stokes singularity find](../sources/newsletters/ainews-navier-stokes-2026-09-09.md)
+- [AINews — 2026-04-22 (GPT-Image-2, Hermes, Deep Research Max)](../../sources/newsletters/ainews-2026-04-22.md)
+- [AINews — OpenAI reports Navier-Stokes singularity find](../../sources/newsletters/ainews-navier-stokes-2026-09-09.md)

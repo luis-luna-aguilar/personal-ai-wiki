@@ -5,7 +5,7 @@ domains: [models, computer-use, agents]
 subcategory: ai-assistant
 tags: [google, closed-source]
 as_of: 2026-12-21
-sources: [gemini-browser-utility-updates, gemini-deep-research-max, ainews-2026-04-22, gemini-downloadable-files-2026-04-30, gemini-computer-use-aside-2026-06, google-io-2026-search-blog, ainews-google-io-2026, gemini-personal-agent-superhuman-2026-05, ainews-death-of-params-glm-53-2026-08-20, sundarpichai-gemini-35-transcribe-2026-08-26, ainews-argon-ga-aie-nyc-2026-10-14, google-introducing-gemini-4-carbon, google-introducing-gemini-4-hydrogen, google-introducing-gemini-4-neon, gemini-helium-launch, gemini-api-deprecations-2026-12, thecode-gemini-cloud-agents-2026-12-22, thecode-muse-glimmer-1-5-2026-12-21, gemini-live-duplex-1-launch, gemini-transcribe-1-launch, ainews-argon-removed-agy-2026-12-02, google-ai-ultra-coding-agents-2026-12-09, officiallogank-2130793015321215148-2026-12-09, _philschmid-2130793413155131898-2026-12-09, ainews-minimax-m4-vals-2026-12-10, julesagent-2115883717705261283-2026-10-29, 2026-11-17-gemini-tasks, 2026-11-19-gemini-use-your-mac, 2026-12-09-gemini-agent-expansion, 2026-12-09-gemini-agent-and-minis-workspace, 2026-12-09-whats-new-gemini-agent-cloud, 2026-12-14-new-gemini-agent-consumer, 2026-11-17-sundarpichai-2122741728247738688, 2026-12-16-geminiapp-2133238511910396355]
+sources: [gemini-browser-utility-updates, gemini-deep-research-max, ainews-2026-04-22, gemini-downloadable-files-2026-04-30, gemini-computer-use-aside-2026-06, google-io-2026-search-blog, ainews-google-io-2026, gemini-personal-agent-superhuman-2026-05, ainews-death-of-params-glm-53-2026-08-20, sundarpichai-gemini-35-transcribe-2026-08-26, ainews-argon-ga-aie-nyc-2026-10-14, google-introducing-gemini-4-carbon, google-introducing-gemini-4-hydrogen, google-introducing-gemini-4-neon, gemini-helium-launch, gemini-api-deprecations-2026-12, thecode-gemini-cloud-agents-2026-12-22, thecode-muse-glimmer-1-5-2026-12-21, gemini-live-duplex-1-launch, gemini-transcribe-1-launch, ainews-argon-removed-agy-2026-12-02, google-ai-ultra-coding-agents-2026-12-09, officiallogank-2130793015321215148-2026-12-09, _philschmid-2130793413155131898-2026-12-09, ainews-minimax-m4-vals-2026-12-10, julesagent-2115883717705261283-2026-10-29, 2026-11-17-gemini-tasks, 2026-11-19-gemini-use-your-mac, 2026-12-09-gemini-agent-expansion, 2026-12-09-gemini-agent-and-minis-workspace, 2026-12-09-whats-new-gemini-agent-cloud, 2026-12-14-new-gemini-agent-consumer, 2026-11-17-sundarpichai-2122741728247738688, 2026-12-16-geminiapp-2133238511910396355, 2026-11-05-gemini-omni-1-2-flash]
 ---
 
 # Gemini
@@ -28,6 +28,8 @@ Google shipped four Gemini 4 models in about five weeks, now sold as tiers:
 Enterprise agent building, runtime and governance, and the hosted agents in the Gemini API, are on [Gemini Enterprise Agent Platform](gemini-enterprise-agent-platform.md).
 
 **Voice (December 2026):** Gemini 4 Live and Live Translate (2026-12-02), then **Gemini Live 1** and **Live Duplex 1** (2026-12-16), which lead or place third on Artificial Analysis's speech-to-speech index; details on [State of Voice](../state-of/voice.md). **Gemini Transcribe 1** (2026-12-10) handles 8-hour files in 93 languages with speaker labels.
+
+**Video (2026-11-05):** Gemini Omni 1.2 Flash makes 3-15 s clips with chat-based editing at $0.07 per second at 720p; see [State of Video](../state-of/video.md).
 
 ### Gemini agent (as of 2026-12-16)
 
@@ -127,3 +129,4 @@ The significance is productization: Google is putting computer-use primitives in
 - [Meet the new Gemini agent, built to stay steps ahead](../sources/articles/2026-12-14-new-gemini-agent-consumer.md)
 - [Sundar Pichai (@sundarpichai) on X](../sources/tweets/2026-11-17-sundarpichai-2122741728247738688.md)
 - [Google Gemini (@GeminiApp) on X](../sources/tweets/2026-12-16-geminiapp-2133238511910396355.md)
+- [Gemini Omni 1.2 Flash: Fast and cost-effective with longer clips](../sources/articles/2026-11-05-gemini-omni-1-2-flash.md)

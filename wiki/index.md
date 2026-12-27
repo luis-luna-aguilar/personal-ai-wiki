@@ -23,7 +23,7 @@ Read this file, then take one hop to a dashboard or map, then to the page. Maps 
 | Knowledge base, memory, company brain, ontology, "second brain" and other coinages | [concepts/knowledge-architectures](concepts/knowledge-architectures.md) and its [term map](concepts/knowledge-term-map.md) |
 | Measuring models or agents, benchmarks, eval tooling | [concepts/evals-and-benchmarks-map](concepts/evals-and-benchmarks-map.md) |
 | How models work inside, interpretability, safety research, training methods | [concepts/model-research-map](concepts/model-research-map.md) |
-| What is changing: economy, policy, security incidents, science, compute; use cases; robotics | [trends/trends-map](trends/trends-map.md) |
+| What is changing: economy, policy, security incidents, science, compute; use cases; robotics | [trends/trends-map](trends/trends-map.md); robots and use cases on [trends/physical-ai-and-use-cases-map](trends/physical-ai-and-use-cases-map.md) |
 | Teaching teams, adoption, hiring, delegation, cost routing | [training/training-map](training/training-map.md) |
 | OpenAI/Anthropic API processing options, a named benchmark or a named workflow | [catalog/benchmarks-and-workflows](catalog/benchmarks-and-workflows.md) |
 | A specific product or model | [catalog/tools](catalog/tools.md) or [catalog/models](catalog/models.md), grouped by subcategory |
@@ -40,7 +40,8 @@ Middle layer between this index and the pages (`hub: true`): every content page 
 - [concepts/agent-design-map](concepts/agent-design-map.md) — how agents are built and run: harness, loops, multi-agent patterns, context and memory, runtimes, protocols, routing, agent tooling *(as_of: 2026-12-27)*
 - [concepts/evals-and-benchmarks-map](concepts/evals-and-benchmarks-map.md) — measuring models and agents: eval concepts and playbooks, eval/testing tools, all benchmarks by coding, agents, computer use, domain *(as_of: 2026-12-23)*
 - [concepts/model-research-map](concepts/model-research-map.md) — model research: interpretability, chain-of-thought oversight and safety, RL and weight editing, quantization, world models *(as_of: 2026-12-02)*
-- [trends/trends-map](trends/trends-map.md) — all trend, use-case and robotics pages by theme: economy, safety and governance, security incidents, compute and open models, science, media and voice, physical AI *(as_of: 2026-12-27)*
+- [trends/trends-map](trends/trends-map.md) — all trend, use-case and robotics pages by theme: economy, safety and governance, security incidents, compute and open models, science, media and voice, physical AI (through its companion map) *(as_of: 2026-12-27)*
+- [trends/physical-ai-and-use-cases-map](trends/physical-ai-and-use-cases-map.md) — robots, self-driving, robotics companies, applied use cases *(as_of: 2026-12-27)*
 - [training/training-map](training/training-map.md) — all training pages by audience: leaders, engineering, chat users, delegation, evals and review, cost routing, hiring *(as_of: 2026-11-29)*
 
 ## State of
@@ -56,10 +57,11 @@ Read-me-first dashboards per domain.
 - [state-of/computer-use](state-of/computer-use.md) — current state of AI computer-use agents and agent-readable web infrastructure *(as_of: 2026-12-18)*
 - [state-of/finance](state-of/finance.md) — current state of AI in finance *(as_of: 2026-11-23)*
 - [state-of/science](state-of/science.md) — current state of AI in scientific research *(as_of: 2026-10-27)*
-- [state-of/creative](state-of/creative.md) — current state of AI creative tools across video, image generation, image editing, avatar, slides, UI generation, real-time world models, open models, AI music, and creative-agent caveats *(as_of: 2026-12-18)*
+- [state-of/creative](state-of/creative.md) — current state of AI image generation and editing, UI generation, design, music and sound *(as_of: 2026-12-24)*
+- [state-of/video](state-of/video.md) — current state of AI video: generation, editing and dubbing, world models, avatar video *(as_of: 2026-12-23)*
 - [state-of/healthcare](state-of/healthcare.md) — current state of AI in healthcare workflows, medical knowledge, patient operations, and patient-side AI investigation *(as_of: 2026-12-03)*
 - [state-of/cybersecurity](state-of/cybersecurity.md) — current state of AI applied to cybersecurity: attack surfaces, AI-enabled threat actors, vulnerability detection (incl. attack-surface reduction), frontier model capability, trusted defensive access and coordinated disclosure (PHP2Shell / Patch the Planet); agent incidents and supply-chain attacks on their own pages *(as_of: 2026-12-22)*
-- [state-of/voice](state-of/voice.md) — current state of AI voice and real-time interaction tools: voice-agent platforms (Gemini Live Duplex leads speech-to-speech), speech-to-speech, TTS, speech-to-text (Voxtral 3, Grok Voice Transcribe 2.0), and audio understanding/decision leaders *(as_of: 2026-12-18)*
+- [state-of/voice](state-of/voice.md) — current state of AI voice and real-time interaction tools: voice-agent platforms (Gemini Live Duplex leads speech-to-speech), speech-to-speech, TTS, speech-to-text (Voxtral 3, Grok Voice Transcribe 2.0), and audio understanding/decision leaders *(as_of: 2026-12-24)*
 
 ## Catalog
 

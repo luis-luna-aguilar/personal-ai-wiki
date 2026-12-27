@@ -846,3 +846,17 @@ grep "^- \[" wiki/log.md | tail -20
 - [2026-12-27] **lint** | refactor trends/agents-reshape-organizations | agent-scale material moved to trends/agent-scale-inside-labs
 - [2026-12-27] **lint** | refactor trends/agent-safety-and-alignment-research | monitoring material moved to trends/agent-monitoring
 - [2026-12-27] **lint** | refactor state-of/agents | infrastructure subcategories moved to state-of/agent-infrastructure
+- [2026-12-27] **ingest** | image models: Nano Banana 3, GPT-Image-2.6, Ideogram 4.6 | 4 pages updated, 3 created
+- [2026-12-27] **archive** | models/nano-banana-2 | replaced by models/nano-banana-3
+- [2026-12-27] **archive** | models/gpt-image-2 | replaced by models/gpt-image-2-6
+- [2026-12-27] **archive** | models/ideogram-4 | replaced by models/ideogram-4-6
+- [2026-12-27] **ingest** | video generation, editing and world models | 5 pages updated, 3 created
+- [2026-12-27] **lint** | refactor state-of/creative | video, editing, world models and avatars moved to state-of/video
+- [2026-12-27] **ingest** | open image models, Canva, Midjourney | 2 pages updated, 0 created
+- [2026-12-27] **ingest** | music, sound, voice and lip sync | 4 pages updated, 1 created
+- [2026-12-27] **ingest** | agent-run commercial and writing-judge loop | 2 pages updated, 1 created
+- [2026-12-27] **ingest** | robot models, controllers and benchmarks | 2 pages updated, 2 created
+- [2026-12-27] **ingest** | humanoid deployment, China rules, mimic acquisition | 2 pages updated, 1 created
+- [2026-12-27] **ingest** | self-driving | 0 pages updated, 1 created
+- [2026-12-27] **lint** | refactor trends/physical-ai-deployment | robot models moved to trends/robot-foundation-models, driving to trends/self-driving
+- [2026-12-27] **lint** | refactor trends/trends-map | physical AI and use-case lines moved to trends/physical-ai-and-use-cases-map

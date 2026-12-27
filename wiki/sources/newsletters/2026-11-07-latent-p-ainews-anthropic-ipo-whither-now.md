@@ -1,0 +1,23 @@
+---
+title: '[AINews] Anthropic IPO: Whither Now?'
+type: source
+source_type: newsletter
+source_file: raw/newsletters/2026-11-07-latent-p-ainews-anthropic-ipo-whither-now.md
+url: https://latent.space/p/ainews-anthropic-ipo-whither-now/
+published: 2026-11-07
+ingested: 2026-12-27
+domains: [creative]
+---
+
+# [AINews] Anthropic IPO: Whither Now?
+
+Artificial Analysis put Flare and Sunburst at #1 and #2 in text-to-image and editing; Flare's median time fell from about 55 s to about 30 s, Sunburst takes about 2 min 15 s.
+
+## Influenced pages
+
+- [GPT-Image-2.6 (ChatGPT Images 2.6)](../../models/gpt-image-2-6.md)
+- [State of Creative](../../state-of/creative.md)
+
+## Key claims extracted
+
+- Artificial Analysis put Flare and Sunburst at #1 and #2 in text-to-image and editing; Flare's median time fell from about 55 s to about 30 s, Sunburst takes about 2 min 15 s.

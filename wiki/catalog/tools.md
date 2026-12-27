@@ -158,9 +158,11 @@ Tools and products built on top of models. One page per tool.
 ### Ai video generation
 
 - [tools/dream-machine](../tools/dream-machine.md) — Luma's generative-video surface for creation and editing workflows *(as_of: 2026-04-22)*
-- [tools/flux-3](../tools/flux-3.md) — Black Forest Labs' unified image/video/audio/action-prediction model, built on "Self Flow" research; companion FLUX3-mimic extends it to robot control *(as_of: 2026-07-24)*
+- [tools/flux-3](../tools/flux-3.md) — Black Forest Labs image and video family: FLUX 3 Image Klein (open), 3.1 Image and Video, mimic robotics acquisition *(as_of: 2026-12-10)*
 - [tools/runway](../tools/runway.md) — generative-video company moving from editing (Aleph 2.0) into real-time world models (GWM Worlds 2, interface world model) and robotics simulation (GWM Robotics) *(as_of: 2026-09-25)*
 - [tools/seedance-2-5](../tools/seedance-2-5.md) — ByteDance Seed's multimodal audio-video generation product, current version (successor to Seedance 2.0); animates faces in ElevenLabs' Chimera template *(as_of: 2026-10-21)*
+- [tools/muse-video](../tools/muse-video.md) — Meta Muse Video 2 and Muse Image 2: 30 s clips, per-second API price *(as_of: 2026-12-17)*
+- [tools/seedance-2-6](../tools/seedance-2-6.md) — ByteDance video model in flagship and Flash versions; follows Seedance 2.5 *(as_of: 2026-12-19)*
 
 ### Legal ai
 
@@ -216,6 +218,7 @@ Tools and products built on top of models. One page per tool.
 
 ### other subcategories
 
+- [tools/lyria-4](../tools/lyria-4.md) — Google music generation model with section and stem editing *(as_of: 2026-12-15)*
 - [tools/axiom-math](../tools/axiom-math.md) — formal mathematical reasoning startup; 12/12 Putnam 2025; 99% ProofGen; AXLE Lean toolkit *(as_of: 2026-06-03)*  ·  _formal-verification_
 - [tools/claude-ship](../tools/claude-ship.md) — Anthropic's post-PR agents (beta): Code Review, PR Steward fixes failing checks and feedback without approving, Claude Approvals applies a repo policy file; `/ship` in Claude Code or per-repository admin enablement *(as_of: 2026-12-08)*  ·  _ai-code-review_
 - [tools/elevenlabs-scribe](../tools/elevenlabs-scribe.md) — speech-to-text product line for real-time and enterprise transcription workflows *(as_of: 2026-04-22)*  ·  _speech-to-text_

@@ -15,7 +15,9 @@ Recap.
 ## Influenced pages
 
 - [MiniMax M4](../../models/minimax-m4.md)
+- [State of Video](../../state-of/video.md)
 
 ## Key claims extracted
 
 - M4 scores 47 on the AA Intelligence Index.
+- HappyWan costs $0.05/s at 480p and $0.20/s at 1080p.

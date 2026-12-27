@@ -16,8 +16,12 @@ Daily recap; used for the security-model and open-weight items.
 
 - [State of Cybersecurity](../../state-of/cybersecurity.md)
 - [Open-weight momentum broadens](../../trends/open-weight-momentum-broadens.md)
+- [Seedance 2.6](../../tools/seedance-2-6.md)
+- [State of Video](../../state-of/video.md)
 
 ## Key claims extracted
 
 - GPT-6.2 Cyber scores 64.8% on GDPx Cybersecurity at $40/$200 per 1M tokens (SemiAnalysis).
 - Artificial Analysis puts Amazon Ergo at 35 and Kimi K3.1 Pro at 43 on index v5.1.
+- Dreamina Seedance 2.6 took #2 on Arena text-to-video, image-to-video and video edit.
+- Dreamina Seedance 2.6 took #2 on Arena text-to-video, image-to-video and video edit.

@@ -16,8 +16,12 @@ Claude Duet left research preview around 2026-12-10: Pro, Max, Ultra and Team in
 
 - [Claude Duet](../../tools/claude-duet.md)
 - [State of Agents](../../state-of/agents.md)
+- [State of Video](../../state-of/video.md)
+- [Agent-run commercial production](../../use-cases/agent-run-commercial-production.md)
 
 ## Key claims extracted
 
 - Claude Duet left research preview around 2026-12-10: Pro, Max, Ultra and Team in 150+ countries, not the EEA, UK or Switzerland; it can start Claude Code sessions.
 - Every's team had mostly stopped using it by 2026-11-24, after about a month.
+- Every's head of marketing made its first AI commercial for about $43 in Flora canvas credits, plus Claude tokens, by directing Claude Fable 5.2, which ran production in Flora over MCP, in two days.
+- He wrote the script himself and estimates a similar shoot would have cost at least $15,000.

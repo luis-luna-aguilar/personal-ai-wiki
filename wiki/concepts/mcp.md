@@ -4,7 +4,7 @@ type: concept
 domains: [agents]
 tags: [anthropic]
 as_of: 2026-12-08
-sources: [anthropic-mcp, legacy-ai-tools-roadmap-xlsx, anthropic-mcp-deployment-surfaces, openai-chatgpt-mcp-surfaces, anthropic-mcp-production-systems, agent-ready-saas-mcp-2026-06, mcp-2026-07-28-stateless-rc, anthropic-acquires-stainless, google-io-agents-agents-agents, ainews-all-model-labs-are-now-agent-labs, amd-acquires-taalas-2026-08-07, ainews-andrew-ng-ai-engineering-2026-08-25, lovable-future-of-saas-2026-08-26, cloudflare-os-launch-2026-09-07, femke-plantinga-company-brains-2026-08-27, cerebras-knowledge-base, 2026-12-08-workload-authorization-grant, 2026-12-08-claudedevs-2130359349377986909, 2026-12-07-interoperable-context-letter, 2026-10-22-donating-agent-skills, 2026-11-24-claudedevs-2125289794871963935, 2026-10-22-claudedevs-2113328526413996100, 2026-10-22-ben_burtenshaw-2113298265857007801, 2026-10-23-claudedevs-2113698001889927608, 2026-11-25-latent-news-gemini-4-neon-marks-gdm-s-full-return-as-a-frontier-lab]
+sources: [anthropic-mcp, legacy-ai-tools-roadmap-xlsx, anthropic-mcp-deployment-surfaces, openai-chatgpt-mcp-surfaces, anthropic-mcp-production-systems, agent-ready-saas-mcp-2026-06, mcp-2026-07-28-stateless-rc, anthropic-acquires-stainless, google-io-agents-agents-agents, ainews-all-model-labs-are-now-agent-labs, amd-acquires-taalas-2026-08-07, ainews-andrew-ng-ai-engineering-2026-08-25, lovable-future-of-saas-2026-08-26, cloudflare-os-launch-2026-09-07, femke-plantinga-company-brains-2026-08-27, cerebras-knowledge-base, 2026-12-08-workload-authorization-grant, 2026-12-08-claudedevs-2130359349377986909, 2026-12-07-interoperable-context-letter, 2026-10-22-donating-agent-skills, 2026-11-24-claudedevs-2125289794871963935, 2026-10-22-claudedevs-2113328526413996100, 2026-10-22-ben_burtenshaw-2113298265857007801, 2026-10-23-claudedevs-2113698001889927608, 2026-11-25-latent-news-gemini-4-neon-marks-gdm-s-full-return-as-a-frontier-lab, 2026-11-23-canva-mcp-update]
 ---
 
 # Model Context Protocol
@@ -29,6 +29,7 @@ Model Context Protocol, usually shortened to MCP, is an open protocol for exposi
 - **Enterprise-managed MCP auth.** Anthropic rolled out enterprise-managed authentication for MCP connectors, centralizing authorization through the org's identity provider so end users no longer perform per-tool OAuth for connectors like Asana, Atlassian, Figma, Notion, Slack, and Supabase — moving MCP connector auth from a per-user click-through into IT-governed infrastructure.
 - **Agent identity (2026-12-08):** the Workload Authorization Grant lets each agent reach a server with its own short-lived OAuth credential; the Datadog and PostHog MCP servers support it, according to the launch material.
 - **Second birthday (2026-11-24):** MCP Tasks (long-running server operations) is generally available, Skills over MCP shipped, and File Uploads is next; Claude has 10,000+ connectors. Claude Code added Tasks and Elicitations first on 2026-10-23.
+- **Canva (2026-11-23):** Canva made its MCP server generally available, so agents can generate and edit designs, images and video in Canva.
 - **Interoperable context (2026-12-07):** Notion, Nvidia, Microsoft and OpenAI announced an effort for instructions, plugins and skills that work across AI tools.
 
 ## Why it matters
@@ -84,3 +85,4 @@ Model Context Protocol, usually shortened to MCP, is an open protocol for exposi
 - [Ben Burtenshaw (@ben_burtenshaw) on X](../sources/tweets/2026-10-22-ben_burtenshaw-2113298265857007801.md)
 - [ClaudeDevs (@ClaudeDevs) on X](../sources/tweets/2026-10-23-claudedevs-2113698001889927608.md)
 - [(AINews) Gemini 4 Neon marks GDM's full return as a Frontier Lab](../sources/newsletters/2026-11-25-latent-news-gemini-4-neon-marks-gdm-s-full-return-as-a-frontier-lab.md)
+- [Building the design layer of the internet: opening Canva to every agent and developer](../sources/articles/2026-11-23-canva-mcp-update.md)

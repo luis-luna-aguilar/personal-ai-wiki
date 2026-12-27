@@ -8,7 +8,7 @@ as_of: 2026-12-27
 
 # Trends map
 
-Navigation map for everything the wiki tracks as a moving trend, plus the applied use-case and robotics pages that hang off those trends. Start here for "what is happening with X" and "what is the evidence for Y" questions. For "who leads" questions, use the state-of pages instead ([Agents](../state-of/agents.md), [Models](../state-of/models.md), [Cybersecurity](../state-of/cybersecurity.md), [Science](../state-of/science.md), [Creative](../state-of/creative.md), [Voice](../state-of/voice.md), [Finance](../state-of/finance.md), [Healthcare](../state-of/healthcare.md)).
+Navigation map for everything the wiki tracks as a moving trend, plus the applied use-case and robotics pages that hang off those trends. Start here for "what is happening with X" and "what is the evidence for Y" questions. For "who leads" questions, use the state-of pages instead ([Agents](../state-of/agents.md), [Models](../state-of/models.md), [Cybersecurity](../state-of/cybersecurity.md), [Science](../state-of/science.md), [Creative](../state-of/creative.md), [Video](../state-of/video.md), [Voice](../state-of/voice.md), [Finance](../state-of/finance.md), [Healthcare](../state-of/healthcare.md)).
 
 ## Economy, work and business
 - [AI labor-market effects](ai-labor-market-effects.md) — Is AI taking jobs, and whose? Stanford Digital Economy Lab junior decline, Anthropic 81K survey, internal employment report and 58-company customer interviews (fewer hires, offshore contractor cuts), Ramp adoption numbers, McKinsey, Adecco 40,500-worker survey, Karpathy exposure funnel.
@@ -54,18 +54,10 @@ Navigation map for everything the wiki tracks as a moving trend, plus the applie
 ## Media, creative and voice
 - [Voice becomes an agent interface](voice-becomes-agent-interface.md) — Is voice a real way to drive agents? GPT-Live full-duplex delegation, Voxtral 3, Eleven Realtime, Grok Voice Starlink calls, Cartesia Managed Agents, Monologue, Dessa.
 - [Video agents as next frontier](video-agents-next-frontier.md) — Will agents, not better diffusion models, improve AI video? Grok Imagine Agent, rewriter-plus-generator architecture, Ethan He's world-model definition.
-- [AI music commercialization](ai-music-commercialization.md) — Is AI music becoming a business? Suno, Udio, ElevenMusic, AI artists on Billboard charts, rightsholder economics.
+- [AI music commercialization](ai-music-commercialization.md) — Is AI music becoming a business? Suno, Udio, ElevenMusic, AI artists on Billboard charts, rightsholder economics, Lyria 4.
 
-## Physical AI
-- [Physical AI deployment curve](physical-ai-deployment.md) — How far along are robots outside the lab? Gemini Robotics 2, Runway GWM Robotics world models, Microduck open biped, Model Hardware Standard, pilots vs production.
-- [Dyna Robotics](../robotics/dyna-robotics.md) — Which robots are in repeat commercial service? Dyna-2 world-action model, Dyna-2.1 planner, 99.4% napkin folding, Din Tai Fung and Best Western.
-
-## Applied use cases
-- [AI receptionist for small businesses](../use-cases/ai-receptionist.md) — Can a voice agent answer and book my business's calls? ElevenLabs Reception, overflow vs after-hours, calendar booking, Boulton and Watt trust finding.
-- [AI-assisted healthcare triage](../use-cases/ai-assisted-healthcare-triage.md) — Can AI recommend next medical steps safely? Doctronic Utah prescription-renewal pilot, clinician review, patient-side prework.
-- [AI-Assisted Personal Health Investigation](../use-cases/ai-personal-health-investigation.md) — How do I use a frontier model to investigate my own symptoms? Amy Deng's track-test-analyze-experiment loop, prompting tips, health-self-investigation skill.
-- [Agent-scripted VFX](../use-cases/agent-scripted-vfx.md) — Can a coding agent do visual effects on real footage? Afterimage test, Nuke scripting, Blender, SAM 3.1 masks, rigid vs organic failures.
-- [Onboarding videos from screenshots](../use-cases/onboarding-videos-from-screenshots.md) — How do I turn app screenshots into a training video? ROFI Claude skill, tap-target highlights, teaching vs replaying.
+## Physical AI and use cases
+- [Physical AI and use cases map](physical-ai-and-use-cases-map.md) — robots, self-driving, robotics companies and applied use cases.
 
 ## Related maps
 - [Knowledge architectures](../concepts/knowledge-architectures.md) — hub for the knowledge, memory and "brain" terminology cluster

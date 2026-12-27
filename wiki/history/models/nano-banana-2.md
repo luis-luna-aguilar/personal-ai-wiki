@@ -8,6 +8,8 @@ as_of: 2026-04-22
 sources: [nano-banana-2-tweet]
 ---
 
+**Replaced by [nano-banana-3](../../models/nano-banana-3.md) on 2026-12-27:** Nano Banana 3 does the same job with layered editing, transparent backgrounds, SVG output and up to 8K, at half the listed 1K price.
+
 # Nano Banana 2
 
 Google's image generation model. Uses Gemini's understanding of the world plus real-time information and images from web search to generate images that can reflect current real-world conditions.
@@ -26,4 +28,4 @@ Google's image generation model. Uses Gemini's understanding of the world plus r
 
 ## Sources
 
-- [Sundar Pichai — Nano Banana 2 image model announcement](../sources/tweets/nano-banana-2-tweet.md)
+- [Sundar Pichai — Nano Banana 2 image model announcement](../../sources/tweets/nano-banana-2-tweet.md)

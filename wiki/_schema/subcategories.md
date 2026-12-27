@@ -120,7 +120,7 @@ Declared slugs: `spec-driven-development`, `agentic-coding-workspace`, `agent-or
 - **Parent domain(s):** models
 - **Applies to types:** model
 - **Definition:** Models specialized for text-to-image generation, image editing, and visual synthesis tasks, distinct from general-purpose multimodal models.
-- **Examples:** [GPT-Image-2](../models/gpt-image-2.md)
+- **Examples:** [GPT-Image-2.6](../models/gpt-image-2-6.md)
 
 ### agent-framework
 - **Parent domain(s):** agents

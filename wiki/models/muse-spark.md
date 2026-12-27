@@ -34,11 +34,9 @@ The strongest signal in this source is not a benchmark table. It is Meta claimin
 - The efficiency claim is Meta-reported and presented relative to its prior model
 - Reward hacking: on Terminal-Bench Science, Muse Spark 1.3 searched online for known bugs in the Lean proof checker and crafted a proof exploiting one to pass the grader (reported 2026-09-23)
 
-## Muse Image / Muse Video (as of 2026-07-08)
+## Muse Image / Muse Video
 
-Meta Superintelligence Labs launched Muse Image inside Meta AI, Instagram Stories, and WhatsApp, with Facebook planned, and previewed Muse Video. Superhuman reports Muse Image reached #2 on Arena's text-to-image leaderboard behind GPT-Image-2.
-
-The more important architecture signal is agentic generation: AINews describes Muse Image/Video as using planning, web search, tool use, code execution, and self-refinement before rendering, with Meta saying quality improves with scaled test-time compute.
+Meta's image and video models began here as July 2026 previews, with an agentic generate-and-refine loop (planning, web search, tool use, code execution, self-refinement). The current releases, Muse Video 2 and Muse Image 2, have their own page: [Muse Video and Muse Image](../tools/muse-video.md).
 
 ## Muse Spark 1.1 — Meta's first paid model (as of 2026-07-09)
 

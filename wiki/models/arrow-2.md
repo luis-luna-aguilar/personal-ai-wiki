@@ -27,7 +27,7 @@ QuiverAI's model family for generating editable vector graphics. Instead of prod
 ## Related
 
 - [State of Creative](../state-of/creative.md) — listed under AI image generation as a vector model
-- [GPT-Image-2](gpt-image-2.md) — the raster image-generation leader, for contrast with vector output
+- [GPT-Image-2.6](gpt-image-2-6.md) — the raster image-generation leader, for contrast with vector output
 
 ## Sources
 

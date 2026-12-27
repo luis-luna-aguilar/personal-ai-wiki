@@ -15,7 +15,9 @@ Recap with Artificial Analysis figures.
 ## Influenced pages
 
 - [Muse Ember](../../models/muse-ember.md)
+- [Nano Banana 3](../../models/nano-banana-3.md)
 
 ## Key claims extracted
 
 - Ember 1.1: AA 41 at about $0.08 per task, hallucination rate up from 17.4% to 24.2%.
+- Artificial Analysis ranks Nano Banana 3 #4 in text-to-image and #1 for reasoning-dependent edits, up from #9 for Nano Banana 2.1.

@@ -1,8 +1,8 @@
 ---
 title: AI style guides
 type: training
-as_of: 2026-11-16
-sources: [how-to-build-an-ai-style-guide, every-instruction-bloat-parrott-2026-10-05, every-write-like-me-optimized-skill-2026-11-16, every-writing-arena-2026-11-13]
+as_of: 2026-12-06
+sources: [how-to-build-an-ai-style-guide, every-instruction-bloat-parrott-2026-10-05, every-write-like-me-optimized-skill-2026-11-16, every-writing-arena-2026-11-13, 2026-10-29-nateliason-2115803497773904292, 2026-11-30-email-five-setups-for-getting-ai-to-write-like-you, 2026-12-06-email-let-your-agent-learn-on-the-job]
 ---
 
 # AI style guides
@@ -48,6 +48,15 @@ Every's head of evals Mike Taylor (November 2026) compared a Claude-written "wri
 
 His "Writing Arena" benchmark found the same across five Every writers: a one-pass skill lost to just handing the model a folder of the writer's posts for all five, and only after 10+ optimization rounds did the skill win for four. Limit: the judge rewards resemblance to past work, so the skill sounds like the writer you were; hold out your newest pieces. Taylor's skill is on GitHub (everyinc/compound-writing).
 
+## Writer and judge loop
+
+Working setups pair a drafting model with a judge built from your own past writing and edits, and cap the rounds.
+
+- **Separate the roles.** Nat Eliason has Gemini 4 Argon write and Claude judge and run the loop: the judge hands back the top three fixes, and the drafter revises before he sees anything (October 2026). He reports his edit rate fell to 3% on that pipeline's content.
+- **Predict the edits.** The judge writes down the changes it expects the author to make; comparing them with his real edits shows when the loop can run without him.
+- **Turn criticism into a rubric.** Anthropic's Jeremy Hadfield has the model keep a running list of each complaint and reads it through regularly.
+- **Stop at about three rounds.** Eliason found that more tend to sand the voice flat.
+
 ## Failure modes
 
 - Treating a style guide as only a punctuation sheet
@@ -67,6 +76,7 @@ As more writing gets produced through AI, the real risk is not only factual erro
 
 ## Recent changes
 
+- [2026-12-06] Added "Writer and judge loop": drafting model plus judge built from past work, rubric from criticisms, about three rounds.
 - [2026-11-16] Added "Test the skill, don't just describe it": Mike Taylor's brief + pairwise-judge + optimizer method (written guide lost on 80–95% of held-out posts; GEPA best; skills are model-specific) and the Writing Arena result.
 - [2026-10-05] Added "Instruction bloat": Katie Parrott's 759 → 3,855-word style guide, why checkable rules crowd out judgment, and her three rebuild principles (guides cut from 6,109 to 513 words).
 
@@ -76,3 +86,6 @@ As more writing gets produced through AI, the real risk is not only factual erro
 - [Every — When Trying to Make AI Better Makes It Worse](../sources/newsletters/every-instruction-bloat-parrott-2026-10-05.md)
 - [Every — How I Finally Got AI to Write Like Me](../sources/newsletters/every-write-like-me-optimized-skill-2026-11-16.md)
 - [Every — Writing Arena (Your Attention Is AI's New Bottleneck)](../sources/newsletters/every-writing-arena-2026-11-13.md)
+- [Nat Eliason (@nateliason) on X](../sources/tweets/2026-10-29-nateliason-2115803497773904292.md)
+- [Five Setups for Getting AI to Write Like You](../sources/newsletters/2026-11-30-email-five-setups-for-getting-ai-to-write-like-you.md)
+- [Let Your Agent Learn on the Job](../sources/newsletters/2026-12-06-email-let-your-agent-learn-on-the-job.md)

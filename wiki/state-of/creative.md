@@ -3,52 +3,45 @@ title: State of Creative
 type: state-of
 domains: [creative]
 tags: []
-as_of: 2026-12-18
-sources: [legacy-ai-tools-roadmap-xlsx, seedance-2, luma-dream-machine, heygen-homepage, genspark-slides, stitch-google, claude-design-anthropic-labs, ai-music-commercialization-2026-05-01, claude-creative-tool-connectors-2026-04-29, video-agents-ethan-he-june-2026, ainews-cosmos-nemotron-june-2026, ainews-ideogram-june-2026, powerpoint-agent-skill-failure-mode-2026-06, open-creative-workflows-2026-06, meta-muse-image-video-2026-07, kimi-goal-mode-creative-agents-2026-06, google-io-agents-agents-agents, ainews-new-ai-infra-unicorns-2026-05-22, bfl-flux-3-2026-07-24, ainews-fal-h3-max-live-2026-09-01, latent-space-runway-worldprompt-2026-09-25, suno-speech-beta-2026-10, claude-cowork-is-now-claude-2026-09-16, quiverai-arrow-2-launch-2026-09-16, quiverai-arrow-2-announcement-2026-09-16, every-vibe-check-afterimage-vfx-2026-09-18, ainews-bria-fibo-krea-3-image-editing-2026-10-21, ainews-navier-stokes-2026-09-09, ainews-mai-build-june-2026, openai-intelligent-ui]
+as_of: 2026-12-24
+sources: [legacy-ai-tools-roadmap-xlsx, genspark-slides, stitch-google, ai-music-commercialization-2026-05-01, claude-creative-tool-connectors-2026-04-29, powerpoint-agent-skill-failure-mode-2026-06, meta-muse-image-video-2026-07, google-io-agents-agents-agents, suno-speech-beta-2026-10, claude-cowork-is-now-claude-2026-09-16, quiverai-arrow-2-launch-2026-09-16, quiverai-arrow-2-announcement-2026-09-16, ainews-bria-fibo-krea-3-image-editing-2026-10-21, ainews-navier-stokes-2026-09-09, ainews-mai-build-june-2026, openai-intelligent-ui, 2026-12-08-nano-banana-3, 2026-11-04-introducing-images-2-6, 2026-11-07-latent-p-ainews-anthropic-ipo-whither-now, 2026-12-09-midjourney-2130759354194518145, 2026-12-12-vectorlab-news-image-generation-renaissance, 2026-12-16-muse-video-2-and-image-2, 2026-10-22-canva-craft, 2026-11-30-latent-p-canva, 2026-10-29-canva-brush, 2026-11-23-canva-mcp-update, 2026-11-23-canva-video-generation, 2026-12-09-ideogram-4-6-dev, 2026-10-15-flux-3-image-klein, undated-minimax-h3-image-model-card, 2026-11-11-thecode-p-minimax-gives-devs-open-weights-for-16mp-images, undated-moss-image, 2026-12-15-lyria-4, undated-magenta-realtime-3-model-card, 2026-12-24-openaidevs-2135893530501685493, 2026-12-23-openai-sound-system-card]
 ---
 
 # State of Creative
 
-Current state of AI creative tools — video generation, avatar video, slide generation, and UI-generation surfaces. Organized by subcategory.
+Current state of AI creative tools: image generation and editing, UI generation, design, music and sound. Organized by subcategory.
 
 **Maps:** [Trends map](../trends/trends-map.md), [Training map](../training/training-map.md).
 
 ## Subcategories
 
-### AI video generation
-
-- [NVIDIA Cosmos 3 Super](../models/cosmos-3.md) — NVIDIA; #1 open-weight Image-to-Video; Mixture-of-Transformers architecture (autoregressive reasoner + diffusion generator); full weights released via Cosmos Coalition with Runway *(as of 2026-06-02)*
-- [Seedance 2.5](../tools/seedance-2-5.md) — ByteDance Seed's multimodal audio-video generation product; strongest distinction is synchronized audio-video creative output *(as of 2026-04-22)*
-- [Dream Machine](../tools/dream-machine.md) — Luma's broader generative-video and editing surface *(as of 2026-04-22)*
-- **Grok Imagine Agent** — xAI; early beta; first public video agent implementation: LLM plans and iterates using video generation as a tool, calling FFmpeg and editing tools for post-processing; long-form video as a sequence of planned, generated, and edited clips *(as of 2026-06-01)*
-- **OpenArt Director** — conversational "vibe directing" product for generating and editing clips up to five minutes with consistent characters, voiceover, music, and captions; current evidence is newsletter coverage pending primary-source fetch *(as of 2026-06-24)*
-- **Muse Video** — Meta Superintelligence Labs preview; paired with Muse Image and described in AINews as using agentic planning, tool use, code execution, and self-refinement before rendering *(as of 2026-07-08)*
-- **Fal H3 Max Live** — Fal optimized a post-trained MiniMax H3 video model 35x on its own inference engine, crossing faster-than-realtime continuous generation for a live, audience-steerable stream; content quality is still poor, the milestone is the infrastructure *(as of 2026-09-01)*
-- **Palmier** — Mac-native video editor where Claude or Codex can generate, organize, and trim footage directly in-app; integrates leading video models such as Seedance 2.0, Kling V3, and Grok Imagine. Current evidence is newsletter coverage only *(as of 2026-06-19)*
-- [Runway Aleph 2.0 / Edit Studio](../tools/runway.md) — Runway; lets users edit a single frame and propagate that edit through the rest of the video, which AINews frames as a practical productization of "reference-guided edit propagation." Current evidence is an AINews recap (linking Runway's launch post and a product-lead post); primary announcement not fetched *(as of 2026-05-22)*
-- [Runway GWM Worlds 2](../tools/runway.md) — Runway; research preview streaming interactive worlds at 720p/24fps with 48kHz audio, steered by WorldPrompt (fixed first frame plus timestamped, live-promptable events). Open problems: error accumulation, long-term memory, realistic outcomes for unlikely actions. Competes with Genie 3, Odyssey-2 Pro and World Labs' RTFM *(as of 2026-09-25)*
-- [FLUX 3](../tools/flux-3.md) — Black Forest Labs; unified image/video/audio/action-prediction architecture ("Self Flow"); native audio generation, video-to-video character continuity, agentic multi-shot clip chaining; companion FLUX3-mimic extends it to robot control (testing with Audi); open-weights Dev version planned *(as of 2026-07-24)*
-- [Agent-scripted VFX](../use-cases/agent-scripted-vfx.md) — general-purpose agents doing professional VFX by scripting Blender, Nuke and segmentation models (Afterimage test on real footage); works for rigid objects, fails on organic forms and scene interactions *(as of 2026-09-18)*
+Video generation, editing, world models and avatars are on [State of Video](video.md): [Seedance 2.6](../tools/seedance-2-6.md), [Seedance 2.5](../tools/seedance-2-5.md), [Muse Video](../tools/muse-video.md), [FLUX 3](../tools/flux-3.md), [Runway](../tools/runway.md), [Dream Machine](../tools/dream-machine.md), [HeyGen](../tools/heygen.md), [Cosmos 3](../models/cosmos-3.md).
 
 ### AI image generation
 
-- [Ideogram 4.0](../models/ideogram-4.md) — Ideogram; 9.3B DiT; #8 overall Image Arena, #1 open image model; strong text rendering and structured layout control via JSON prompting; fp8/nf4 checkpoints with ComfyUI support; no commercial license *(as of 2026-06-04)*
-- [Muse Image](../models/muse-spark.md) — Meta; launched inside Meta AI, Instagram Stories, and WhatsApp; Superhuman reports #2 on Arena text-to-image behind GPT-Image-2; uses agentic planning/self-refinement loop per AINews *(as of 2026-07-08)*
-- [Nano Banana 2](../models/nano-banana-2.md) — Google; uses Gemini's world understanding plus real-time web search imagery to generate images reflecting current real-world conditions *(as of 2026-04-22)*
+- [Nano Banana 3](../models/nano-banana-3.md): Google; layered, step-by-step editing and SVG output, from $0.034 per 1K image; AA #4 text-to-image *(as of 2026-12-12)*
+- [GPT-Image-2.6](../models/gpt-image-2-6.md): OpenAI; Flare and Sunburst lead Artificial Analysis generation and editing; GIF and SVG output *(as of 2026-11-07)*
+- **Midjourney V9**: live previews, 4K upscaler, edit model, thinking mode; no API *(as of 2026-12-12)*
+- [Muse Image 2](../tools/muse-video.md): Meta; about $0.01 per image, up to 10 references *(as of 2026-12-17)*
+- **Canva Craft**: Canva's own model; plans layout before rendering, 2K, 55 languages, 3 cents an image *(as of 2026-11-30)*
 - [Arrow 2](../models/arrow-2.md) — QuiverAI; vector model: writes editable SVG graphics rather than raster images (illustrations, diagrams, vectorization, micro-animations); the Arrow 2 Telos tier adds frontier-model refinement for harder briefs *(as of 2026-09-16)*
+
+### Open-weight image models
+
+- [Ideogram 4.6 Dev](../models/ideogram-4-6.md): 9.3B generation and editing on a 24 GB GPU; free commercially under $1M revenue *(as of 2026-12-09)*
+- [FLUX 3 Image Klein](../tools/flux-3.md): 5.6B; commercial use under $5M revenue *(as of 2026-10-15)*
+- **MiniMax-H3-Image**: about 16 MP, up to 16 reference images; community licence *(as of 2026-11-11)*
+- **MOSS-Image**: 5B base model for text rendering and layout, built for fine-tuning *(as of 2026-12-09)*
 
 ### AI image editing
 
 Changing an existing image from an instruction, rather than generating one from scratch. Ranks differ by leaderboard (Artificial Analysis, LMArena single- vs multi-image editing).
 
-- [GPT-Image-2.5](../models/gpt-image-2.md) — OpenAI; claims #1/#2 on image-edit and multi-image-edit arenas, with its largest gains in multi-image editing; comment-based localized changes *(as of 2026-09-08)*
+- [GPT-Image-2.6 Sunburst](../models/gpt-image-2-6.md): OpenAI; AA top two for editing, Arena #3 *(as of 2026-11-07)*
+- [Nano Banana 3](../models/nano-banana-3.md): #1 on AA for reasoning-dependent edits *(as of 2026-12-12)*
 - [MAI-Image-2.5](../models/mai-thinking-1.md) — Microsoft; #2 on the Image Edit Arena (1401) at launch *(as of 2026-06-03)*
 - **Bria Fibo 2.0** — Bria; 8B open-weight family (Dev text-to-image, distilled Edit Turbo); Artificial Analysis' leading open-weight editing model; weights non-commercial (commercial use needs a Bria agreement); API $32 per 1,000 images. Newsletter coverage only *(as of 2026-10-21)*
 - **Krea** — Krea 3 Ultra is a closed editing model ranked #4–#8 by board (AA #5; LMArena #4 multi-image, #8 single-image), 2K only, $0.27 per 2K edit; Krea 2 Raw / Turbo are open-weight generation checkpoints (undistilled for fine-tuning, distilled for speed). Newsletter coverage only *(as of 2026-10-21)*
-
-### AI avatar video
-
-- [HeyGen](../tools/heygen.md) — avatar-video product centered on reusable synthetic presenters for communication and marketing workflows *(as of 2026-04-22)*
 
 ### UI generation
 
@@ -62,51 +55,68 @@ Changing an existing image from an instruction, rather than generating one from 
 - **Adobe Firefly AI Assistant** — Adobe assistant that executes multi-step creative tasks across Premiere, Photoshop, InDesign, and other Adobe apps, with expansion planned to ChatGPT, Claude, Gemini, Copilot, and Slack. Current evidence is newsletter coverage only *(as of 2026-06-19)*
 - **Figma Agent** — Figma; a native, in-canvas design agent (released 2026-05-20) that edits directly inside the canvas, built on a mix of Gemini Flash, Claude Sonnet, and Figma's own fine-tuned models; solves the blank-page problem for first-pass exploration but detail fidelity is weak per Every's hands-on review *(as of 2026-05-20)*
 - [Impeccable](../tools/impeccable.md) — open-source design-agent skill system; encodes domain vocabulary, exact levels of control, and reusable evaluation language so agents make design decisions more reliably rather than one-shot prompting *(as of 2026-07-02)*
+- **Canva**: its MCP server is generally available, so agents can create and edit designs, images and video in Canva; Brush edits designs for Pro users *(as of 2026-11-23)*
 
 ### AI music generation
 
+- [Lyria 4](../tools/lyria-4.md): Google; songs to five minutes from your own recordings, with section and stem editing *(as of 2026-12-15)*
 - **Suno** — category anchor for AI-generated music with reported subscriber and revenue milestones; Speech (beta, open to all users) generates spoken voice and original background music together as one track; no dedicated tool page yet *(as of 2026-10-20)*
 - **Udio** — category anchor alongside Suno; AI-generated music *(as of 2026-05-01)*
 - **ElevenMusic** — ElevenLabs' new entrant to AI music generation *(as of 2026-05-01)*
+- **Magenta RealTime 3**: Google; open 2.3B live model that accompanies audio input on device *(as of 2026-12-09)*
+
+### Sound generation
+
+- **ChatGPT and Codex sound**: generate and layer effects, ambience, instrumentals and speech in stereo on paid plans; new audio only, no editing of recordings *(as of 2026-12-24)*
 
 ## Recent changes
 
+- [2026-12-27] Video moved to [State of Video](video.md).
+- [2026-12-24] ChatGPT and Codex gain stereo sound generation.
 - [2026-12-18] ChatGPT Intelligent UI added to UI generation.
+- [2026-12-15] Lyria 4 adds Google to music generation.
+- [2026-12-09] Nano Banana 3 (2026-12-08) replaces Nano Banana 2 and Ideogram 4.6 Dev replaces Ideogram 4.0.
+- [2026-11-04] GPT-Image-2.6 replaces GPT-Image-2.5.
 - [2026-10-21] Image editing gets an open-weight leader: Bria's Fibo 2.0 (8B, non-commercial weights) tops Artificial Analysis's open-weight editing board; Krea 3 Ultra joins the closed editing top tier at #4–#8 depending on the arena. New AI image editing section gathers them with GPT-Image-2.5 and MAI-Image-2.5; Krea lines merged.
 - [2026-10-20] Suno opened Speech (beta), billed as the first audio model that generates voice and music together as one track.
-- [2026-09-25] Runway GWM Worlds 2 (research preview) turns its audio-video model into a real-time interactive world at 720p/24fps via WorldPrompt, autoregressive post-training and step distillation (about 50 → 4 denoising steps); Runway also showed an "interface world model" that renders software UIs as pixels.
-- [2026-09-18] Afterimage's test shows an agent doing professional VFX on real footage by scripting Blender, Nuke and segmentation models; rigid objects work, organic forms and scene interactions do not.
 - [2026-09-16] Claude Design moved into Claude conversations as Anthropic merged chat and Cowork, launching Claude Docs and Claude Slides beside it (all beta on paid plans).
 - [2026-09-16] QuiverAI released [Arrow 2](../models/arrow-2.md) and Arrow 2 Telos, vector-graphics models that output editable SVGs, with a rebuilt app and a developer API platform.
-- [2026-09-01] Fal's H3 Max Live crosses faster-than-realtime video generation (35x inference speedup over MiniMax H3's official endpoint), enabling a continuous, audience-steerable live-video product; Fal also launched Reference-to-Video for MiniMax H3 Max at up to real-time factor 1.
-- [2026-07-24] Black Forest Labs launched FLUX 3: unified image/video/audio/action-prediction model, positioned against Seedance 2.0/Gemini Omni/Grok Imagine; companion FLUX3-mimic release extends it to robot control.
-- [2026-07-08] Meta launched Muse Image into Meta AI, Instagram Stories, and WhatsApp and previewed Muse Video; AINews describes an agentic generation loop with planning, tool use, code execution, and self-refinement.
 
 ## Sources
 
 - [AI Tools & Roadmap legacy workbook](../sources/notes/legacy-ai-tools-roadmap-xlsx.md)
 - [AI music commercialization — Superhuman 2026-05-01](../sources/newsletters/ai-music-commercialization-2026-05-01.md)
 - [Claude creative tool connectors](../sources/newsletters/claude-creative-tool-connectors-2026-04-29.md)
-- [Seedance 2.0 product page](../sources/articles/seedance-2.md)
-- [Luma Dream Machine page](../sources/articles/luma-dream-machine.md)
-- [HeyGen official page](../sources/articles/heygen-homepage.md)
 - [Genspark Slides product page](../sources/articles/genspark-slides.md)
 - [Google Stitch page](../sources/articles/stitch-google.md)
 - [PowerPoint remains hard for agents](../sources/newsletters/powerpoint-agent-skill-failure-mode-2026-06.md)
-- [Open creative workflows and vibe directing](../sources/newsletters/open-creative-workflows-2026-06.md)
 - [Meta Muse Image and Muse Video](../sources/newsletters/meta-muse-image-video-2026-07.md)
-- [Kimi Work Goal Mode and creative desktop agents](../sources/newsletters/kimi-goal-mode-creative-agents-2026-06.md)
 - [Google I/O: Agents, Agents, Agents (Every mini-review of Figma's design agent)](../sources/newsletters/google-io-agents-agents-agents.md)
-- [AINews — New AI Infra unicorns: Exa, Modal, TurboPuffer (Runway Aleph 2.0 recap)](../sources/newsletters/ainews-new-ai-infra-unicorns-2026-05-22.md)
-- [AINews — Black Forest Labs FLUX 3](../sources/newsletters/bfl-flux-3-2026-07-24.md)
-- [AINews — Fal's H3 Max Live breaks the infinite videogen barrier](../sources/newsletters/ainews-fal-h3-max-live-2026-09-01.md)
-- [Latent Space — Runway's WorldPrompt and the engineering of real-time worlds](../sources/newsletters/latent-space-runway-worldprompt-2026-09-25.md)
 - [Suno — Introducing Speech (beta)](../sources/articles/suno-speech-beta-2026-10.md)
 - [Claude Cowork and chat are now one Claude](../sources/articles/claude-cowork-is-now-claude-2026-09-16.md)
 - [QuiverAI — Introducing Arrow 2 and Arrow 2 Telos](../sources/articles/quiverai-arrow-2-launch-2026-09-16.md)
 - [QuiverAI on X — Introducing Arrow 2](../sources/tweets/quiverai-arrow-2-announcement-2026-09-16.md)
-- [Every Vibe Check — Afterimage tests an agent on professional VFX](../sources/newsletters/every-vibe-check-afterimage-vfx-2026-09-18.md)
 - [AINews — Bria Fibo 2.0 and Krea 3 Ultra image editing](../sources/newsletters/ainews-bria-fibo-krea-3-image-editing-2026-10-21.md)
 - [AINews — Navier-Stokes dispute, Muse, GPT-Image-2.5 (Sep 9)](../sources/newsletters/ainews-navier-stokes-2026-09-09.md)
 - [AINews — Microsoft Build 2026, MAI family (June 3)](../sources/newsletters/ainews-mai-build-june-2026.md)
 - [OpenAI — How we built Intelligent UI](../sources/articles/openai-intelligent-ui.md)
+- [Nano Banana 3 brings precise creative control to your images](../sources/articles/2026-12-08-nano-banana-3.md)
+- [Introducing Images 2.6](../sources/articles/2026-11-04-introducing-images-2-6.md)
+- [(AINews) Anthropic IPO: Whither Now?](../sources/newsletters/2026-11-07-latent-p-ainews-anthropic-ipo-whither-now.md)
+- [Midjourney (@midjourney) on X](../sources/tweets/2026-12-09-midjourney-2130759354194518145.md)
+- [Image Generation Renaissance - Vector Lab](../sources/newsletters/2026-12-12-vectorlab-news-image-generation-renaissance.md)
+- [Introducing Muse Video 2 and Muse Image 2](../sources/articles/2026-12-16-muse-video-2-and-image-2.md)
+- [Introducing Canva Craft](../sources/articles/2026-10-22-canva-craft.md)
+- [How Canva Competes in the AI Era: Models, Evals & MCP](../sources/newsletters/2026-11-30-latent-p-canva.md)
+- [Introducing Canva Brush, a vision-language model for design](../sources/articles/2026-10-29-canva-brush.md)
+- [Building the design layer of the internet: opening Canva to every agent and developer](../sources/articles/2026-11-23-canva-mcp-update.md)
+- [Campaign-ready video generation, Magic Layers and several new ways to create with Canva + AI assistants](../sources/articles/2026-11-23-canva-video-generation.md)
+- [Ideogram 4.6 Dev: Open Weights for ComfyUI, GGUF and LoRA | Ideogram](../sources/articles/2026-12-09-ideogram-4-6-dev.md)
+- [FLUX 3 Image Klein: open weights, 5.6B parameters](../sources/articles/2026-10-15-flux-3-image-klein.md)
+- [MiniMaxAI/MiniMax-H3-Image · Hugging Face](../sources/repos/undated-minimax-h3-image-model-card.md)
+- [MiniMax gives devs open weights for 16MP images](../sources/newsletters/2026-11-11-thecode-p-minimax-gives-devs-open-weights-for-16mp-images.md)
+- [GitHub - OpenMOSS/MOSS-Image: Official repository for MOSS-Image, a 5B-parameter base DiT model with high-quality text rendering, layout generation, and efficient fine-tuning.](../sources/repos/undated-moss-image.md)
+- [Lyria 4: Evolving music generation into co-production](../sources/articles/2026-12-15-lyria-4.md)
+- [google/magenta-realtime-3 · Hugging Face](../sources/repos/undated-magenta-realtime-3-model-card.md)
+- [OpenAI Developers (@OpenAIDevs) on X](../sources/tweets/2026-12-24-openaidevs-2135893530501685493.md)
+- [Sound System Card - OpenAI Deployment Safety Hub](../sources/articles/2026-12-23-openai-sound-system-card.md)

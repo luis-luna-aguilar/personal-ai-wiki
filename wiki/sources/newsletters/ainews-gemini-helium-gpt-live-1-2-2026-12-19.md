@@ -20,8 +20,12 @@ Recap with Artificial Analysis v5.1 figures.
 - [Mistral 5 (Flash and Nano previews)](../../models/mistral-5.md)
 - [Muse Glimmer](../../models/muse-glimmer.md)
 - [GPT-Live](../../tools/gpt-live.md)
+- [State of Video](../../state-of/video.md)
+- [Seedance 2.6](../../tools/seedance-2-6.md)
 
 ## Key claims extracted
 
 - Helium 55 at xhigh at $3.80 per task against $11.99 for Opus 5.5 max.
 - AA v5.1: Fable 5.2 62, GPT-6.3 Astra 61, Kimi K3.1 Pro 43 (top open), DeepSeek 1214 38, Mistral 5 Flash 37, Amazon Ergo 35.
+- Seedance 2.6 (up to 30 s 4K video with native audio) went live on fal, Runway and Krea.
+- FLUX 3.1 Video and Muse Video 2 tied for #1 on the Multimodal-to-Video Arena.

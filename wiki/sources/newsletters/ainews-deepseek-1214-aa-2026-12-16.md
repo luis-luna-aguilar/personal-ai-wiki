@@ -16,7 +16,9 @@ Recap with independent scores.
 
 - [Decision models](../../concepts/decision-models.md)
 - [DeepSeek V4.1 Flash](../../models/deepseek-v4-1-flash.md)
+- [State of Video](../../state-of/video.md)
 
 ## Key claims extracted
 
 - AA Intelligence Index 32 to 41, second open-weight behind Kimi K3.1 Pro; Terminal-Bench 4.1 32% to 53%.
+- PixVerse V7 costs about $8.45 per minute at 1080p, against $12 for HappyWan and $34.12 for Seedance 2.5.

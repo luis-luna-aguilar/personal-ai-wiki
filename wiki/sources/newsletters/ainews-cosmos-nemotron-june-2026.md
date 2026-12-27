@@ -17,7 +17,7 @@ AINews roundup covering NVIDIA's Computex 2026 announcements: Cosmos 3 (Mixture-
 - [NVIDIA Cosmos 3](../../models/cosmos-3.md) — new model page
 - [Nemotron 3 Ultra](../../models/nemotron-3-ultra.md) — new model page
 - [MiniMax M3](../../models/minimax-m3.md) — new model page
-- [Ideogram 4.0](../../models/ideogram-4.md) — cross-referenced source
+- [Ideogram 4.0](../../history/models/ideogram-4.md) — cross-referenced source
 - [State of Open-weight and Local Models](../../state-of/open-models.md) — Recent changes update
 - [State of Creative](../../state-of/creative.md) — Recent changes update
 - [Open-weight momentum broadens](../../trends/open-weight-momentum-broadens.md) — Nemotron open-weight signal

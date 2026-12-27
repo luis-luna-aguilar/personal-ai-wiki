@@ -8,6 +8,8 @@ as_of: 2026-06-04
 sources: [ainews-cosmos-nemotron-june-2026, ainews-ideogram-june-2026]
 ---
 
+**Replaced by [ideogram-4-6](../../models/ideogram-4-6.md) on 2026-12-27:** Ideogram 4.6 adds image editing and permits commercial use under $1M revenue.
+
 # Ideogram 4.0
 
 Ideogram's open-weight image generation model, positioning as the leading open image model on Arena benchmarks. Known for strong text rendering inside images and structured visual layout — areas where many generative models struggle. The model flipped from a closed product to open weights with broad community adoption.

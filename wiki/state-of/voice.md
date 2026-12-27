@@ -3,8 +3,8 @@ title: State of Voice AI
 type: state-of
 domains: [voice]
 tags: []
-as_of: 2026-12-18
-sources: [eleven-v3, hume-evi-3, elevenlabs-scribe, voice-becomes-agent-interface, legacy-ai-tools-roadmap-xlsx, gpt-realtime-2-2026-05-08, thinking-machines-interaction-2026-05-12, cartesia-voice-june-2026, gpt-live-launch-2026-07, eleven-realtime-2026-10-20, xai-grok-voice-3-2026-10-14, spacexsi-grok-voice-3-2026-10-14, microsoft-mai-transcribe-2-streaming-2026-10-01, fishaudio-drama-3-2026-10-13, ainews-heygen-voice-whistle-2026-10-10, ainews-eleven-v4-turbo-2026-10-06, ainews-fish-drama-3-2026-10-14, ainews-grok-voice-3-results-2026-10-15, ainews-gpt-live-1-1-2026-10-16, elevenlabs-eleven-v4, block-dessa-2026-10-28, hume-audio-decision-model-api-2026-11-08, cartesia-managed-agents-2026-10-29, mistral-voxtral-3-2026-10-22, ainews-voxtral-3-pocket-tts-2026-10-21, ainews-grok-voice-transcribe-2-2026-09-19, gemini-live-duplex-1-launch, gemini-4-live-translate-launch, ainews-phonic-1-2026-10-30, openai-gpt-live-1-2, openai-gpt-live-1-2-model-page, inkling-interaction-launch, gemini-transcribe-1-launch, cohere-transcribe-2, mai-transcribe-2-5, ainews-mai-transcribe-medgemma-2026-12-04, batch-384-2026-12-18]
+as_of: 2026-12-24
+sources: [eleven-v3, hume-evi-3, elevenlabs-scribe, voice-becomes-agent-interface, legacy-ai-tools-roadmap-xlsx, gpt-realtime-2-2026-05-08, thinking-machines-interaction-2026-05-12, cartesia-voice-june-2026, gpt-live-launch-2026-07, eleven-realtime-2026-10-20, xai-grok-voice-3-2026-10-14, spacexsi-grok-voice-3-2026-10-14, microsoft-mai-transcribe-2-streaming-2026-10-01, fishaudio-drama-3-2026-10-13, ainews-heygen-voice-whistle-2026-10-10, ainews-eleven-v4-turbo-2026-10-06, ainews-fish-drama-3-2026-10-14, ainews-grok-voice-3-results-2026-10-15, ainews-gpt-live-1-1-2026-10-16, elevenlabs-eleven-v4, block-dessa-2026-10-28, hume-audio-decision-model-api-2026-11-08, cartesia-managed-agents-2026-10-29, mistral-voxtral-3-2026-10-22, ainews-voxtral-3-pocket-tts-2026-10-21, ainews-grok-voice-transcribe-2-2026-09-19, gemini-live-duplex-1-launch, gemini-4-live-translate-launch, ainews-phonic-1-2026-10-30, openai-gpt-live-1-2, openai-gpt-live-1-2-model-page, inkling-interaction-launch, gemini-transcribe-1-launch, cohere-transcribe-2, mai-transcribe-2-5, ainews-mai-transcribe-medgemma-2026-12-04, batch-384-2026-12-18, 2026-12-17-muse-realtime-voice, 2026-12-14-fish-audio-realtime1-mini, ainews-kimi-science-2026-12-15, undated-kitten-tts-2-model-card, undated-ming-3-0-tts-model-card, 2026-10-28-assemblyai-tts-1, undated-inworld-voice-isolator-model-card, 2026-11-18-inworld-2123120546908926300, 2026-11-12-liquidcodec, 2026-12-17-eleven-lipsync, 2026-12-24-openaidevs-2135893530501685493, 2026-12-23-openai-sound-system-card]
 ---
 
 # State of Voice AI
@@ -35,6 +35,8 @@ Streaming AI systems that process live speech, audio, and sometimes screen/video
 - **Gemini Magic Pointer** (Googlebook) — Google; Gemini-powered OS-level pointer that activates on clicked screen context; points toward real-time interaction as an operating-system surface rather than only a chat window *(as of 2026-05-13)*
 - [Eleven Realtime](../tools/eleven-realtime.md) — ElevenLabs; speech-to-speech v1 Mini (conversation) and v1 Max (reasoning, tool calls), ~0.6 s to first audio; served through an OpenAI-compatible Realtime API as well as ElevenAgents *(as of 2026-10-20)*
 - [Dessa](../tools/dessa.md) — Block; research-stage full-duplex speech-to-speech model trained only on human speech (no text, no pretrained models); runs locally on a MacBook Pro M4 Max; safety-researcher early access only *(as of 2026-10-28)*
+- [Muse Realtime Voice](../tools/meta-muse.md): Meta; keeps talking while a text model or your agent works; AA 87 at $1.41/hr (Ember backend) *(as of 2026-12-17)*
+- **Fish Audio Realtime1-Mini**: open-weight full-duplex core; AA 84.9 (#5 of 23), $1.20/hr hosted *(as of 2026-12-14)*
 
 ### Voice models
 
@@ -48,6 +50,9 @@ AI products centered on expressive text-to-speech, speech-to-speech conversation
 - **Kyutai Pocket TTS** — Kyutai; CPU-sized TTS variants down to 1.9M parameters, claimed 103× realtime on one CPU core, with voice cloning *(as of 2026-10-21)*
 - [Hume EVI 3](../tools/hume-evi-3.md) — Hume; speech-to-speech voice model with strong emotional and empathic conversation framing; fits the "voice as agent interface" direction *(as of 2026-04-22)*
 - [Cartesia](../tools/cartesia.md) — Cartesia; Sonic-3.5 (streaming TTS) + Ink-2 (streaming STT); claimed #1 for both on Together AI's benchmark in June; sub-90ms latency; 42 languages; strong structured-utterance handling *(as of 2026-06-16)*
+- **Kitten TTS 2**: 1.7B; runs small and clones a voice from 5-30 s of audio *(as of 2026-11-19)*
+- **Ming-3.0-tts-0.5B**: dense 0.5B multilingual TTS with zero-shot cloning, MIT licence *(as of 2026-11-19)*
+- **AssemblyAI-TTS-1**: voice-agent TTS, $15 per 1M characters, streaming in 90 ms *(as of 2026-10-28)*
 
 ### Speech to text
 
@@ -67,10 +72,19 @@ Products focused primarily on transcription, speech recognition, and converting 
 Models that listen to audio and return a judgment about it (how speech sounds, who talks over whom, whether there is background speech) instead of generating speech or a transcript. Used to score voice models, triage recorded calls, and gate decisions inside voice agents. These are also [decision models](../concepts/decision-models.md), listed under Decision models in [State of Models](models.md).
 
 - [Hume Audio Decision Model](../models/hume-audio-decision-model.md) — Hume AI; first audio-native decision model: probabilities for yes/no, choice and scale questions about a recording; 70.7% agreement with a human-rater panel; 0.82 on 10 audio benchmarks at 0.23 s; access by request *(as of 2026-11-08)*
+- **Inworld turn detector and Voice Isolator**: end-of-turn detection in a median 71 ms (vendor test); isolator under Apache 2.0 *(as of 2026-11-18)*
+- **LiquidCodec**: ~74M speech codec, about 361x real-time encoding on one CPU thread *(as of 2026-11-12)*
+
+### Sound, dubbing and lip sync
+
+- **Eleven Lipsync**: re-matches mouths when dubbing video into another language *(as of 2026-12-17)*
+- **ChatGPT and Codex sound**: generates effects, ambience, speech and instrumentals in stereo on paid plans *(as of 2026-12-24)*
 
 ## Recent changes
 
+- [2026-12-24] ChatGPT and Codex add stereo sound generation.
 - [2026-12-18] Google takes the speech-to-speech lead with Gemini Live Duplex 1 and Live 1; Grok Voice no longer leads (Phonic-1 had passed it on 2026-10-30). GPT-Live-1.2 adds live video.
+- [2026-12-17] Muse Realtime Voice, Eleven Lipsync; open-weight Fish Audio Realtime1-Mini (2026-12-14).
 - [2026-12-10] Speech to text: Gemini Transcribe 1, Cohere Transcribe 2 (top open model) and MAI-Transcribe-2.5 added.
 - [2026-11-08] New Audio understanding / decision models section for models that judge recordings rather than generate or transcribe speech; first entry is the Hume Audio Decision Model.
 - [2026-10-29] Cartesia Managed Agents takes the voice-agent lead (#1 Speech Agent Arena, #1 EVA-Bench at 87.4% vs Grok Voice 3.0's 73.7%); Grok Voice 3.0 keeps the speech-to-speech index. Speech-to-text and TTS lines added for Mistral's Voxtral 3 (2026-10-22), Grok Voice Transcribe 2.0 (2026-09-19) and Kyutai Pocket TTS (2026-10-21).
@@ -78,8 +92,6 @@ Models that listen to audio and return a judgment about it (how speech sounds, w
 - [2026-10-26] Eleven v4 and v4 Turbo replace Eleven v3 under Voice models; the v3 page moved to history.
 - [2026-10-20] ElevenLabs launches Eleven Realtime v1 Mini and v1 Max, speech-to-speech models with an OpenAI-compatible Realtime API.
 - [2026-10-16] October refresh: Grok Voice 3.0 ranks #1 on AA's Speech-to-Speech Index (86.9), ahead of GPT-Live-1 (83.2), which gets a 1.1 update; MAI-Transcribe-2-Streaming leads streaming STT accuracy; new TTS lines for MAI-Voice-2.1, HeyGen Voice (controlled-voice arena #1), and open-weight Fish Audio Drama 3; Eleven v4 Turbo tops the provider-voice arena.
-- [2026-07-07] GPT-Live launched as the new ChatGPT Voice default: full-duplex interaction plus background delegation to GPT-5.5/frontier models.
-- [2026-06-16] Cartesia launches Sonic-3.5 (streaming TTS) and Ink-2 (streaming STT); claims #1 via Together AI benchmark; sub-90ms, 42 languages
 
 ## Sources
 
@@ -110,3 +122,15 @@ Models that listen to audio and return a judgment about it (how speech sounds, w
 - [Microsoft AI — MAI-Transcribe-2.5](../sources/articles/mai-transcribe-2-5.md)
 - [AINews — MAI-Transcribe-2.5, MedGemma 2](../sources/newsletters/ainews-mai-transcribe-medgemma-2026-12-04.md)
 - [The Batch issue 384](../sources/newsletters/batch-384-2026-12-18.md)
+- [Introducing Muse Realtime Voice](../sources/articles/2026-12-17-muse-realtime-voice.md)
+- [Fish Audio Open-Sources Realtime1-Mini: Full-Duplex Voice Agent](../sources/articles/2026-12-14-fish-audio-realtime1-mini.md)
+- [AINews — 15 December 2026 recap](../sources/newsletters/ainews-kimi-science-2026-12-15.md)
+- [KittenML/kitten-tts-2 · Hugging Face](../sources/repos/undated-kitten-tts-2-model-card.md)
+- [inclusionAI/Ming-3.0-tts-0.5B · Hugging Face](../sources/repos/undated-ming-3-0-tts-model-card.md)
+- [Introducing AssemblyAI-TTS-1: text-to-speech built for voice agents | AssemblyAI](../sources/articles/2026-10-28-assemblyai-tts-1.md)
+- [inworld/voice-isolator · Hugging Face](../sources/repos/undated-inworld-voice-isolator-model-card.md)
+- [Inworld AI (@inworld) on X](../sources/tweets/2026-11-18-inworld-2123120546908926300.md)
+- [LiquidCodec: High-Fidelity Audio Tokenization Optimized for Speed | Blog](../sources/articles/2026-11-12-liquidcodec.md)
+- [Introducing Eleven Lipsync, Our First Lip Sync Model](../sources/articles/2026-12-17-eleven-lipsync.md)
+- [OpenAI Developers (@OpenAIDevs) on X](../sources/tweets/2026-12-24-openaidevs-2135893530501685493.md)
+- [Sound System Card - OpenAI Deployment Safety Hub](../sources/articles/2026-12-23-openai-sound-system-card.md)

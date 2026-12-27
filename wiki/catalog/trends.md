@@ -66,7 +66,9 @@ Things being watched that haven't solidified yet.
 
 ### Physical AI
 
-- [trends/physical-ai-deployment](../trends/physical-ai-deployment.md) — embodied AI and robotics follow a different deployment curve from screen agents because validation, safety, and hardware constraints dominate; Anthropic's Model Hardware Standard preview for agent-operated devices *(as_of: 2026-10-13)*
+- [trends/physical-ai-deployment](../trends/physical-ai-deployment.md) — robots outside the lab: factory and fleet deployments, humanoid production, China rules, hardware standard *(as_of: 2026-12-22)*
+- [trends/robot-foundation-models](../trends/robot-foundation-models.md) — models that drive robots, open robot models, chat models as controllers, simulators and robot benchmarks *(as_of: 2026-12-16)*
+- [trends/self-driving](../trends/self-driving.md) — robotaxis, driverless consumer cars, open driver assistance *(as_of: 2026-12-15)*
 
 ## Use Cases
 
@@ -77,9 +79,12 @@ Concrete applications and repeatable business/workflow use cases.
 - [use-cases/ai-personal-health-investigation](../use-cases/ai-personal-health-investigation.md) — 4-step Track→Test→Analyze→Experiment loop for patient-side symptom investigation with frontier models *(as_of: 2026-06-16)*
 - [use-cases/ai-assisted-healthcare-triage](../use-cases/ai-assisted-healthcare-triage.md) — AI-assisted prescription renewal and patient-side self-triage workflows where AI prepares recommendations/questions and clinicians retain judgment *(as_of: 2026-05-31)*
 - [use-cases/agent-scripted-vfx](../use-cases/agent-scripted-vfx.md) — general-purpose agents doing professional VFX by scripting Blender, Nuke and segmentation models (Afterimage test); rigid objects work, organic forms fail; SAM 3.1 pricing *(as_of: 2026-11-24)*
+- [use-cases/agent-run-commercial-production](../use-cases/agent-run-commercial-production.md) — directing an agent to produce a commercial on an AI canvas, with costs *(as_of: 2026-11-24)*
 
 ## Robotics
 
 Robotics companies and robot platforms: their robot foundation models, hardware and deployments.
 
 - [robotics/dyna-robotics](../robotics/dyna-robotics.md) — Dyna-2 world-action model (1M+ hours of human video), Dyna-2.1 agentic harness for hour-long jobs, multi-site Din Tai Fung deployment *(as_of: 2026-10-13)*
+- [robotics/figure](../robotics/figure.md) — Figure humanoids, Helix models and The Loop fleet-learning facility *(as_of: 2026-12-22)*
+- [robotics/physical-intelligence](../robotics/physical-intelligence.md) — Physical Intelligence π1 and π0.7 robot models, task horizon *(as_of: 2026-12-19)*

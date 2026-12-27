@@ -36,7 +36,7 @@
 
 - [2026-04-10] Gemini adds custom interactive visualizations in chat and notebooks (dedicated workspaces with grouped chats, file uploads, instructions); rolling out to paid accounts first
 - [2026-04-21] Added [Kimi K2.6](../models/kimi-k2-6.md) under new `Coding models` subcategory
-- [2026-04-10] Added `frontier-model` subcategory with [Muse Spark](../../models/muse-spark.md)
+- [2026-04-10] Added `frontier-model` subcategory with [Muse Spark](../models/muse-spark.md)
 ## Archived from current page on 2026-05-13
 
 - [2026-04-23] Google Cloud Next '26: Gemini 3.1 Pro, Gemini 3.1 Flash Image, Gemma 4, Lyria 3, and Gemini Embedding 2 surfaced as Google's active platform model stack
@@ -50,11 +50,11 @@
 - [2026-04-21] Added [Qwen 3.6 35B-A3B](../models/qwen-3-6-35b-a3b.md) under `Coding models`; practical local-agent baseline on 24GB-class hardware
 - [2026-04-21] Anthropic/AWS: 5 GW compute secured, $5B investment, up to $20B more — see [Compute infrastructure as decisive competitive moat](../../trends/compute-infrastructure.md)
 - [2026-04-21] Added [Claude Opus 4.7](../models/claude-opus-4-7.md) — #1 Vision & Document Arena
-- [2026-04-22] Added `Image generation` subcategory; [GPT-Image-2](../../models/gpt-image-2.md) debuts as dominant arena leader by +242 Elo margin on text-to-image; also updates the image-as-spec pattern for coding agents
+- [2026-04-22] Added `Image generation` subcategory; [GPT-Image-2](../models/gpt-image-2.md) debuts as dominant arena leader by +242 Elo margin on text-to-image; also updates the image-as-spec pattern for coding agents
 - [2026-04-22] Qwen 3.6 35B-A3B niche sharpened: strong for coding/tools, weaker for creative/translation; Qwen 3.6 Max Preview live but likely proprietary-only
 - [2026-04-22] Kimi K2.6: community framing as practical Opus 4.7 replacement for ~85% of tasks
 - [2026-04-22] Added `Security / cyber-offense capability` subcategory; [Claude Mythos Preview](../../models/claude-mythos-preview.md) confirms restricted-frontier pattern with autonomous zero-day discovery across major OSes/browsers
-- [2026-04-22] Added [Nano Banana 2](../../models/nano-banana-2.md) to `Image generation` subcategory; Google enters the arena with Gemini+web-search-grounded image generation
+- [2026-04-22] Added [Nano Banana 2](../models/nano-banana-2.md) to `Image generation` subcategory; Google enters the arena with Gemini+web-search-grounded image generation
 
 ## Archived from current page on 2026-05-19
 
@@ -144,3 +144,4 @@
 ## Archived from current page on 2026-12-27
 
 - [2026-10-26] GPT-6.1 Terra added to Small / fast models: $1/$5, half GPT-5.6 Terra's price, pitched for computer use and writing; not refreshed in the GPT-6.2 release.
+- [2026-11-08] Hume's Audio Decision Model added to Decision models, the first one that answers questions from audio directly; Hume reports it ahead of Gemini 3.8 Flash and Qwen3.8-Omni-Flash on 10 audio benchmarks.

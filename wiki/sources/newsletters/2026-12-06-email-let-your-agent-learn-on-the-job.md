@@ -15,8 +15,10 @@ Do the job once with the agent, then save it as a skill; share corrections as 'W
 ## Influenced pages
 
 - [Agent skill methodology](../../training/agent-skill-methodology.md)
+- [AI style guides](../../training/ai-style-guides.md)
 
 ## Key claims extracted
 
 - Do the job once with the agent, then save it as a skill; share corrections as 'When ___, do ___' rules.
 - Skills distilled from traces raised scores (Recursa 30% to 55%; Zep +4.5 to 18.8 points).
+- Nat Eliason stops the grading loop after three rounds, because more tend to sand the voice flat.

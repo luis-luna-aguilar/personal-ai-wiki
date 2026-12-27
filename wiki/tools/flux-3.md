@@ -3,36 +3,44 @@ title: FLUX 3
 type: tool
 domains: [creative]
 subcategory: ai-video-generation
-tags: [closed-source]
-as_of: 2026-07-24
-sources: [bfl-flux-3-2026-07-24]
+tags: [open-weights]
+as_of: 2026-12-10
+sources: [bfl-flux-3-2026-07-24, 2026-10-15-flux-3-image-klein, undated-flux-3-1-image-docs, 2026-12-09-flux-3-1-video, undated-bfl-api-pricing, ainews-mai-transcribe-medgemma-2026-12-04, 2026-12-10-bfl-acquires-mimic, 2026-12-10-wired-bfl-mimic]
 ---
 
 # FLUX 3
 
-Black Forest Labs' unified generative-media model, launched 2026-07-24 as FLUX 3 Video (early access), built on BFL's "Self Flow" research. Unlike a family of separate specialized generators, FLUX 3 is one architecture spanning image, video, audio, and — via a companion robotics release — action prediction. An open-weights "Dev" version is planned but not yet released.
+Black Forest Labs' generative-media family, built on its "Self Flow" research: one architecture spanning image, video, audio and action prediction. It launched 2026-07-24 and has since split into image and video releases, one open-weight image model and a robotics division.
 
-## Current status (as of 2026-07-24)
+## Current status (as of 2026-12-10)
 
-- Capabilities (all with native audio generation): text-to-video, image-to-video (starting-frame continuation or reference-image driven), video-to-video carrying a source video's central elements (e.g. a character) into a new scene, video-audio continuation from an input clip, keyframe-to-video for controlled transitions, multilingual dialogue, wide style/aspect-ratio range, agentic multi-shot clip chaining, and strong typography/animated-design generation
-- BFL claims this reproduces — independently, and possibly at state-of-the-art — capability sets previously shown separately by Seedance 2.0, Gemini Omni, and Grok Imagine
-- Companion release **FLUX3-mimic** (from robotics startup mimic): a Video-Action Model built on FLUX 3, trained on robot and wearable data for general-purpose dexterity, deployable on a single on-prem GPU; already in testing with Audi, positioned as evidence FLUX 3's video world model transfers to real robot control and factory-impact prediction
-
-## Strengths
-
-- Broadest claimed capability span of any single generative-media model tracked in this wiki (image, video, audio, action prediction in one architecture)
-- Character/scene continuity via video-to-video, and multi-shot agentic clip chaining — both aimed at longer-form, production-grade output rather than single clips
+- **FLUX 3 Image Klein** (2026-10-15): 5.6B open-weight model for text-to-image, editing and up to 10 reference images; runs on 8 GB of VRAM with the INT8 build; API from $0.009 per 1K image. FLUX Kommunity License, commercial use only under $5M revenue
+- **FLUX 3.1 Image:** up to 4K with fast and quality modes, painted masks, 10 references and bounding boxes; BFL claims about 3 seconds per image, at $15-30 per 1,000; #7 text-to-image and #8 editing on Artificial Analysis
+- **FLUX 3.1 Video** (2026-12-09): images, clips and audio in one request, video with sound, also edits existing clips; BFL reports #1 on Design Arena's two reference-to-video boards
+- **Pricing:** 3.1 Image and 3.1 Video come in Fast and Quality variants, each temporarily 25% off
+- **Original FLUX 3 Video** (July): text, image, video and audio-continuation inputs, keyframes, multilingual dialogue, multi-shot clip chaining
+- **Robotics:** BFL bought mimic robotics (2026-12-10, a reported nine-figure sum), now Black Forest Labs Robotics; FLUX-mimic robots have been tested and deployed at Audi
 
 ## Weaknesses / caveats
 
-- The comparison against Seedance 2.0, Gemini Omni, and Grok Imagine is BFL's own launch framing, not an independent benchmark
-- FLUX3-mimic's robotics-transfer claim is an early-stage startup partnership (Audi testing), not a published result
-- Open-weights Dev version not yet released at time of writing
+- The speed and rank figures for 3.1 are BFL's or a launch snapshot
+- Klein's open licence is limited by revenue; the larger models are closed
 
 ## Recent changes
 
-- [2026-07-24] Initial page: FLUX 3 launch (Self Flow architecture, unified image/video/audio/action capabilities), FLUX3-mimic robotics companion release
+- [2026-12-10] mimic robotics acquisition.
+- [2026-12-09] FLUX 3.1 Video released.
+- [2026-12-04] FLUX 3.1 Image released.
+- [2026-10-15] FLUX 3 Image Klein open weights released; the planned open-weights image version now exists.
+- [2026-07-24] Initial launch (Self Flow architecture, image/video/audio/action), with the FLUX3-mimic robotics companion.
 
 ## Sources
 
 - [AINews — Black Forest Labs FLUX 3](../sources/newsletters/bfl-flux-3-2026-07-24.md)
+- [FLUX 3 Image Klein: open weights, 5.6B parameters](../sources/articles/2026-10-15-flux-3-image-klein.md)
+- [FLUX 3.1 Image - Black Forest Labs](../sources/articles/undated-flux-3-1-image-docs.md)
+- [FLUX 3.1 Video: AI video generator with image, video and audio references | Black Forest Labs](../sources/articles/2026-12-09-flux-3-1-video.md)
+- [FLUX API Pricing - Black Forest Labs](../sources/articles/undated-bfl-api-pricing.md)
+- [AINews — MAI-Transcribe-2.5, MedGemma 2](../sources/newsletters/ainews-mai-transcribe-medgemma-2026-12-04.md)
+- [A note from the team: Black Forest Labs acquires mimic robotics](../sources/articles/2026-12-10-bfl-acquires-mimic.md)
+- [An AI Startup Is Enlisting Robots to Break China’s Grip on Manufacturing](../sources/articles/2026-12-10-wired-bfl-mimic.md)
