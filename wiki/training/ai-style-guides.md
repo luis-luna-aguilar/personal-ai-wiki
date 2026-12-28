@@ -59,7 +59,7 @@ Working setups pair a drafting model with a judge built from your own past writi
 
 ## Linting prose like code
 
-Every's kate-lint (December 2026, exploring, no result yet) checks drafts against its editor's 153 rules while writing: mechanical rules run as code, and [Jev](../models/jev.md) answers the judgment calls as yes/no probabilities.
+Every's kate-lint (December 2026, exploring, no result in the public summary) checks drafts against its editor's 153 rules, asking whether to do so while writing or afterward: mechanical rules run as code, and [Jev](../models/jev.md) answers the judgment calls as yes/no probabilities.
 
 ## Failure modes
 

@@ -15,7 +15,7 @@ A web data API for AI agents, formerly Brand.dev. One key scrapes a URL into Mar
 ## Current status (as of 2026-12-27)
 
 - **People search (launched 2026-10-23):** find people by role, employer, location, skills and experience, for sales or hiring; up to 10 results per page, 10 credits per page in fast mode and 50 in ultra, which checks each person against every part of the query. The launch post claims a billion people (vendor).
-- Company search by natural language, and people enrichment from an email, profile URL or name at 20 credits per match.
+- Company search by natural language, and people enrichment from identity clues such as an email, a profile URL, or a name plus company, school or location, at 20 credits per match.
 - Pricing: 1,000 free credits, pay as you go at $2 per 1,000, plans from $30 a month. A standard scrape costs 1 credit.
 - Its local code search CLI, sgrep, is covered on [Agent local search](../concepts/agent-local-search.md).
 

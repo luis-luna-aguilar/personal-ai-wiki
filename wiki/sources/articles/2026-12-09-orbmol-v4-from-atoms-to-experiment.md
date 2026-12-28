@@ -18,4 +18,4 @@ Orbital Industries' demonstrations of its atomistic model on a mini-protein, liq
 
 ## Key claims extracted
 - A distilled student model folded chignolin to about 0.5 angstrom; 1 of 16 unfolded runs folded and stayed
-- Liquid densities within 2.2% across 44 liquids with the dispersion term reduced 20%
+- Liquid densities within 2.2% on average across 44 liquids with the dispersion term reduced 20%

@@ -28,7 +28,7 @@ Where [Devin](devin.md), Cognition's coding agent, runs: cloud VMs, customer-con
 
 - **`/cloud-setup` (2026-12-05):** from Devin Desktop, sends the local skills, rules, subagents, MCPs, plugins, secrets, memory and a draft environment blueprint to Devin Cloud. It reads setups from Claude Code, Codex, Copilot, Gemini CLI, Antigravity and Grok Build; you choose what is sent.
 - **GPU sessions (2026-12-09):** sessions with a dedicated NVIDIA T4 GPU.
-- **Many VMs at once (2026-12-14):** a product demo shows Devin creating and steering 100+ virtual machines in parallel from natural-language requests, with configurable size, memory and disk; no limits or prices are given.
+- **Many VMs at once (2026-12-14):** a post with a demo video (not transcribed) says Devin can create and control 100+ virtual machines in parallel from natural language, with configurable size, memory and disk; no limits or prices are given.
 
 ## Recent changes
 

@@ -33,7 +33,7 @@ The Federation of State Medical Boards' workgroup draft (open for comment, not a
 - A registered deploying organization and named accountable clinicians answer for it.
 - Starting a new treatment needs a clinician's prior review unless lifted for a specific tool; starting controlled substances stays closed.
 - A new model version needs revalidation.
-- Six states have AI sandbox laws; only Utah has approved and publicly reported health care pilots.
+- Six states have laws creating or directing AI sandboxes that can involve health care; only Utah has approved and publicly reported health care pilots.
 - General-purpose chatbots that patients consult on their own are out of scope.
 
 ## Proven patterns

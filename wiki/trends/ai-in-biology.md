@@ -57,7 +57,7 @@ Anthropic's agents narrowed 2.3 million research leads to 270 curated conjecture
 - **NovaAtom-Lite** reports 79.07% on antibody-antigen structure prediction against 47.90% for AlphaFold 3 (developer's figures, second-hand).
 - **Vault particles:** Anthropic's biology team used Claude to map the first 3D structure of a vault particle from bacteria.
 - **DIAGENS** announced iMed-6 Horus, marketed as a "world model of the human body"; no results or numbers were given.
-- **Folding from atomic forces (OrbMol-v4, Orbital Industries, 2026-12-09).** Trained on energies and forces of small structures, not on folding. A student model distilled from it folded the 10-residue mini-protein chignolin to within about 0.5 Å of the crystal structure, but only 1 of 16 runs started unfolded folded and stayed folded; the company calls it an early demonstration. It also reports liquid densities within 2.2% of experiment over 44 liquids, after scaling a dispersion term down 20%. Access is by CurieOS waitlist.
+- **Folding from atomic forces (OrbMol-v4, Orbital Industries, 2026-12-09).** Trained on energies and forces of small structures, not on folding. A student model distilled from it folded the 10-residue mini-protein chignolin to within about 0.5 Å of the crystal structure, but only 1 of 16 runs started unfolded folded and stayed folded; the company calls it an early demonstration. It also reports liquid densities within 2.2% of experiment on average over 44 liquids, after scaling a dispersion term down 20%. Access is by CurieOS waitlist.
 
 ## Related pages
 

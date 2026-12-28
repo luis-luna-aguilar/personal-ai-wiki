@@ -102,7 +102,7 @@ Document surfaces built for humans and agents to collaborate inside the same wor
 - [NVIDIA Auto Ontology](../tools/nvidia-auto-ontology.md) — NVIDIA; open-source library that drafts a business-term-to-data map for text-to-SQL agents, certified by experts (a semantic layer in wiki terms) *(as of 2026-11-03)*
 - [OpenWiki](../tools/openwiki.md) — LangChain; maintained codebase documentation layer for agents, a team-scope knowledge layer *(as of 2026-07-02)*
 - [Utopia](../tools/utopia.md) — DeepLethe; open-source bitemporal knowledge graph and ontology engine, air-gapped one-binary deployment, agent harness over MCP; marketed as an "enterprise world model" *(as of 2026-09-09)*
-- [Helix Foundry](../tools/helix-foundry.md) — HelixDB; open-source knowledge graph over databases, SaaS tools and documents, hosted or local, with source-following access control and cited answers *(as of 2026-12-27)*
+- [Helix Foundry](../tools/helix-foundry.md) — HelixDB; open-source knowledge graph over databases, SaaS tools and documents, hosted or local, with cited answers and, in multi-user deployments, source-following access control *(as of 2026-12-27)*
 - [Open Ontologies](../tools/open-ontologies.md) — Tesseract Semantics; open-source (MIT) change control for production ontologies: semantic plan with blast radius, apply, rollback, and derivation certificates a Lean 4 checker re-verifies; MCP server *(as of 2026-10-28)*
 - [Beacon](../tools/beacon.md) — Asymptote Labs; open-source, local-first memory layer that captures sessions from 20+ coding harnesses and serves human-approved workflows and corrections back over MCP or skills; cloud forwarding is the setup default *(as of 2026-11-24)*
 

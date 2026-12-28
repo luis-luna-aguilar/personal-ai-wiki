@@ -20,5 +20,5 @@ A draft for stakeholder comment from the Federation of State Medical Boards on A
 ## Key claims extracted
 - Autonomous diagnosis and treatment selection, initiation or renewal is the practice of medicine
 - Path: federal review where it applies, supervised deployment, independent evaluation, shared national registry listing
-- Six states have AI sandbox laws; only Utah has approved and publicly reported health care pilots
+- Six states have laws creating or directing AI sandboxes that can involve health care; only Utah has approved and publicly reported health care pilots
 - Does not cover general-purpose chatbots

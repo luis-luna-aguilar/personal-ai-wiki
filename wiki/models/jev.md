@@ -26,10 +26,10 @@ TypeSafe's API-only decision model, released 2026-09-15 and marketed as a "Syste
 - Vals: matched GPT-6 Astra's 97.5% on claim verification at about 1/500th the cost; ranked last on LegalBench.
 - Cloudflare's own table: Jev leads Clef on When2Call and BRIGHT but trails on most other rows, at 524 ms median latency against Clef's 209 ms.
 - A small-embedding-plus-logistic-regression baseline beat it on Banking77 (93.3% vs 83.2%).
-- Browserbase (a Stagehand user, not TypeSafe) reports that in early testing, picking the browser action with Jev and falling back to a language model below 0.7 confidence cut median `act()` latency in [Stagehand](../tools/stagehand.md) from 1.97 s to 0.46 s. It also says Jev is not good as a standalone agent (2026-09-21).
+- Browserbase (the maker of Stagehand, not TypeSafe) reports that in early testing, picking the browser action with Jev and falling back to a language model below 0.7 confidence cut median `act()` latency in [Stagehand](../tools/stagehand.md) from 1.97 s to 0.46 s. It also says Jev is not good as a standalone agent (2026-09-21).
 - [OntoSmith](../concepts/knowledge-layer.md), a knowledge-graph builder, uses Jev to judge every proposed fact; its author reports 91.1% precision after re-audit and publishes no comparison with frontier judges (2026-10-27).
 - Every's team found Jev could take over tasks it had been sending to Claude Fable, at a fraction of the cost and time; no figures were given (2026-12-16).
-- Every's kate-lint experiment uses Jev's yes/no probabilities for the judgment calls among 153 editing rules; it is at the exploring stage with no published result (2026-12-09).
+- Every's kate-lint experiment uses Jev's yes/no probabilities for the judgment calls among 153 editing rules; it is at the exploring stage, and its public summary gives no result (2026-12-09).
 
 ## Weaknesses / caveats
 
