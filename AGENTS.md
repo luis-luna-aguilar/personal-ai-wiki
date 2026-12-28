@@ -346,6 +346,18 @@ Runs every morning as a Claude cloud scheduled task, or when the user says **"ma
 6. **Make the audio:** `python3 scripts/make_audio.py digests/<date>/digest.md`. It refuses any digest where `check_sources.py` finds an email or link that was not handled. Fix the cause; never edit `sources.json` just to pass.
 7. **Deliver** by updating the digest page with `episode.mp3` and `episode.json`: `id` (`daily-<date>`), `kind` ("Daily news"), `title`, `date`, `minutes`, `audio` ("episode.mp3"), `reply` (true), `text` (the script), `made` (the time of delivery, ISO 8601; the page warns when the daily episode is more than 30 hours old), `since` (the date from which the next run looks for newsletter issues that never arrived: the previous episode's date if its reply was applied, otherwise its `since`), and `items`: for each spoken number, the email ids, the links, the pages that would change and what would be done. The next run starts on a fresh machine, so `items` is all it will know. Read the page back to check it. In a local session, also show the text in chat.
 
+### What is worth keeping
+
+These rules decide what a digest proposes, for email and for any other feed. They came from how the user sorted their own saved links.
+
+- **AI-related only.** Anything else is left out.
+- **Judge the content, not the fame or the length.** A short post from a trusted source (the maker of the tool, a practitioner who is not selling something) is worth an item when it names something worth understanding.
+- **Keep:** concrete releases and product launches, enterprise and workplace tools included; how-tos; software development practice and maintenance, agent workflows, software factories and forward-deployed engineering; security practice and real breakthroughs; first-hand or specific views on how AI changes what companies are worth (these are opinion).
+- **Open important-sounding work before keeping it.** A report or research page stays when the substance is there, and goes when it is shallow or cannot be read.
+- **Drop:** claims that are unclear or have no proof; sales-driven posts; broad "future of X" claims, sweeping philosophy and personal reflections; general public-relations remarks, even from a famous executive; corporate or marketing pages that say nothing new.
+- **How someone works or what they think is opinion**, even from a tool maker.
+- **Never drop silently.** What these rules leave out of a digest is named as a suggested skip, one short sentence each, so the user can overrule. Their answer outranks these rules; when the same correction repeats, change the rules.
+
 **Script rules:**
 - No length limit. Include every relevant item that is new to the wiki; leave out what the wiki already says. Keep small items short.
 - Written for the ear: short sentences, no Markdown, no URLs, no file paths, numbers said naturally. English, unless the user asks otherwise.
