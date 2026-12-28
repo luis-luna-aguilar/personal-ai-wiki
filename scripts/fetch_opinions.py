@@ -83,10 +83,11 @@ def load_rows(path: Path | None, env: str = "OPINION_PEOPLE", source: str = "") 
     if table and table[0][0].startswith("<"):
         raise ValueError("the address returned a web page, not a table. Check that it opens without a login")
     header = [c.lower() for c in table[0]] if table else []
-    if "x profile" in header:
+    if "x profile" in header or "link" in header:
         table = table[1:]
+        header = ["x profile" if c == "link" else c for c in header]
     else:
-        header = ["name", "x profile", "area"]
+        header = ["name", "x profile", "area", "skip"]
     return [dict(zip(header, row)) for row in table]
 
 
