@@ -17,6 +17,7 @@ Factory Workstreams, Devin Outcomes and OpenAI Agents API Outcomes run long work
 
 - [Devin](../../tools/devin.md)
 - [Long-running agent swarms](../../workflows/long-running-agent-swarms.md)
+- [Devin Bots](../../tools/devin-bots.md)
 
 ## Key claims extracted
 

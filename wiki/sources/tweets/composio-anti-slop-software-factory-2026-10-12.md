@@ -17,6 +17,7 @@ An X Article by Composio's product-engineering lead, written up from her 8 Octob
 
 - [Software factory](../../workflows/software-factory.md) — new "Repository as the factory" subsection and "slop compounds" failure mode
 - [AI enablement — software development](../../training/ai-enablement-software-development.md) — new "lint rules, not skills" Engineering-discipline bullet
+- [Agent-ready repository and CI](../../workflows/agent-ready-repository.md)
 
 ## Key claims extracted
 

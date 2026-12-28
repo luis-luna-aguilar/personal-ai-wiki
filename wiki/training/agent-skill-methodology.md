@@ -101,7 +101,7 @@ Every's head of operations, Arielle Shipper, keeps a standing "self-improve" ski
 - The instruction layer is a real quality lever: a T3 Code team reported that fine-tuning its `agents.md`/`claude.md` instruction files measurably improved pull-request quality, with the largest gain coming from better PR names and descriptions rather than the underlying code generation (late August 2026).
 - **Training priors can override the skill.** Hill-climbing Anthropic's claude-api skill against a docs-derived eval took it from 66% to 88%. Adding eight missing features and fixing C#/Java type tables got it to 77%. Sorting the remaining failures by cause then showed the skill already had the right content, but Claude kept writing older API shapes it remembered from training (fixed-budget extended thinking instead of adaptive thinking, old web-search and web-fetch tool versions). A "remembered form → current form" table near the top of the skill fixed most of it. The same sort exposed tasks whose graders contradicted the docs, which were fixed rather than climbed against.
 - Every ran a conference with a four-person team and a shared agent whose tasks became skills: signing speakers, announcements, slide decks and attendee email, with sends gated on approval (first-party account). Its Compound Packs are shared folders of such rules.
-- Skills distilled from agent traces raised scores in November 2026 work: Recursa from 30% to 55%, Zep by 4.5 to 18.8 points (authors' own results).
+- Skills distilled from agent traces raised scores in November 2026 work: Recursa's held-out all-pass rate from 30% to 55% (DeepSeek V4.1 Flash, one legal benchmark), Zep by 4.5 to 18.8 points (authors' own results).
 
 ## What the benchmarks say
 

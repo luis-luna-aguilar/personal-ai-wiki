@@ -93,11 +93,11 @@ Use `/review` for fast feedback while iterating. Use `/ultrareview` before mergi
 
 ## Models, effort and cost
 
-- Anthropic's guide (2026-11-09) suggests Opus 5.5 at medium effort as the daily default, Sonnet or Haiku for simple tasks, and Fable 5.2 for ambitious projects where it leads Opus agents.
+- Anthropic's guide (2026-11-09) suggested Opus 5.5 at medium effort as the daily default, Sonnet or Haiku for simple tasks, and Fable 5.2 for ambitious projects where it leads Opus agents. [Claude Opus 5.6](../models/claude-opus-5-6.md) replaced Opus 5.5 on 2026-12-21: same price, default effort medium, and in Artificial Analysis results its low effort outscores 5.5 at max.
 - `/usage` shows what is draining the plan; subagents inherit the main session's effort unless set in `.claude/agents/`.
 - To test review quality on your own history, `/eval-builder` replays `/code-review` on old PRs that shipped a bug ([Evaluating code reviewers](code-review-evals.md)).
 
-## Standing rules
+## Standing rules and parallel work
 
 Repeat a rule that matters in the task itself. In a December 2026 study on an open model (gpt-oss-120b, not Claude), a rule kept only in `AGENTS.md` was broken 38% of the time against under 2% when restated before the task, and far more after compaction ([Context editing](../concepts/context-editing.md)).
 

@@ -3,7 +3,7 @@ title: Self-driving
 type: trend
 domains: [agents]
 tags: [agentic]
-as_of: 2026-12-15
+as_of: 2026-12-16
 sources: [2026-10-19-waymo-quintuple-fleet, 2026-11-04-waymo-uber-2028, 2026-11-18-waymo-suspends-freeway, 2026-12-12-superhuman-p-robotics-special-eric-trump-backed-robot-startup-implodes, 2026-11-18-tesla-cybercab-orders, 2026-12-15-openpilot-1-0, 2026-11-10-alpamayo-2-edge, 2026-12-16-tesla-robotaxi-california]
 ---
 

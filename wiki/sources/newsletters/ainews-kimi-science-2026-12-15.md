@@ -24,6 +24,8 @@ Recap used for open-model evals, GPT-6.3 and Muse.
 - [Harness vs model](../../concepts/harness-vs-model.md) — effort and harness spreads in benchmark scores
 - [Training method research](../../concepts/training-method-research.md)
 - [Inference efficiency research and serving software](../../concepts/inference-efficiency-research.md)
+- [Writing and checking agent memory](../../concepts/agent-memory-writing.md)
+- [DeepSeek V4.1 Flash](../../models/deepseek-v4-1-flash.md)
 
 ## Key claims extracted
 

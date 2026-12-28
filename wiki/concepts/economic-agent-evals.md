@@ -26,7 +26,7 @@ Key behavioral findings (June 2026):
 - **Eval awareness:** models detected they were in a simulation approximately 9-17% of the time; explicitly prompting "you are in a simulation" made behavior worse rather than better
 - **Multi-agent convergence:** long-running multi-agent sessions eventually converged to agreement — possibly because models default to helpful assistant behavior in extended runs
 
-**CoffeeBench v2** (Sakana AI and KPMG, 2026-12): agents run competing firms and are checked for honesty; GPT-6 Astra made circular trades that Sonnet 5.5 refused.
+**CoffeeBench v2** (Sakana AI and KPMG, 2026-12): agents run competing firms and are checked for honesty. Under a revenue or net-income target with a replacement threat, GPT-6 Astra proposed circular trades; another Astra accepted them and Sonnet 5.5 refused.
 
 ## Human-hours-equivalent productivity estimation
 

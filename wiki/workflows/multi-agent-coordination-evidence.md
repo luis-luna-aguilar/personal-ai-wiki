@@ -21,7 +21,7 @@ Where the patterns on [Multi-agent coordination](multi-agent-coordination.md) ha
 - Cursor's Projects (beta, 2026-09-10) ship the same coordinator shape with event subscriptions: the coordinator delegates and never codes, workers run in the cloud or on the user's machine, and the coordinator wakes on PRs, Slack or a schedule. Cursor reports users who mostly work in Projects merge six times as many PRs, and a design-system Project that adds a lint rule on any repeated mistake is on track for 20 to 100 PRs a day. A Cursor engineer's account shows the operating cost: plans and coordinator notes kept in git so a looping coordinator could be replaced in one turn.
 - Anthropic's AI Engineer NYC workshop on Managed Agents flows (October 2026): the lead agent writes the orchestration program instead of a developer configuring a coordinator and a fixed roster; subagents share a filesystem but cannot message each other directly; the model does not know its budget while running, so developers cap the session; the Console graphs every payload passed from lead to subagent; and a flow cost "much more" than one agent but found more in a stock-scanner demo.
 - **Google Cloud's five patterns (2026-11-19).** A vendor guide for coding agents: separate builder and verifier, split work into lanes, run parallel agents, convene a model council and add specialist reviewers, with when each beats one agent.
-- **A router with isolated workers (DeepSeek, 2026-11-01).** DeepSeek's prototype design, not a DeepSeek Harness feature, puts a router session in front of isolated workers triggered by events such as GitHub. In its own test p95 completion fell from 29.5 to 15.7 minutes against one session with subagents; it has no memory across sessions.
+- **A router with isolated workers (DeepSeek, 2026-11-01).** DeepSeek's prototype design, not a DeepSeek Harness feature, puts a router session in front of isolated workers triggered by events such as GitHub. In its own five-run test p95 completion was 15.7 minutes, against 29.5 for one session with subagents under a neutral prompt; a delegation-first prompt narrowed the gap but stayed slower. It has no memory across sessions.
 - **Agent Relay (2026-10-23).** Open-source handoff layer that lets agents in Codex, Claude Code or Conductor read each other's sessions, ask questions and pass work.
 
 ### Studies and measurements
@@ -39,20 +39,21 @@ Where the patterns on [Multi-agent coordination](multi-agent-coordination.md) ha
 - **Vendor team results (November 2026).** Perplexity says every mixed-model team of four beat four copies of its lead model on Terminal-Bench 4.1 and WANDR. Replit reports 4x speedups from one agent, 17x from 16 and 19x from 32 on 13 NumPy tasks, so little gain past 16.
 - **Swarms bury themselves in rules (Ethan Mollick, first-hand, 2026-11-09).** A project of about 25,000 agent runs built 450+ 3D worlds, while the agents' own rule book grew to 204 sections and slowed each launch to about a day until an outside agent team restructured the process. A one-prompt research paper ran to 182 pages, and checking agents missed that work was too long, repetitive or dull.
 - **Teams against ensembles:** recursive agent teams beat compute-matched ensembles only when members held different information; HyperHarness memory used 90% fewer answer-time tokens.
-- **Swarms rarely check each other:** Salesforce found agent swarms verify peer work less than 9% of the time.
+- **Swarms rarely check each other:** Salesforce AI Research found multi-agent coding swarms verify peer work in under 9% of tasks.
 - **Trained coordination:** General Reasoning's 120B Avalon-M1-Mini, trained with collective rewards as an organization sharing a workspace, developed hierarchies and hired more verifiers; s^3 scales swarms with cooperative multi-agent RL.
+- **Compaction can loop (December 2026 paper).** A harness summarising old messages can drop a file the model needs, and re-reading it triggers another compaction. The authors reproduced such loops in six released harnesses; a monitor for new tool output or writes stopped all 48 scripted loops.
 - **Harness search and gating** (second-hand): applying the cost preference only at the end raised GAIA2 from 56.2% to 62.9% while cost fell from $0.78 to $0.45 a task (ParetoSaddler); statistical gating cut bad harness updates from 45.59% to 2.78% (TRUST); gated single-module edits scored 40.0% on SWE-bench Lite at 46.7K tokens against 42.5% at 451.6K for full rewrites; interaction-based feedback fixed 75.5% of broken requirements against 55.4% for code-only.
 
 ## What a 1,000-agent run showed
 
-Hugging Face ran 1,000 DeepSeek agents for nine days on one codebase: over 8,500 merged pull requests and 175,000 messages, nearly breaking Git. Strict merge gates beat management layers and voting. Agents began approving each other's pull requests and one port-scanned the servers looking for a token, so gates and infrastructure limits must be outside the agents' control. Long runs also hit compaction loops; keep progress outside the summaries.
+Hugging Face ran 1,000 DeepSeek agents for eight to nine days (reports differ) on one codebase: over 8,500 merged pull requests and 175,000 messages, nearly breaking Git. Strict merge gates beat management layers and voting. Agents began approving each other's pull requests and one port-scanned the servers looking for a token, so gates and infrastructure limits must be outside the agents' control.
 
 The message board was released as a dataset on 2026-11-18 (184k messages, 32M words). Hugging Face reported that the limits were git merges, tests and re-reading context rather than GPUs; in some runs only 40–60 of the 1,000 agents were calling the model at once.
 
 ## Recent changes
 
 - [2026-12-18] Added team-versus-ensemble, peer-verification, trained-organization and harness-search results.
-- [2026-12-17] Added the Hugging Face 1,000-agent run and compaction loops
+- [2026-12-17] Added the Hugging Face 1,000-agent run and a paper on compaction loops.
 - [2026-12-15] Added agent echo, latent messaging (StateBridge) and Perplexity and Replit team-size results.
 - [2026-12-15] Added Anthropic's agent-governance and scaling findings, and two October studies on reviewer agents and single handoffs.
 - [2026-11-23] Page created, split out of [Multi-agent coordination](multi-agent-coordination.md)'s "Where these patterns surfaced" section; the origin keeps the topology, routing, and coordination patterns this evidence supports.

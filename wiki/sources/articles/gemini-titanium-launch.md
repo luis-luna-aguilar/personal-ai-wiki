@@ -22,4 +22,4 @@ Launch post.
 
 ## Key claims extracted
 
-- Restricted cyber model at $6/$30 on the Fairwind Beacon tier; ExploitBench PLUS 63.5% against 7.7% for Gemini 4 Neon; 100+ zero-days found by five researchers in 48 hours (Google).
+- Restricted cyber model at $6/$30 on the Fairwind Beacon tier; ExploitBench PLUS 63.5%; 100+ zero-days found by five researchers in 48 hours (Google).

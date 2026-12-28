@@ -17,6 +17,7 @@ Launch post.
 
 - [State of Cybersecurity](../../state-of/cybersecurity.md)
 - [AI cyber capabilities](../../trends/ai-cyber-capabilities.md) — content moved from state-of/cybersecurity
+- [OpenAI frontier-model gating](../../trends/openai-frontier-gating.md)
 
 ## Key claims extracted
 

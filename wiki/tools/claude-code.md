@@ -12,18 +12,19 @@ sources: [claude-code-monitor, claude-code-routines, claude-code-leak-architectu
 
 Anthropic's terminal-first AI coding agent. Runs in the shell, operates autonomously on files, shell commands, and tool calls, and is expanding toward supervised multi-session workflows; users increasingly treat it as a general-purpose agent harness for product, research, and operational work when those workflows can be represented as files, commands, skills, and review artifacts.
 
-## Current status (as of 2026-12-21)
+## Current status (as of 2026-12-23)
 
-- Terminal CLI agent with persistent project context via `CLAUDE.md` (or `AGENTS.md` when no CLAUDE.md exists) and project-local auto-memory (`MEMORY.md` plus topic files); most-used AI coding tool at 63% of respondents per Pragmatic Engineer's May 2025–Feb 2026 developer survey
+- Terminal CLI agent with persistent project context via `CLAUDE.md` (or `AGENTS.md` when no CLAUDE.md exists) and project-local auto-memory (`MEMORY.md` plus topic files); most-used AI coding tool in early 2026, at 63% of respondents in Pragmatic Engineer's May 2025–Feb 2026 developer survey
 - Supports subagents, hooks, and background/event-driven flows; `--worktree` gives each session its own isolated git worktree for parallel work
-- Current model lineup: Claude Sonnet 5 and Claude Fable 5 (restored 2026-07-02) alongside Opus 4.8, selectable via fast mode
+- Current Claude models: [Opus 5.6](../models/claude-opus-5-6.md) and [Sonnet 5.6](../models/claude-sonnet-5-6.md) (2026-12-21), Fable 5.2 and Haiku 5.5
 - Remote Control (`claude remote-control`) and Agent View (`claude agents`) extend supervision to mobile and multi-session dispatch; cloud sessions (GA 2026-09-23) keep work running on Anthropic's infrastructure with the laptop closed
 - Auto mode is the default permission mode on Pro, Max and Team (new sessions from 2026-08-14, classifier tokens no longer charged; rolled out to most Claude apps in late October), with per-session budgets and mid-session advisor models. Enterprise, API and cloud-platform use was opt-in as of August. Details on [Claude Code security](claude-code-security.md).
 - Dedicated subsystems below cover the rest: Monitor (event-driven wake), Routines (scheduled/hosted workflows), [Dynamic workflows](claude-code-dynamic-workflows.md) (parallel orchestration), and `/ultrareview` (cloud multi-agent review, detailed on [Claude Code practices](../workflows/claude-code-practices.md))
 - **Claude Design sync:** Claude Code and Claude Design sync both directions through `/design-sync` — pull a design system into the repo, or push built work back into a Claude Design canvas.
 - **Code Mode (experimental):** Claude writes JavaScript that chains several tool calls in one step; opt in with `CLAUDE_CODE_EXPERIMENTAL_CODE_MODE=1` and compare `/cost` with it off and on. Requirements and control caveats are in [Code Mode](#code-mode) below; the general pattern is on [Agentic orchestration patterns](../workflows/agentic-orchestration-patterns.md).
 
-Voice input in Claude Code is in beta (2026-12-17). An Xcode plugin (`xcode@claude-plugins-official`, known from a user post of 2026-11-07, not an Apple page) lets it build and test apps, render SwiftUI previews and read build logs.
+Voice conversations in Claude Code are in beta on web and desktop (December 2026). An Xcode plugin (`xcode@claude-plugins-official`, known from a user post of 2026-11-07, not an Apple page) lets it build and test apps, render SwiftUI previews and read build logs.
+
 
 - **October 2026 update:** better handling of many sessions on desktop, plain-language `/usage` insight into limits, compaction of idle sessions before the prompt cache expires, and a monthly API credit on Max, Ultra and Team plans.
 - **Subagent status lines** are written by Haiku 5.5 from short notes, about 99% cheaper per update (v2.1.316+, 2026-11-04).
@@ -52,7 +53,7 @@ Dynamic workflows (research preview since 2026-05-28) let Claude write orchestra
 
 Experimental and off by default. Instead of one tool call per turn, Claude writes JavaScript that calls Bash, Read, Edit and other tools: it can run commands in parallel, pass one result into the next call, and return only the output Claude needs. Claude Code runs the script in the session. The user sees the tool calls, and the code sits behind Ctrl+O. Best for edits repeated across files, searches that need filtering, and independent commands.
 
-- **Requirements:** v2.1.323+ (v2.1.331+ on cloud providers), an interactive terminal session, and Opus 5.5, Sonnet 5.5, Haiku 5.5 or Fable 5.2. Not available through gateways, with HIPAA or zero data retention, or in VS Code, Desktop or cloud sessions. Code Mode sessions resume only with it on. Subagents opt in by listing the `REPL` tool. Admins can block it by setting the variable to `0` in managed settings.
+- **Requirements (documented 2026-11-25, before the 5.6 models):** v2.1.323+ (v2.1.331+ on cloud providers), an interactive terminal session, and Opus 5.5, Sonnet 5.5, Haiku 5.5 or Fable 5.2. Not available through gateways, with HIPAA or zero data retention, or in VS Code, Desktop or cloud sessions. Code Mode sessions resume only with it on. Subagents opt in by listing the `REPL` tool. Admins can block it by setting the variable to `0` in managed settings.
 - **Run time:** Claude waits up to ten minutes for code, or lets it run up to two hours in the background in auto or bypassPermissions mode.
 - **Control:** permission rules and PreToolUse hooks still apply to each call, and hooks on `REPL` can review scripts or redact output. But the auto-mode classifier reviews the script, not each call, and does not see values computed at run time. The sandbox covers only shell commands, not the JavaScript or its file, web and MCP calls.
 
@@ -103,7 +104,7 @@ That matters because it shifts the product story away from "Anthropic has a stro
 - Requires comfort with CLI workflows
 - Product surface is broadening beyond a single terminal loop, so the clearest long-term interaction model is still evolving
 - As Claude Code broadens into goals, background sessions, remote control, worktrees, and product-management workflows, the product is increasingly a workflow container; the risk is surface sprawl unless teams standardize commands, skills, and review habits.
-- Claude Code now refuses to closely clone specific games (Anthropic staff confirmed the limit on 2026-10-30); users report that legitimate reverse-engineering tasks are blocked too, and that the limit cannot be switched off.
+- With Opus 5.5, Claude Code steers away from recreating someone else's specific game (Anthropic staff confirmed this on 2026-10-30); users report that legitimate reverse-engineering tasks were blocked too.
 
 ## Limits (as of 2026-12-21)
 

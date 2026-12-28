@@ -14,3 +14,6 @@ domains: [creative]
 
 HeyGen presents a synthetic-avatar video platform for marketing, education, training, and enterprise communication.
 
+## Influenced pages
+
+- [State of Video](../../state-of/video.md)

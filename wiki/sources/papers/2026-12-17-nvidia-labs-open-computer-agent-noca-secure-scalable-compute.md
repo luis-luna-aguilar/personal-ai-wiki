@@ -15,6 +15,7 @@ NVIDIA NOCA is an open computer-use agent harness.
 
 ## Influenced pages
 - [State of Computer Use](../../state-of/computer-use.md)
+- [OSWorld](../../benchmarks/osworld.md)
 
 ## Key claims extracted
 - NVIDIA NOCA is an open computer-use agent harness.

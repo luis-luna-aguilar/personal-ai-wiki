@@ -10,12 +10,11 @@ sources: [claude-design-anthropic-labs, claude-creative-tool-connectors-2026-04-
 
 # Claude Design
 
-Anthropic Labs' collaborative visual design and prototyping tool. Powered by Claude Opus 4.7, it lets users build polished designs, prototypes, slides, one-pagers, and marketing assets through conversation and direct editing — without requiring a design background.
+Anthropic Labs' collaborative visual design and prototyping tool. It lets users build polished designs, prototypes, slides, one-pagers, and marketing assets through conversation and direct editing — without requiring a design background.
 
 ## Current status (as of 2026-09-16)
 
-- Research preview launched 2026-04-22 via Anthropic Labs; rolling out gradually to Pro, Max, Team, and Enterprise subscribers
-- Powered by Claude Opus 4.7 (Anthropic's most capable vision model)
+- Launched 2026-04-22 as an Anthropic Labs research preview for Pro, Max, Team and Enterprise subscribers, on Claude Opus 4.7 at the time
 - Brand onboarding: Claude reads your codebase and design files to build a team design system automatically; projects use your colors, typography, and components by default. Import from text prompt, images, DOCX/PPTX/XLSX, codebase, or web capture tool (scrapes your live site)
 - Refinement via inline comments on specific elements, direct text edits, and adjustment knobs (spacing, color, layout live)
 - Org-scoped sharing (private, view-link, or collaborative edit with group conversation + Claude); export to PPTX and Canva
@@ -36,8 +35,7 @@ Claude Design extends Anthropic into a domain previously owned by Figma, Canva, 
 
 ## Caveats
 
-- Research preview — product shape and quality are still evolving
-- Relies on Opus 4.7; early reports describe that model as more literal, which may affect design interpretation
+- Still labelled beta inside Claude conversations (as of 2026-09-16); product shape and quality are evolving
 - Brand onboarding quality depends on how well structured the codebase and design files are
 
 ## Creative tool connectors (as of 2026-04-29)

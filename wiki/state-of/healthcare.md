@@ -47,8 +47,8 @@ Current state of AI in healthcare — clinical documentation, medical knowledge 
 
 ### Medical-knowledge benchmarks
 
-- [HealthBench](../benchmarks/healthbench.md) — OpenAI's physician-graded medical-conversation benchmark, run by Artificial Analysis; length-adjusted leaders: Claude Sonnet 5.5 (general, 62.1%) and [Claude Fable 5.2](../models/claude-fable-5-2.md) (clinician, 68.1%); DeepSeek V4.1 Flash close on general at a sixteenth of the cost *(as of 2026-11-24)*
-- [Nolla Visual Medicine Benchmark](../benchmarks/nolla-visual-medicine-benchmark.md) — diagnosis from clinical photos and simulated patient interviews, scored against physicians; Gemini 4 Argon leads image-only (46.5%), Claude Fable 5.2 leads interviews (86.4%); both beat a mostly out-of-specialty physician cohort *(as of 2026-11-25)*
+- [HealthBench](../benchmarks/healthbench.md) — OpenAI's physician-graded medical-conversation benchmark, run by Artificial Analysis; length-adjusted leaders in a run that predates Claude 5.6: Sonnet 5.5 (general, 62.1%) and [Claude Fable 5.2](../models/claude-fable-5-2.md) (clinician, 68.1%); DeepSeek V4.1 Flash close on general at a sixteenth of the cost *(as of 2026-11-24)*
+- [Nolla Visual Medicine Benchmark](../benchmarks/nolla-visual-medicine-benchmark.md) — diagnosis from clinical photos and simulated patient interviews, scored against physicians; Gemini 4 Argon led image-only (46.5%; since deprecated), Claude Fable 5.2 led interviews (86.4%); both beat a mostly out-of-specialty physician cohort *(as of 2026-11-25)*
 
 ### Document intelligence
 
@@ -62,7 +62,7 @@ AI products specialized for extracting, structuring, querying, or reasoning over
 
 ### Patient-side AI
 
-- Frontier models (Claude Opus 4.8, GPT 5.5) + a structured investigation process are documented to match or exceed PCP visits for ambiguous multi-system symptoms *(as of 2026-06-16)*
+- Frontier models of June 2026 (Claude Opus 4.8, GPT-5.5) + a structured investigation process are documented to match or exceed PCP visits for ambiguous multi-system symptoms *(as of 2026-06-16)*
 - See use case: [AI-Assisted Personal Health Investigation](../use-cases/ai-personal-health-investigation.md)
 - **Health in ChatGPT** — OpenAI's U.S. rollout connecting Apple Health and supported medical records into ChatGPT; connected health data gets additional encryption, is excluded from foundation-model training and ad targeting, per OpenAI built on substantial physician review *(as of 2026-07-22)*
 

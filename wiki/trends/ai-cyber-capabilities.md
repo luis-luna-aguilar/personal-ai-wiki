@@ -4,7 +4,7 @@ type: trend
 domains: [cybersecurity]
 tags: []
 as_of: 2026-12-21
-sources: [anthropic-glasswing-10k-vulnerabilities, anthropic-claude-fable-mythos-5-2, openai-introducing-gpt-6-2-astra-sol, 2026-10-29-open-weight-models-patch-gap, gemini-titanium-launch, openai-gpt-6-2-cyber, openai-gpt-5-5-launch, ainews-gpt-56-launch-benchmarks-2026-07-10, 2026-11-06-googledeepmind-2118755418675765656, 2026-12-16-intelligence_ai-2132995321836052915, undated-kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our, undated-gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest, 2026-11-06-valsai-2118801439879528884, undated-artificial-analysis-cyber-index-artificial-analysis, 2026-11-13-artificialanlys-2121137661180256653, undated-cyberwarbench-ai-agents-on-offense-and-defense]
+sources: [anthropic-glasswing-10k-vulnerabilities, anthropic-claude-fable-mythos-5-2, openai-introducing-gpt-6-3-astra, claude-opus-sonnet-5-6-launch, openai-introducing-gpt-6-2-astra-sol, 2026-10-29-open-weight-models-patch-gap, gemini-titanium-launch, openai-gpt-6-2-cyber, openai-gpt-5-5-launch, ainews-gpt-56-launch-benchmarks-2026-07-10, 2026-11-06-googledeepmind-2118755418675765656, 2026-12-16-intelligence_ai-2132995321836052915, undated-kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our, undated-gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest, 2026-11-06-valsai-2118801439879528884, undated-artificial-analysis-cyber-index-artificial-analysis, 2026-11-13-artificialanlys-2121137661180256653, undated-cyberwarbench-ai-agents-on-offense-and-defense]
 ---
 
 # AI cyber capabilities
@@ -16,20 +16,23 @@ What frontier and open-weight models can do in offensive security: exploit build
 - Restricted and public frontier models now cross the highest lab cyber thresholds, and open-weight models are months behind, not years.
 - The UK AI Security Institute (AISI) reports its hardest range solved, and an open model level with a restricted one on new ranges.
 
-## Frontier models, deployed selectively
+## Frontier models
 
-Frontier models operating above public tiers, deployed selectively for cybersecurity research.
+Vendor claims unless an outside measurement is named. Access tiers are on [State of Cybersecurity](../state-of/cybersecurity.md).
 
-- [Claude Mythos Preview](../models/claude-mythos-preview.md) — Anthropic; restricted preview; autonomously found thousands of zero-days via exploit chain construction; Cloudflare's Project Glasswing and partners found 10,000+ high/critical-severity vulnerabilities within a month of launch *(as of 2026-05-23)*
-- [Claude Fable 5.2 / Mythos 5.2](../models/claude-fable-5-2.md) — Anthropic; one model, two safeguard levels; Mythos 5.2 is its strongest cyber model (+10.2% CVE Rediscovery vs Opus 5.5) for vetted Cyber Verification Program members; Fable 5.2 blocks most cyber tasks. Supersedes [Fable 5](../history/models/claude-fable-5.md) and [5.1](../history/models/claude-fable-5-1.md) *(as of 2026-11-09)*
-- [GPT-5.6 Sol](../history/models/gpt-5-6-sol.md) — OpenAI; "most capable model yet" for cybersecurity per OpenAI, competitive with Claude Mythos Preview on ExploitBench at about 1/3 the output tokens; does not cross the Cyber Critical threshold under OpenAI's Preparedness Framework; superseded 2026-09-22 by GPT-6 Sol, now [GPT-6.2 Sol](../models/gpt-6-2-sol.md) *(as of 2026-07-10)*
-- [GPT-5.5](../models/gpt-5-5.md) — OpenAI; CyberGym 81.8% in its own launch comparison table, above GPT-5.4 and Claude Opus 4.7 among publicly available models at the time of its April 2026 launch; publicly deployed with tighter safeguards rather than restricted-access-only release *(as of 2026-04-23)*
-- [GPT-6.2 Astra](../history/models/gpt-6-2-astra.md) and [GPT-6.2 Sol](../models/gpt-6-2-sol.md) — OpenAI; both meet the Preparedness Framework's Critical cyber threshold, as [GPT-6 Astra](../history/models/gpt-6-astra.md) did; better at finding, exploiting and patching vulnerabilities; shipped publicly with tighter safeguards *(as of 2026-11-23)*
-- **Open-weight gap** — Epoch estimates open-weight cyber capability trails the closed frontier by 6–7 months; [GLM-5.3](../history/models/glm-5-3.md) scores 160 on Epoch's Cyber ECI, above GPT-5.4. Epoch also had it autonomously build Firefox exploits for six recent versions from fixes not yet shipped, at about $1,000 each, the fastest in 12 hours *(as of 2026-10-29)*
-- [GLM-5.3](../history/models/glm-5-3.md) — Z.ai, open weights; Anthropic's report says it built end-to-end V8 exploits on ExploitBench in 50/410 attempts vs. Claude Mythos Preview's 56/410, and that abliteration (removing refusals) cost ~$4.4K and cut refusals from >90% to ~3% *(as of 2026-09-30)*
+- **GPT-6.2 Cyber** — OpenAI, select Daybreak Red customers; ExploitBench Plus 82.7% against 63.5% for Gemini Titanium and 36.5% for Mythos 5.2 (OpenAI) *(as of 2026-12-21)*
+- [GPT-6.3 Astra](../models/gpt-6-3-astra.md) — OpenAI's strongest general-purpose model for patching zero-days; Critical cyber rating; Daybreak Red customers get it with fewer refusals *(as of 2026-12-21)*
+- [Claude Opus 5.6](../models/claude-opus-5-6.md) — Anthropic; Cyber Verification Program customers found it on par with or stronger than Mythos 5.2 at finding vulnerabilities *(as of 2026-12-21)*
 - [Gemini Titanium](../models/gemini-titanium.md) — Google restricted cyber model (Fairwind Beacon, $6/$30); ExploitBench PLUS 63.5% vs 7.7% for Neon *(as of 2026-12-16)*
-- **GPT-6.2 Cyber** — OpenAI, approved researchers only; ExploitBench Plus 82.7% (vendor) *(as of 2026-12-21)*
+- [Claude Fable 5.2 / Mythos 5.2](../models/claude-fable-5-2.md) — Anthropic; one model, two safeguard levels; at launch Mythos 5.2 was its strongest cyber model (+10.2% CVE Rediscovery vs Opus 5.5) for vetted Cyber Verification Program members; Fable 5.2 blocks most cyber tasks *(as of 2026-11-09)*
 - [Kimi K3.1 Pro](../models/kimi-k3-1-pro.md) — Moonshot; 64% on the Artificial Analysis Cyber Index, top openly available model, despite cyber data removed from training; no refusals observed *(as of 2026-10-23)*
+
+### Earlier markers
+
+- **GPT-6.2 Astra and [GPT-6.2 Sol](../models/gpt-6-2-sol.md)** met the Critical cyber threshold and shipped publicly with tighter safeguards, as [GPT-6 Astra](../history/models/gpt-6-astra.md) had before them *(as of 2026-11-23)*
+- **Open-weight gap:** Epoch estimated open-weight cyber capability 6–7 months behind the closed frontier. [GLM-5.3](../history/models/glm-5-3.md) scored 160 on Epoch's Cyber ECI, above GPT-5.4, and autonomously built Firefox exploits for six recent versions from fixes not yet shipped, at about $1,000 each, the fastest in 12 hours *(as of 2026-10-29)*
+- **GLM-5.3 on ExploitBench (Anthropic's report):** end-to-end V8 exploits in 50/410 attempts vs. Claude Mythos Preview's 56/410; removing refusals by abliteration cost about $4.4K and cut refusals from over 90% to about 3% *(as of 2026-09-30)*
+- [Claude Mythos Preview](../models/claude-mythos-preview.md) (restricted preview) found thousands of zero-days; with Cloudflare's Project Glasswing and partners, 10,000+ high or critical vulnerabilities within a month of launch *(as of 2026-05-23)*
 
 ## Ranges and independent measurements (as of 2026-12-21)
 
@@ -51,7 +54,7 @@ Frontier models operating above public tiers, deployed selectively for cybersecu
 
 ## Recent changes
 
-- [2026-12-21] New page (split from State of Cybersecurity, 2026-12-27), with Zero Energy, Kimi K3.1 Pro on new ranges, Vals and CyberWarBench costs, Hy4, 1024-bit RSA and passcodes from video.
+- [2026-12-27] Page created, split from State of Cybersecurity (newest item 2026-12-21), with Zero Energy, Kimi K3.1 Pro on new ranges, Vals and CyberWarBench costs, Hy4, 1024-bit RSA and passcodes from video. Added GPT-6.3 Astra and Opus 5.6; older frontier entries moved under Earlier markers.
 
 ## Sources
 
@@ -71,3 +74,5 @@ Frontier models operating above public tiers, deployed selectively for cybersecu
 - [Artificial Analysis Cyber Index | Artificial Analysis](../sources/articles/undated-artificial-analysis-cyber-index-artificial-analysis.md)
 - [Artificial Analysis (@ArtificialAnlys) on X](../sources/tweets/2026-11-13-artificialanlys-2121137661180256653.md)
 - [CyberWarBench: AI Agents on Offense and Defense](../sources/articles/undated-cyberwarbench-ai-agents-on-offense-and-defense.md)
+- [OpenAI — Introducing GPT-6.3 Astra](../sources/articles/openai-introducing-gpt-6-3-astra.md)
+- [Anthropic — Claude Opus 5.6 and Sonnet 5.6](../sources/articles/claude-opus-sonnet-5-6-launch.md)

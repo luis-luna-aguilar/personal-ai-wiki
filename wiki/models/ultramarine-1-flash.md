@@ -30,7 +30,7 @@ Paper Instruments' agentic model for professional knowledge work (finance, law, 
 
 - The "Fable 5-level at 60x cheaper" headline comes from the launch thread; the report's strongest comparison is its own internal suite, and DiligenceBench is also the lab's own benchmark
 - No vision training
-- Weights not yet released as of the launch date
+- Weights were promised within two weeks of launch; their release is not confirmed in this wiki as of 2026-12-27
 
 ## Recent changes
 

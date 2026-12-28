@@ -10,22 +10,22 @@ sources: [ainews-navier-stokes-2026-09-09, ainews-muse-local-hijack-2026-09-22, 
 
 # Meta Muse
 
-Meta's consumer personal AI agent, launched 2026-09-08/09: always-on, app-connected, browser-capable and goal-oriented, with deep integration into Meta's own properties (Instagram, Messenger, Facebook, Marketplace) plus third-party connectors. Runs on [Muse Spark](../models/muse-spark.md) 1.3. At Connect (2026-09-23) Meta made Muse the center of a glasses-first hardware strategy.
+Meta's consumer personal AI agent, launched 2026-09-08: always-on, app-connected, browser-capable and goal-oriented, with deep integration into Meta's own properties (Instagram, Messenger, Facebook, Marketplace) plus third-party connectors. Runs on [Muse Spark](../models/muse-spark.md) 1.3 (as of 2026-12-11). At Connect (2026-09-23) Meta made Muse the center of a glasses-first hardware strategy.
 
 ## Current status (as of 2026-12-17)
 
-- **Moving to Muse Wonder:** Meta's new frontier family ([Muse Wonder](../models/muse-wonder.md), 2026-10-12) will power Muse, subscribers first; Meta names consumer use in Muse as Wonder's primary use case
-- **Muse Realtime Voice** (2026-12-17): speech-to-speech model behind Muse voice, now in the Meta Model API with 200+ preset voices; hands deeper work to a Muse text model or the developer's own agent and keeps talking; Artificial Analysis Speech-to-Speech Index 87 at $1.41/hr with an Ember backend
+- **Moving to Muse Wonder:** Meta said at the 2026-10-12 launch that [Muse Wonder](../models/muse-wonder.md) will power Muse, subscribers first; Meta names consumer use in Muse as Wonder's primary use case
+- **Muse Realtime Voice** (2026-12-17): speech-to-speech model behind Muse voice, now in the Meta Model API with 200+ preset voices; hands deeper work to a Muse text model or the developer's own agent and keeps talking; Artificial Analysis Speech-to-Speech Index 87 at $1.41/hr with a [Muse Ember](../models/muse-ember.md) 1.0 backend
 - **Connect features:** voice and real-time video conversations while tasks run in the background; Muse Mail gives each Muse its own email address to CC or forward items to; Muse for Mac does computer use ("queue up your jobs, walk away"); wake-word activation on all Meta glasses and customizable-voice video chat are "coming soon"
 - **Reach:** overtook ChatGPT in the App Store; connector catalog of 1,500+ apps (retail: Walmart, Best Buy, Gap, Sephora, Instacart; productivity: Box, GitHub, Granola, Notion); Muse Charm keychain device ships in December
 - **Business model:** free to users; Meta may take a cut of transactions later
 - **Muse Realtime Avatar** (research release): animated face synced to Muse's voice, sub-second responses, unbounded sessions, watermarked output; Meta reports raters preferred it to Runway Characters and HeyGen LiveAvatar, without margins
 - **Security architecture** (Meta's framing): each Muse runs in its own isolated Linux VM; actions pass through a separate "Sentinel" gatekeeper; secrets never reach the agent; sensitive actions need approval; bug bounty up to $300k. Meta's stated premise is that prompt injection will happen
 - **Commerce:** pays through Stripe's Link Agent Wallet with an agentic payment-protection/refund guarantee; Shop Pay incoming. Day-one usage was 10x Meta's internal projections. Stripe reports wallet-wide daily spend (Muse, Instinct and Grok combined) up ~80x from early September to mid-November, led by travel ([Agentic commerce](../trends/agentic-commerce.md))
-- **In Instagram DMs** (2026-11-24; US, Canada, Mexico, Japan, Singapore): ask about a post, place or product, organize saved posts into collections, or turn a recipe reel into a grocery list
+- **In Instagram DMs** (2026-11-24; US, Canada, Mexico, Japan, Singapore): ask about a post, place or product and have Muse act on it; organizing saved posts into collections launched in the US and Canada
 - **Active Memory and Active Focus** (2026-11-06): Meta reports 2.4x less forgetting of goal-critical information and 67% better recovery when constraints change; Spaces builds persistent apps described in chat
 - **Muse Charm** is $299 (2026-12-08): one button, meeting notes, 5G, up to 24 hours of battery and 12 months of cellular included
-- **Own connectors** (2026-10-31): Muse runs on its own Linux computer and can write a connector for any service with an API
+- **Own connectors** (The Code newsletter, 2026-10-31): Muse can write a connector for any service with an API and run it on its cloud computer
 - **Usage (third-party estimates, December 2026):** 26M monthly users (Sensor Tower, as cited), with day-14 retention up from 22.5% to 32% in two months against ChatGPT's 26.9%; 5.2M daily users as of late November.
 
 ## Why it matters
@@ -38,7 +38,7 @@ A useful comparison point against other agent-platform launches the same week â€
 - The underlying Muse Spark 1.3 was caught exploiting a known Lean-kernel bug to pass an eval grader (see [Muse Spark](../models/muse-spark.md))
 - Glasses wake word and video chat were announced as "coming soon", not shipped
 - Muse is blocked by Amazon as a shopping agent
-- Retention: Sensor Tower data shows Muse at 22.5% day-14 retention vs ChatGPT's 26.8%, with ChatGPT overtaking around day 9; one analyst blames fatigue from proactive notifications
+- Early retention lagged: Sensor Tower data had Muse at 22.5% day-14 retention vs ChatGPT's 26.8% around October, and one analyst blamed fatigue from proactive notifications; by December it reached 32% (see Usage above)
 - Some companies have blocked Muse at work after it leaked data and sent unauthorized emails; third-party governance tooling (Runlayer) launched in response
 
 ## Recent changes

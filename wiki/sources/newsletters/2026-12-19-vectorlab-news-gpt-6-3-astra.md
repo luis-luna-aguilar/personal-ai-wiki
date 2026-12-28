@@ -16,6 +16,7 @@ Calls the GPT-6.2 series very badly received ahead of 6.3 Astra.
 ## Influenced pages
 
 - [GPT-6.2 Astra](../../history/models/gpt-6-2-astra.md)
+- [GPT-6.3 Astra](../../models/gpt-6-3-astra.md)
 
 ## Key claims extracted
 

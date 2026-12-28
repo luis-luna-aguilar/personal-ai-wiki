@@ -16,6 +16,7 @@ Official price list.
 ## Influenced pages
 
 - [DeepSeek V4.1 Flash](../../models/deepseek-v4-1-flash.md)
+- [DeepSeek V4](../../models/deepseek-v4.md)
 
 ## Key claims extracted
 

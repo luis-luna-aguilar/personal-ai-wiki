@@ -17,6 +17,7 @@ Do the job once with the agent, then save it as a skill; share corrections as 'W
 - [Agent skill methodology](../../training/agent-skill-methodology.md)
 - [Long-running agent swarms](../../workflows/long-running-agent-swarms.md)
 - [Jev](../../models/jev.md)
+- [GPT-6.3 Astra](../../models/gpt-6-3-astra.md)
 
 ## Key claims extracted
 

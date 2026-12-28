@@ -10,22 +10,19 @@ sources: [ainews-frontiercode-june-2026, kimi-goal-mode-creative-agents-2026-06,
 
 # Kimi Code
 
-Moonshot AI's open-source coding agent, updated June 2026 with significant new capabilities. Powered by the [Kimi K2.7-Code](../history/models/kimi-k2-7-code.md) open-weight model (superseded July 2026 by [Kimi K3](../history/models/kimi-k3.md) as Moonshot's flagship; unconfirmed whether this tool itself has moved to K3). Accompanied by a separate desktop agent product, Kimi Work.
+Moonshot AI's (China) open-source coding agent, with a companion desktop agent, Kimi Work.
 
-## Current status (as of 2026-06-19)
+## Current status (as of 2026-12-22)
 
-- Open-source coding agent from Moonshot AI (China)
-- **1-line CLI install** — lowest barrier-to-entry install of any major coding agent
-- **Video as coding context** — drag-and-drop video files as context for coding tasks (unique among major coding agents)
-- **ACP support** — Agent Communication Protocol; enables cross-agent coordination
-- **Plugins and IDE integration** — extends beyond CLI to IDE surfaces
-- Powered by Kimi K2.7-Code (1T/32B MoE, 256K context, open-weight)
-
-Newer Moonshot models: [Kimi K3.1 Pro and K3.2 Flash](../models/kimi-k3-1-pro.md); K3.2 Flash is available in Kimi Code (2026-12-22).
+- **Model:** [Kimi K3.2 Flash](../models/kimi-k3-1-pro.md) is selectable with `/model` (2026-12-22). The June update shipped on [Kimi K2.7-Code](../history/models/kimi-k2-7-code.md), since superseded.
+- **1-line CLI install**, the lowest barrier-to-entry install of the major coding agents at the June update.
+- **Video as coding context:** drag-and-drop video files as context for coding tasks.
+- **ACP support** (Agent Communication Protocol) for cross-agent coordination.
+- **Plugins and IDE integration** beyond the CLI.
 
 ## Kimi Work (companion desktop agent)
 
-Kimi Work is Moonshot's desktop agent product, launched the same week:
+Kimi Work is Moonshot's desktop agent product, launched in June 2026:
 - Up to 300 local sub-agents running in parallel
 - Browser-use via extension (no separate computer-use model required)
 - Finance-focused tool access
@@ -36,7 +33,7 @@ Kimi Work is Moonshot's desktop agent product, launched the same week:
 
 - Most accessible CLI install among major coding agents
 - Video-as-context is a genuinely novel input modality for coding
-- Open-source + open-weight model means self-hosting is feasible for compliance-sensitive teams
+- Open-source agent that has run on open-weight models, so self-hosting is possible for compliance-sensitive teams (K3.2 Flash weights are only promised)
 - ACP support positions it for multi-agent integration patterns
 - Kimi Work's 300-sub-agent ceiling is one of the largest reported local agent concurrencies
 

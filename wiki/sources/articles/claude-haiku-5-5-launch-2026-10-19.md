@@ -19,6 +19,7 @@ Anthropic's launch page for Claude Haiku 5.5 presents it as its cheapest, fastes
 - [State of Models](../../state-of/models.md) — new Small / fast models section
 - [Cost-aware routing: evidence from practice](../../training/cost-aware-routing-evidence.md) — Anthropic tier split and Cognition sidekick result
 - [Claude Platform](../../tools/claude-platform.md) — monthly Platform API credits
+- [OSWorld](../../benchmarks/osworld.md)
 
 ## Key claims extracted
 - Haiku 5.5 is available on all platforms (AWS, Google Cloud, Microsoft Azure) and on the Claude Platform as `claude-haiku-5-5`.

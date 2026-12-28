@@ -17,6 +17,7 @@ Model card for the 1214 build.
 
 - [DeepSeek V4.1 Flash](../../models/deepseek-v4-1-flash.md)
 - [State of Open-weight and Local Models](../../state-of/open-models.md)
+- [OSWorld](../../benchmarks/osworld.md)
 
 ## Key claims extracted
 

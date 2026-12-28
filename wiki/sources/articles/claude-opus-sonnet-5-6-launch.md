@@ -24,6 +24,11 @@ Anthropic's launch post for the Claude 5.6 pair.
 - [Post-quantum migration](../../trends/post-quantum-migration.md)
 - [Restricted frontier deployment](../../trends/restricted-frontier-deployment.md)
 - [Agent safety and alignment research](../../trends/agent-safety-and-alignment-research.md)
+- [FrontierCode](../../benchmarks/frontiercode.md)
+- [Harvey LAB (Legal Agent Benchmark)](../../benchmarks/harvey-lab.md)
+- [HealthBench](../../benchmarks/healthbench.md)
+- [Terminal-Bench](../../benchmarks/terminal-bench.md)
+- [AI cyber capabilities](../../trends/ai-cyber-capabilities.md)
 
 ## Key claims extracted
 

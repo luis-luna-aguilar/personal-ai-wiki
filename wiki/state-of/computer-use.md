@@ -29,13 +29,13 @@ Autonomous agents that orchestrate models, connect to external services, and exe
 Computer use is also broadening into thinner action layers: desktop Electron apps exposed through CDP-based skills and mobile app actions exposed through assistant integrations, not only full remote-desktop proxies.
 
 - [Amazon Quick](../tools/amazon-quick.md) — Amazon; desktop work-context assistant that builds a personal knowledge graph from files, calendar, and Slack; integrates with Kiro CLI and Claude Code; caveated — secondary newsletter coverage only, not yet verified against primary Amazon documentation *(as of 2026-04-29)*
-- [Gemini](../tools/gemini.md) — Google; Gemini 3.5 Flash adds built-in computer use across browser, desktop, and mobile with API access, sensitive-action confirmation, and prompt-injection-triggered task shutdown; also generates downloadable files directly from chat *(as of 2026-06-25)*
+- [Gemini agent](../tools/gemini-agent.md) — Google; computer use is built into the Gemini API across browser, desktop and mobile (since June 2026), and Mac computer use in the agent became free on 2026-12-16 *(as of 2026-12-16)*
 - [Gemini agent](../tools/gemini-agent.md) — Google; free Mac background computer use in English in the US, India, Japan and South Korea *(as of 2026-12-16)*
 - **Aside** — agentic browser using local on-device browsing history and autofill to act across logged-in websites; benchmark leadership claims remain secondary until primary source is fetched *(as of 2026-06-25)*
 
 **Knowledge-work OS pattern:** Every argues that left-sidebar desktop apps combined with agentic terminals/chat are converging on a common interface shape (Codex, Claude, Cursor). Sticky workflow state across sessions is the emerging switching cost and platform-lock mechanism.
 
-**How far raw computer use still has to go:** on Vals AI's [CUA-bench](../sources/articles/vals-cua-bench-2026-10-13.md), where agents play six commercial games (three held out) from pixels, keyboard and mouse in real time, no tested model averages 20 of 100; GPT-6 Astra leads *(as of 2026-10-13)*.
+**How far raw computer use still has to go:** on Vals AI's [CUA-bench](../sources/articles/vals-cua-bench-2026-10-13.md), where agents play six commercial games (three held out) from pixels, keyboard and mouse in real time, no tested model averaged 20 of 100; GPT-6 Astra led *(as of 2026-10-13)*.
 
 **Vertical deployment:** [ChatGPT for Healthcare](../tools/chatgpt-for-healthcare.md) puts OpenAI's computer-use agents into EHRs and insurer portals, with per-application access and audit logs; CVS Health and Cigna run them in production, and GPT-6 Luna scored 91.8% on Stanford's HealthAdminBench at 8.5 cents per task *(as of 2026-11-16)*.
 
@@ -43,7 +43,7 @@ Computer use is also broadening into thinner action layers: desktop Electron app
 
 - **Mage-VL-Cowork** — Microsoft; 4B open model that switches between clicking and code, 66.0% on OSWorld-Verified, ahead of 27B and 30B agents *(as of 2026-10-30)*
 - **Heyclicky** — cursor assistant that draws explanations on the user's screen, Mac and Windows *(as of 2026-10-28)*
-- **NVIDIA NOCA** — open computer-use harness; 90.8% on OSWorld 1.0 (partial) and 83.0% mean partial on OSWorld 2.1, with 44.4% full success *(as of 2026-12-17)*
+- **NVIDIA NOCA** — open computer-use harness; reported 90.8% on OSWorld 1.0 (partial) and 83.0% mean partial on OSWorld 2.1, with 44.4% full success *(as of 2026-12-17)*
 - **miHoYo Gamer** — real-time game agent reading the screen at 5 Hz and acting at 30 Hz; its RL version solved about half of held-out puzzle tasks (authors' evaluation) *(as of 2026-11-18)*
 
 ### Agent-readable web infrastructure

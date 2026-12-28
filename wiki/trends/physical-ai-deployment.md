@@ -33,7 +33,7 @@ The models behind the robots are on [Robot foundation models](robot-foundation-m
 
 ### Jobs
 
-- **Amazon:** robots create better-paid technician jobs, but about 18,000 maintenance technicians sit against about 1 million warehouse workers in North America.
+- **Amazon:** robots create better-paid technician jobs, but the numbers are small: over 18,000 maintenance technicians in North America against roughly 1 million warehouse workers company-wide.
 
 ### Manufacturing and products
 

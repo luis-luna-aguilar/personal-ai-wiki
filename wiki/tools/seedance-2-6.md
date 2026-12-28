@@ -18,7 +18,7 @@ ByteDance's current video generation model, unveiled 2026-12-16 at its Volcano E
 - Over 2.5: better motion stability, prompt adherence and consistency across shots, stronger reference-based generation, video editing and clip extension
 - Up to 30 s of 4K video with native audio; live on fal, Runway and Krea
 - #2 on Arena text-to-video, image-to-video and video edit
-- ByteDance has said Seedance 3.0 comes next
+- Volcano Engine said the API would follow the unveiling, and that Seedance 3.0 is expected around Spring Festival 2027
 
 ## Weaknesses / caveats
 

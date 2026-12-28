@@ -44,7 +44,7 @@ A practitioner setup from Shann Holmberg, who ran a one-person marketing operati
 
 ## Compared to OpenClaw
 
-OpenClaw reached 345K GitHub stars and integration with dozens of messaging apps, briefly outpacing Hermes in star count. In May 2026, a coordinated supply chain attack planted 341 malicious entries in the OpenClaw registry — Microsoft issued an enterprise warning recommending customers avoid OpenClaw on work machines while the incident was investigated. The attack moved to an independent foundation when the creator joined OpenAI.
+OpenClaw reached 345K GitHub stars and integration with dozens of messaging apps, briefly outpacing Hermes in star count. In May 2026, a coordinated supply chain attack planted 341 malicious entries in the OpenClaw registry — Microsoft issued an enterprise warning recommending customers avoid OpenClaw on work machines while the incident was investigated. OpenClaw had moved to an independent foundation when its creator joined OpenAI.
 
 Hermes's local-first memory architecture is often cited as an advantage in this context: memory stays in the user's environment rather than a centralized service.
 

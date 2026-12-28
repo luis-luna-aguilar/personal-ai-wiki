@@ -19,7 +19,7 @@ Mistral's current best models, previewed 2026-12-17 and built with NVIDIA. Flash
 | Flash | 422B / 24B | $0.21 / $0.60 |
 | Nano | 95B / 7B | $0.105 / $0.30 |
 
-- Both have 1M context and take text and images. Nano runs on a Mac with 64 GB.
+- Both have 1M context and take text and images. Nano fits a Mac with 64 GB or more (Vector Lab).
 - Artificial Analysis Intelligence Index v5.1: Flash 37, against 24 for Large 4.
 
 ## Weaknesses / caveats

@@ -12,14 +12,20 @@ sources: [ainews-stripe-openrouter-2026-08-17, a16z-on-openrouter-token-volume-a
 
 OpenRouter is a model-routing and aggregation API: a single integration point that lets developers call many different LLM providers' models, with standardized request/response formats, fallback paths when a provider is unavailable, and an "Auto" mode that routes each request to a model automatically.
 
-## Current status (as of 2026-08-17)
+## Current status (as of 2026-11-30)
 
-- Acquired by Stripe for a reported $7B, closing 90 days after OpenRouter's $1.3B Series B
-- Revenue: ~$140M annualized, ~70% gross margin
-- Volume: 250 trillion tokens/month routed, up 5x from 50 trillion in February 2026
-- "Auto" mode routes requests to a model automatically; underlying router-training approach is comparable to Not Diamond's customer-specific trained routers (see [Cost-aware routing evidence](../training/cost-aware-routing-evidence.md))
-- Used in practice as a multi-model integration layer (e.g. Spiral routes prose through Sonnet 4.6, a top-edit pass through Gemini 2.5 Flash, and file summaries through a smaller OpenAI model, all via OpenRouter) for both cost and provider-outage resilience
-- **Hugging Face (2026-11-16):** Hugging Face Inference Providers now routes language-model requests through OpenRouter, with the same token and endpoint; it supports the Chat Completions, Responses and Messages APIs.
+- **Scale:** OpenRouter serves more than 800 trillion tokens a month to over 10 million users, across 600+ models from 80+ providers (Hugging Face announcement, 2026-11-16), up from 250 trillion in August and 50 trillion in February.
+- **Ownership:** acquired by Stripe for a reported $7B, closing 90 days after OpenRouter's $1.3B Series B; revenue was ~$140M annualized at ~70% gross margin (August 2026).
+- "Auto" mode routes requests to a model automatically; the underlying router-training approach is comparable to Not Diamond's customer-specific trained routers (see [Cost-aware routing evidence](../training/cost-aware-routing-evidence.md)).
+- Used in practice as a multi-model integration layer (e.g. Spiral routes prose through Sonnet 4.6, a top-edit pass through Gemini 2.5 Flash, and file summaries through a smaller OpenAI model) for both cost and provider-outage resilience.
+- **Hugging Face (2026-11-16):** Hugging Face Inference Providers now routes language-model requests through OpenRouter, with the same token; it supports the Chat Completions, Responses and Messages APIs.
+
+## Market data from its traffic (as of 2026-11-30)
+
+- Weekly tokens went from about 6T in November 2025 to about 165T, and the open-weight share from about 28% to about 72% (a16z, 2026-10-24).
+- Databricks' Unity Gateway, a separate sample of over 10,000 enterprises, shows open-source token share rising from 7.3% to 30.9% in 3.5 months, with 71% of active enterprises using two or more providers since July.
+- On 2026-11-29 users spent more on Google's models than Anthropic's, the first time in 2026.
+- Gemini 4 Neon reached 3.15T tokens in a week, up 524%, twelve days after launch (2026-11-30).
 
 ## Why it matters
 
@@ -29,6 +35,7 @@ A striking monetization outcome for a layer that mostly takes a routing markup â
 
 - The acquisition is reported via AINews/press coverage, not a joint Stripe/OpenRouter press release
 - Margin durability is an open question raised by outside commentary: OpenRouter's economics depend on a routing markup that could compress toward zero as zero-markup competitors (cloud-native routers, open-source routers) emerge
+- The terms let OpenRouter screen, block or remove inputs, including automated scanning for child sexual abuse material and malware; see [data use and opt-outs](../training/ai-data-use-and-opt-outs.md)
 
 ## Market data from its traffic (as of 2026-11-30)
 

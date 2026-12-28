@@ -29,3 +29,4 @@ Cursor released a TypeScript SDK that exposes the Cursor agent runtime for use o
 
 - `wiki/tools/cursor.md` — SDK and headless runtime positioning
 - `wiki/state-of/coding.md` — Cursor as both agentic workspace and programmable runtime
+- [Grok Build](../../tools/grok-build.md)

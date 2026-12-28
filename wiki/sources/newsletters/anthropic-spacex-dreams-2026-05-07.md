@@ -17,6 +17,7 @@ Superhuman AI newsletter (May 7) covers the SpaceX/Colossus 1 deal and Claude Ma
 - [Claude Managed Agents](../../tools/claude-managed-agents.md) — Dreams feature added
 - [State of Models](../../state-of/models.md) — Anthropic infrastructure note
 - [Claude Code](../../tools/claude-code.md) — doubled limits note
+- [Claude Managed Agents: architecture](../../tools/claude-managed-agents-architecture.md)
 
 ## Key claims extracted
 

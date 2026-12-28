@@ -48,7 +48,7 @@ Closed-loop systems where an AI scientist generates hypotheses and automated rob
 
 General-purpose frontier models whose published evaluation or reported use now makes them relevant to practical scientific-research work, even if they are not science-only products.
 
-- [GPT-5.5](../models/gpt-5-5.md) — OpenAI; BixBench 80.5%, meaningful GeneBench gains over GPT-5.4, and launch examples spanning bioinformatics analysis, theorem proving, and early research assistance *(as of 2026-04-23)*
+- [GPT-5.5](../models/gpt-5-5.md) — OpenAI; at its April launch, BixBench 80.5%, meaningful GeneBench gains over GPT-5.4, and launch examples spanning bioinformatics analysis, theorem proving, and early research assistance *(as of 2026-04-23)*
 - **AI Co-Mathematician** — Google DeepMind; asynchronous, stateful research workbench for mathematicians; supports ideation, literature discovery, computational analysis, theorem verification, and formal proof outputs; 48% on FrontierMath Tier 4 (research-level math above olympiad-style, authored by 64 mathematicians); paper: arxiv.org/abs/2605.06651 *(as of 2026-05-13)*
 - **OpenAI internal reasoning models** — OpenAI; unreleased general-purpose models behind the Erdős unit-distance disproof (May, externally verified) and a 722-manuscript release of research results (October; 3 withdrawn and 14 revised within two days, contested by the Association for Human Mathematics); see [AI in mathematics](../trends/ai-in-mathematics.md) *(as of 2026-10-15)*
 - **OpenAI models in chip design** — improved circuit designs for AMD hardware by up to 14% against optimized baselines, with some changes in a manufactured design (OpenAI's own report) *(as of 2026-12-23)*

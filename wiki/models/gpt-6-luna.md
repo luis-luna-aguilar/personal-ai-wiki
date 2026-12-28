@@ -10,7 +10,7 @@ sources: [ainews-gpt-6-sol-luna-launch-2026-09-23, ainews-gpt-6-1-sol-devday-202
 
 # GPT-6 Luna
 
-OpenAI's cheapest GPT-6 tier, launched with GPT-6 Sol on 2026-09-22 as a cheaper model built on [GPT-6 Astra](../history/models/gpt-6-astra.md)'s advances. It supersedes GPT-5.6 Luna (covered on the archived [GPT-5.6 Sol](../history/models/gpt-5-6-sol.md) page) at about half the price. The mid tier has since moved on to [GPT-6.1 Sol](../history/models/gpt-6-1-sol.md) and then [GPT-6.2 Sol](gpt-6-2-sol.md) (2026-11-23); no GPT-6.1 or GPT-6.2 Luna has been announced.
+OpenAI's cheapest GPT-6 tier, launched with GPT-6 Sol on 2026-09-22 as a cheaper model built on [GPT-6 Astra](../history/models/gpt-6-astra.md)'s advances. It supersedes GPT-5.6 Luna (covered on the archived [GPT-5.6 Sol](../history/models/gpt-5-6-sol.md) page) at about half the price. The mid tier has since moved on to [GPT-6.1 Sol](../history/models/gpt-6-1-sol.md) and then [GPT-6.2 Sol](gpt-6-2-sol.md) (2026-11-17); no GPT-6.1 or GPT-6.2 Luna has been announced.
 
 ## Current status (as of 2026-11-16)
 

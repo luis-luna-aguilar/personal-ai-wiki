@@ -24,7 +24,7 @@ AI cost discipline is moving from token counting to routing work to the cheapest
 - Treat "efficiencymaxxing" as routing discipline, not blanket cost cutting: decompose a workflow, decide which steps actually need frontier reasoning, and move stable low-risk steps to cheaper models, scripts, or fine-tuned specialists.
 - Run token audits by stage for repeated agent workflows. Ask what each stage used, why it was necessary, and whether the difficulty of the step justifies the spend.
 - Change one variable at a time: trim context, rewrite skill instructions, split a step into a subagent, or route a stage to a cheaper model, then rerun and compare quality plus cost.
-- **Default one tier down from the top and move up by model, not only effort.** Anthropic suggests Opus 5.5 at medium as the daily default; Artificial Analysis found Opus 5.5 at xhigh beat Sonnet 5.5 at max at 40% lower cost per task, and Fable 5.2 at max did worse than at high.
+- **Default one tier down from the top and move up by model, not only effort.** Anthropic's November 2026 guide suggested Opus 5.5 at medium as the daily default ([Opus 5.6](../models/claude-opus-5-6.md) replaced it on 2026-12-21); Artificial Analysis found Opus 5.5 at xhigh beat Sonnet 5.5 at max at 40% lower cost per task, and Fable 5.2 at high beat Opus 5.5 at max (2026-11-12). The pattern did not hold at the cheapest tier.
 - **Plan with a strong model, execute with a cheap one.** Warp's founder reports cost per PR falling from $80 to $20 with fewer reverts.
 - **Count the harness in the bill.** The same model can cost about twice as much in one coding tool as in another for similar success ([Harness cost](../concepts/harness-cost.md)).
 - **Check subscription value per model.** On Claude plans Fable is drawn from its own weekly meter and runs out about four times faster in value than Opus by one tester's measure ([Fable 5.2](../models/claude-fable-5-2.md)).
@@ -81,6 +81,7 @@ AI cost discipline is becoming an operating function, not just a prompt-writing 
 
 ## Recent changes
 
+- [2026-12-19] Added the Vals effort-reduction figures on GPT-6 Astra and Grok 4.7.
 - [2026-11-25] Added reasoning-effort results, endpoint choice and local delegation
 - [2026-11-23] Split the three evidence groups (model and harness selection wins, routing as infrastructure, cost variance and budgeting tradeoffs) out to [Cost-aware routing: evidence from practice](cost-aware-routing-evidence.md); this page keeps the guidance, AI FinOps controls, and failure modes.
 - [2026-11-18] Added cache-miss cost figures.
@@ -90,7 +91,6 @@ AI cost discipline is becoming an operating function, not just a prompt-writing 
 - [2026-10-19] Merged the "Cost and model routing" proven-patterns group from [Company-wide AI enablement](company-wide-ai-enablement.md): tasteful tokenmaxxing (depth over breadth), route by task novelty, and token allocation as governance (folded into AI FinOps controls); its efficiencymaxxing bullet duplicated this page's Current guidance and was not repeated.
 - [2026-09-29] Added tokenizer cost differences across languages
 - [2026-09-25] Added Anthropic's per-task effort rule of thumb (low for in-the-loop sketching, medium for most feature work, high for verification-heavy work, max for fully autonomous hard problems) to the middle-tier FinOps control.
-- [2026-09-17] Added two FinOps controls (refill alerts plus three post-run questions; a premium-tier sub-budget, from Databricks' +60% coding spend) and the uncapped-swarm failure mode.
 
 ## Related
 
@@ -100,7 +100,7 @@ AI cost discipline is becoming an operating function, not just a prompt-writing 
 
 - [AI work delegation modes](ai-work-delegation-modes.md) - task-shape framework for choosing autonomous delegation versus close collaboration.
 - [OpenAI discounted async processing](../workflows/async-discounted-processing.md) - lower-cost asynchronous execution for non-urgent OpenAI workloads (Flex on older models, discounted background windows on new ones).
-- [Claude Fable 5.2 / Mythos 5.2](../models/claude-fable-5-2.md) - Anthropic's top tier; Anthropic advises starting most work on Opus 5.5 and moving up to Fable only for the most ambitious open-ended jobs, or using Fable as an advisor or orchestrator over cheaper models.
+- [Claude Fable 5.2 / Mythos 5.2](../models/claude-fable-5-2.md) - Anthropic's top tier; Anthropic advised starting most work on Opus 5.5 (November 2026, since replaced by Opus 5.6) and moving up to Fable only for the most ambitious open-ended jobs, or using Fable as an advisor or orchestrator over cheaper models.
 - [Claude Platform](../tools/claude-platform.md) - Anthropic's developer platform; linked billing and per-platform spend limits.
 - [Claude Haiku 5.5](../models/claude-haiku-5-5.md) - Anthropic's current cheap/fast tier, pitched for subagent, compaction and high-volume routing slots.
 - [Decision models](../concepts/decision-models.md) - non-generative models that return calibrated yes/no, choice and score answers; the cheapest tier for classification steps.

@@ -5,12 +5,12 @@ domains: [computer-use, finance]
 subcategory: computer-use
 tags: [perplexity, closed-source]
 as_of: 2026-12-23
-sources: [perplexity-computer-plaid, perplexity-personal-computer, finance-agent-workflows-2026-05-06, ainews-openai-shuts-off-cursor-2026-08-29, perplexity-computer-local-mac-2026-10-20, 2026-11-30-aws-quick-ai-native-tools, 2026-11-17-ignite-2026-live-news, 2026-11-16-perplexity-monitor-api, 2026-11-06-perplexity-teammates-local-voice, 2026-11-17-satyanadella-2122793040058442116, 2026-12-01-superhuman-p-amodei-altman-sound-the-alarm, 2026-12-04-superhuman-p-sabi-unveils-brain-llm-a-thought-reading-model, 2026-11-18-superhuman-p-tuesday-trifecta-3-ai-giants-ship-upgrades-on-the-same-day, ainews-openhands-micro1-2026-12-23]
+sources: [perplexity-computer-plaid, perplexity-personal-computer, finance-agent-workflows-2026-05-06, ainews-openai-shuts-off-cursor-2026-08-29, perplexity-computer-local-mac-2026-10-20, 2026-11-16-perplexity-monitor-api, 2026-11-06-perplexity-teammates-local-voice, ainews-openhands-micro1-2026-12-23, 2026-11-17-perplexity-introducing-computer-multiagent, perplexity_ai-2133618005741645871-2026-12-17]
 ---
 
 # Perplexity Computer
 
-Autonomous AI agent launched 2026-02-25 that orchestrates 19 different AI models to complete complex, multi-step workflows in the background. Rather than relying on a single model, Computer is an orchestration layer that routes each part of a task to the model best suited for that type of work.
+Autonomous AI agent launched 2026-02-25, at launch orchestrating 19 different AI models to complete complex, multi-step workflows in the background. Rather than relying on a single model, Computer is an orchestration layer that routes each part of a task to the model best suited for that type of work.
 
 ## Current status (as of 2026-12-23)
 
@@ -21,10 +21,12 @@ Autonomous AI agent launched 2026-02-25 that orchestrates 19 different AI models
 - **Fully local on Mac (2026-10-20):** the model, harness and task execution can all run on supported Apple-silicon Macs (36 GB+ unified memory recommended), working across local files and Mac apps such as Notes, Messages, Mail and Numbers with permission. Local models are Qwen 3.6 or PPLX Pro, a post-trained Qwen ([Qwen 3.8](../models/qwen-3-8.md) per Perplexity's X thread); local tasks use no Computer credits, and the mode is open to Pro, Max and Enterprise subscribers. Hybrid Compute (September) instead starts in the cloud and hands private-file work to a local model, and a local task can be allowed to escalate to the cloud for current information, browser use and connected apps.
 - Secondary May 2026 coverage describes a Professional Finance variant that combines licensed finance data with packaged workflows; verify against Perplexity primary materials before treating this as a mature product surface.
 - **Perplexity Search tops a new Artificial Analysis Search Index (August 2026):** Artificial Analysis launched a dedicated benchmark for search-as-a-subsystem (measured on action count, latency, and downstream token cost, not just answer quality); Perplexity Search placed #1 across all three tested context variants, with its medium tier scoring 80 against a prior-leader ceiling of 75, and the lowest per-task inference cost among tested providers due to smaller payloads.
-- **Teammates (2026-11-06):** standing agents that hold ongoing jobs, alongside fully local operation on Mac; a Monitor API (2026-11-16) lets agents watch sources for changes.
-- On-demand cloud GPUs (Modal) in Max preview (2026-12-22)
+- **Teammates (2026-11-06):** standing agents that own ongoing jobs, for Max subscribers on the web; a Monitor API (2026-11-16) lets agents watch the web or a page and sends a webhook on changes.
+- **Multiagent (2026-11-17):** an effort level above Ultra in which a lead agent runs a team of agents on different frontier models that work in parallel and check each other.
+- **Perplexity for Engineering (2026-12-17):** a coding agent in the Mac app and Perplexity CLI (Pro, Max and self-serve Enterprise) across local, remote and cloud machines; the CLI tied [GitHub Copilot](github-copilot.md) Fusion at 60 on Artificial Analysis's Coding Agent Index v2.1 using Gemini 4 Carbon with a Claude Opus 5.5 critic.
+- On-demand cloud GPUs (Modal) in Max preview (2026-12-22).
 
-## How it works
+## How it works (at launch)
 
 1. **Goal input** — user describes objective in natural language
 2. **Task decomposition** — system breaks goals into subtasks
@@ -49,6 +51,8 @@ Autonomous AI agent launched 2026-02-25 that orchestrates 19 different AI models
 ## Recent changes
 
 - [2026-12-22] Added on-demand cloud GPUs in preview.
+- [2026-12-17] Perplexity for Engineering launched.
+- [2026-11-17] Multiagent effort level.
 - [2026-11-16] Monitor API added.
 - [2026-11-06] Computer Teammates hold ongoing jobs.
 - [2026-10-20] Computer runs fully local on Apple-silicon Macs (Qwen 3.6 or PPLX Pro, no credits used, 36 GB+ recommended) for Pro, Max and Enterprise; Hybrid Compute splits tasks between cloud and local models.
@@ -64,12 +68,8 @@ Autonomous AI agent launched 2026-02-25 that orchestrates 19 different AI models
 - [Finance agent workflow packaging - May 2026](../sources/newsletters/finance-agent-workflows-2026-05-06.md)
 - [AINews — OpenAI shuts off Cursor](../sources/newsletters/ainews-openai-shuts-off-cursor-2026-08-29.md)
 - [Perplexity — Perplexity Computer now runs fully local on Mac](../sources/articles/perplexity-computer-local-mac-2026-10-20.md)
-- [AWS Quick’s new AI-native productivity tools transform how work gets done](../sources/articles/2026-11-30-aws-quick-ai-native-tools.md)
-- [Microsoft Ignite 2026 | Live News](../sources/articles/2026-11-17-ignite-2026-live-news.md)
 - [Introducing Perplexity’s Monitor API](../sources/articles/2026-11-16-perplexity-monitor-api.md)
 - [Teammates, fully local Computer on Mac, and Voice mode](../sources/articles/2026-11-06-perplexity-teammates-local-voice.md)
-- [Satya Nadella (@satyanadella) on X](../sources/tweets/2026-11-17-satyanadella-2122793040058442116.md)
-- [Amodei & Altman sound the alarm](../sources/newsletters/2026-12-01-superhuman-p-amodei-altman-sound-the-alarm.md)
-- [Sabi unveils Brain-LLM, a thought-reading model](../sources/newsletters/2026-12-04-superhuman-p-sabi-unveils-brain-llm-a-thought-reading-model.md)
-- [Tuesday Trifecta: 3 AI giants ship upgrades on the same day](../sources/newsletters/2026-11-18-superhuman-p-tuesday-trifecta-3-ai-giants-ship-upgrades-on-the-same-day.md)
 - [AINews — 23 December 2026 recap (Kimi K3.2 Flash, GPT-6.2 Cyber)](../sources/newsletters/ainews-openhands-micro1-2026-12-23.md)
+- [Perplexity: introducing Computer Multiagent](../sources/articles/2026-11-17-perplexity-introducing-computer-multiagent.md)
+- [Perplexity on X — Perplexity for Engineering](../sources/tweets/perplexity_ai-2133618005741645871-2026-12-17.md)

@@ -29,3 +29,4 @@ Every profiles Claude Code being used as a product-management environment — no
 
 - `wiki/tools/claude-code.md` — non-engineering PM usage patterns
 - [Company agent design and deployment](../../training/company-agent-design.md) — agent design and deployment patterns (split from Company-wide AI enablement): PM workflow example
+- [Company-wide AI enablement](../../training/company-wide-ai-enablement.md)

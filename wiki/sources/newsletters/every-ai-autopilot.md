@@ -17,3 +17,7 @@ Essay on why increasingly fluent AI output makes users less likely to truly revi
 - Fluent presentation makes output feel truer than it is
 - The strongest interventions are cognitive forcing functions that make humans judge first
 - Effective review patterns feel slower and are often disliked, but work better
+
+## Influenced pages
+
+- [Company-wide AI enablement](../../training/company-wide-ai-enablement.md)

@@ -22,8 +22,8 @@ Case studies on model routing built as infrastructure rather than a per-call cho
 ### Hosted endpoints differ for the same open model
 
 - **Accuracy (Artificial Analysis, 100+ serverless endpoints):** nearly 1 in 4 score below a self-hosted reference of the official weights.
-- **Domain gaps (Vals):** overall accuracy was mostly within error, but Kimi K3 scored 60.6% on legal through Baseten against 75.8% on Moonshot's own API, and MiniMax M3 23 points lower through Fireworks than first-party.
-- **Cost and speed:** up to 1.3x cost difference in Vals' test; across 28 DeepSeek V4.1 Flash endpoints about 10x latency and 34x cost spread (as reported).
+- **Accuracy by provider (Vals, 2026-11-07):** Kimi K3 and DeepSeek V4.1 Flash were within error of the creator's API on every provider, but MiniMax M3 scored 30.6% through Fireworks against 53.5% first-party. An earlier run (2026-10-23) also found domain gaps inside a matching average: Kimi K3 scored 60.6% on legal through Baseten against 75.8% on Moonshot's API.
+- **Cost and speed:** up to 1.3x cost difference by provider in Vals' 2026-11-07 run (2.3x on 2026-10-23); across 28 DeepSeek V4.1 Flash endpoints about 10x latency and 34x cost spread (as reported).
 
 ### Enterprise routing at scale
 

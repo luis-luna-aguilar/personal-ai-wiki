@@ -11,7 +11,7 @@ sources: [jasonlk-hubspot-new-customers-2026-11-16, every-saas-slowdown-zhao-bui
 
 Whether AI agents that let anyone build software erode demand for bought software. The fear has a name, the "SaaSpocalypse"; the evidence so far points to fewer new purchases rather than customers leaving, and to a line between tools people build for themselves and systems teams keep buying.
 
-## Current status (as of 2026-11-25)
+## Current status (as of 2026-12-21)
 
 - **Slowdown, not churn.** Jason Lemkin (SaaStr, November 2026): HubSpot's customers were mostly staying (101% net revenue retention), but new customers fell by half in two quarters; Every adds that Monday.com's net-new customers are also down. Every's Mike Taylor reads it as a buying slowdown, like hiring with few layoffs but fewer new hires, made worse by AI eroding the search traffic HubSpot grew on.
 - **Build what you tinker with, buy what must be right.** Notion CEO Ivan Zhao: build the daily tools you want to customize; buy what you would rather someone else got right, and security-critical systems your company would struggle to maintain. He adds that agent-built software quickly becomes hard to follow; Notion uses a kanban board to see what its agents are building.

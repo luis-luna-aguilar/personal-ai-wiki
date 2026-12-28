@@ -14,3 +14,6 @@ domains: [creative]
 
 Luma positions Dream Machine as a generative video product for text-to-video, image-to-video, editing, and broader visual creation workflows.
 
+## Influenced pages
+
+- [State of Video](../../state-of/video.md)

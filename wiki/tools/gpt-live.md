@@ -14,38 +14,23 @@ GPT-Live is OpenAI's full-duplex voice model family for natural human-AI interac
 
 ## Current status (as of 2026-12-18)
 
-- GPT-Live-1.1 (2026-10-16) adds multilingual voices and cuts filler; rolling out to ChatGPT, Codex, and dots, with the API to follow.
-- On Artificial Analysis's Speech-to-Speech Index, GPT-Live-1 (Astra, Medium) scores 83.2, second to [Grok Voice](grok-voice.md) 3.0 (86.9); it still edges Grok on τ-Voice support-call success (74.5% vs 71.6%) but at higher latency and cost per task.
-- Desktop app rollout (2026-07-22) adds computer-control and cross-app coordination across ChatGPT Work and Codex, alongside the existing mobile/web full-duplex experience.
-- Rolling out globally to ChatGPT on iOS, Android, and ChatGPT.com.
-- **GPT-Live-1** becomes the default ChatGPT Voice model for Go, Plus, and Pro users.
-- **GPT-Live-1 mini** becomes the default ChatGPT Voice model for Free users.
-- API access is planned but not yet generally available; developers and enterprises can sign up for notification.
-- Full-duplex interaction lets the model keep listening while speaking, pause, interrupt, acknowledge with short backchannels, or stay quiet while the user thinks.
-- Deeper work is delegated to a frontier model in the background; at launch, GPT-Live uses GPT-5.5 behind the scenes.
-- ChatGPT Voice adds reasoning-level choices: Instant for fast responses, Medium and High for more thinking.
-- Voice now supports visual response cards for topics such as weather, stocks, and sports, while continuing to support search, memory, images, and file uploads.
-
-## GPT-Live-1.1 and 1.2 in the API (as of 2026-12-18)
-
-- 1.1 reached the API on 2026-11-19 at $0.05 per minute.
-- **GPT-Live-1.2** (2026-12-18) can watch a camera or screen while it talks: $0.05/min audio ($3/hr), $0.07/min with video ($4.20/hr), backend model billed separately. τ-Voice 2.0 rose from 80.4% to 89.1%. It is the default in ChatGPT, Codex and Dots. Where the older notes below say the API is pending or video is missing, this section replaces them.
+- **GPT-Live-1.2** (2026-12-18) can watch a camera or a shared phone screen while it talks. It is the default voice model for Plus, Pro, Business and Enterprise in ChatGPT (with live video on iOS and Android) and powers voice in Codex and calls with a dot; **1.2 Quip** is the default for Free and Go.
+- **API:** 1.2 costs $0.05/min audio ($3/hr) and $0.07/min with video ($4.20/hr), with backend model and tool use billed separately.
+- **Scores:** #1 on τ-Voice 2.0 (89.1%, up from 80.4%) and #5 on Artificial Analysis's Speech-to-Speech Index (88.3), per Artificial Analysis via AINews. Current index leaders are on [State of Voice](../state-of/voice.md).
+- **Architecture:** full-duplex, so it keeps listening while it speaks and can pause, interrupt, backchannel or stay quiet; deeper work is delegated to a frontier model in the background.
+- **Desktop** (2026-07-22): ChatGPT Voice controls the computer and coordinates work across ChatGPT Work and Codex.
 - **Outbound phone calls** (GA 2026-11-04): a Live voice agent can place calls over any SIP trunk provider, with HD voice and keypad tones.
-- **Standby pricing (2026-11-19):** GPT-Live-1.1 and 1 offer a standby mode billed at $0.02 a minute against $0.05 standard, with an idle timeout of 5–60 seconds.
+- **Standby pricing** (2026-11-19, WebRTC): a paused session bills at $0.02 a minute against $0.05 standard, after an idle timeout of 5-60 seconds.
 
-## Strengths
+## Earlier versions
 
-- More natural interruption, pause, and backchannel behavior than turn-based voice systems.
-- Keeps conversational flow while search, reasoning, or more agentic background work runs separately.
-- Human evaluations in the launch source report strong preference over Advanced Voice Mode for 5-10 minute conversations.
-- Reported gains over Advanced Voice Mode on GPQA, BrowseComp, and an internal τ³-Voice Telecom variant.
+- **GPT-Live-1 and 1 mini** launched in ChatGPT Voice on 2026-07-07, using GPT-5.5 behind the scenes, with Instant, Medium and High reasoning levels and visual response cards; the launch source reports human raters strongly preferring it to Advanced Voice Mode in 5-10 minute conversations, plus gains on GPQA, BrowseComp and an internal τ³-Voice Telecom variant.
+- **GPT-Live-1.1** (2026-10-16) added multilingual voices and cut filler; it reached the API on 2026-11-19 at $0.05 per minute.
 
 ## Weaknesses / caveats
 
-- A week-long independent trial (Every, August 2026) found real friction alongside genuine strengths: fluid for reading-aloud-and-asking workflows against a live codebase, but mobile voice mode can't reach context outside the current thread, "ordinary" cloud voice mode and Remote-connected voice mode behave inconsistently and confusingly, filtering speech meant for the model from ambient conversation was unreliable, lag makes it a poor real-time writing partner, and some responses felt shallower than the same question put to text chat on GPT-5.6 Sol.
-- API support is planned but not yet live at launch.
-- No voice with video or screen sharing in ChatGPT at launch, though OpenAI says those capabilities are planned.
-- Some languages may have non-native accent or fluency gaps.
+- An independent week-long trial of GPT-Live-1 (Every, August 2026) found it fluid for read-aloud-and-ask work on a live codebase, but mobile voice could not reach context outside the current thread, ordinary and Remote-connected voice modes behaved inconsistently, filtering ambient conversation was unreliable, lag made it a poor real-time writing partner, and some answers were shallower than GPT-5.6 Sol in text chat.
+- At launch OpenAI noted possible non-native accent or fluency gaps in some languages.
 
 ## Safety
 
@@ -57,7 +42,7 @@ OpenAI says GPT-Live adds audio-native safety tests, generated-audio synthetic e
 - [2026-11-19] Added standby pricing.
 - [2026-11-19] GPT-Live-1.1 in the API at $0.05/min.
 - [2026-11-04] Outbound SIP calling became generally available.
-- [2026-10-16] GPT-Live-1.1: multilingual voices and less filler, rolling out to ChatGPT, Codex, and dots; API later. GPT-Live-1 now ranks second on AA's Speech-to-Speech Index (83.2), behind Grok Voice 3.0 (2026-10-14).
+- [2026-10-16] GPT-Live-1.1: multilingual voices and less filler, rolling out to ChatGPT, Codex, and dots; API later. On 2026-10-14 GPT-Live-1 (Astra, Medium) scored 83.2 on AA's Speech-to-Speech Index, behind Grok Voice 3.0 (86.9).
 - [2026-08-05] Independent week-long trial (Every) finds strong read-and-ask/codebase workflows but real gaps: cross-device/thread context, ambient-speech filtering, and latency.
 - [2026-07-22] Desktop app rollout: ChatGPT Voice can now control the computer and coordinate work across ChatGPT Work and Codex.
 - [2026-07-07] GPT-Live-1 and GPT-Live-1 mini launched in ChatGPT Voice globally; API access planned.

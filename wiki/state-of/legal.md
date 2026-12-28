@@ -19,8 +19,8 @@ Current state of AI tools, models, and adoption inside legal practice — law fi
 
 End-to-end AI products built specifically for legal workflows (matters, contracts, research, drafting).
 
-- [Harvey](../tools/harvey.md) — legal AI platform; June 2026 hybrid-routing benchmark shows a GLM 5.1 + Opus 4.7 advisor combination reaching an 18% all-pass rate at ~60% lower cost than pure Opus 4.7 (14% all-pass); since 2026-09-17 also a ChatGPT Enterprise plugin, building on Astra for Law *(as of 2026-09-17)*
-- [Astra for Law](../tools/astra-for-law.md) — OpenAI; GPT-6.2 Astra plus a legal search index (310M+ URLs, U.S.-centered), legal-writing instructions, and firm controls; first on Harvey LAB-AA at 20.8% with the fewest material hallucinations; any ChatGPT Enterprise customer can request access, API by request *(as of 2026-11-23)*
+- [Harvey](../tools/harvey.md) — legal AI platform; since 2026-09-17 also a ChatGPT Enterprise plugin, building on Astra for Law *(as of 2026-09-17)*
+- [Astra for Law](../tools/astra-for-law.md) — OpenAI; legal configuration of GPT-6.2 Astra (since superseded by 6.3; no source says the product has moved) with a legal search index and firm controls; open to any ChatGPT Enterprise customer on request *(as of 2026-11-23)*
 - [Wilson](../tools/wilson.md) — legal AI for in-house teams, centered on contract review, redlines, and workflow support rather than a broad all-of-legal platform story *(as of 2026-04-22)*
 - [Microsoft Word Legal Agent](../tools/microsoft-word-legal-agent.md) — Microsoft; contract review and redlining agent inside Word, with playbook review, cited changes, tracked changes, version comparison, and deterministic document-edit resolution *(as of 2026-05-01)*
 - **Claude for Legal** — pre-built legal workflows, 60+ connectors since launch, and artifacts for legal work *(as of 2026-10-28)*
@@ -28,8 +28,8 @@ End-to-end AI products built specifically for legal workflows (matters, contract
 
 ## Benchmark leaders
 
-- [Harvey LAB](../benchmarks/harvey-lab.md): post-trained open-weight Muse Spark Open leads at 30.3% all-pass, research preview *(as of 2026-11-24)*
-- **Vals (2026-12-17):** Astra for Law leads the Vals Legal Index at 81.1% and Legal Research Bench v2 at 66.8%; Harvey's LAB 2.0 still shows under a quarter of outputs as lawyer-usable. The same week GPT-6.3 Astra was reported to beat all entrants in a programming contest and to have reportedly saturated ARC-AGI-3 (third-party posts).
+- [Harvey LAB](../benchmarks/harvey-lab.md): post-trained open-weight Muse Spark Open has the top all-pass rate, 30.3% (research preview); on LAB-AA, Astra for Law led at 20.8% *(as of 2026-11-24)*
+- **Vals:** Astra for Law leads the Vals Legal Index at 81.1% and Legal Research Bench v2 at 66.8%; Harvey's LAB 2.0 still shows under a quarter of outputs as lawyer-usable *(as of 2026-12-17)*
 
 ## Recent changes
 

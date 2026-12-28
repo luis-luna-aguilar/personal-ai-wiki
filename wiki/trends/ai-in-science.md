@@ -11,16 +11,15 @@ sources: [self-driving-lab-radical-ai, claude-science-beta-2026-07-06, every-tal
 
 AI is increasingly moving from generic scientific assistance toward domain-specific scientific reasoning systems, workflow platforms, and closed experimental loops. This page is the hub for cross-domain science AI: science-agent platforms, self-driving labs, and general patterns such as optimizing any scoreable problem. Domain clusters with their own momentum have their own pages: [AI in Biology](ai-in-biology.md) and [AI in Mathematics](ai-in-mathematics.md).
 
-## Current status (as of 2026-09-22)
+## Current status (as of 2026-12-21)
 
 - The pattern is shifting from "AI helps researchers" to "specialized models target a scientific bottleneck directly"
 - Anthropic's Claude Science signal reinforces a platform-first strategy in science AI: build tools for analysis, visualization, traceability, reviewer-agent verification, scientific databases, and lab/HPC compute, then dogfood them on real preclinical and partner research workflows.
 - The hard part is not only hypothesis generation. Biological feedback is slow and expensive, so evaluation and verification workflows become the bottleneck the platform must solve.
 - Biology and drug discovery remain the densest cluster (tumor-response models, GPT-Rosalind, protein world models, virtual cells, AI-native drug design, Anthropic's agent-found ART system, genomic language models) — see [AI in Biology](ai-in-biology.md).
-- The domain-specific-reasoning pattern is not limited to biology: pure-mathematics results (OpenAI's Erdős disproof, Anthropic's Riemann Hypothesis bound) now form their own cluster — see [AI in Mathematics](ai-in-mathematics.md).
+- The pattern is not limited to biology: pure mathematics, up to a claimed Riemann Hypothesis proof (2026-11-20), has its own cluster — see [AI in Mathematics](ai-in-mathematics.md).
 - "Optimize anything scoreable" is emerging as a reusable science pattern (Google ERA).
-- A wave of senior technical leadership left a model lab for AI-driven science ventures: Jeff Dean, Sanjay Ghemawat, Oriol Vinyals, and Quoc Le departed Google DeepMind to found Discovery Loop, a Public Benefit Corporation automating ML, science, and engineering research ("autoresearch"), backed by Radical Ventures, Khosla Ventures, Lightspeed, Kleiner Perkins, Doerr Capital, and Google itself. A DeepMind leadership reshuffle accompanied the move: after 16 years as CEO, Demis Hassabis became Chair of GDM and Chief Scientist of Alphabet, while CTO Koray Kavukcuoglu took over as SVP running Gemini, frontier research, and product.
-- **Submission load (2026-12-15):** ICML 2027 will charge $20 per paper submission, paid to OpenReview.
+- Individual researchers and agent teams now report discoveries, mostly unreviewed, while peer review strains under AI-written submissions and reviews (below).
 
 ## Biology and drug discovery
 
@@ -47,6 +46,7 @@ All are single reports, mostly unreviewed.
 
 ## Research agents and peer review (as of 2026-12-21)
 
+- **Submission load (2026-12-15):** ICML 2027 will charge $20 per paper submission, paid to OpenReview.
 - ICLR 2027 reviewers report that chairs flagged likely AI-written reviews (a forum report, not confirmed).
 - A screening service estimates that about 2,100 ICLR 2027 submissions, 1 in 20, overlap with other work; unreviewed.
 
@@ -56,9 +56,9 @@ All are single reports, mostly unreviewed.
 - **Anthropic** opened [Claude Conjectures](ai-in-biology.md), an open catalog of agent-generated biology hypotheses with up to $100M in grants.
 - **Moonshot (Kimi for Science)** offers free API credits and latest models to selected research teams (first applications due 2026-12-08); StepFun offers STEM researchers three months of Step Plan Pro (second-hand).
 
-## Discovery Loop funding (as of 2026-12-02)
+## Discovery Loop (as of 2026-12-02)
 
-Discovery Loop, founded in August by Jeff Dean, Sanjay Ghemawat, Oriol Vinyals and Quoc Le, announced a $1.2B seed led by Radical Ventures and Khosla Ventures, with Lightspeed, Kleiner Perkins, Doerr and Alphabet, to run automated improvement loops (more than 5,000 so far). It is a public benefit corporation.
+Jeff Dean, Sanjay Ghemawat, Oriol Vinyals and Quoc Le left Google DeepMind (August 2026) to found Discovery Loop, a public benefit corporation automating ML, science and engineering research. It announced a $1.2B seed led by Radical Ventures and Khosla Ventures, with Lightspeed, Kleiner Perkins, Doerr and Alphabet, to run automated improvement loops (more than 5,000 so far). The departure came with a DeepMind leadership reshuffle: Demis Hassabis became Chair of GDM and Chief Scientist of Alphabet, and Koray Kavukcuoglu took over as SVP running Gemini, frontier research and product.
 
 ## Recent changes
 

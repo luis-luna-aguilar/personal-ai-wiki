@@ -4,13 +4,13 @@ type: model
 domains: [models]
 subcategory: open-weight-model
 tags: [open-weights, agentic]
-as_of: 2026-12-02
+as_of: 2026-12-15
 sources: [ainews-cosmos-nemotron-june-2026, undated-nvidia-open-models-enterprises, ainews-argon-removed-agy-2026-12-02]
 ---
 
 # Nemotron 3 Ultra
 
-NVIDIA's first-party frontier open-weight model, released at Computex 2026. A 550B total / 55B active MoE with a hybrid Mamba/attention + LatentMoE + native Multi-Token Prediction architecture, positioned for long-context agentic inference at high serving throughput.
+NVIDIA's largest released open-weight model, launched at Computex 2026; [Nemotron 4](#successor-nemotron-4) is announced for 2027. A 550B total / 55B active MoE with a hybrid Mamba/attention + LatentMoE + native Multi-Token Prediction architecture, positioned for long-context agentic inference at high serving throughput.
 
 ## Current status (as of 2026-06-02)
 
@@ -19,7 +19,7 @@ NVIDIA's first-party frontier open-weight model, released at Computex 2026. A 55
 - 1M context window
 - 300-400+ tokens/second serving speed
 - NVFP4 pretraining on 20T tokens
-- 47.7 Intelligence Index (BF16) — claimed top US open-weight model at launch
+- Artificial Analysis score of about 48 at launch (as cited in a June recap), then described as the strongest US open-weight model
 - **OpenMDW 1.1** license (permissive open-model license)
 - Day-0: OpenRouter, vLLM support
 
@@ -33,11 +33,11 @@ NVIDIA's first-party frontier open-weight model, released at Computex 2026. A 55
 
 - 10% active weight is less sparse than leading MoEs, meaning higher cost per token in inference than K2/DeepSeek at comparable total-param scale
 - OpenMDW 1.1 license — less permissive than MIT; check enterprise use terms before deployment
-- Claims are from NVIDIA's own launch materials; independent third-party benchmarks pending
+- Architecture and speed figures come from launch coverage; the leading-US-open-model claim is from June 2026 and newer US open models have since appeared
 
 ## Successor: Nemotron 4
 
-- Announced 2026-12-01: Nemotron 4 Super first, in early 2027, then Ultra and Lightning; NVIDIA claims up to 5x higher throughput. Nemotron 3.5 Decision was due later in December (since released).
+- Announced 2026-12-01: Nemotron 4 Super first, in early 2027, then Ultra and Lightning; NVIDIA claims Super generates tokens up to 5x faster than others in its class. The smaller Nemotron 3.5 Decision model announced alongside shipped on 2026-12-15 (see [Decision models](../concepts/decision-models.md)).
 
 ## Recent changes
 

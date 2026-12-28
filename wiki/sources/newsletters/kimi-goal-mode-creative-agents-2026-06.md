@@ -19,6 +19,7 @@ Superhuman reports that Moonshot AI added Goal Mode to Kimi Work, keeping the de
 - [Kimi Code](../../tools/kimi-code.md) - adds Kimi Work Goal Mode.
 - [State of Agents](../../state-of/agents.md) - adds Kimi Work long-running agent signal.
 - [State of Creative](../../state-of/creative.md) - adds lightweight Palmier and Adobe creative-agent entries.
+- [State of Video](../../state-of/video.md)
 
 ## Key claims extracted
 

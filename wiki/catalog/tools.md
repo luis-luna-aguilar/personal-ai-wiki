@@ -23,12 +23,12 @@ Tools and products built on top of models. One page per tool.
 - [tools/claude-managed-agents-architecture](../tools/claude-managed-agents-architecture.md) — Claude Managed Agents design: session/harness/sandbox split, self-hosted and fully self-hosted agents, memory, Dreams, per-agent credentials *(as_of: 2026-12-22)*
 - [tools/claude-platform](../tools/claude-platform.md) — Anthropic's developer platform (Claude API, Console, Marketplace): linked billing with per-platform spend limits (beta), API version 2026-10-21 (removes temperature/top_p/top_k; SDK default; bearer auth), Usage and Cost Analytics API, API tools GA (computer use, browser, Skills, Files), Console cache diagnostics and MCP-tunnel settings, Max/Team API credits; async tools, 128 MB requests, 5.6 structured-output and retention conditions *(as_of: 2026-12-22)*
 - [tools/claude-tag](../tools/claude-tag.md) — Anthropic's Slack-native team agent product; Claude joins selected channels as a named participant with scoped channel/tool/data/codebase access and async thread work *(as_of: 2026-12-08)*
-- [tools/devin-bots](../tools/devin-bots.md) — Cognition's engineering-focused AI teammates: a persistent Bot splits a goal across parallel Devin sessions on separate VMs until PRs are mergeable; text/Slack/phone, schedules, triggers, bot-to-bot handoff; All Bots view (Needs you / Working / Done) *(as_of: 2026-11-25)*
-- [tools/grok-bot](../tools/grok-bot.md) — xAI/SpaceXAI's AI-teammate product, launched alongside Grok 4.6 and now on Grok 4.7; persistent cloud compute per bot, tool/Slack/GitHub Actions monitoring, scheduled routines, bot-spawning *(as_of: 2026-11-11)*
+- [tools/devin-bots](../tools/devin-bots.md) — Cognition's engineering-focused AI teammates: a persistent Bot splits a goal across parallel Devin sessions on separate VMs until PRs are mergeable; text/Slack/phone, schedules, triggers, bot-to-bot handoff; All Bots view (Needs you / Working / Done) *(as_of: 2026-12-22)*
+- [tools/grok-bot](../tools/grok-bot.md) — xAI/SpaceXAI's AI-teammate product, launched alongside Grok 4.6 and now on Grok 4.7; persistent cloud compute per bot, tool/Slack/GitHub Actions monitoring, scheduled routines, bot-spawning *(as_of: 2026-12-22)*
 - [tools/microsoft-foundry-agents](../tools/microsoft-foundry-agents.md) — Microsoft's hosted enterprise agent runtime with per-session VM isolation, persistent resume, and governance controls *(as_of: 2026-04-23)*
 - [tools/multica](../tools/multica.md) — open-source managed agents platform; treats coding agents (Claude Code, Codex, and 9 others) as project-board teammates with Squads routing and reusable skill compounding *(as_of: 2026-05-18)*
 - [tools/openclaw](../tools/openclaw.md) — user-owned agent gateway platform; OpenClaw 2.0 adds Claude Code/Codex login reuse, native Codex runtime, one-click Hostinger managed deployment *(as_of: 2026-09-05)*
-- [tools/openrouter](../tools/openrouter.md) — model-routing/aggregation API acquired by Stripe for a reported $7B; 250T tokens/month routed *(as_of: 2026-08-17)*
+- [tools/openrouter](../tools/openrouter.md) — model-routing/aggregation API acquired by Stripe for a reported $7B; over 800T tokens/month; serves Hugging Face Inference Providers language-model requests *(as_of: 2026-11-30)*
 - [tools/paperclip](../tools/paperclip.md) — open-source MIT agent management platform; org-chart metaphor with heartbeats, per-agent budgets, board-of-directors governance, and Kubernetes hosting; 69.9k stars *(as_of: 2026-06-10)*
 - [tools/uipath-maestro](../tools/uipath-maestro.md) — enterprise orchestration layer for agents, robots, people, and long-running workflows *(as_of: 2026-04-22)*
 - [tools/vercel-board](../tools/vercel-board.md) — Vercel's experimental headless task board for agent fleets across harnesses: leased claims, task dependencies, watchers, Slack/GitHub two-way sync, per-board grants; v0's factory on it merges over 50% of PRs *(as_of: 2026-11-18)*
@@ -42,10 +42,10 @@ Tools and products built on top of models. One page per tool.
 - [tools/google-adk](../tools/google-adk.md) — Google's open-source agent framework; ADK 2.0 now clearly centers graph workflows, coordinator-specialist routing, A2A handoffs, and sandboxed execution *(as_of: 2026-04-24)*
 - [tools/harness2](../tools/harness2.md) — Google Cloud AI Research's open-source recursive harnessing framework: per-task propose-probe-compose refinement plus a cross-task lessons library; OpenCode/Codex executors *(as_of: 2026-10-09)*
 - [tools/hermes-agent](../tools/hermes-agent.md) — NousResearch open-source persistent agent framework with brain+muscle layers, Kanban supervision, and local-first memory *(as_of: 2026-09-01)*
-- [tools/langchain-langsmith](../tools/langchain-langsmith.md) — LangChain open-source agent framework + LangSmith observability; LangSmith Engine closes the trace→improvement loop automatically and keeps a per-agent knowledge factory; SmithDB is a purpose-built agent-trace database *(as_of: 2026-11-21)*
+- [tools/langchain-langsmith](../tools/langchain-langsmith.md) — LangChain open-source agent framework + LangSmith observability; LangSmith Engine closes the trace→improvement loop automatically and keeps a per-agent knowledge factory; SmithDB is a purpose-built agent-trace database *(as_of: 2026-12-16)*
 - [tools/mastra](../tools/mastra.md) — YC-backed open-source TypeScript agent framework; model routing, graph-based workflows, human-in-the-loop suspend/resume, Observational Memory *(as_of: 2026-09-09)*
 - [tools/mecatl](../tools/mecatl.md) — Stacklok's open-source cloud-native harness; agent loop separated from client, model provider, state store, and execution for central enterprise governance; ToolHive and AI Gateway alongside *(as_of: 2026-10-07)*
-- [tools/openai-agents-sdk](../tools/openai-agents-sdk.md) — OpenAI's updated agent SDK with native sandbox, checkpoints, and provider-neutral manifests *(as_of: 2026-04-15)*
+- [tools/openai-agents-sdk](../tools/openai-agents-sdk.md) — OpenAI's agent SDK with native sandbox, checkpoints and provider-neutral manifests; Python first, then TypeScript *(as_of: 2026-05-06)*
 - [tools/pi](../tools/pi.md) — Earendil's open-source minimal coding-agent harness that Flue and Prime Agent build on; Pi 1.0 plus Pi Durable, a checkpointed crash-resuming rewrite *(as_of: 2026-10-06)*
 - [tools/shepherd](../tools/shepherd.md) — open-source live-agent checkpoint, rollback, and forking tool described as Git-like version control for agent runs *(as_of: 2026-07-06)*
 - [tools/stagehand](../tools/stagehand.md) — browser automation framework for AI agents and browser self-verification loops *(as_of: 2026-04-24)*
@@ -55,9 +55,9 @@ Tools and products built on top of models. One page per tool.
 - [tools/claude-code-mods](../tools/claude-code-mods.md) — Claude Code's in-process plugin layer: function hooks (early access 2.1.274+), six built-in mods (agents-md, diff, plugin-authoring, sec-default, telemetry, opt-in you-should-know), supervisor-mod token costs, unsandboxed-mods caveat *(as_of: 2026-10-26)*
 - [tools/claude-code-projects](../tools/claude-code-projects.md) — Claude Code Projects: a coordinator chat that routes a goal to parallel cloud-session threads with shared memory and a library (beta 2026-09-17, now also local) *(as_of: 2026-12-23)*
 - [tools/claude-code](../tools/claude-code.md) — Anthropic's terminal-first AI coding agent; /goal, Agent View, cloud sessions (GA), AGENTS.md fallback (v2.1.277), experimental Code Mode, Claude Security plugin, `/ship` hand-off to Claude Ship, `/design-sync`; Mods, Projects and dynamic workflows split to sub-pages, practices and /ultrareview to workflows/claude-code-practices *(as_of: 2026-12-23)*
-- [tools/codex](../tools/codex.md) — OpenAI's cloud agent surface for coding, computer work, cyber-defense workflows (Codex Security CLI/CI/SDK, Daybreak plugin and Defense Factory), mobile supervision, subagents, cloud environments, code-writing computer use and App Shots, Ultrafast, DevDay plan re-tiering and capacity squeeze, ChatGPT for Sales plugin pack, and broader knowledge-work automation *(as_of: 2026-12-18)*
-- [tools/devin](../tools/devin.md) — Cognition's coding agent; in-house SWE-2 model, Fusion lead+sidekick harness (Cloud, Desktop, CLI), Security Swarm and Code Scans (Agentic MapReduce), AWS single-tenant and cross-OS VMs, Devin Cloud in the terminal, Dynamic Workflows and Devin trees, Devin Dreaming, RSA-260 research swarm; Devin Oncall and Devin Bots on their own pages *(as_of: 2026-12-17)*
-- [tools/factory](../tools/factory.md) — Factory coding agent; free individual plan with bring-your-own inference *(as_of: 2026-12-09)*
+- [tools/codex](../tools/codex.md) — OpenAI's cloud agent surface for coding, computer work, cyber-defense workflows (Codex Security CLI/CI/SDK, Daybreak plugin and Defense Factory), mobile supervision, subagents, cloud environments, code-writing computer use and App Shots, Ultrafast, DevDay plan re-tiering and capacity squeeze, ChatGPT for Sales plugin pack, and broader knowledge-work automation *(as_of: 2026-12-24)*
+- [tools/devin](../tools/devin.md) — Cognition's coding agent; in-house SWE-2 model, Fusion lead+sidekick harness (Cloud, Desktop, CLI), Security Swarm and Code Scans (Agentic MapReduce), AWS single-tenant and cross-OS VMs, Devin Cloud in the terminal, Dynamic Workflows and Devin trees, Devin Dreaming, RSA-260 research swarm; Devin Oncall and Devin Bots on their own pages *(as_of: 2026-12-23)*
+- [tools/factory](../tools/factory.md) — Factory coding agent; free individual plan with bring-your-own inference *(as_of: 2026-12-21)*
 - [tools/devin-security](../tools/devin-security.md) — Devin Red Teaming, Security Swarm, Code Scans (Agentic MapReduce) *(as_of: 2026-12-07)*
 - [tools/kimi-code](../tools/kimi-code.md) — Moonshot AI open-source coding agent; 1-line CLI install, video-as-coding-context, ACP support, and Kimi Work Goal Mode *(as_of: 2026-12-22)*
 - [tools/muse-code](../tools/muse-code.md) — Meta's terminal coding agent (beta August 2026, GA September); only surface for Muse Wonder Full; AA Coding Agents Index 68, tying Claude Code + Sonnet 5.5 *(as_of: 2026-10-13)*
@@ -71,7 +71,7 @@ Tools and products built on top of models. One page per tool.
 - [tools/dessa](../tools/dessa.md) — Block's full-duplex speech-to-speech model trained only on human speech (no text); runs locally on a MacBook Pro M4 Max; safety-researcher access *(as_of: 2026-10-28)*
 - [tools/eleven-realtime](../tools/eleven-realtime.md) — ElevenLabs speech-to-speech voice-agent models (v1 Mini, v1 Max) with an OpenAI-compatible Realtime API *(as_of: 2026-10-20)*
 - [tools/eleven-v4](../tools/eleven-v4.md) — ElevenLabs' current TTS family (supersedes Eleven v3): expressive v4 with inline direction tags and Professional Voice Clones, plus v4 Turbo for real-time agents (~150 ms to first speech) *(as_of: 2026-10-26)*
-- [tools/gpt-live](../tools/gpt-live.md) — OpenAI full-duplex ChatGPT Voice model family; GPT-Live-1 and mini power natural voice interaction while delegating deeper work to frontier models; 1.1 adds multilingual voices; second to Grok Voice 3.0 on AA's index *(as_of: 2026-12-18)*
+- [tools/gpt-live](../tools/gpt-live.md) — OpenAI's full-duplex ChatGPT Voice model family; GPT-Live-1.2 (live video, default on paid plans, API $0.05/min) with 1.2 Quip on Free and Go; delegates deeper work to a frontier model; #1 on τ-Voice 2.0, #5 on AA's Speech-to-Speech Index *(as_of: 2026-12-18)*
 - [tools/gpt-realtime-2](../tools/gpt-realtime-2.md) — OpenAI streaming speech-to-speech model with 128K context, GPT-5-class reasoning, tool use, and interruption handling *(as_of: 2026-07-07)*
 - [tools/grok-voice](../tools/grok-voice.md) — SpaceXAI voice model family; Grok Voice 3.0 is #1 on Artificial Analysis's Speech-to-Speech Index (86.9) but trails Cartesia Managed Agents on EVA-Bench; Grok Voice Transcribe 2.0 at 2.7% streaming WER; $0.08/min *(as_of: 2026-12-18)*
 - [tools/hume-evi-3](../tools/hume-evi-3.md) — speech-to-speech voice model emphasizing emotional and empathic conversation *(as_of: 2026-04-22)*
@@ -126,22 +126,22 @@ Tools and products built on top of models. One page per tool.
 
 ### Ai assistant
 
-- [tools/gemini-agent](../tools/gemini-agent.md) — Google's always-on Gemini agent (consumer, Workspace, minis, Mac computer use)
-- [tools/databricks](../tools/databricks.md) — enterprise data/AI platform; Genie One (agentic coworker + ontology), Unity AI Gateway (MCP auth + governance), Lakebase (agent-native Postgres) *(as_of: 2026-06-17)*
-- [tools/gemini](../tools/gemini.md) — Gemini umbrella page covering Google's assistant surfaces, enterprise agent platform, artifact generation, computer use, and managed-agent API primitives; Gemini 4 lineup (Carbon, Argon, Neon, Hydrogen) and Antigravity Orchestrator; Gemini Helium, Gemini Live and Transcribe; AI Ultra in outside coding agents, Jules wind-down *(as_of: 2026-12-21)*
-- [tools/gemini-enterprise-agent-platform](../tools/gemini-enterprise-agent-platform.md) — Google's enterprise agent platform (replaces Vertex AI) and Gemini API managed agents *(as_of: 2026-07-08)*
+- [tools/gemini-agent](../tools/gemini-agent.md) — Google's always-on Gemini agent (consumer, Workspace, minis, Mac computer use) and computer use in the Gemini API *(as_of: 2026-12-18)*
+- [tools/databricks](../tools/databricks.md) — enterprise data/AI platform; Genie One (agentic coworker + ontology), Unity AI Gateway (MCP auth + governance), Lakebase (agent-native Postgres) *(as_of: 2026-12-16)*
+- [tools/gemini](../tools/gemini.md) — Gemini umbrella page: assistant app, developer platform, voice and video, Antigravity; Gemini 4 lineup (Carbon, Neon, Helium; Argon deprecated, Hydrogen replaced); AI Ultra in outside coding agents, Jules wind-down *(as_of: 2026-12-21)*
+- [tools/gemini-enterprise-agent-platform](../tools/gemini-enterprise-agent-platform.md) — Google's enterprise agent platform (replaces Vertex AI) and Gemini API managed agents *(as_of: 2026-12-17)*
 - [tools/glean](../tools/glean.md) — enterprise AI co-worker platform; three-tier model routing, Waldo pre-model filtering layer, ~4x cost-efficiency claim vs Claude Cowork *(as_of: 2026-08-18)*
 - [tools/meta-muse](../tools/meta-muse.md) — Meta's consumer personal AI agent, launched 2026-09-08; Connect added voice/video, Muse Mail, Mac computer use and 1,500+ connectors; moving to Muse Wonder; isolated-VM/Sentinel security; pays via Stripe Link Agent Wallet *(as_of: 2026-12-17)*
-- [tools/microsoft-copilot](../tools/microsoft-copilot.md) — Microsoft's assistant surface across Microsoft 365; one Copilot app (Home, Code, Autopilot) since September 2026, with named, persistent Autopilot agents in the org chart; full Office apps inside Copilot and Copilot Workspaces since Ignite (November 2026) *(as_of: 2026-12-04)*
+- [tools/microsoft-copilot](../tools/microsoft-copilot.md) — Microsoft's assistant surface across Microsoft 365; one Copilot app (Home, Code, Autopilot) since September 2026, with named, persistent Autopilot agents in the org chart; full Office apps inside Copilot and Copilot Workspaces since Ignite (November 2026) *(as_of: 2026-12-12)*
 - [tools/siri-ai](../tools/siri-ai.md) — Apple's Siri acting inside apps through App Intents (developer preview) *(as_of: 2026-11-08)*
-- [tools/chatgpt](../tools/chatgpt.md) — OpenAI's general assistant: iCloud Mail and Calendar plugins, Finances, Health, Live Dictation, dot meeting notes *(as_of: 2026-12-22)*
+- [tools/chatgpt](../tools/chatgpt.md) — OpenAI's general assistant: iCloud Mail and Calendar plugins, Finances, Health, Live Dictation, dot meeting notes *(as_of: 2026-12-23)*
 
 ### Computer use
 
-- [tools/amazon-quick](../tools/amazon-quick.md) — Amazon's reported desktop work-context assistant; personal knowledge graph from files, calendar, and Slack; Kiro CLI and Claude Code integration; caveated — pending primary Amazon verification *(as_of: 2026-12-04)*
+- [tools/amazon-quick](../tools/amazon-quick.md) — Amazon's (AWS) work assistant with a personal knowledge graph from files, calendar and Slack; AI-native Quick Docs, Sheets and Slides previews, proactive assistant, voice mode, Kiro integration *(as_of: 2026-11-30)*
 - [tools/cua](../tools/cua.md) — open computer-use stack: Cua Spaces desktop VMs that coding agents drive over MCP (nested runs, no host credentials copied in), Cua Driver, and the CUA-S1-FORMS decision model *(as_of: 2026-11-24)*
 - [tools/peekaboo](../tools/peekaboo.md) — open-source macOS CLI and MCP server for agent screen capture, UI detection, and GUI automation *(as_of: 2026-05-11)*
-- [tools/perplexity-computer](../tools/perplexity-computer.md) — Perplexity's 19-model orchestration agent connected to apps and financial institutions; can run fully local on Apple-silicon Macs (Pro, Max, Enterprise; no credits); secondary coverage adds professional-finance positioning *(as_of: 2026-12-04)*
+- [tools/perplexity-computer](../tools/perplexity-computer.md) — Perplexity's 19-model orchestration agent connected to apps and financial institutions; can run fully local on Apple-silicon Macs (Pro, Max, Enterprise; no credits); secondary coverage adds professional-finance positioning *(as_of: 2026-12-23)*
 - [tools/pig](../tools/pig.md) — Windows-focused computer-use platform with product, API, and SDK layers *(as_of: 2026-04-22)*
 - [tools/openai-skydive](../tools/openai-skydive.md) — OpenAI's near real-time voice and text computer use from live screen video, Mac and Windows *(as_of: 2026-12-24)*
 
@@ -158,7 +158,7 @@ Tools and products built on top of models. One page per tool.
 - [tools/t3-code](../tools/t3-code.md) — open-source multi-vendor coding-agent workspace; telemetry dispute *(as_of: 2026-11-25)*
 - [tools/orca](../tools/orca.md) — open-source worktree IDE for supervising multiple coding agents across isolated branches *(as_of: 2026-04-21)*
 - [tools/windsurf](../tools/windsurf.md) — Cognition's AI coding workspace; Adaptive model router, pricing-transparent model picker, and removed Max-plan daily limits *(as_of: 2026-07-14)*
-- [tools/zcode](../tools/zcode.md) — Z.ai's official GLM-5.2 coding workspace for long-running coding sessions *(as_of: 2026-07-02)*
+- [tools/zcode](../tools/zcode.md) — Z.ai's official coding workspace, launched around GLM-5.2; no source says which models it uses now *(as_of: 2026-07-02)*
 - [tools/grok-build](../tools/grok-build.md) — SpaceXAI coding product, formerly Cursor (relaunched 2026-11-30): desktop multi-agent app, terminal interface, Projects, cloud agents on macOS, Linux and Windows *(as_of: 2026-12-17)*
 - [tools/github-copilot](../tools/github-copilot.md) — GitHub’s coding agent: Copilot Fusion multi-model routing, Coding Agent Index and Terminal-Bench 4.1 leader, Noodles shared space *(as_of: 2026-12-18)*
 
@@ -167,7 +167,7 @@ Tools and products built on top of models. One page per tool.
 - [tools/dream-machine](../tools/dream-machine.md) — Luma's generative-video surface for creation and editing workflows *(as_of: 2026-04-22)*
 - [tools/flux-3](../tools/flux-3.md) — Black Forest Labs image and video family: FLUX 3 Image Klein (open), 3.1 Image and Video, mimic robotics acquisition *(as_of: 2026-12-10)*
 - [tools/runway](../tools/runway.md) — generative-video company moving from editing (Aleph 2.0) into real-time world models (GWM Worlds 2, interface world model) and robotics simulation (GWM Robotics) *(as_of: 2026-11-18)*
-- [tools/seedance-2-5](../tools/seedance-2-5.md) — ByteDance Seed's multimodal audio-video generation product, current version (successor to Seedance 2.0); animates faces in ElevenLabs' Chimera template *(as_of: 2026-10-28)*
+- [tools/seedance-2-5](../tools/seedance-2-5.md) — ByteDance Seed's multimodal audio-video generation product, successor to Seedance 2.0 and predecessor of 2.6; animates faces in ElevenLabs' Chimera template *(as_of: 2026-10-28)*
 - [tools/muse-video](../tools/muse-video.md) — Meta Muse Video 2 and Muse Image 2: 30 s clips, per-second API price *(as_of: 2026-12-17)*
 - [tools/seedance-2-6](../tools/seedance-2-6.md) — ByteDance video model in flagship and Flash versions; follows Seedance 2.5 *(as_of: 2026-12-23)*
 
@@ -186,7 +186,7 @@ Tools and products built on top of models. One page per tool.
 
 ### Agent toolkits
 
-- [tools/gstack](../tools/gstack.md) — Garry Tan's open-source Claude Code config; 23 slash commands simulating a virtual engineering team; 810× pace claim *(as_of: 2026-04-22)*
+- [tools/gstack](../tools/gstack.md) — Garry Tan's open-source Claude Code config; 23 slash commands simulating a virtual engineering team; 810× pace claim *(as_of: 2026-12-21)*
 - [tools/shopify-ai-toolkit](../tools/shopify-ai-toolkit.md) — Shopify's plugin / skills / MCP integration layer for AI-assisted app development and agent-ready SaaS packaging *(as_of: 2026-06-29)*
 
 ### Autonomous research agent

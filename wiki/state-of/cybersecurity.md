@@ -73,10 +73,9 @@ Which models can build exploits and solve cyber ranges, including restricted and
 
 Provider programs that expand access to higher-risk cyber capabilities for verified defenders rather than to the general public.
 
-- **OpenAI Trusted Access for Cyber** — verified defenders protecting critical infrastructure can apply for broader GPT-5.5 cyber capability access with fewer restrictions *(as of 2026-04-23)*
-- **OpenAI Daybreak** — OpenAI's approved-access program for cyber work, in two tiers: **Blue**, defensive work with fewer refusals (GPT-6 Sol, GPT-6 Astra alpha), and **Red**, specialized cyber models (GPT-6 Cyber) for authorized exploit work behind extra verification; GPT-6.2 promised; see [OpenAI frontier gating](../trends/openai-frontier-gating.md) *(as of 2026-11-23)*
+- **OpenAI Daybreak** — OpenAI's approved-access cyber program, successor framing to Trusted Access for Cyber, in two tiers: **Blue** (defensive work, fewer refusals) and **Red** (specialized cyber models for authorized exploit work); see [OpenAI frontier gating](../trends/openai-frontier-gating.md) *(as of 2026-11-23)*
 - **GPT-6.2 Cyber access** — joined Daybreak Red on 2026-12-21 at $40/$200 per 1M tokens (64.8% GDPx Cybersecurity); AWS credits for eligible teams ($25M in total, $50,000 per customer) *(as of 2026-12-21)*
-- **Google Fairwind Program** — Google's vetted-defender access for Gemini 4: [Argon](../history/models/gemini-4-argon.md) first (2026-09-30, GA 2026-10-13), [Carbon](../models/gemini-4-carbon.md) from 2026-10-28 (SEC-bench Pro 88.2%), a cyber variant of [Neon](../models/gemini-4-neon.md) since 2026-11-18 *(as of 2026-11-18)*
+- **Google Fairwind Program** — vetted-defender access for Gemini 4 cyber models: [Carbon](../models/gemini-4-carbon.md), [Neon](../models/gemini-4-neon.md) and the restricted [Gemini Titanium](../models/gemini-titanium.md) *(as of 2026-12-16)*
 - **Daybreak for Frontline Defenders** — OpenAI's $1B commitment of subsidized Daybreak access for organizations with limited security resources that protect essential services; PHP2Shell (below) was found through the related Patch the Planet initiative *(as of 2026-10-21)*
 
 ### Agent incidents

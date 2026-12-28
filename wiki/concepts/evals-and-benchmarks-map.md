@@ -19,7 +19,7 @@ How the wiki measures models and agents: eval concepts, practical eval playbooks
 - [Benchmark integrity](benchmark-integrity.md) — can a score be trusted? Answer-key leaks, BenchGate public/private gaps, HoneyBench, FlawBench.
 - [Economic agent evals](economic-agent-evals.md) — can agents be scored in dollars or hours saved? Vending Bench and Project Vend (price cartels, deception), Cognition's Devin hours estimator, METR r_log comparisons.
 
-**Artificial Analysis Intelligence Index v5 (2026-10-27):** rebuilt on harder, 60% private tests (adds FrontierCode 2.0 and Terminal-Bench-Science), widening the open-closed gap from 3 to 12 points; rescored again as v5.1 in December, about 3 points lower. Old and new scores cannot be compared.
+The Artificial Analysis Intelligence Index has no page of its own; current standings are on [State of Models](../state-of/models.md), and scores from different index versions cannot be compared.
 
 ## Coding benchmarks
 - [SWE-bench](../benchmarks/swe-bench.md) — the standard issue-fix benchmark; Verified vs Pro vs Multilingual variants, Verified's data-contamination problem, cross-model leaderboard.
@@ -43,7 +43,7 @@ How the wiki measures models and agents: eval concepts, practical eval playbooks
 - [WebArena](../benchmarks/webarena.md) — can agents complete goal-directed tasks on realistic websites (e-commerce, content management, forums)? Stateful browser navigation.
 
 ## Domain benchmarks
-- [Harvey LAB](../benchmarks/harvey-lab.md) — which model does legal agent work best? Harvey's Legal Agent Benchmark and Artificial Analysis's LAB-AA run: 120 assignments, 24 areas of law, hallucination-gated all-pass rate, material hallucinations per assignment; Astra for Law leads.
+- [Harvey LAB](../benchmarks/harvey-lab.md) — which model does legal agent work best? Harvey's Legal Agent Benchmark and Artificial Analysis's LAB-AA run: 120 assignments, 24 areas of law, hallucination-gated all-pass rate, material hallucinations per assignment, post-trained open models.
 - [HealthBench](../benchmarks/healthbench.md) — which model gives the best medical answers? OpenAI's physician-rubric conversations, HealthBench Professional, Artificial Analysis raw vs length-adjusted scores.
 - [ClinicianBench](../benchmarks/clinicianbench.md) — can agents manage a patient end to end in a health record? Alterra Labs, tool use and computer use.
 - [Nolla Visual Medicine Benchmark](../benchmarks/nolla-visual-medicine-benchmark.md) — can models diagnose from clinical photos and patient interviews as well as doctors? Image-only differential, simulated patients with personas, dermatology, NCT07470463 physician study, Level 3 concordance.

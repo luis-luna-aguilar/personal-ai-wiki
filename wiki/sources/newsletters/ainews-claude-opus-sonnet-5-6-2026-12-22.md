@@ -23,6 +23,8 @@ Launch coverage with Artificial Analysis measurements.
 - [State of Video](../../state-of/video.md)
 - [Retrieval and document-parsing models](../../concepts/retrieval-and-document-models.md)
 - [Web search for agents](../../concepts/agent-web-search.md)
+- [GDPx](../../benchmarks/gdpx.md)
+- [GPT-6.2 Sol](../../models/gpt-6-2-sol.md)
 
 ## Key claims extracted
 

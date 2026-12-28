@@ -36,7 +36,7 @@ How attackers use AI, and the breaches and fraud that follow. This is distinct f
 
 ## Recent changes
 
-- [2026-12-19] New page (split from State of Cybersecurity, 2026-12-27), with Cloud One, SAP, deepfake fraud, spear phishing and Gemini chat titles.
+- [2026-12-27] Page created, split from State of Cybersecurity, with Cloud One, SAP, deepfake fraud, spear phishing and Gemini chat titles.
 
 ## Sources
 

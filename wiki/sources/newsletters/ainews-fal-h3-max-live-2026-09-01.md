@@ -26,6 +26,7 @@ AINews' AI Twitter recap for 8/29–8/31/2026. Lead story: Fal's faster-than-rea
 - [Agent safety and alignment research](../../trends/agent-safety-and-alignment-research.md) — Anthropic reward-hacking research, cyber-incident hardening, Transluce eval
 - [Agent evals](../../concepts/agent-evals.md) — Transluce multi-turn eval methodology
 - [State of Creative](../../state-of/creative.md) — Fal H3 Max Live entry under AI video generation
+- [State of Video](../../state-of/video.md)
 
 ## Key claims extracted
 

@@ -10,7 +10,7 @@ sources: [devin-auto-triage-2026-05, the-code-devin-security-2026-07-02, ainews-
 
 # Devin
 
-Cognition's autonomous coding agent, initially positioned as one of the first "fully autonomous software engineer" agents. Now expanding into persistent operational roles: [Devin Oncall](devin-oncall.md) (generally available October 2026) investigates and mitigates production alerts and incidents, succeeding Auto-Triage (May 2026), Cognition's first always-on deployment; [Devin Bots](devin-bots.md) (November 2026) run teams of Devins as persistent AI teammates. Cognition valued at $25B (May 2026).
+Cognition's autonomous coding agent, initially positioned as one of the first "fully autonomous software engineer" agents. Now expanding into persistent operational roles: [Devin Oncall](devin-oncall.md) (generally available October 2026) investigates and mitigates production alerts and incidents, succeeding Auto-Triage (May 2026), Cognition's first always-on deployment; [Devin Bots](devin-bots.md) (November 2026) run teams of Devins as persistent AI teammates. Cognition was valued at $78B in its December 2026 round.
 
 ## Current status (as of 2026-12-23)
 
@@ -18,13 +18,17 @@ Cognition's autonomous coding agent, initially positioned as one of the first "f
 
 - **Devin Bots (November 2026):** persistent AI teammates that split a goal across parallel Devin sessions until the PRs are mergeable; see [Devin Bots](devin-bots.md).
 
+### Mobile
+
+- **iPhone app (2026-12-22):** start sessions, get pinged when one needs you, review and merge the PR in the app, and talk in live Devin Voice sessions.
+
 ### Devin Oncall
 
 - **Devin Oncall (GA, October 2026):** investigates alerts and bug reports, diagnoses production incidents and mitigates them through Responders (successor to Auto-Triage) and Incidents, with a separate review agent; 100% end-to-end on SREGym-Lite. Details on its own page, [Devin Oncall](devin-oncall.md).
 
 ### Outcomes
 
-- **Devin Outcomes (2026-12-14):** give Devin a metric, a baseline and a budget and let it work toward the number over days. Cognition reports $7.8M a year in cloud savings and CI time cut from 13 minutes to 4 on its own uses (vendor figures).
+- **Devin Outcomes (2026-12-14):** give a [Devin Bot](devin-bots.md) an outcome to own, with a metric and a budget, and it works toward the number with Devin sessions. Cognition reports finding $7.8M a year in potential cloud savings and cutting its median CI build from 13 minutes to 4 (vendor figures on its own use).
 
 ### Security
 
@@ -35,12 +39,12 @@ Security Swarm, Code Scans and Devin Red Teaming are on [Devin security](devin-s
 - **Devin Fusion (Cloud since June; Desktop and CLI since 2026-09-11):** applies the [sidekick multi-model harness pattern](../workflows/multi-agent-coordination.md) — a frontier model and a cheaper model run as two persistent, separately-cached agents, with the frontier model planning and reviewing while the sidekick handles mechanical work. Running on Fable 5, Fusion can beat Opus 4.8 on cost per task not because Fable is cheaper per token, but because stronger delegation and judgment waste fewer actions: per an independent coding-agent index analysis relayed by AINews, in 81% of sampled Fable-led runs the lead model never makes a code edit itself.
 - **Fusion numbers (September–October 2026):** with SWE-2 as sidekick, Fusion cut cost 11–46% against the lead model alone across DeepSWE 1.1, Terminal-Bench 4.0, SWE-Atlas QnA, Vals Code Migration and FrontierCode 1.1 Extended, at near-equal scores (measured with Artificial Analysis and Vals AI). On Artificial Analysis's Coding Agent Index (chart updated 2026-10-19), Opus 5.5 led by Fusion with a GPT-6 Luna sidekick scores 68.1 at 31% lower cost than Claude Code on Opus 5.5; Cognition recommends that pairing. Cognition prices "per task, not per token": a sidekick 3.75x pricier per token cut the pair's cost per task 2% and raised the score (see [Cost-aware routing evidence](../training/cost-aware-routing-evidence.md)). Earlier, 88% of Cognition's own merged PRs ran entirely through the automated Fusion router.
 - **Session productivity estimator:** an automated system that reviews each completed Devin session, classifies whether it produced useful (typically merged) work, then estimates the equivalent human-engineering hours it saved; calibrated against 258 self-reported sessions from 126 users, reaching `r_log = 0.74` on held-out data, deliberately calibrated to underestimate rather than overestimate; now running in production with customers — Cognition frames this as the first automated system measuring AI engineering productivity in production
-- **SWE-2 (2026-09-10):** Cognition's current in-house coding model, post-trained from [Kimi K3](../history/models/kimi-k3.md) (2.8T) with RL scaled to multiple trillions of parameters; one RL run trains every reasoning-effort level, each with a cost penalty fitted to the base model's cost–performance curve. 50.0% on FrontierCode 1.1 Main (within a point of Fable 5.1 at 64% lower cost), 73.0% DeepSWE 1.1, 92.8% Terminal-Bench 2.1, 27.3% Terminal-Bench 4.0. At medium effort it takes 58% fewer turns and costs 81% less than SWE-1.7 while scoring higher. Available in Devin Desktop, CLI, Web and Fusion; Devin Voice runs on it with GPT-Live.
+- **SWE-2 (2026-09-10):** predecessor of SWE-2.1 (below), post-trained from [Kimi K3](../history/models/kimi-k3.md) (2.8T) with RL scaled to multiple trillions of parameters; one RL run trains every reasoning-effort level, each with a cost penalty fitted to the base model's cost–performance curve. 50.0% on FrontierCode 1.1 Main (within a point of Fable 5.1 at 64% lower cost), 73.0% DeepSWE 1.1, 92.8% Terminal-Bench 2.1, 27.3% Terminal-Bench 4.0. At medium effort it takes 58% fewer turns and costs 81% less than SWE-1.7 while scoring higher. Available in Devin Desktop, CLI, Web and Fusion; Devin Voice runs on it with GPT-Live.
 
-Since December 2026 much of Devin's work runs on [Gemini 4 Neon](../models/gemini-4-neon.md) instead of Opus, after Cognition's live test.
+Since 2026-12-17 Cognition routes many tasks that went to Opus 5.5 to [Gemini 4 Neon](../models/gemini-4-neon.md), after an A/B test on non-enterprise sessions (4.8% higher task completion, vendor figure).
 
 - **SWE-2 Flash (2026-11-04):** a smaller, cheaper coding model on Inkling-Small. Cognition says it is 3x faster than SWE-2 at a fifth of the cost; it scores 24.0 on FrontierCode 2.0. Weights are not public; it runs in Devin.
-- **SWE-2.1 (2026-11-24):** successor to SWE-2, again trained on Kimi K3: 41.3 on FrontierCode 2.0 (SWE-2: 24.1) and 50.0 on Terminal-Bench 4.1. A Cyber variant is offered in Devin Security and a Lightning variant runs on Cerebras.
+- **SWE-2.1 (2026-11-24):** successor to SWE-2, again trained on Kimi K3: 41.3 on FrontierCode 2.0 (SWE-2: 24.1) and 50.0 on Terminal-Bench 4.1. A Cyber variant is offered in Devin Security and a Lightning variant (10x speed) runs on Cerebras. Benchmark figures are Cognition's.
 - **Teams plan (2026-11-12):** Devin Desktop for every member, a Free mode on SWE-2 with 2 concurrent sessions per user, SSO, usage limits and a standard BAA.
 - **Outside case (2026-12-08):** OpenMBEE and NASA JPL built OpenSysML, a SysML v2 runtime, in 10 weeks; Devin authored 80.8% of 17,228 commits and the work exposed three bugs in the standards body's own implementation.
 
@@ -68,7 +72,6 @@ Since December 2026 much of Devin's work runs on [Gemini 4 Neon](../models/gemin
 ### Research swarms
 
 - **RSA-260 factorization (2026-09-09):** up to 18 parallel Devin Cloud sessions (233 in all, 14,450 ACUs) rebuilt the CADO-NFS factoring pipeline for GPUs over three weeks and factored RSA-260; Cognition credits sessions that persist, run sandboxed and can work autonomously for weeks. Results on [AI in mathematics](../trends/ai-in-mathematics.md); the human's share on [Multi-agent coordination: evidence](../workflows/multi-agent-coordination-evidence.md).
-- Devin launched on iOS with voice calls (2026-12-22): start sessions, get pinged when one needs you, review and merge the PR in the app, and talk in live Devin Voice sessions
 
 ## Why it matters
 
@@ -81,7 +84,7 @@ Cognition raised more than $3B at a $78B valuation led by Founders Fund; its run
 ## Recent changes
 
 - [2026-12-22] iOS app.
-- [2026-12-17] Much of Devin’s work moved from Opus to Gemini 4 Neon after a live test.
+- [2026-12-17] Many tasks previously routed to Opus 5.5 now go to Gemini 4 Neon.
 - [2026-12-14] Devin Outcomes added (metric, baseline, budget).
 - [2026-12-08] Added the OpenSysML case, SWE-2 Flash, SWE-2.1 figures and the Teams plan.
 - [2026-12-07] Split: security products moved to [Devin security](devin-security.md), which adds Devin Red Teaming.

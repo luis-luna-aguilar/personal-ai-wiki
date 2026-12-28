@@ -16,6 +16,7 @@ Cognition's launch thread for Code Scans, codebase-wide audits toward a stated g
 ## Influenced pages
 - [Devin](../../tools/devin.md) — Code Scans and cross-OS VM bullets
 - [State of Coding](../../state-of/coding.md) — refreshed Devin leader line
+- [Devin security](../../tools/devin-security.md)
 
 ## Key claims extracted
 - Code Scans (`/scan`) are codebase-wide audits for any goal. Devin investigates, reports findings and opens PRs.

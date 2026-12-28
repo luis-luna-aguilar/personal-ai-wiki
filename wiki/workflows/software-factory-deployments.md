@@ -19,7 +19,7 @@ What named companies report from running agent pipelines across the software lif
 - **Gumloop.** 571 merged agent PRs in six weeks, with 83% of closed ones needing no human code edits; merges without edits rose from 57% to 89% once 94 skills recorded team decisions.
 - **Snyk.** 56% of merged PRs were AI-signed by October; AI PRs failed dependency checks 2.7% of the time against 1.7% for human ones; CI volume rose 6x at a 94% pass rate and reverts fell from 1.5 to 0.4.
 - **ASP.NET Core (2026-11-01).** A one-day experiment with GitHub cloud agents and Opus 5.5 produced about 90 performance PRs for about $230 in tokens.
-- **Grok Bot team.** One engineer reports merging 11,000 agent PRs a month with a 0.5% revert rate (self-reported). Its practices: clean up the code agents copy, turn corrections into checks, give agents a way to run the product, and review evidence of behaviour.
+- **Grok Bot team.** Engineer Lauren Tan reports her team shipped 11,000 pull requests to production in a month (she sent 3,000 herself) at a revert rate of about 0.5% (self-reported). Its practices: clean up the code agents copy, turn corrections into checks, give agents a way to run the product, and review evidence of behaviour.
 - **Spawn.** A 10-person team reports shipping 70,000 PRs a month, with agents shipping to production without human approval (self-reported).
 - **Monaco (2026-07-09).** Built its own cloud agent workspaces on the open-source Coder while buying review tools (Devin, Hex). Its AI lead's rule of thumb: you buy to learn, and you build to keep.
 

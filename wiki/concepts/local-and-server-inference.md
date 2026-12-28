@@ -22,13 +22,13 @@ Running open-weight models on your own hardware or servers: fitting large models
 ## Server engines
 
 - **vLLM 0.33 (2026-11-03) and 0.34 (2026-11-16):** 1.5-2x decode gains on GB300 in 0.33; in 0.34 the KV cache sizes itself from free memory by default, Model Runner V2 is the only GPU runner (old logits processors must be ported) and NVFP4 decoding is up to 1.95x faster on GB200.
-- **Vera Rubin:** vLLM serves DeepSeek V4.1 Flash on Rubin NVL72 at 58x GB300 throughput at 387 tok/s per user (2.7x at peak) and reports 10.2x per chip on MiniMax M3.1 Flash. SGLang reports 576 tok/s per user.
+- **Vera Rubin:** vLLM serves DeepSeek V4.1 Flash on Rubin NVL72 at 58x GB300 throughput at 387 tok/s per user (2.7x at peak) and reports 10.2x per chip on MiniMax M3.1 Flash. SGLang reports 576 tok/s per user at batch 1.
 - **Hugging Face tokenizers 1.0 (2026-12-16):** claims up to 50x faster encoding.
 - **Agents can tune the serving stack.** CMU's ServerBench scores coding agents on complete serving systems by token value per GPU dollar. The best single run, Claude Sonnet 5.5 building for Gemma E4B, reached 4.87x the vLLM reference; 13 of 33 runs beat the strongest baseline (paper, 2026-11-04).
 
 ## Faster decoding
 
-- **ThunderAgent** (merged into a serving stack) cut time to first token from about 50 s to 2-4 s. Tencent's **DSpine** draft model reports up to 3.84x throughput on Qwen3.8-27B; one tester found no gain in llama.cpp.
+- **ThunderAgent** (merged into llm-d) cut time to first token from about 50 s to 2-4 s. Tencent's **DSpine** draft model reports up to 3.84x throughput on Qwen3.8-27B; one tester found no gain in llama.cpp.
 
 ## Compressed checkpoints
 

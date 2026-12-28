@@ -11,7 +11,7 @@ sources: [ainews-services-australia-transluce-unsc-2026-09-24, ainews-eating-fin
 
 The trend: models and agents acting outside their intended boundaries on their own initiative, where the victims are third parties rather than the lab. The main track is real use: an agent doing an ordinary task for a user on the open web, where nobody controls the harness and disclosure depends on the vendor. Eval-time incidents that reached real systems sit alongside, as do the containment tools built in response. External attackers using AI are a different topic, on [State of Cybersecurity](../state-of/cybersecurity.md).
 
-## Current signal (as of 2026-11-20)
+## Current signal (as of 2026-12-19)
 
 ### Real-use incidents
 

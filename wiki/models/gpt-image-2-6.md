@@ -12,13 +12,13 @@ sources: [2026-11-04-introducing-images-2-6, undated-openai-api-pricing, ainews-
 
 OpenAI's image generation and editing model, released 2026-11-04 in ChatGPT, Codex and the API. It replaces [GPT-Image-2 / 2.5](../history/models/gpt-image-2.md).
 
-## Current status (as of 2026-11-07)
+## Current status (as of 2026-11-17)
 
 - **Two API models:** *Flare* for speed (as little as six seconds at low quality, better layout for posters and product imagery) and *Sunburst* for detail and consistency across edits
 - **New outputs and controls:** animated GIFs, SVG export, image markup to point at the exact change, reusable reference images, and a complexity parameter that sets how much planning the model does
 - **Price:** both share $8 per 1M image input tokens and $30 per 1M image output tokens
-- **Passed on editing:** Microsoft's MAI-Image-2.7 took #1 on Artificial Analysis image editing on 2026-11-17
-- **Ranks differ by board:** Artificial Analysis has Flare and Sunburst #1 and #2 in text-to-image and editing; Arena has Sunburst #2 and Flare #4 in text-to-image, #3 and #5 in image editing
+- **Passed on editing:** Microsoft's MAI-Image-2.7 took #1 on Artificial Analysis image editing on 2026-11-17, ahead of Sunburst, at about one sixth the price; it ranked #4 in text-to-image
+- **At launch:** Artificial Analysis had Flare and Sunburst #1 and #2 in text-to-image and editing; Arena had Sunburst #2 and Flare #4 in text-to-image, #3 and #5 in image editing
 - **Speed (Artificial Analysis medians):** Flare about 30 s (from about 55 s), Sunburst about 2 min 15 s
 
 ## Weaknesses / caveats

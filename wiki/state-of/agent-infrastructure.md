@@ -30,7 +30,7 @@ Agent-compatible infrastructure tools and control planes for provisioning, diagn
 - [K8sGPT](../tools/k8sgpt.md) — Kubernetes diagnosis and triage surface that turns cluster problems into agent-usable plain-English context *(as of 2026-04-24)*
 - [Skyflo](../tools/skyflo.md) — approval-gated AI control layer for Kubernetes and CI/CD; strongest current example of explicit mutate-with-approval ops design *(as of 2026-04-24)*
 - [Checkly](../tools/checkly.md) — outside-in post-deploy verification via synthetic monitoring and Playwright-based checks *(as of 2026-04-24)*
-- [Devin](../tools/devin.md) — Cognition; [Devin Oncall](../tools/devin-oncall.md) (GA) investigates and mitigates production alerts and incidents with a review agent and per-org memory and skills; 100% end-to-end on SREGym-Lite *(as of 2026-10-19)*
+- [Devin](../tools/devin.md) — Cognition; [Devin Oncall](../tools/devin-oncall.md) (GA) investigates and mitigates production alerts and incidents with a review agent and per-org memory and skills; reported 100% end-to-end on SREGym-Lite *(as of 2026-10-19)*
 
 ### Agent sandbox / compute infrastructure
 

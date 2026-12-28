@@ -15,18 +15,15 @@ GitHub's coding assistant and agent product across editors, a desktop app, the C
 ## Current status (as of 2026-12-18)
 
 - **Copilot Fusion** (GitHub Universe, 2026-10-28) picks models from different labs per task. GitHub says Fusion Max scored within two points of Opus 5.5 Max on an earlier Artificial Analysis index at half the cost and 40% less time per task.
-- **Independent index:** Coding Agent Index v2.1 puts Fusion at 60 for $4.13 per task against $12.61 for Opus 5.5 in Claude Code; Perplexity's CLI ties at 60 for $10.92. Scores from earlier index versions are not comparable.
+- **Independent index:** Artificial Analysis's Coding Agent Index v2.1 (2026-12-04) puts Fusion at 60 for $4.13 per task against $12.61 for Opus 5.5 in Claude Code; Perplexity's CLI tied it at 60 for $10.92 (2026-12-17). Scores from earlier index versions are not comparable.
 - **Terminal-Bench 4.1:** 71.21% on the official leaderboard against 68.18% for Codex with GPT-6.3 Astra (as reported by The Batch).
 - Also at Universe: Copilot projects across repositories and a new code review tier.
+- **Models:** Gemini 4 Hydrogen has been generally available in Copilot since 2026-11-13, billed at provider list price; its successor Gemini Helium arrived on 2026-12-18.
 - **Noodles** (technical preview, waitlist, 2026-12-15): a shared space next to the code where people and agents record decisions (owner, deadline, reasoning) and prototypes; local agents connect through an MCP plugin.
 
 ## Weaknesses / caveats
 
 - The "40% faster" and cost claims are GitHub's own; the index comparison depends on Artificial Analysis's version and harness settings.
-
-## Models added
-
-Gemini 4 Hydrogen has been generally available in Copilot since 2026-11-13, billed at provider list price.
 
 ## Related
 

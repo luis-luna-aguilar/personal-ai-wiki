@@ -10,7 +10,7 @@ sources: [gemini-deep-research-max, ainews-2026-04-22]
 
 # Gemini Deep Research
 
-Google's deep research agent, available in two tiers: Deep Research (standard) and Deep Research Max. The Max tier is the most fully benchmarked publicly available deep research implementation as of April 2026. Runs on [Gemini](gemini.md) (Gemini 3.1 Pro on the Max tier).
+Google's deep research agent, available in two tiers: Deep Research (standard) and Deep Research Max. The Max tier is the most fully benchmarked publicly available deep research implementation as of April 2026. At that launch the Max tier ran on Gemini 3.1 Pro; see [Gemini](gemini.md) for Google's current models.
 
 ## Current status (as of 2026-04-22)
 
@@ -29,7 +29,7 @@ Google's deep research agent, available in two tiers: Deep Research (standard) a
 
 ## Why it matters
 
-Gemini Deep Research Max is currently the most benchmarked and feature-rich public deep research implementation. The MCP integration in particular extends the category from "public web research" to "internal knowledge research," which meaningfully broadens enterprise applicability.
+At its April 2026 launch, Gemini Deep Research Max was the most benchmarked and feature-rich public deep research implementation in this wiki. The MCP integration in particular extends the category from "public web research" to "internal knowledge research," which meaningfully broadens enterprise applicability.
 
 See [Deep Research (concept)](../concepts/deep-research.md) for the category concept and [OpenAI Deep Research](openai-deep-research.md) for OpenAI's implementation.
 

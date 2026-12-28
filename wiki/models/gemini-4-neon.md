@@ -10,23 +10,23 @@ sources: [google-introducing-gemini-4-neon, every-mini-vibe-check-gemini-4-neon-
 
 # Gemini 4 Neon
 
-Google DeepMind's midweight Gemini 4 model, launched 2026-11-18 and the newest of four Gemini 4 models shipped in about five weeks. Google places it between [Gemini 4 Carbon](gemini-4-carbon.md) (hardest, longest jobs) and Hydrogen (fast everyday work), as frontier-level reasoning at lower cost and higher speed. In Antigravity it can act as an orchestrator directing parallel Hydrogen subagents.
+Google DeepMind's midweight Gemini 4 model, launched 2026-11-18 and the newest of four Gemini 4 models shipped in about five weeks. Google placed it between [Gemini 4 Carbon](gemini-4-carbon.md) (hardest, longest jobs) and the fast tier (Hydrogen at launch, replaced by Gemini Helium on 2026-12-18; see [Gemini](../tools/gemini.md)), as frontier-level reasoning at lower cost and higher speed. In Antigravity it can act as an orchestrator directing parallel subagents on the fast tier.
 
-## Current status (as of 2026-11-18)
+## Current status (as of 2026-12-17)
 
 - **Availability:** Gemini API (paid tier) in AI Studio and Android Studio, Gemini for business, Antigravity (paid Pro/Ultra), Gemini app (Pro/Ultra); a cyber variant is rolling out to Fairwind Program defenders
 - **Pricing:** $3 / $15 per 1M input/output tokens, cached input $0.15 (95% off); 1M-token context; four thinking levels, high by default
 - **Google's figures:** AA Intelligence Index v5.0 61 at xhigh (#3 overall); #2 Vals Index (70.9%), #1 Legal Research Bench and Tax Agent Bench; #2 Agent Arena (1336); Google reports #1 on the AA Coding Agent Index (58.6); Terminal-Bench 4.1 65.2%; FrontierCode 2.0 46.2% at high; SEC-bench Pro 90.5%
-- **Cost:** 32% lower cost per task than Carbon at high; Glean found it matched or beat Carbon at 3x the speed and 60% of the cost
+- **Cost:** 32% lower cost per task than Carbon at high; Glean, quoted in Google's launch post, found it matched or beat Carbon at 3x the speed and 60% of the cost
 - **OpenRouter uptake (2026-11-30):** usage grew 524% in a week to 3.15T tokens twelve days after launch, ranking #2 for software implementation. On Sunday 2026-11-29 OpenRouter users spent more on Google models than on Anthropic's for the first time in 2026 (one day only).
 - **Speed and pitch:** about 110 output tokens per second; Google says it nearly matches Claude Opus 5.5 on two coding benchmarks for 25% less.
 
 ## Reception
 
-Every's Mini-Vibe Check: with a person steering, Neon shows more taste than any earlier Gemini, made the best Gemini slide deck Every has seen, and is now paired with Opus 5.5 for coding at the keyboard by one Every engineer. Every would pick Neon for work it can steer, Hydrogen for cheaper runs and Carbon for longer builds.
+Every's Mini-Vibe Check: with a person steering, Neon shows more taste than any earlier Gemini, made the best Gemini slide deck Every has seen, and is now paired with Opus 5.5 for coding at the keyboard by one Every engineer. At launch Every would pick Neon for work it can steer, Hydrogen (since replaced) for cheaper runs and Carbon for longer builds.
 
 - **Cognition moved much of Devin's work from Opus to Neon (2026-12-17)** after a randomized test on non-enterprise sessions: completion +4.8%, sessions with a merged PR +4.4%, scope-overreach complaints −22.1%, equal merge rate of opened PRs. Opus ran local tests 28% more often and leads on frontend (vendor measurement, largely LLM-judged).
-- A Vector Lab review puts Neon at Opus 5.5's level with the best writing style of any model and far fewer hallucinations than earlier Gemini models, though locked to the Antigravity harness. Artificial Analysis: $6.44 per task at xhigh.
+- A Vector Lab review puts Neon at Opus 5.5's level with the best writing style of any model and far fewer hallucinations than earlier Gemini models. It faulted Neon for being locked to the Antigravity harness (2026-11-21); Google has since allowed other harnesses to call Antigravity and is piloting Gemini 4 in outside coding agents for AI Ultra accounts (2026-12-09). Artificial Analysis: $6.44 per task at xhigh.
 - Every's testers (2026-11-24) also rate it for systems diagrams and for checking AI video edits, since it can watch video; they advise high effort and checking every fact and quote.
 
 ## Weaknesses / caveats

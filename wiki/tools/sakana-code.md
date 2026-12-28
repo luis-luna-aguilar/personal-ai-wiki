@@ -14,6 +14,7 @@ Sakana AI's open-source (Apache 2.0) coding agent, released with a model router 
 
 ## Current status (as of 2026-12-23)
 
+- Available as a macOS desktop app and a macOS/Linux CLI, with the Fugu Max v2 router as default; the router is also sold through Sakana's API at $1.0 input / $4.5 output / $0.1 cached per 1M tokens. The core engine and CLI are on GitHub.
 - Sakana reports its Fugu Max v2 router at 85% on DeepSWE for $0.56 against 79.6% for Gemini 4 Carbon at $6.15, and 72.2% on Terminal-Bench 4.0 at $1.53.
 
 ## Weaknesses / caveats

@@ -3,7 +3,7 @@ title: 'Restrictions on open-weight models'
 type: trend
 domains: [models]
 tags: [open-weights]
-as_of: 2026-12-12
+as_of: 2026-12-22
 sources: [h-r-11301-the-trace-act-bill-text-2026-12-09, open-letter-defending-open-models-2026-12-12, safe-ai-act-discussion-draft-2026-12-01, house-china-committee-and-homeland-security-report-on-prc-models-2026-11-20, bloomberg-deepseek-may-stop-open-sourcing-all-models-2026-12-03, teortaxestex-on-the-deepseek-ai-systemic-risk-management-policy-2026-12-03, latent-p-ainews-template-substack-style-c0d3c3f9f64c1b07-2026-12-12, 2026-12-17-latent-ainews-gemini-titanium-frontier-blue-red-team-cybersecurity, 2026-11-03-github-p-e-w-heretic, latent-rk-weights-weight-space-programming-cuts-autoresearch-2026-11-03]
 ---
 

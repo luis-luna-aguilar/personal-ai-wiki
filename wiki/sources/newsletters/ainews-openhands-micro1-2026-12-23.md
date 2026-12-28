@@ -29,6 +29,8 @@ Daily recap; used for the security-model and open-weight items.
 - [State of Finance](../../state-of/finance.md)
 - [Devin](../../tools/devin.md)
 - [Perplexity Computer](../../tools/perplexity-computer.md)
+- [GDPx](../../benchmarks/gdpx.md)
+- [Kimi K3.1 Pro and K3.2 Flash](../../models/kimi-k3-1-pro.md)
 
 ## Key claims extracted
 

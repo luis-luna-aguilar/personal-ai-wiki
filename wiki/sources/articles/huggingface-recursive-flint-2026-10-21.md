@@ -17,6 +17,7 @@ Recursive's Hugging Face model card for Flint, its open-weight MoE for coding ag
 
 - [Recursive Flint](../../models/recursive-flint.md) — new page
 - [State of Open-weight and Local Models](../../state-of/open-models.md) — added to Coding models
+- [SWE-bench](../../benchmarks/swe-bench.md)
 
 ## Key claims extracted
 

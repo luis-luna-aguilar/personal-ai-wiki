@@ -28,7 +28,7 @@ Cohere's first fully open model release: Command A+ ships under an Apache 2.0 li
 
 ## Weaknesses / caveats
 
-- Intelligence Index of 37 trails the strongest open-weight coding/agent models tracked in [State of Models](../state-of/models.md) (for example DeepSeek V4)
+- Intelligence Index of 37 (at launch, May 2026) trailed the strongest open-weight coding/agent models of the time (for example DeepSeek V4); index versions have changed since, see [State of Open-weight and Local Models](../state-of/open-models.md)
 - Weaker coding and scientific reasoning than top peers per Artificial Analysis (via AINews)
 - Architecture details (parallel transformer blocks, LayerNorm, 32-layer depth) come from community analysis, not Cohere's own announcement
 

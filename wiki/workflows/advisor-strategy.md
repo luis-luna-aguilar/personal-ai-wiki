@@ -16,6 +16,8 @@ Inverts the common sub-agent pattern where a large orchestrator decomposes work 
 
 ## Current status (as of 2026-06-29)
 
+As of June 2026; the model names below are from that launch period and newer Claude models have replaced them.
+
 Shipped by Anthropic as `advisor_20260301`, a server-side tool on the Claude API — the first time a major lab has made escalation-on-demand a first-class API primitive rather than a pattern callers must build themselves. Declared in the `tools` array of a Messages request; handoff happens inside a single `/v1/messages` call with no extra round-trips. Executor and advisor tokens are billed at their respective rates and reported separately in `usage`. `max_uses` caps advisor calls per request. Works alongside other server-side tools (web search, code execution) in the same loop.
 
 ## Reported results (Anthropic internal evals)

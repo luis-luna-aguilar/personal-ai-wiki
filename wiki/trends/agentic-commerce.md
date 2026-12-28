@@ -11,7 +11,7 @@ sources: [stripe-agentic-commerce-holiday-2026-11-20, stripe-agent-native-commer
 
 Personal AI agents acting as buyers: they compare options, check out and pay on a person's behalf, so stores increasingly sell to software as well as to people. Andreessen Horowitz calls this the "B2A" (business-to-agent) economy. It is the step after [LLMs as commercial discovery channel](llm-as-discovery-channel.md), where a model recommends and a person still buys. The fraud side of the same shift (stolen compute, free-trial farming) stays on [State of Finance](../state-of/finance.md).
 
-## Current status (as of 2026-11-20)
+## Current status (as of 2026-12-10)
 
 - **Spend is ramping.** Stripe's Link Agent Wallet, which pays for personal agents including [Meta Muse](../tools/meta-muse.md), Instinct and Grok, saw daily spend rise ~80x from early September to mid-November and double in the last month. Travel takes >40% of volume and retail ~1/3, and over half of first-time agent buyers buy again.
 - **Traffic is ramping.** Agent browser traffic grew 8x from August to October (Human Security via a16z), with Muse driving 60% of it and OpenAI products 30%. Shopify reported AI-driven traffic to its stores up 8x and orders from AI-powered searches up nearly 13x year on year in Q1 2026.
@@ -33,7 +33,7 @@ Payment, fraud and identity systems were built for human buyers. a16z reports st
 
 - Whether pre-approved, limit-bound purchases replace per-purchase approval
 - Whether stores split into those that block agents and those that write for them
-- Stripe's promised Black Friday and Cyber Monday update
+- Stripe's promised Black Friday and Cyber Monday update (not seen in sources yet)
 
 ## Friction from banks and platforms (as of 2026-12-10)
 

@@ -3,15 +3,21 @@ title: Artificial Analysis Coding Agent Index
 type: benchmark
 domains: [coding, agents]
 tags: [agentic]
-as_of: 2026-11-14
-sources: [2026-10-23-artificialanlys-2113424551396934134, 2026-11-14-artificialanlys-2121393821955334328]
+as_of: 2026-12-18
+sources: [2026-10-23-artificialanlys-2113424551396934134, 2026-11-14-artificialanlys-2121393821955334328, artificialanlys-2131058213025894543-2026-12-10, artificialanlys-2133622264377847972-2026-12-17, perplexity_ai-2133618005741645871-2026-12-17, batch-384-2026-12-18]
 ---
 
 # Artificial Analysis Coding Agent Index
 
 An index from Artificial Analysis that scores a model together with its coding harness across software engineering, terminal use and repository Q&A, weighted equally. The index is versioned, and scores from different versions are not comparable.
 
-## Leaders (v2.1, as of 2026-11-14)
+## Leaders (v2.1, as of 2026-12-18)
+
+- [GitHub Copilot](../tools/github-copilot.md) Copilot Fusion: 60, at $4.13 per task against $12.61 for Claude Opus 5.5 in Claude Code.
+- Perplexity's CLI (Gemini 4 Carbon checked by an Opus 5.5 critic): 60, at $10.92.
+- [MAI Code 2.1](../models/mai-code-2.md): 53, level with GPT-6.2 Astra at max, at $0.52 per task against $5.12 (promotional price, 2026-12-10).
+
+### At the v2.1 launch (2026-11-14)
 
 | Configuration | Score |
 | --- | --- |
@@ -31,6 +37,7 @@ Cost per task varied about 30x among configurations scoring 48 or more.
 
 ## Recent changes
 
+- [2026-12-18] Copilot Fusion and Perplexity's CLI lead at 60.
 - [2026-11-14] v2.1: Fable 5.2 and Opus 5.5 share the lead at 58.
 - [2026-10-23] v2.0: Opus 5.5 led at 61.7.
 
@@ -43,3 +50,7 @@ Cost per task varied about 30x among configurations scoring 48 or more.
 
 - [Artificial Analysis: Coding Agent Index v2.0](../sources/tweets/2026-10-23-artificialanlys-2113424551396934134.md)
 - [Artificial Analysis: Coding Agent Index v2.1](../sources/tweets/2026-11-14-artificialanlys-2121393821955334328.md)
+- [Artificial Analysis on X — MAI Code 2.1](../sources/tweets/artificialanlys-2131058213025894543-2026-12-10.md)
+- [Artificial Analysis on X — Copilot Fusion and Perplexity](../sources/tweets/artificialanlys-2133622264377847972-2026-12-17.md)
+- [Perplexity on X — CLI on the Coding Agent Index](../sources/tweets/perplexity_ai-2133618005741645871-2026-12-17.md)
+- [The Batch issue 384](../sources/newsletters/batch-384-2026-12-18.md)

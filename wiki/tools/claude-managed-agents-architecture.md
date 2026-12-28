@@ -54,7 +54,7 @@ The harness, sandboxes, credentials and session history all run in the customer'
 ### Agent identity and long tool calls
 
 - **Per-agent credentials:** the Workload Authorization Grant is in private beta here, hosted and self-hosted ([Zero Trust for AI agents](../training/zero-trust-for-ai-agents.md)).
-- **Async tools (2026-12-09):** in the Messages API and Managed Agents, Claude keeps working while a slow tool is still running.
+- **Async tools (2026-12-09):** Claude keeps working while a slow tool is still running; generally available in the Messages API, public beta in Managed Agents.
 
 ## Reported operational gains
 

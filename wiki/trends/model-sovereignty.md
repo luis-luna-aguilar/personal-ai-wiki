@@ -11,7 +11,7 @@ sources: [fable-ban-june-2026, ainews-not-much-happened-2026-07-02, moonshot-kim
 
 The trend: **model sovereignty** is the principle that teams should not be architecturally dependent on any single frontier model. The Fable 5 export-control ban (June 2026) turned it from an architectural preference into a risk-management requirement, and by July 2026 the same pressure was running in reverse, as governments weighed restricting open-weight models themselves. It is a driver of [Open-weight momentum broadens](open-weight-momentum-broadens.md).
 
-## Current signal (as of 2026-09-10)
+## Current signal (as of 2026-11-20)
 
 ### The Fable ban makes model neutrality a requirement
 

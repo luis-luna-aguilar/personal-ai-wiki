@@ -16,6 +16,7 @@ Podcast episode with full transcript. Dyna Robotics co-founder and chief scienti
 ## Influenced pages
 - [Dyna Robotics](../../robotics/dyna-robotics.md) — new page
 - [Physical AI deployment curve](../../trends/physical-ai-deployment.md) — Dyna status bullet and Recent-changes entry
+- [Robot foundation models](../../trends/robot-foundation-models.md)
 
 ## Key claims extracted
 - Dyna-2 is pre-trained on 1M+ hours of mostly egocentric human video; Dyna claims human-to-robot scaling laws across four orders of magnitude.

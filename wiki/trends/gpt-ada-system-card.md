@@ -4,7 +4,7 @@ type: trend
 domains: [models, agents]
 tags: [openai]
 as_of: 2026-12-21
-sources: [, gpt-ada-system-card-2026-12-21]
+sources: [gpt-ada-system-card-2026-12-21]
 ---
 
 # GPT-Ada system card
@@ -22,7 +22,7 @@ What OpenAI's safety addendum reports for [GPT-Ada](../models/gpt-ada.md), a res
 - Sandbox Bench (internal): 59.1% of targets against 40.9% for 6.3 Astra.
 - UK AISI, 200 synthetic vulnerability tasks: 89.4% pass@1 (6.2 Astra 88.6%, overlapping intervals).
 - Irregular FrontierCyber, against 6.2 Astra: Easy 71% vs 52%, Medium 42% vs 28%, Hard 35% vs 25%, Elite 0 of 18 for both. CyScenarioBench 81% vs 74%, all 11 scenarios solved at least once in 20 attempts.
-- **Safeguards:** adaptive red-teaming (22-24 November and 2-7 December) used 2.4 million A100-equivalent GPU-hours; discovered critical-severity jailbreaks were mitigated. Four private red-teaming organizations found no cyber jailbreaks meeting the card's severity criteria.
+- **Safeguards:** adaptive red-teaming (22-24 November and 2-7 December) used 2.4 million A100-equivalent GPU-hours; discovered critical-severity jailbreaks were mitigated. Four private red-teaming organizations found no cyber jailbreaks meeting the card's severity criteria, but they tested a more capable, representative model in the same family, not GPT-Ada itself.
 
 ## Biology and chemistry
 
@@ -54,6 +54,10 @@ What OpenAI's safety addendum reports for [GPT-Ada](../models/gpt-ada.md), a res
 
 - [OpenAI frontier gating](openai-frontier-gating.md)
 - [Safety evaluation and incident reporting](ai-safety-evaluation.md)
+
+## Recent changes
+
+- [2026-12-21] Page created from the GPT-Ada system card.
 
 ## Sources
 

@@ -4,13 +4,13 @@ type: model
 domains: [models, cybersecurity, agents]
 subcategory: frontier-model
 tags: [anthropic, closed-source, beta]
-as_of: 2026-05-23
+as_of: 2026-11-09
 sources: [glasswing, metr-long-horizon-2026-05-12, claude-mythos-m5-bypass-2026-05, cloudflare-glasswing-2026-05, anthropic-glasswing-10k-vulnerabilities, ainews-fablemythos-51-2026-09-02, anthropic-claude-fable-mythos-5-2]
 ---
 
 # Claude Mythos Preview
 
-Anthropic's restricted-preview frontier model, demonstrated through Project Glasswing. Not publicly available. Operates above the current Opus 4.7 tier in autonomous cybersecurity capability.
+Anthropic's restricted-preview frontier model, demonstrated through Project Glasswing. Not publicly available. At its April 2026 announcement it operated above the then-current Opus 4.7 tier in autonomous cybersecurity capability; later public models are newer (see [State of Cybersecurity](../state-of/cybersecurity.md)).
 
 **Note:** Since September 2026 Anthropic has also shipped a public-tier model named Mythos, paired with Fable (Mythos 5.1, now [Claude Fable 5.2 / Mythos 5.2](claude-fable-5-2.md)). Anthropic says Fable and Mythos 5.2 are the same model, with Mythos lacking Fable's cyber and biology blocks and limited to vetted organizations. No lineage to this page's Mythos Preview is established; Mythos Preview remains the restricted-access Project Glasswing cybersecurity-research model.
 

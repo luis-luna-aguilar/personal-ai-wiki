@@ -22,19 +22,17 @@ AI products specialized for financial analysis, modeling, and document-heavy fin
 - [Hebbia](../tools/hebbia.md) — document-heavy knowledge-work platform with especially strong practical relevance in finance analysis and modeling workflows *(as of 2026-04-22)*
 - **Anthropic finance agent templates** — secondary newsletter coverage describes templates for pitch generation, valuation review, KYC, and month-end close with market-data integrations; pending primary Anthropic verification *(as of 2026-05-06)*
 - **Bridgewater / Thinking Machines expert-judgment model** — expert-labeled financial information-filtering tasks fine-tuned on Qwen3-235B; trained model reached 84.7% average accuracy and 13.8x lower inference cost per task than frontier baselines in the public Thinking Machines report *(as of 2026-07-02)*
-- **ChatGPT for Financial Services** — OpenAI; ChatGPT Work edition for banking and equity research: OpenAI-hosted data (Daloopa, PitchBook, LSEG News, Crunchbase) with figure-level citations, tuned finance connectors, firm templates, information-barrier workspaces; OpenAI's Joseph Kim predicts agent-run idea generation and trading in 2027 *(as of 2026-10-14)*
+- **ChatGPT for Financial Services** — OpenAI; ChatGPT Work edition for banking and equity research with hosted premium data, figure-level citations and information barriers; moved to GPT-6.3 Astra with a financial search index in December *(as of 2026-12-22)*
 - **ChatGPT for Accounting** — OpenAI; an Accounting plugin for the ChatGPT desktop app adds guidance for invoice processing, reconciliation and reporting across connected apps (QuickBooks, Xero, BILL, FreshBooks, NetSuite and others), with computer use for apps without a plugin and monthly checks saved as reusable skills; entries are drafted for human approval *(as of 2026-11-23)*
 - **Claude for Financial Advisors** — Anthropic; announced September 2026; advisors connect their own systems to Claude plus a set of workflow skills; Anthropic pairs it with an identity, approval, and regression "trust layer" for financial agents *(as of 2026-10-14)*
-- **ChatGPT for Financial Services** — OpenAI; moved to GPT-6.3 Astra with a financial search index and new datasets *(as of 2026-12-22)*
 
 ### Personal finance AI
 
 Consumer-facing AI tools that connect to financial accounts and assist with budgeting, tracking, and everyday money workflows.
 
-- **ChatGPT @Finances** — OpenAI; activated with `@Finances` in any ChatGPT conversation; connects to 12,000+ financial providers; gives personalized money advice grounded in real income and spending data; GPT-5.5 Thinking 79/100 on complex finance tasks; US Pro preview only *(as of 2026-05-18)*
+- **Finances in ChatGPT** — OpenAI; `@Finances` connects 12,000+ providers for advice grounded in real income and spending; launched in May as a US Pro preview, now for US Free, Go, Plus and Pro users, also in the desktop app *(as of 2026-11-11)*
 - [Perplexity Computer](../tools/perplexity-computer.md) — connects to 12,000+ financial institutions via Plaid, letting users build custom budgeting/tracking tools inside an AI chat interface; also reportedly moving toward a professional-finance positioning combining licensed finance data with packaged workflows (newsletter coverage, pending primary verification) *(as of 2026-05-06)*
 - **Personal Finance in Claude** — Anthropic; US Pro, Max and Ultra, beta; read-only bank and card connections *(as of 2026-12-03)*
-- **Finances in ChatGPT** — now in the desktop app too, for Free, Go, Plus and Pro users in the US *(as of 2026-11-11)*
 
 ### Document intelligence
 

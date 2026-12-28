@@ -9,9 +9,15 @@ sources: [ainews-memory-prices-openai-pause-2026-08-19, ainews-death-of-params-g
 
 # Open-weight momentum broadens
 
-The trend: open-weight momentum has broadened well past its original coding-model story. What started in early April 2026 with Gemma 4's multimodal signal and Holo3's computer-use claims has, by July, become a story about a structural split (Sarah Guo's Agent Labs vs. Model Labs framing), a new first-party US entrant (NVIDIA's Nemotron 3 Ultra), a previously-closed lab going fully open (Cohere), and open weights becoming explicit risk-management infrastructure after the Fable 5 export-control ban.
+The trend: open-weight momentum has broadened well past its original coding-model story. What started in early April 2026 with Gemma 4's multimodal signal and Holo3's computer-use claims had, by July, become a story about a structural split (Sarah Guo's Agent Labs vs. Model Labs framing), a new first-party US entrant (NVIDIA's Nemotron 3 Ultra), a previously-closed lab going fully open (Cohere), and open weights becoming explicit risk-management infrastructure after the Fable 5 export-control ban.
 
 ## Current signal
+
+### Late 2026
+
+- **November–December 2026:** [Kimi K3.1 Pro](../models/kimi-k3-1-pro.md), [Amazon Ergo](../models/amazon-ergo.md) (Amazon's first open weights) and [Tencent Hy4](../models/tencent-hy4.md) shipped. Artificial Analysis puts the US open-weight lag at about six months and China's at about four.
+- The newest flagships often launch without weights, which follow later under tighter licences (newsletter report, 2026-12-12); see [Restrictions on open-weight models](open-weight-restrictions.md).
+- **Cyber:** the UK AI Security Institute found the open-weight Kimi K3.1 Pro comparable to the restricted Claude Mythos 5 on new ranges (2026-12-08; [detail](ai-cyber-capabilities.md)).
 
 ### Structural framing
 
@@ -31,18 +37,16 @@ The trend: open-weight momentum has broadened well past its original coding-mode
 - **Qwen 3.8 Max (August 2026)** shipped in full with strong third-party benchmarks, but its license reportedly restricts use/download in the US, EU, UK, and Korea — echoing a similar MiniMax H3 complaint and sharpening the "how open is open-weight" question raised by the [model sovereignty](model-sovereignty.md) framing. See [Qwen 3.8](../models/qwen-3-8.md).
 - **Meta returned to open weights (August 2026)** with Muse Glimmer, a 30B dense multimodal agent model under Apache 2.0 pitched on local-agent deployability rather than frontier capability, after Muse Spark 1.1 had pivoted to a closed API in July.
 - **Qwen3.8-27B's "DeepSeek moment" (August 2026)** became the community reference point for local/open-model catch-up (first local model at DeepSeek V4-Pro/GPT-5.6-Luna-Max tier on the AA Intelligence Index), offset by a reported factual-recall regression — see [Qwen 3.8 27B](../models/qwen-3-8-27b.md).
-- **Tencent Hy4-preview and Qwen3.8-Flash/-Flash-Next (August–September 2026)** extended the wave further: Hy4-preview posted a large Code Arena jump and reportedly leads SWE-bench Pro; Qwen3.8-Flash-Next's 51B-parameter SSD-served n-gram lookup table let a 180B model fit a 128GB unified-memory box. Agent Arena's first head-to-head placed GLM-5.3-Flash and Qwen3.8-Flash-Next at #4 and #7 among open models respectively, while a refreshed Qwen3.8-Max-0902 debuted #1 on Code Arena: WebDev.
+- **Tencent Hy4-preview and Qwen3.8-Flash/-Flash-Next (August–September 2026)** extended the wave further: Hy4-preview posted a large Code Arena jump and was reported then to lead SWE-bench Pro; Qwen3.8-Flash-Next's 51B-parameter SSD-served n-gram lookup table let a 180B model fit a 128GB unified-memory box. Agent Arena's first head-to-head placed GLM-5.3-Flash and Qwen3.8-Flash-Next at #4 and #7 among open models respectively, while a refreshed Qwen3.8-Max-0902 debuted #1 on Code Arena: WebDev.
 - **China's price/capability gap kept narrowing** through the period (DeepSeek's permanent V4-Pro discount, positive third-party Qwen reviews), though a single-tweet ALE-Bench claim of several Chinese models beating Western releases remains unverified.
-- **The US open-weight push (October 2026)** brought two large US releases in one week: Meta's [Muse Spark Open](../models/muse-spark.md) (816B/42B, custom license, AA Intelligence Index 39, top US open model) and Reflection's [Beam](../models/reflection-beam.md) (501B/23B, Apache 2.0, AA 30, shipped with its training harness). Both still trail GLM-5.3 (45) and Kimi K3 (44). Mistral previewed [Mistral Large 4](../history/models/mistral-large-4.md) (1T/49B, trained in Europe, AA 38, weights promised end of October), and smaller releases included Aleph Alpha Kolibri (German/English), Ling 3.1 Flash (AA 41), StepFun Step 5 Preview (600B/27B, non-commercial license) and Google's multimodal EmbeddingGemma 2.
+- **The US open-weight push (October 2026)** brought two large US releases in one week: Meta's [Muse Spark Open](../models/muse-spark.md) (816B/42B, custom license, AA Intelligence Index 39, top US open model) and Reflection's [Beam](../models/reflection-beam.md) (501B/23B, Apache 2.0, AA 30, shipped with its training harness). At the time both trailed GLM-5.3 (45) and Kimi K3 (44). Mistral previewed [Mistral Large 4](../history/models/mistral-large-4.md) (1T/49B, trained in Europe, AA 38, weights then promised for the end of October), and smaller releases included Aleph Alpha Kolibri (German/English), Ling 3.1 Flash (AA 41), StepFun Step 5 Preview (600B/27B, non-commercial license) and Google's multimodal EmbeddingGemma 2.
 - **Xiaomi MiMo-V2.6-Pro (September 2026)** brought a lab outside China's usual leading group into the top tier: a 1T/42B-active omnimodal model under MIT, Artificial Analysis Intelligence Index 46 at about $0.13 per task. It shipped with its RL environments and training code, and commentators argued open RL environments may now matter as much as open pretraining data did. See [Xiaomi MiMo-V2.6](../models/mimo-v2-6.md).
 - **Unsloth Desktop (August 2026)** — an open-source local-AI app spanning training, inference, tool calling, and RAG — is a concrete instance of local AI becoming a full infrastructure stack rather than a single checkpoint.
-- **November–December 2026:** [Kimi K3.1 Pro](../models/kimi-k3-1-pro.md), [Amazon Ergo](../models/amazon-ergo.md) (Amazon's first open weights) and [Tencent Hy4](../models/tencent-hy4.md) shipped. Artificial Analysis puts the US open-weight lag at about six months and China's at about four.
 
 ### How far laptop models trail
 
 Epoch AI measures open-weight models small enough for a 48GB MacBook Pro matching frontier capability about 11 months later (11.2 months on average since January 2024). Hugging Face also launched a local-model leaderboard comparing quantized models by memory need.
 
-- **Cyber:** the UK AI Security Institute found the open-weight Kimi K3.1 Pro comparable to the restricted Claude Mythos 5 on new ranges (2026-12-08; [detail](ai-cyber-capabilities.md)).
 
 ## Why it matters
 

@@ -44,8 +44,8 @@ Streaming AI systems that process live speech, audio, and sometimes screen/video
 
 AI products centered on expressive text-to-speech, speech-to-speech conversation, or voice cloning as a primary interface or output surface.
 
-- **HeyGen Voice** — HeyGen; tops Artificial Analysis's Controlled Voice TTS arena (Elo 1,201); $30 per 1M characters *(as of 2026-10-10)*
-- [Eleven v4](../tools/eleven-v4.md) — ElevenLabs; successor to Eleven v3: expressive, directed TTS in 90+ languages with inline audio tags and Professional Voice Clones; Eleven v4 Turbo (~150 ms median time to first speech) serves real-time agents and tops AA's Provider Voice TTS arena at half v4's price *(as of 2026-10-26)*
+- **HeyGen Voice** — HeyGen; topped Artificial Analysis's Controlled Voice TTS arena in early October (Elo 1,201); $30 per 1M characters *(as of 2026-10-10)*
+- [Eleven v4](../tools/eleven-v4.md) — ElevenLabs; successor to Eleven v3: expressive, directed TTS in 90+ languages with inline audio tags and Professional Voice Clones; Eleven v4 Turbo (~150 ms median time to first speech) serves real-time agents and topped AA's Provider Voice TTS arena at launch at half v4's price *(as of 2026-10-26)*
 - [MAI-Voice-2.1 / MAI-Voice-2.1-Flash](../models/mai-transcribe-voice.md) — Microsoft AI; 23 languages, one cloned voice keeps a native accent across all of them; Flash: 150ms end-to-end, $15 per 1M characters *(as of 2026-10-01)*
 - **Fish Audio Drama 3** — open-weight controllable TTS (35B MoE, 3B active, 83 languages, community license); word-level delivery and mid-sentence tone control; leads AA pronunciation robustness (93.2%) and is #1 open-weight, but 10th/14th overall on quality *(as of 2026-10-14)*
 - **Voxtral Mini TTS 3** — Mistral; context-aware emotion and pacing in 35+ languages, Pro Voice cloning from 30 minutes of audio; top 12 in both AA voice arenas at $13 per 1M characters (112 characters/s); EU-hosted API or self-deployed *(as of 2026-10-22)*
@@ -56,7 +56,7 @@ AI products centered on expressive text-to-speech, speech-to-speech conversation
 - **Ming-3.0-tts-0.5B**: dense 0.5B multilingual TTS with zero-shot cloning, MIT licence *(as of 2026-11-19)*
 - **AssemblyAI-TTS-1**: voice-agent TTS, $15 per 1M characters, streaming in 90 ms *(as of 2026-10-28)*
 - **Bland Oatmeal-1**: plays simulated callers, including interruptions, to test voice agents *(as of 2026-12-01)*
-- **Qwen audio TTS-Plus**: #1 in both Artificial Analysis speech arenas at $27.59 per 1M characters; Qwen also released Qwen-Audio-3.1-Live *(as of 2026-11-30)*
+- **Qwen audio TTS-Plus**: took #1 in both Artificial Analysis speech arenas at $27.59 per 1M characters; Qwen also released Qwen-Audio-3.1-Live *(as of 2026-11-30)*
 - **Voxtral Mini TTS 3.1**: Mistral's update, #3 on AA's Provider Voice arena at $13 per 1M characters, the cheapest of the top five *(as of 2026-12-21)*
 - **Seed TTS 3.0** (ByteDance): #3 in English and #1 in Mandarin, Portuguese, German and Arabic on AA Controlled Voice *(as of 2026-12-21)*
 - **ZONOS3-Small** (Zyphra): Apache 2.0 audio MoE, 61B / 3.9B active, for TTS, transcription and audio questions *(as of 2026-12-22)*

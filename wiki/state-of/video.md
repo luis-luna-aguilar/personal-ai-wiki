@@ -28,7 +28,7 @@ Treat any video ranking as a snapshot: the number one spot changed hands repeate
 - **Mischief 1** (TBC): image-to-video from 0.5 cents a second (company claim) *(as of 2026-10-30)*
 - [FLUX 3.1 Video](../tools/flux-3.md): Black Forest Labs; images, clips and audio in one request; #1 on Design Arena reference-to-video at launch *(as of 2026-12-09)*
 - **Gemini Omni 1.2 Flash**: Google; 3-15 s, edit by chat, $0.07/s at 720p, open to all developers *(as of 2026-11-05)*
-- [NVIDIA Cosmos 3 Super](../models/cosmos-3.md) — NVIDIA; #1 open-weight Image-to-Video; Mixture-of-Transformers architecture (autoregressive reasoner + diffusion generator); full weights released via Cosmos Coalition with Runway *(as of 2026-06-02)*
+- [NVIDIA Cosmos 3 Super](../models/cosmos-3.md) — NVIDIA; #1 open-weight Image-to-Video at its June launch; Mixture-of-Transformers architecture (autoregressive reasoner + diffusion generator); full weights released via Cosmos Coalition with Runway *(as of 2026-06-02)*
 - [Dream Machine](../tools/dream-machine.md) — Luma's broader generative-video and editing surface *(as of 2026-04-22)*
 - **Grok Imagine Agent** — xAI; early beta; first public video agent implementation: LLM plans and iterates using video generation as a tool, calling FFmpeg and editing tools for post-processing; long-form video as a sequence of planned, generated, and edited clips *(as of 2026-06-01)*
 - **OpenArt Director** — conversational "vibe directing" product for generating and editing clips up to five minutes with consistent characters, voiceover, music, and captions; current evidence is newsletter coverage pending primary-source fetch *(as of 2026-06-24)*

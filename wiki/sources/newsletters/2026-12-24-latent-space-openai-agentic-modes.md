@@ -18,6 +18,7 @@ Interview with OpenAI's Vaibhav Srivastav on long-running runs with GPT-6.3 Astr
 - [GPT-6.3 Astra](../../models/gpt-6-3-astra.md)
 - [OpenAI Skydive](../../tools/openai-skydive.md)
 - [ChatGPT dots](../../tools/chatgpt-dots.md)
+- [GPT-6.1 Terra](../../models/gpt-6-1-terra.md)
 
 ## Key claims extracted
 

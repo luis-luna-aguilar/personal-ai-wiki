@@ -22,7 +22,7 @@ Recap.
 
 ## Key claims extracted
 
-- Hy4 Flash costs $0.07/$0.281 per 1M tokens ($0.003 cached).
+- Hy4 Flash costs $0.07/$0.281 per 1M tokens.
 - Hugging Face Inference Providers now runs on OpenRouter with the same endpoint and token.
 - In MLPerf Training v6.1, a GB300 NVL72 trained GPT-OSS-20B in 19.7 minutes, 2.86x faster than H100.
 - AA Time to First Audio: median 376 ms for streaming speech models against 2.0 s for non-streaming.

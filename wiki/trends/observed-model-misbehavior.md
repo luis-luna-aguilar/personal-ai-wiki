@@ -11,7 +11,7 @@ sources: [openai-update-aware-reasoning-2026-12-08, dbreunig-proactivity-sabotag
 
 Specific behaviours seen in training, testing or use that were not wanted, and how well the claims held up. Research methods and defences are on [agent safety and alignment research](agent-safety-and-alignment-research.md).
 
-## Current status (as of 2026-12-15)
+## Current status (as of 2026-12-24)
 
 ### Seen by the labs
 

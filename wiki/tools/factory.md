@@ -15,7 +15,7 @@ A coding-agent company whose agent runs as a desktop app, CLI and SDK.
 ## Current status (as of 2026-12-21)
 
 - **Free for individuals who bring their own inference** (2026-12-09): sign in with ChatGPT, GitHub Copilot, OpenRouter or Vercel AI Gateway, or connect your own API keys or endpoint.
-- **Paid plans** start at $20 a month with full model access; a $100 tier gives about 5x the usage.
+- **Paid plans** start at $20 a month with full model access; $100 and $200 tiers give about 5x and 10x the usage.
 - Acquired AutoComputer (2026-12-21), a post-training infrastructure company, to help enterprises run and improve their own models
 
 ## Recent changes

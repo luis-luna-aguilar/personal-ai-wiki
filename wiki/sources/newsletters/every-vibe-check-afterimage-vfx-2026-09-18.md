@@ -16,6 +16,7 @@ Cyrus Duff and Josh Lee of creative studio Afterimage tested GPT-6 Astra (since 
 ## Influenced pages
 - [Agent-scripted VFX](../../use-cases/agent-scripted-vfx.md) — new use-case page
 - [State of Creative](../../state-of/creative.md) — agent-scripted VFX line and Recent-changes entry
+- [State of Video](../../state-of/video.md)
 
 ## Key claims extracted
 - Agent controlled Nuke via its Python scripting API; the studio never used Nuke directly

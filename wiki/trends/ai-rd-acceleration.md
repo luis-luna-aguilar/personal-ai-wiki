@@ -3,7 +3,7 @@ title: AI acceleration of AI research
 type: trend
 domains: [agents, models]
 tags: [anthropic, openai, frontier]
-as_of: 2026-12-18
+as_of: 2026-12-23
 sources: [metr-anthropic-rd-acceleration-2026-11-05, 2026-12-15-evidence-from-scaling-agents, 2026-12-15-anthropicai-2132907661876142081, kimmonismus-2114729823033590134-2026-10-26, openai-research-acceleration-2026-11-18, latent-p-ainews-template-substack-style-c0d3c3f9f64c1b07-2026-12-12, metr-evals-2123864981506798012-2026-11-20, scaling01-2123882452938871241-2026-11-20, openai-perplexity-and-intelligence-2026-11-22, mustafasuleyman-2124663594449318173-2026-11-23, anthropic-measuring-capabilities-pacing-2026-12-04, microsoft-frontier-pretraining-2026-10-15, metr-anthropic-ai-rd-acceleration-2026-11-05, openai-research-acceleration-jagged-frontier-2026-11-18, every-metr-ai-2027-ahead-2026-11-13, 2026-12-17-openai-pbc-impact-report-2026, ainews-koa-mistral-5-2026-12-18]
 ---
 

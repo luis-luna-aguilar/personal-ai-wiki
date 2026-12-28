@@ -20,6 +20,7 @@ Latent Space AINews — Anthropic capability index and forecast (published 2026-
 - [Restrictions on open-weight models](../../trends/open-weight-restrictions.md)
 - [Reflection Beam](../../models/reflection-beam.md)
 - [Open pretraining and model-building](../../concepts/open-model-training.md)
+- [MiniMax M4](../../models/minimax-m4.md)
 
 ## Key claims extracted
 

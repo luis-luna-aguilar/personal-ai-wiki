@@ -14,3 +14,6 @@ domains: [creative]
 
 ByteDance Seed presents Seedance 2.0 as a multimodal video-generation system with synchronized audio-video output and high-end creative generation positioning.
 
+## Influenced pages
+
+- [State of Video](../../state-of/video.md)

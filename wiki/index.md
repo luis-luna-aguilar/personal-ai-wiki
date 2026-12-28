@@ -53,7 +53,7 @@ Middle layer between this index and the pages (`hub: true`): every content page 
 Read-me-first dashboards per domain.
 
 - [state-of/coding](state-of/coding.md) — current state of AI coding tools and workflows *(as_of: 2026-12-23)*
-- [state-of/models](state-of/models.md) — current state of foundation models: frontier, small and fast, image, utility, domain and decision models *(as_of: 2026-12-23)*
+- [state-of/models](state-of/models.md) — current state of foundation models: frontier, small and fast, image, utility, domain and decision models; Artificial Analysis Intelligence Index standings *(as_of: 2026-12-23)*
 - [state-of/open-models](state-of/open-models.md) — open-weight, local and coding-tier models and architecture experiments (Kimi, GLM, DeepSeek, Qwen, Mistral) *(as_of: 2026-12-24)*
 - [state-of/agents](state-of/agents.md) — current state of agentic systems and tool use *(as_of: 2026-12-23)*
 - [state-of/agent-infrastructure](state-of/agent-infrastructure.md) — what agents run on: sandboxes and compute, agentic DevOps, web data extraction *(as_of: 2026-10-28)*
@@ -65,7 +65,7 @@ Read-me-first dashboards per domain.
 - [state-of/video](state-of/video.md) — current state of AI video: generation, editing and dubbing, world models, avatar video *(as_of: 2026-12-23)*
 - [state-of/healthcare](state-of/healthcare.md) — current state of AI in healthcare workflows, medical knowledge, patient operations, and patient-side AI investigation *(as_of: 2026-12-16)*
 - [state-of/cybersecurity](state-of/cybersecurity.md) — current state of AI applied to cybersecurity: attack surfaces, AI-enabled threat actors, vulnerability detection (incl. attack-surface reduction), frontier model capability, trusted defensive access and coordinated disclosure (PHP2Shell / Patch the Planet); agent incidents and supply-chain attacks on their own pages *(as_of: 2026-12-23)*
-- [state-of/voice](state-of/voice.md) — current state of AI voice and real-time interaction tools: voice-agent platforms (Gemini Live Duplex leads speech-to-speech), speech-to-speech, TTS, speech-to-text (Voxtral 3, Grok Voice Transcribe 2.0), and audio understanding/decision leaders *(as_of: 2026-12-24)*
+- [state-of/voice](state-of/voice.md) — current state of AI voice and real-time interaction tools: voice-agent platforms, speech-to-speech (Gemini Live), TTS, speech-to-text (Voxtral 3, Grok Voice Transcribe 2.0), and audio understanding/decision leaders *(as_of: 2026-12-24)*
 
 ## Catalog
 

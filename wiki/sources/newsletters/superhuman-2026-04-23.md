@@ -17,6 +17,7 @@ General-audience AI newsletter covering the April 22-23 window. The most reusabl
 
 - [Codex](../../tools/codex.md) — Workspace Agents details
 - [Agents](../../state-of/agents.md) — OpenAI gains a clearer agent-orchestration/team-agent signal
+- [Company-wide AI enablement](../../training/company-wide-ai-enablement.md)
 
 ## Key claims extracted
 

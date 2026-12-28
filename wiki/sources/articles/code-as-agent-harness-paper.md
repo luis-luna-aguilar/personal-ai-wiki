@@ -15,6 +15,7 @@ An arXiv survey (submitted 2026-05-18, cs.CL/cs.AI) arguing that code is becomin
 
 ## Influenced pages
 - [Harness (agent)](../../concepts/harness.md) — added as a research framing reinforcing code-centered harness design
+- [Harness design principles](../../concepts/harness-design-principles.md)
 
 ## Key claims extracted
 - Frames "code as agent harness": code as the operational substrate for reasoning, acting, environment modeling, and execution-based verification, not just a target output

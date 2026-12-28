@@ -17,6 +17,7 @@ Anthropic's memory launch for Managed Agents. The key signal is architectural an
 
 - [Claude Managed Agents](../../tools/claude-managed-agents.md) — durable memory becomes a first-class part of the product story
 - [Agents](../../state-of/agents.md) — strengthens Anthropic's hosted agent-platform position
+- [Claude Managed Agents: architecture](../../tools/claude-managed-agents-architecture.md)
 
 ## Key claims extracted
 

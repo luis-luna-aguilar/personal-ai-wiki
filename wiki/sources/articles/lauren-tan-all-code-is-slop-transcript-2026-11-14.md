@@ -16,6 +16,7 @@ domains: [agents, coding]
 ## Influenced pages
 
 - [Software factory](../../workflows/software-factory.md)
+- [Agent-ready repository and CI](../../workflows/agent-ready-repository.md)
 
 ## Key claims extracted
 

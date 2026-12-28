@@ -11,7 +11,7 @@ sources: [palantir-autoresearch-fine-tuning-ontology-2026-10-24, latent-space-so
 
 The [agent improvement loop](agent-improvement-loop.md) usually changes an agent's harness: prompts, tools, routing. Autoresearch can point the same evaluate-and-iterate loop at the model itself (its training data, recipes, or weights) or at AI research as a whole.
 
-## Current status (as of 2026-11-13)
+## Current status (as of 2026-11-21)
 
 - Palantir's [AutoResearch](../tools/palantir-autoresearch.md) (October 2026) runs the loop on model training, from operational episodes to a human-gated deployment.
 - [Weight-space programming](weight-space-programming.md) (November 2026) skips training: a frontier model edits a small model's weights directly.

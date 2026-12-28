@@ -13,7 +13,7 @@ Research results on how models are trained and post-trained. All figures are the
 
 ## Reinforcement learning stability and cost
 
-- **Score centering** (Together AI) traces off-policy RL instability to a persistent drift between training and inference engines and corrects it; it was reverse-engineered alongside Tinker's StableReinforce and is reported as the default in TRL's async GRPO.
+- **Score centering** (Together AI) traces off-policy RL instability to a persistent drift between training and inference engines and corrects it. Tinker's StableReinforce turned out, by reverse engineering, to be Reinforce plus score centering, which is reported as the default in TRL's async GRPO.
 - **PocketRL** trains a 7B model with verifiable-reward RL on one RTX 5090 in under 8 hours for $4.71.
 - **Merging LoRA into BF16 weights** after RL can lose updates to rounding, especially at small learning rates; Axolotl now trains merge-aware.
 - **Budget-distribution RL** (Microsoft) finds GRPO raises pass@1 but can shrink the range of solutions found (second-hand).
@@ -28,16 +28,16 @@ Research results on how models are trained and post-trained. All figures are the
 - **Latent feedback** (feeding top-layer states back as input) reached equal loss with 15–46% less compute.
 - **Sleep framework** (Google) consolidates knowledge and replays generated "dreams" to limit forgetting.
 - **Continual-ARC:** agent memory failed to generalize to new tasks where training a 9B model's weights did both; KAIST separately found stored lessons can make agents fail tasks they would otherwise solve (second-hand).
-- **MemoraX W1**, a dedicated 9B memory-writing model, raised its benchmark accuracy from 63.92 to 75.54.
+- **MemoraX W1**, a dedicated 9B memory-writing model, scored 75.54 on its makers' MemoraX-MemBench against 56.54 for the Qwen3.5-9B base.
 
 ## Architecture, representation and numerics
 
 - **Model Carving** learns gates that remove layers during pretraining; carved models beat dense ones trained with up to 1.7x more compute.
 - **Deletion Tuning** matches full fine-tuning by zeroing under 0.05% of weights.
 - **Speculative self-distillation** has the teacher take over only when the student drifts, using 38–69% fewer tokens (second-hand).
-- **JEPA alignment:** Balestriero, LeCun and coauthors prove separately trained joint-embedding models learn the same representation up to rotation; a 109M text model aligns with vision models better than 72B language models.
-- **Looped transformers:** a Meta FAIR and MIT study finds whether looping pays depends on whether model size, training compute or inference is the binding limit. In a related result, JEPA text embeddings matched image-text alignment with 42x fewer samples, 21.6M against 900M (second-hand).
-- **Softmax and cross-entropy** have two numerical bugs in standard code (Barron et al.); the fix removes "slingshots" in grokking. Independent reproduction is still needed.
+- **JEPA alignment:** Balestriero, LeCun and coauthors prove separately trained joint-embedding models learn the same representation up to rotation; a 109M text model aligns with vision models better than 72B language models, matching next-token prediction's alignment with 42x fewer samples (21.6M against 900M).
+- **Looped transformers:** a Meta FAIR and MIT study finds whether looping pays depends on whether model size, training compute or inference is the binding limit.
+- **Softmax and cross-entropy** have two numerical bugs in standard code (Barron et al.); the fix removes "slingshots" in grokking.
 - **e-means** (Meta FAIR, in FAISS) replaces k-means with about 10x fewer epochs.
 - **UMAP 0.6** adds faster neighbour search and parallel optimizers.
 - **NanoGPT speedrun:** n-gram hints cut the record from 39.9s to 6.7s.

@@ -20,7 +20,7 @@ Those three pieces are:
 
 Anthropic's core idea is that these pieces should be decoupled so the system can keep evolving as models improve, without forcing users to rebuild around each model generation's quirks.
 
-## Current status (as of 2026-12-09)
+## Current status (as of 2026-12-22)
 
 - Public beta on the Claude Platform: developers specify tasks and tools while Anthropic handles orchestration, permissions, sandboxing, sessions, memory, and credentials. New Claude API features (advisor strategy, code execution, web search) ship into it the same day.
 - Built-in file-backed memory is in public beta, with Dreams (memory consolidation from past sessions) in research preview; see Memory below.

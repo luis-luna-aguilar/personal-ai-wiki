@@ -18,6 +18,7 @@ Anthropic's official Claude Managed Agents blog post announcing two features unv
 - [Harness (agent)](../../concepts/harness.md) — extended the managed-agent-platform-primitives pattern with this example
 - [Agent execution runtimes](../../concepts/agent-execution-runtimes.md) — managed-agent platform primitives (moved from Harness (agent), then Agent runtime platforms)
 - [Claude Platform](../../tools/claude-platform.md) — MCP tunnels managed from Console
+- [Claude Managed Agents: architecture](../../tools/claude-managed-agents-architecture.md)
 
 ## Key claims extracted
 - Self-hosted sandboxes: public beta; MCP tunnels: research preview (request access via a Claude form)

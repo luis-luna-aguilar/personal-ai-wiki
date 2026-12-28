@@ -22,26 +22,24 @@ General-purpose frontier models competing on broad capability rather than narrow
 - [Claude Fable 5.2 / Mythos 5.2](../models/claude-fable-5-2.md) — Anthropic top tier; one model, two safeguard levels; $8/$40; AA v5.1 62, now behind Opus 5.6 (65); slow and token-hungry, for long unattended builds *(as of 2026-12-22)*
 - [Claude Sonnet 5.6](../models/claude-sonnet-5-6.md) — Anthropic middle tier (2026-12-21), replaces Sonnet 5.5 at $2/$10; AA 57 at xhigh, $2.80 per task *(as of 2026-12-21)*
 - [Claude Opus 5.6](../models/claude-opus-5-6.md) — Anthropic flagship (2026-12-21), replaces Opus 5.5 at $4/$20; #1 AA Intelligence Index (65); low effort beats Opus 5.5 max at $1.42 vs $12.22 per task *(as of 2026-12-22)*
-- [GPT-5.5](../models/gpt-5-5.md) — OpenAI; Arena (May 2026): strongest in math; area-specific leader on ARC-AGI-2, CyberGym, and BixBench; since overtaken on Terminal-Bench and GDPval by Claude Fable 5 *(as of 2026-05-13)*
+- [GPT-5.5](../models/gpt-5-5.md) — OpenAI's April 2026 model, superseded as flagship by GPT-6.3 Astra; its May leads in math and on ARC-AGI-2, CyberGym and BixBench are historical *(as of 2026-05-13)*
 - [GPT-6.2 Sol](../models/gpt-6-2-sol.md) — OpenAI mid tier, supersedes GPT-6.1 Sol at the same $2/$10; within 0.5 points of 6.2 Astra on FrontierCode 2.0 at about a fifth of the cost *(as of 2026-11-23)*
 - [GPT-6.3 Astra](../models/gpt-6-3-astra.md) — OpenAI flagship (2026-12-11), replaces 6.2 Astra at $8/$40; native audio and video, persistent mode for hours-long runs; AA v5.1 61; more often acts without asking when blocked *(as of 2026-12-15)*
 - [MAI-Thinking-1](../models/mai-thinking-1.md) — Microsoft; 35B active / 1T total MoE; 256K context; 97% AIME 2025, 53% SWE-Bench Pro; blind human preference over Claude Sonnet 4.6; trained from scratch with no synthetic data or distillation *(as of 2026-06-03)*
+- [MAI Code 2.1](../models/mai-code-2.md) — Microsoft coding model (closed); level with GPT-6.2 Astra max on the Coding Agent Index at about a tenth of the cost, promotional price *(as of 2026-12-12)*
 - [GPT-Ada](../models/gpt-ada.md) — OpenAI, restricted: Voyager partners and invitation-only preview; Critical cyber rating *(as of 2026-12-21)*
-- [Gemini 4 Carbon](../models/gemini-4-carbon.md) — Google's strongest model, announced 2026-10-28 (Fairwind defenders first); #1 on the AA Intelligence Index v5.0 at launch (59), SEC-bench Pro 88.2%; $2/$10 introductory; Every: a much stronger coder than Argon that does not know when to stop *(as of 2026-11-15)*
+- [Gemini 4 Carbon](../models/gemini-4-carbon.md) — Google's strongest model (2026-10-28); #1 on AA v5.0 at launch (59), SEC-bench Pro 88.2%; $4/$20 since the launch discount ended; a much stronger coder than Argon that does not know when to stop *(as of 2026-12-01)*
 - [Gemini 4 Neon](../models/gemini-4-neon.md) — Google midweight, launched 2026-11-18 at $3/$15; AA Intelligence Index v5.0 61 at xhigh (#3), #2 Vals Index and Agent Arena; Glean: matches Carbon at 3x the speed; Every: tasteful when steered, drifts unattended, token-hungry *(as of 2026-11-22)*
 - [Grok 4.7](../models/grok-4-7.md) — xAI/SpaceXAI; supersedes Grok 4.6 at the same price and speed; AA Coding Agent Index 56 but down 5 points on the Vals Index; cheap, steerable daily driver for some coders, weak for writing *(as of 2026-09-24)*
-- [Muse Spark](../models/muse-spark.md) — Meta's multimodal model; Muse Spark 1.3 (September 2026) ranks #3 in the world on AA Intelligence Index, reaching parity with GPT-5.6 Sol/Opus 5 on several evals; open weights shipped 2026-10-16 as the separate, weaker Muse Spark Open *(as of 2026-10-16)*
-- [Muse Wonder](../models/muse-wonder.md) — Meta's second family; Wonder Full scores 56 on the AA Intelligence Index (Opus 5.5 58) and ties Claude Code + Sonnet 5.5 on the Coding Agents Index in Muse Code; Full is Muse Code-only with no token price *(as of 2026-10-20)*
+- [Muse Spark](../models/muse-spark.md) — Meta's mid tier below Muse Wonder; 1.3 (September) reached parity with GPT-5.6 Sol/Opus 5 on several evals and is now well behind the newest models; open weights are the separate, weaker Muse Spark Open *(as of 2026-10-16)*
+- [Muse Wonder](../models/muse-wonder.md) — Meta's second family; at launch Wonder Full scored 56 on the AA Intelligence Index (Opus 5.5 58) and tied Claude Code + Sonnet 5.5 on the Coding Agents Index in Muse Code; Full is Muse Code-only with no token price *(as of 2026-10-20)*
 - [Qwen4-Max](../models/qwen4-max.md) — Alibaba closed flagship, API only; $1.50/$4.50; AA 43, well behind the leaders *(as of 2026-11-16)*
-- **Independent index (2026-12-18):** Artificial Analysis v5.1 — Fable 5.2 62, GPT-6.3 Astra 61, Gemini 4 Neon 59; Kimi K3.1 Pro leads open models at 43 *(as of 2026-12-18)*
-- **Capability and Carbon results:** Opus 5.5 (max) led all six AA Capability Indexes v2.0; Gemini 4 Carbon measured low hallucination (AA-Omniscience 54, 11%) and topped Text Arena at 1528 *(as of 2026-11-04)*
-- **Carbon on code and knowledge:** HLE-Diamond 69% (the best until Fable 5.2); FrontierCode 2.0 40% at $4.04 a task, behind Opus 5.5, Astra and Sonnet 5.5 *(as of 2026-10-30)*
+- **Independent index:** Artificial Analysis v5.1 — Opus 5.6 65, Fable 5.2 62, GPT-6.3 Astra 61, Gemini 4 Neon 59; Kimi K3.1 Pro leads open models at 43. v5 scores are not comparable with earlier ones *(as of 2026-12-22)*
+- **Carbon, independent results:** topped Text Arena at 1528; at launch led AA-Omniscience (54, 11% hallucination) and HLE-Diamond (69%), both since passed by Fable 5.2 *(as of 2026-11-09)*
 
 ### Open-weight, local and coding models
 
 Open-weight models, local picks, coding-tier models and architecture experiments are on [State of Open-weight and Local Models](open-models.md), which covers: [Qwen4-35B-A3B](../models/qwen4-35b-a3b.md), [MiniMax M3](../models/minimax-m3.md), [M4](../models/minimax-m4.md), [Composer 2.5](../models/composer-2-5.md), [Recursive Flint](../models/recursive-flint.md), [Qwen 3.7](../models/qwen-3-7.md), [GLM-5.4](../models/glm-5-4.md), [DeepSeek V4](../models/deepseek-v4.md), [V4.1 Flash](../models/deepseek-v4-1-flash.md), [Kimi K3.1 Pro](../models/kimi-k3-1-pro.md), [Amazon Ergo](../models/amazon-ergo.md), [Mistral 5 Flash and Nano](../models/mistral-5.md), [Tencent Hy4 and Hy4 Flash](../models/tencent-hy4.md), [Inkling](../models/inkling.md), [Nemotron 3 Ultra](../models/nemotron-3-ultra.md), [Nemotron 3.5 Lightning](../models/nemotron-35-lightning.md), [Xiaomi MiMo-V2.6](../models/mimo-v2-6.md), [Cohere Command A+](../models/cohere-command-a-plus.md), [Laguna S 2.1](../models/laguna-s-2-1.md), [Qwen 3.8](../models/qwen-3-8.md), [Muse Spark Open](../models/muse-spark.md), [Reflection Beam](../models/reflection-beam.md), [Muse Glimmer](../models/muse-glimmer.md), [Qwen 3.8 27B](../models/qwen-3-8-27b.md), [DiffusionGemma](../models/diffusiongemma.md), [GPT-6 Luna](../models/gpt-6-luna.md), [Nemotron-Labs Cascade 3](../models/nemotron-labs-cascade-3.md).
-
-- [MAI Code 2.1](../models/mai-code-2.md) — Microsoft coding model (closed); level with GPT-6.2 Astra max on the Coding Agent Index at about a tenth of the cost, promotional price *(as of 2026-12-12)*
 
 ### Image generation
 
@@ -51,7 +49,6 @@ Specialized models for text-to-image synthesis, image editing, and visual design
 - [GPT-Image-2.6](../models/gpt-image-2-6.md): OpenAI; Flare and Sunburst top Artificial Analysis generation *(as of 2026-11-07)*
 - **MAI-Image-2.7**: Microsoft; #1 on Artificial Analysis image editing at launch, $34.82 per 1,000 images *(as of 2026-11-17)*
 - [Ideogram 4.6](../models/ideogram-4-6.md): open-weight Dev version for a 24 GB GPU; free commercially under $1M revenue *(as of 2026-12-09)*
-- **Veo 3.1** — Google; Arena (May 2026): leads video generation category *(as of 2026-05-13)*
 - **MiniMax H3-Image**: #1 open-weight model on Artificial Analysis image editing and text-to-image, though #13 and #25 overall *(as of 2026-11-13)*
 
 ### Specialized utility models
@@ -60,8 +57,8 @@ Narrow-purpose models built for a specific infrastructure or pipeline task, rath
 
 - [OpenAI Privacy Filter](../models/openai-privacy-filter.md) — OpenAI; 1.5B-total / 50M-active MoE for on-device PII detection and masking; 128k context; Apache 2.0; designed for cheap on-device preprocessing before cloud API calls *(as of 2026-04-23)*
 - **Cohere Parse 5.1** — Cohere; document parsing at $1 per 1,000 pages, 80 languages *(as of 2026-12-17)*
-- **SubQ Savant 1.5**: 4M context, $0.10/$0.50, AA 37 in its launch thread (38 on the model page); reported #1 on SWE-Atlas-QnA-AA *(as of 2026-12-21)*
-- **Elorian Glimpse**: visual reasoning model at $0.60/$3.00. On Elorian's DecoyCount counting benchmark frontier models score under 50%; Elorian reports 50.48% from one internal run *(as of 2026-10-29)*
+- **SubQ Savant 1.5**: 4M context, $0.10/$0.50, AA 37 in Artificial Analysis's launch thread (38 on the model page); reported #1 on SWE-Atlas-QnA-AA *(as of 2026-12-21)*
+- **Elorian Glimpse**: visual reasoning model at $0.60/$3.00. On Elorian's DecoyCount counting benchmark frontier models score under 50% (vendor benchmark) *(as of 2026-10-29)*
 - **MagicX Intent-1**: chatbot that suggests a next step while the user is still typing *(as of 2026-12-04)*
 - **Slashy Prose**: writing model that blind readers preferred over frontier models 94% of the time (vendor test); weaker on long fiction and non-English text *(as of 2026-12-07)*
 
@@ -101,16 +98,18 @@ Models that return calibrated typed answers (a yes/no probability, a pick, a sco
 
 AI systems that process live audio and/or video streams and respond with sub-second latency — ambient co-presence rather than turn-taking chat. See [State of Voice AI](voice.md) for the broader product surface.
 
+- [Gemini Live Duplex 1](../tools/gemini.md) — Google; #1 on AA's Speech-to-Speech Index at launch (90.9) *(as of 2026-12-18)*
+- [GPT-Live](../tools/gpt-live.md) — OpenAI; 1.2 watches camera or screen while talking and delegates deeper work *(as of 2026-12-18)*
+- [Inkling Interaction](../models/inkling.md) — Thinking Machines; full-duplex with tool calls while talking, AA 86.9 *(as of 2026-12-17)*
 - **Span-03** (Respan): watches live video for whatever you describe in plain English, no training; 5 frames a second at $0.20 an hour *(as of 2026-12-07)*
-- **TML-Interaction-Small** — Thinking Machines Lab (Mira Murati); 276B-parameter model; 200ms audio streams, 0.4s end-to-end response, mid-sentence interruption; processes live video and audio simultaneously; research preview *(as of 2026-05-12)*
-- [GPT-Realtime-2](../tools/gpt-realtime-2.md) — OpenAI; native streaming voice model with 128K context, adjustable reasoning effort, tool use, and interruption recovery *(as of 2026-05-08)*
-- **Gemini Magic Pointer** (Googlebook) — Google; OS-level cursor for the Googlebook laptop that activates Gemini when the user clicks anything on screen; integrates Gemini as a pointing intelligence layer *(as of 2026-05-13)*
 
 ### Security / cyber-offense capability
 
 Frontier models deployed selectively for autonomous cybersecurity research rather than broadly.
 
-- [Claude Mythos Preview](../models/claude-mythos-preview.md) — Anthropic; restricted preview model; autonomously identifies zero-days at scale; Project Glasswing partners: Cisco, AWS, Microsoft; **also suspended globally under US export controls (June 2026)** *(as of 2026-06-17)*
+- [Claude Mythos 5.2](../models/claude-fable-5-2.md) — Anthropic's strongest cyber model, for vetted organizations; Opus 5.6 is reported on par or stronger at finding vulnerabilities *(as of 2026-12-21)*
+- [GPT-Ada](../models/gpt-ada.md) and [Gemini Titanium](../models/gemini-titanium.md) — the newest restricted OpenAI and Google cyber-capable models (above) *(as of 2026-12-21)*
+- [Claude Mythos Preview](../models/claude-mythos-preview.md) — Anthropic's April 2026 restricted preview for zero-day discovery (Project Glasswing) *(as of 2026-05-23)*
 
 ## AI economics snapshot
 

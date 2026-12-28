@@ -16,6 +16,7 @@ AINews coverage of the Kimi K2.7-Code open-source release. Covered in the same i
 
 - [Kimi K2.7-Code](../../history/models/kimi-k2-7-code.md) — new model page (superseded July 2026, archived to history)
 - [State of Open-weight and Local Models](../../state-of/open-models.md) — coding models section updated
+- [MiniMax M3](../../models/minimax-m3.md)
 
 ## Key claims extracted
 

@@ -11,14 +11,14 @@ sources: [ai-healthcare-triage-doctronic-2026-05, 2026-12-27-pymander-health-sit
 
 AI-assisted healthcare triage uses a model to organize patient context, recommend a next step, or prepare sharper questions before a clinician or healthcare workflow makes the final decision.
 
-## Current status (as of 2026-05-31)
+## Renewal pilot and patient-side pattern
 
-- Every reports a Doctronic Utah prescription-renewal pilot where AI recommended renewal 72% of the time and physicians agreed with about 9 out of 10 recommendations.
+- Every reports (May 2026) a Doctronic Utah prescription-renewal pilot where AI recommended renewal 72% of the time and physicians agreed with about 9 out of 10 recommendations.
 - After second review, the source reports that 97% of recommendations stood.
 - A broader patient-side pattern is emerging: patients bring wearable data, labs, symptoms, medications, and LLM-generated questions into medical encounters.
 - The useful claim is not that AI replaces clinicians; it shifts scarce value toward situated physician judgment and escalation decisions.
 
-## Services and data (as of 2026-12-24)
+## Current status (as of 2026-12-24)
 
 - **Pymander (launched 2026-12-24):** an AI doctor over text message. The launch post says it is live in 8 states, going to 50 over the next month; the company site says medical visits are not yet open to the public. AI chat is free, is not reviewed by a clinician and cannot prescribe; a completed physician review costs $18 even if treatment is declined, with medicines, labs and other services extra.
   - Self-reported: 98.2% on sample USMLE questions; a separate chart shows 95.3% to 98.9%, 93 of 94 on a sealed set, and it cites a sealed HealthBench Hard run of 1,000 conversations. It has drafted a New Hampshire clinical-AI licensing bill for the 2027 session and plans to acquire and build pharmacies and labs.

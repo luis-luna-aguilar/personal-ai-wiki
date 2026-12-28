@@ -5,7 +5,7 @@ domains: [models, coding]
 subcategory: frontier-model
 tags: [anthropic, closed-source]
 as_of: 2026-12-27
-sources: [claude-opus-sonnet-5-6-launch, 2026-12-21-claudeai-2135097185549070631, claude-getting-most-out-of-opus-5-6, ainews-claude-opus-sonnet-5-6-2026-12-22, batch-380-2026-11-20, claude-api-data-retention-docs-2026-12-27]
+sources: [claude-opus-sonnet-5-6-launch, 2026-12-21-claudeai-2135097185549070631, claude-getting-most-out-of-opus-5-6, ainews-claude-opus-sonnet-5-6-2026-12-22, batch-380-2026-11-20, claude-api-data-retention-docs-2026-12-27, claude-platform-release-notes-2026-12-27]
 ---
 
 # Claude Sonnet 5.6
@@ -16,7 +16,8 @@ Anthropic's current middle-tier model, launched 2026-12-21 with [Claude Opus 5.6
 
 - $2/$10 per 1M input/output tokens (half Opus 5.6); 1M context, 128K output; five effort levels.
 - Artificial Analysis Intelligence Index 57 at xhigh, $2.80 per task (Anthropic's table, on index v5.1: 59 at its top effort).
-- AA-Omniscience hallucination rate fell from 43% to 35%.
+- AA-Omniscience hallucination rate fell from 43% to 35% (max effort). Artificial Analysis also found it below Sonnet 5.5 on AA-Briefcase (1732 Elo against 1804) and GDP.pdf (39% against 44%).
+- Default API effort is `medium`, where Sonnet 5.5 defaulted to `high`.
 - New default model on the Free plan; also on all paid plans and rolling out in [Claude Duet](../tools/claude-duet.md).
 - Anthropic says it is more dependable on high-volume work, and early testers find its replies clearer than Sonnet 5.5's.
 
@@ -58,7 +59,7 @@ On internal tests: CVE Rediscovery 85.6% (5.5: 82.5%), computational materials 4
 ## Building with it
 
 - API id `claude-sonnet-5-6`; Claude Platform, AWS, Google Cloud and Microsoft Foundry. Thinking is always on and turning it off returns an error: if you run Sonnet 5.5 without thinking, set effort to low and raise `max_tokens`.
-- **Preserved thinking applies to every API account**, not only new ones: a thinking block stays valid only while the system prompt, tools and earlier messages are unchanged. Keep them fixed for a session and treat messages as append-only. Anthropic says distillers collect 90–99% less data as a result; users see only reasoning summaries.
+- **Preserved thinking:** code written for Sonnet 5.5 can break if it edits a session's system prompt, tools or earlier messages. Keep them fixed and treat messages as append-only. Anthropic had already extended this check to every API account (with Fable 5.2, November), and says its reasoning-extraction defences cut the data distillers collect by 90–99%. Users see only reasoning summaries.
 
 ## Recent changes
 
@@ -73,3 +74,4 @@ On internal tests: CVE Rediscovery 85.6% (5.5: 82.5%), computational materials 4
 - [AINews — Claude Opus 5.6 and Sonnet 5.6](../sources/newsletters/ainews-claude-opus-sonnet-5-6-2026-12-22.md)
 - [Claude docs — API and data retention](../sources/articles/claude-api-data-retention-docs-2026-12-27.md)
 - [The Batch issue 380](../sources/newsletters/batch-380-2026-11-20.md)
+- [Claude Platform release notes](../sources/articles/claude-platform-release-notes-2026-12-27.md)

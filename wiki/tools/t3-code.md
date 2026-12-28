@@ -15,16 +15,16 @@ Open-source workspace for driving coding agents from several vendors, led by The
 ## Current status (as of 2026-11-25)
 
 - One thread can span several models, harnesses, operating systems and machines, and a single MCP server can control a whole fleet (announced 2026-10-28; multi-machine support was an early Labs feature).
-- Telemetry is on by default. Levels are Off, Minimal (the default) and Full; usage events exclude prompts, responses and file contents.
+- Telemetry is on by default. Levels are Off, Minimal (the default) and Full; usage events exclude prompts, responses and file contents. The level is changed in Settings in the web and desktop apps.
 
 ## Weaknesses / caveats
 
 - A developer reported in November 2026 that PostHog telemetry had shipped on by default since March without a settings toggle, and that a later change hashed account IDs from Claude and Codex login files.
-- The project then removed all reading of those files. Its lead says no files, prompts or paths were ever uploaded, and an independent review found collection limited to metadata. Telemetry remains on unless turned off.
+- The project then stopped using those files to identify users. Its lead says no files, prompts or paths were ever uploaded, and an independent review found collection limited to metadata. Telemetry remains on unless turned off.
 
 ## Recent changes
 
-- [2026-11-25] Stopped reading login files after the telemetry dispute.
+- [2026-11-25] Stopped using login files to identify users after the telemetry dispute.
 - [2026-10-28] Multi-machine, multi-harness threads.
 
 ## Sources

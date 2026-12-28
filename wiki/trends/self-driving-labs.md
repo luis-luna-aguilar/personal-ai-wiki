@@ -3,7 +3,7 @@ title: Self-driving labs
 type: trend
 domains: [science]
 tags: []
-as_of: 2026-10-22
+as_of: 2026-10-23
 sources: [self-driving-lab-radical-ai, lila-sciences-automated-wet-lab-2026-07-16, periodic-labs-neon-xrd-2026-09-15, model-hardware-standard-research-preview-2026-08-27, 2026-10-22-kevinweil-2113294657673466060]
 ---
 
@@ -11,7 +11,7 @@ sources: [self-driving-lab-radical-ai, lila-sciences-automated-wet-lab-2026-07-1
 
 A self-driving lab closes the loop between AI hypotheses and physical experiments. The wider picture of AI in research is on [AI in Science](ai-in-science.md).
 
-## Closing the loop (as of 2026-09-15)
+## Closing the loop (as of 2026-10-23)
 
 The self-driving lab (SDL) is an architecture that closes the loop between AI hypothesis generation and physical experimentation — removing the human from the serial bottleneck of: hypothesize → lab → wait → analyze → repeat.
 
@@ -49,8 +49,8 @@ Anthropic argues AI has advanced faster in coding than biology not because of in
 
 ## Recent changes
 
+- [2026-12-27] Page split out of [AI in Science](ai-in-science.md): Radical AI, Lila Sciences, Periodic Labs and the Model Hardware Standard.
 - [2026-10-23] Added Warp Sciences' $215M raise.
-- [2026-09-15] Page split out of [AI in Science](ai-in-science.md) (2026-12-27): Radical AI, Lila Sciences, Periodic Labs and the Model Hardware Standard.
 
 ## Sources
 

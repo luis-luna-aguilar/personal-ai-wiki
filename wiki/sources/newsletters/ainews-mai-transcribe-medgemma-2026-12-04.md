@@ -22,6 +22,7 @@ Recap.
 - [Agent evals](../../concepts/agent-evals.md) — pointer to benchmark integrity
 - [Claude Code](../../tools/claude-code.md)
 - [Codex](../../tools/codex.md)
+- [Kimi K3.1 Pro and K3.2 Flash](../../models/kimi-k3-1-pro.md)
 
 ## Key claims extracted
 

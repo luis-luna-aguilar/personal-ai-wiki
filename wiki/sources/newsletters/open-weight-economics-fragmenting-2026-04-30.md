@@ -28,3 +28,4 @@ AINews groups Granite, Ant OSS Ling, Hunyuan, and various pricing signals into a
 
 - `wiki/trends/open-weight-momentum-broadens.md` — deployment-constraint fragmentation
 - `wiki/state-of/models.md` — caveated open-weight economics note
+- [State of Open-weight and Local Models](../../state-of/open-models.md)

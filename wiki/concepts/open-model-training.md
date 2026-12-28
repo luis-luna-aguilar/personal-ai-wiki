@@ -4,7 +4,7 @@ type: concept
 domains: [models]
 tags: [open-weights]
 as_of: 2026-12-23
-sources: [2026-12-01-allenai-olmicro, 2026-12-01-rasbt-2127808898597900493, ainews-argon-removed-agy-2026-12-02, 2026-12-12-allenai-google-cloud-neurips, ainews-muse-ember-1-1-2026-12-12, latent-p-ainews-template-substack-style-c0d3c3f9f64c1b07-2026-12-12, 2026-11-05-openathena-scaling-marins-open-llm-pre-training, 2026-11-05-dlwh-2118418938317156731, 2026-11-06-latent-7a-594b-trained-in-68-hours-on-12t-tokens-beating-muse-spark, 2026-12-22-primeintellect-pretraining, 2026-12-22-primeintellect-2135451840355676312, ainews-openhands-micro1-2026-12-23, 2026-12-23-thecode-p-this-phone-case-is-everything-siri-wished-it-could-be, 2026-11-18-primeintellect-introducing-model-factory, 2026-11-19-thecode-google-s-new-model-codes-like-anthropic-s-flagship-for-less, 2026-11-02-hardmaru-2117073468345004258, 2026-11-02-sakana-symposium-2026, latent-rk-weights-weight-space-programming-cuts-autoresearch-2026-11-03, 2026-11-05-huggingface-axion1-0-axion-1-0-35b, ainews-hy4-pricing-2026-11-05, 2026-11-24-_lewtun-2125264389892620781, 2026-11-24-trl-async-grpo-trainer, 2026-11-24-ben_burtenshaw-2125250590209122775, 2026-10-20-huggingface-train-agents, 2026-10-28-sergiopaniego-2115466119913816116, 2026-10-28-samaya-rl-post-trained-agentic-model, 2026-10-28-maithra_raghu-2115488643477590241, 2026-11-07-latent-p-ainews-anthropic-ipo-whither-now]
+sources: [2026-12-01-allenai-olmicro, 2026-12-01-rasbt-2127808898597900493, ainews-argon-removed-agy-2026-12-02, 2026-12-12-allenai-google-cloud-neurips, ainews-muse-ember-1-1-2026-12-12, latent-p-ainews-template-substack-style-c0d3c3f9f64c1b07-2026-12-12, 2026-11-05-openathena-scaling-marins-open-llm-pre-training, 2026-11-05-dlwh-2118418938317156731, 2026-11-06-latent-7a-594b-trained-in-68-hours-on-12t-tokens-beating-muse-spark, 2026-12-22-primeintellect-pretraining, 2026-12-22-primeintellect-2135451840355676312, ainews-openhands-micro1-2026-12-23, 2026-12-23-thecode-p-this-phone-case-is-everything-siri-wished-it-could-be, 2026-11-18-primeintellect-introducing-model-factory, 2026-11-19-thecode-google-s-new-model-codes-like-anthropic-s-flagship-for-less, 2026-11-02-hardmaru-2117073468345004258, 2026-11-02-sakana-symposium-2026, latent-rk-weights-weight-space-programming-cuts-autoresearch-2026-11-03, 2026-11-05-huggingface-axion1-0-axion-1-0-35b, ainews-hy4-pricing-2026-11-05, 2026-11-24-_lewtun-2125264389892620781, 2026-11-24-trl-async-grpo-trainer, 2026-11-24-ben_burtenshaw-2125250590209122775, 2026-10-20-huggingface-train-agents, 2026-10-28-sergiopaniego-2115466119913816116, 2026-10-28-samaya-rl-post-trained-agentic-model, 2026-10-28-maithra_raghu-2115488643477590241, 2026-11-07-latent-p-ainews-anthropic-ipo-whither-now, 2026-11-17-initial-pre-training-checkpoints-for-marin-mochi-535b-a23b]
 ---
 
 # Open pretraining and model-building
@@ -15,7 +15,7 @@ How openly released base models are now built: fully documented suites, training
 
 - **Olmicro** (Ai2, 2026-12-01): five base models from 275M to 2.7B with data, code and 1,707 intermediate checkpoints; 80% Gated DeltaNet and 20% full-attention layers.
 - **Next Olmo** (Ai2 with Google Cloud): a 72.6B / 4.1B-active mixture of experts pretrained on 14T tokens on TPU v4; release planned for early 2027.
-- **Marin Mochi** (Open Athena, 2026-11-05): a 535B / 23B-active MoE finished its main pretraining phase on 18T tokens, trained in public; checkpoints and SFT were still pending then.
+- **Marin Mochi** (Open Athena, 2026-11-05): a 535B / 23B-active MoE finished its main pretraining phase on 18T tokens, trained in public; 57 intermediate pretraining checkpoints followed on 2026-11-17.
 - **Axion 1.0-35B**: an Apache 2.0 model (about 35B total, 3B active) from a ByteDance project with its data and training recipe; the linked Hugging Face repo is a reproduction checkpoint.
 
 ## Agent-run training
@@ -50,6 +50,8 @@ How openly released base models are now built: fully documented suites, training
 - [State of Open Models](../state-of/open-models.md)
 
 ## Sources
+
+- [Initial pre-training checkpoints for Marin Mochi 535B-A23B](../sources/articles/2026-11-17-initial-pre-training-checkpoints-for-marin-mochi-535b-a23b.md)
 - [Introducing Olmicro: Small, efficient hybrid models built in the open](../sources/articles/2026-12-01-allenai-olmicro.md)
 - [Sebastian Raschka (@rasbt) on X](../sources/tweets/2026-12-01-rasbt-2127808898597900493.md)
 - [(AINews) Amazon Ergo 1.1T-A55B: new US Open Weights Leader... beating Thinky?](../sources/newsletters/ainews-argon-removed-agy-2026-12-02.md)

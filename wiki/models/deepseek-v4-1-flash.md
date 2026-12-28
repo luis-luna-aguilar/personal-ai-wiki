@@ -5,7 +5,7 @@ domains: [models, coding, agents]
 subcategory: open-weight-model
 tags: [open-weights, agentic, long-context]
 as_of: 2026-12-16
-sources: [ainews-deepseek-v4-1-flash-architecture-2026-10-15, ainews-deepseek-v4-1-flash-1017-2026-10-20, ainews-deepseek-deepinfer-2026-10-21, deepseek-v4-1-flash-1214-card, deepseek-v4-1-flash-1214-tweet, deepseek-api-pricing-2026-12, ainews-deepseek-1214-aa-2026-12-16, 2026-11-01-teortaxestex-2116958313812316400, latent-rk-weights-weight-space-programming-cuts-autoresearch-2026-11-03, 2026-10-22-pilvar222-2113260594547524087]
+sources: [ainews-deepseek-v4-1-flash-architecture-2026-10-15, ainews-deepseek-v4-1-flash-1017-2026-10-20, ainews-deepseek-deepinfer-2026-10-21, deepseek-v4-1-flash-1214-card, deepseek-v4-1-flash-1214-tweet, deepseek-api-pricing-2026-12, ainews-deepseek-1214-aa-2026-12-16, 2026-11-01-teortaxestex-2116958313812316400, latent-rk-weights-weight-space-programming-cuts-autoresearch-2026-11-03, 2026-10-22-pilvar222-2113260594547524087, ainews-kimi-science-2026-12-15]
 ---
 
 # DeepSeek V4.1 Flash
@@ -14,11 +14,11 @@ DeepSeek's current low-cost open-weight model, superseding the V4 Flash tier of 
 
 ## Current status (as of 2026-12-16)
 
-- **Current build: 1214** (2026-12-14), a drop-in upgrade: 748B total (552B plus 196B Engram), 8B/16B active, same $0.30/$1.20 peak price. The main change is parallel tool calls, which DeepSeek says cut task time from about 47 to 22 minutes. Artificial Analysis Index 32 → 41, second open-weight at the time; Terminal-Bench 4.1 on AA 32% → 53%, with task cost up 43% to $0.86. DeepSeek reports Terminal-Bench 4.1 39.2 → 61.1 and OSWorld 2.1 74.9 → 83.3 against 1017. The release carries no cybersecurity disclaimer, unlike earlier ones.
+- **Current build: 1214** (2026-12-14), a drop-in upgrade: 748B total (552B plus 196B Engram), 8B/16B active, same $0.30/$1.20 peak price. The main change is parallel tool calls, which DeepSeek says cut task time from about 47 to 22 minutes (figure as summarized by Arena). Artificial Analysis Index 32 → 41, second open-weight at the time; Terminal-Bench 4.1 on AA 32% → 53%, with task cost up 43% to $0.86. DeepSeek reports Terminal-Bench 4.1 39.2 → 61.1 and OSWorld 2.1 74.9 → 83.3 against 1017. A Reddit commenter noted that the release drops the earlier cybersecurity disclaimer.
 - **1017 build** (17 October 2026). Together says it was trained with self-feedback RL on building complete projects from scratch; it reportedly passed GPT-6 Sol on a Vals offensive-cyber task, and its guardrails were fine-tuned away.
 - **1017 on the pre-v5 Artificial Analysis index: 45** (the first V4.1 Flash build scored 39), tying [GLM-5.3](../history/models/glm-5-3.md) for #2 open-weight behind MiMo-V2.6-Pro, at $0.26 per task. Non-hallucination rate on AA-Omniscience rose from 4% to 33%; GDPval-AA Elo 1746 (+146). Scores are not comparable with the 1214 figures above.
-- **#1 open-weight** in Code Arena WebDev (#12 overall, 1670), Agent Arena (#11 overall, $0.20 median per task) and the Vals Index (#8 overall under v2.2).
-- Matched [Claude Opus 5.5](../history/models/claude-opus-5-5.md) at 75/100 on a long-horizon browser-use eval, at $0.22 vs $2.35 per task. DeepSeek's release figures put Terminal-Bench 4.0 at 42.3 (was 31.2).
+- **1017 build at release (October):** #1 open-weight in Code Arena WebDev (#12 overall, 1670), Agent Arena (#11 overall, $0.20 median per task) and the Vals Index (#8 overall under v2.2).
+- The 1017 build matched [Claude Opus 5.5](../history/models/claude-opus-5-5.md) at 75/100 on a long-horizon browser-use eval, at $0.22 vs $2.35 per task. DeepSeek's release figures put Terminal-Bench 4.0 at 42.3 (was 31.2).
 - **Pricing:** $0.30 / $1.20 per 1M input/output tokens at peak, half off-peak, cache hits $0.006/1M. On DeepSeek's API, Fireworks, Baseten, DeepInfra, Cloudflare and Together; Unsloth GGUFs for llama.cpp, with the Engram tables quantizable to Q6_K and streamable from disk.
 - Epoch Capabilities Index (third-party report, 2026-11-01): the 1017 build scores 159, level with GPT-5.5, 3 points above the 0910 build and 10 above V4 Pro.
 - **Security work** (Aikido benchmark, 2026-10-22): rediscovers 87.5% of benchmark CVEs at pass@3, behind only GPT-6 Astra (90.6%), at $2.40 per CVE found against $135.23 for Astra
@@ -58,3 +58,4 @@ On 2026-10-20 DeepSeek open-sourced DeepInfer (Apache 2.0), the vLLM-derived eng
 - [Teortaxes▶️ (DeepSeek 推特🐋铁粉 2023 – ∞) (@teortaxesTex) on X](../sources/tweets/2026-11-01-teortaxestex-2116958313812316400.md)
 - [(AINews) LLMs can read & write neural network weights: "Weight Space Programming" cuts Autoresearch out of the RSI loop](../sources/newsletters/latent-rk-weights-weight-space-programming-cuts-autoresearch-2026-11-03.md)
 - [DeepSeek V4.1 Flash on a CVE rediscovery benchmark](../sources/tweets/2026-10-22-pilvar222-2113260594547524087.md)
+- [AINews — 15 December 2026 recap](../sources/newsletters/ainews-kimi-science-2026-12-15.md)

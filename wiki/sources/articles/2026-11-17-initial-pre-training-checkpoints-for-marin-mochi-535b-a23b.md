@@ -15,6 +15,7 @@ Marin releases 57 intermediate Mochi 535B-A23B checkpoints.
 
 ## Influenced pages
 - [Inference efficiency research and serving software](../../concepts/inference-efficiency-research.md)
+- [Open pretraining and model-building](../../concepts/open-model-training.md)
 
 ## Key claims extracted
 - Marin releases 57 intermediate Mochi 535B-A23B checkpoints.

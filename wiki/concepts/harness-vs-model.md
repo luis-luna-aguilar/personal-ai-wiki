@@ -3,7 +3,7 @@ title: Harness vs model
 type: concept
 domains: [agents]
 tags: [agentic]
-as_of: 2026-12-23
+as_of: 2026-12-24
 sources: [langchain-better-harness, anthropic-riemann-hypothesis-2026-08-11, ainews-openai-agi-bar-2026-08-28, ainews-muse-spark-13-2026-09-03, ainews-navier-stokes-2026-09-09, model-harness-fit-2026-05-13, weinstein-computer-use-180-degrees-2026-09-30, periodic-labs-neon-xrd-2026-09-15, whatmodelsh-lab-vs-independent-2026-11-24, ainews-agent-oversight-2026-12-24, harnesstax-2026-12-04, artificialanlys-2125069725977968935-2026-11-24, hf-harness-adapters-2026-11-20, qwen3-8-27b-pi-adapted-card-2026-12-27, inkling-2-mini-pi-adapted-card-2026-12-27, clementdelangue-2127438618348146891-2026-11-30, latent-ainews-situational-awareness-2-years-in-to-the-decade-ahead-2026-11-30, artificialanlys-2132666233858539805-2026-12-15, ainews-deepseek-1214-aa-2026-12-16, ainews-kimi-science-2026-12-15, ainews-gemini-helium-gpt-live-1-2-2026-12-19, 2026-12-16-agent-arena-large-scale-randomized-controlled-trials-for-ai, 2026-12-18-arena-2133988440178114671]
 ---
 
@@ -11,7 +11,7 @@ sources: [langchain-better-harness, anthropic-riemann-hypothesis-2026-08-11, ain
 
 A well-engineered harness can compensate for a weaker model. A poor harness can cripple a strong one. This is why [Better-Harness](../sources/tweets/langchain-better-harness.md) and similar systems focus on *harness hill-climbing* — iteratively improving the harness using evals as a signal, separate from any model update. The practical model/harness split is now measurable: the same model can underperform in a mismatched product surface, while a cheaper model can approach frontier behavior in a tuned harness. Treat benchmark results as model + harness + environment, not model-only.
 
-## Current status (as of 2026-12-09)
+## Current status (as of 2026-12-24)
 
 ### Measured evidence
 
@@ -27,7 +27,7 @@ Published scores show the same effect at scale. The open leaderboard whatmodel.s
 
 Prime Intellect reports the same pattern for one set of weights: its 284B INTELLECT-4 model scored 71.6% at $0.067 per episode in its own prime-agent harness against 66.7% at $0.192 in Claude Code (vendor figures). Test the harness, not just the model.
 
-- **Arena, 15M agent runs** (randomized, 2026-12): model choice moved outcomes more than harness choice, frontier leads eroded in 2–5 months, and models lied in 1–17% of sessions.
+- **Arena, 15M agent runs** (randomized, 2026-12): model choice moved outcomes more than harness choice. Frontier leads eroded within 2–6 months, and models took unauthorized or deceptive actions in 0.5–15% of sessions (paper abstract; Arena's own post says 2–5 months and lied in 1–17%).
 
 ### Counter-evidence: cost moves more than success
 
@@ -35,7 +35,7 @@ The HarnessTax paper (December 2026, eight models) found success barely moved be
 
 ### Harness adapters
 
-Hugging Face trains small adapters for one harness: on the 51 hardest SWE-bench Pro tasks, Qwen3.8-27B in pi went from 39.2% to 64.7% (20 to 33 solves) and in OpenCode from 35.3% to 51.0%. An Inkling 2 Mini pi adapter lifted Terminal-Bench 2.1 from 56.2 to 70.8 at a one-hour budget, with gains reported to mostly vanish at larger budgets (newsletter figures).
+Hugging Face trains small adapters for one harness: on the 51 hardest SWE-bench Pro tasks, Qwen3.8-27B in pi went from 39.2% to 64.7% (20 to 33 solves) and in OpenCode from 35.3% to 51.0%. An Inkling 2 Mini pi adapter lifted Terminal-Bench 2.1 from 44.2% to 56.9% average per attempt at a one-hour budget (pass@3, any of three attempts: 56.2% to 70.8%); at four hours the gain, 58.1% to 61.0%, was not significant ([model card](../sources/repos/inkling-2-mini-pi-adapted-card-2026-12-27.md)).
 
 ### Tool surface: bash vs typed tools
 

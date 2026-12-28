@@ -51,7 +51,7 @@ How model and agent safety gets measured and reported: third-party evaluators, s
 
 ## Recent changes
 
-- [2026-12-18] New page (2026-12-27): leaderboards, incident frameworks, evaluation blind spots, and third-party evaluation moved from the alignment research page.
+- [2026-12-27] Page created (newest item 2026-12-18): leaderboards, incident frameworks, evaluation blind spots, and third-party evaluation moved from the alignment research page.
 
 ## Sources
 

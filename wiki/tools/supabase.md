@@ -17,7 +17,7 @@ Open-source Postgres backend platform that coding agents commonly reach for when
 - Acquiring Turso (announced 2026-10-02).
 - Official figure: more than 1 million database launches a week. The founders say about five million databases a month.
 - Valued at $10 billion after an all-remote, open-source start (YC S20).
-- **Built for agents (October 2026):** local development no longer needs Docker, with a separate stack per directory; schema and project config live in the repo; apps can deploy their own MCP server.
+- **Built for agents (October 2026):** local development can run without Docker, with a separate stack per directory (alpha, off by default); schema and project config live in the repo; apps can deploy their own MCP server.
 - **Declarative Schemas 2.0:** edit SQL files and the CLI generates the migration with pg-delta, now covering RLS policies and grants; the default for new projects.
 
 ## Why it matters

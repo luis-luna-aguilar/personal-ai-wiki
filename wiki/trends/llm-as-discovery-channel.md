@@ -11,7 +11,7 @@ sources: [ai-referred-shoppers-june-2026, openai-chatgpt-ads-expand-2026-10-21, 
 
 The trend: users increasingly ask LLMs for product recommendations and buying guidance, and the referral traffic this generates is meaningfully different from — and higher-quality than — traditional search or social referrals.
 
-## Current signal (as of 2026-06-15)
+## Current signal (as of 2026-11-10)
 
 Adobe Analytics tracked LLM-referred shopping sessions across US retail sites (ChatGPT, Gemini, and other LLMs as referral sources). Results vs non-AI-referred traffic:
 

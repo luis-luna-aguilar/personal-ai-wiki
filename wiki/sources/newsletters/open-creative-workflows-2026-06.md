@@ -17,6 +17,7 @@ Superhuman reports OpenArt launched Director, a conversational video product for
 
 - [State of Creative](../../state-of/creative.md) — adds lightweight entries for OpenArt Director and Krea 2 Raw/Turbo.
 - [Muse Spark](../../models/muse-spark.md) — optional secondary note that Meta Glasses reportedly ship with Muse Spark built in.
+- [State of Video](../../state-of/video.md)
 
 ## Key claims extracted
 

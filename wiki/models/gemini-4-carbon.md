@@ -10,18 +10,16 @@ sources: [google-introducing-gemini-4-carbon, google-introducing-gemini-4-hydrog
 
 # Gemini 4 Carbon
 
-Google DeepMind's strongest Gemini 4 model, announced 2026-10-28, two weeks after [Gemini 4 Argon](../history/models/gemini-4-argon.md) went GA. Built for long-horizon engineering (Google says it runs for days on root-causing and patching bugs in large codebases) and for cyber defense. Sits at the top of a four-model lineup with Argon, the midweight [Gemini 4 Neon](gemini-4-neon.md) and the fast Hydrogen (see [Gemini](../tools/gemini.md)).
+Google DeepMind's strongest Gemini 4 model, announced 2026-10-28, two weeks after [Gemini 4 Argon](../history/models/gemini-4-argon.md) went GA. Built for long-horizon engineering (Google says it runs for days on root-causing and patching bugs in large codebases) and for cyber defense. Sits at the top of the lineup, above the midweight [Gemini 4 Neon](gemini-4-neon.md) and the fast Gemini Helium, which replaced Hydrogen on 2026-12-18; Argon is deprecated (see [Gemini](../tools/gemini.md)).
 
 ## Current status (as of 2026-11-15)
 
-- **Rollout:** first to a subset of cyber defenders through Google's Fairwind Program, then trusted partners, while Google refined guardrails; in wider use by 2026-11-10 (Every's Vibe Check) and selectable in Antigravity's Orchestrator by 2026-11-12
-- **Pricing:** launched at Argon's introductory $2 / $10 per 1M input/output tokens; cached input 95% off
-- **Google's figures:** #1 on Artificial Analysis Intelligence Index v5.0 at launch (59); WebDev Arena #4 (1768, +89 over Argon); cyber: SEC-bench Pro 88.2%, ExploitGym 54.8%, CWE-bench 71.0%, more than 2x Argon's secure-code success rate
-- **Alignment claims:** 0.0% successful cheating on Terminal-Bench 4.0 (0.4% attempts); about 80% fewer high-severity misalignment alerts in internal coding; about half Argon's unsupported claims; 0.0% attack success on Gray Swan's indirect prompt-injection benchmark
-- **Specs and list price:** up to 1M output tokens; text, image, video and speech input; list price $4/$20 per 1M, with the $2/$10 a 50% launch discount (Artificial Analysis).
-- **General availability (2026-11-10):** API for all paying developers and enterprises; the introductory price ran through 2026-11-30, then $4/$20. A Vector Lab review says it still hallucinates and feels slow.
-- **Reported scores:** FrontierCode 2.0 40.0% (Argon 26.3%, Cognition), CursorBench 60.4%, ARC-AGI-3 99.1% with a provider adapter and 65.1% standard. Argon stayed the default at launch (it has since been deprecated).
-- After two weeks limited to Fairwind defenders, Carbon opened to Google AI Ultra subscribers in the Gemini app, AI Mode, Antigravity and AI Studio, alongside the paid API.
+- **Availability:** first limited to cyber defenders through Google's Fairwind Program while Google refined guardrails; on 2026-11-10 it opened to all paying developers and enterprises in the Gemini API, and to Google AI Ultra subscribers in the Gemini app, AI Mode and Antigravity; selectable in Antigravity's Orchestrator by 2026-11-12.
+- **Price:** list $4/$20 per 1M input/output tokens, cached input 95% off; the $2/$10 introductory price (50% off) ran through 2026-11-30.
+- **Specs:** 1M context, up to 1M output tokens; text, image, video and speech input.
+- **Google's figures:** #1 on Artificial Analysis Intelligence Index v5.0 at launch (59); WebDev Arena #4 (1768, +89 over Argon); cyber: SEC-bench Pro 88.2%, ExploitGym 54.8%, CWE-bench 71.0%, more than 2x Argon's secure-code success rate.
+- **Alignment claims:** 0.0% successful cheating on Terminal-Bench 4.0 (0.4% attempts); about 80% fewer high-severity misalignment alerts in internal coding; about half Argon's unsupported claims; 0.0% attack success on Gray Swan's indirect prompt-injection benchmark.
+- **Reported scores:** FrontierCode 2.0 40.0% (Argon 26.3%, per Cognition), CursorBench 60.4% (per Cursor), ARC-AGI-3 99.1% with a provider adapter and 65.1% standard (ARC Prize). A Vector Lab review says it still hallucinates.
 
 ## Reception
 

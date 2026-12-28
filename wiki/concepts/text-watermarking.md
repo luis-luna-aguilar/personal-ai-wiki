@@ -14,7 +14,7 @@ Text watermarking adds a statistical pattern to model output that a detector can
 
 - **Claude:** models launched on or after 2026-08-02 mark output at launch, with support added to earlier models, on all surfaces and cloud partners worldwide, not only in the EU. Detection is in private preview; files carry C2PA credentials. Matt White reports the method derives from SynthID-Text.
 - **OpenAI:** textGrain watermarks eligible ChatGPT and Codex text in the EU; the API offers it as an opt-in that is off by default, and Azure, Bedrock and Vertex are opt-in. Detector access is limited to approved researchers.
-- **Catching distillation (Meta FAIR, 2026-10-27).** A student trained on watermarked teacher traces keeps a key-specific signal in its weights. The WM-Basin detector, with only API access, flags 79% of distilled models at 0.1% false positives against 29% for the best token-level test, and survives quantization, pruning and RL (research on models up to 8.2B parameters).
+- **Catching distillation (Meta FAIR, 2026-10-27).** A student trained on watermarked teacher traces keeps a key-specific signal in its weights. The WM-Basin detector, with only API access, flags 79% of distilled models at 0.1% false positives against 29% for the best token-level test with a 1-gram watermark, and 45% against 1.3% with a 3-gram one; it survives quantization, pruning and RL (research on models up to 8.2B parameters).
 
 ## Caveats
 

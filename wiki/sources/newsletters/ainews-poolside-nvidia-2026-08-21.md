@@ -22,6 +22,7 @@ AINews's 2026-08-21 issue leads with NVIDIA's $12B "reverse execuhire" of Poolsi
 - [Routing as infrastructure: evidence from practice](../../training/routing-infrastructure-evidence.md) — AT&T evidence bullet (moved from Cost-aware routing evidence)
 - [Muse Spark](../../models/muse-spark.md) — additional benchmark bullet
 - [Claude Platform](../../tools/claude-platform.md) — Claude Platform GA tools
+- [Laguna S 2.1](../../models/laguna-s-2-1.md)
 
 ## Key claims extracted
 

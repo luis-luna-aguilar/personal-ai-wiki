@@ -14,12 +14,12 @@ Six on-device models of about 2B parameters from Liquid AI, released 2026-10-27 
 
 ## Current status (as of 2026-10-27)
 
-- About 1GB each at 4-bit; text, vision, audio and decision variants; the 1.7B model has 256K context.
+- Text, vision, audio, omni and two decision variants; the 1.7B text model fits in about 1GB at 4-bit and has 256K context.
 - Fine for simple agent tasks: Liquid reports 38.4 against 28.9 for Qwen3.5-9B on WebArena-Verified.
 
 ## Weaknesses / caveats
 
-- Weak at coding and general knowledge.
+- Larger models still win on agentic coding (Liquid).
 
 ## Recent changes
 

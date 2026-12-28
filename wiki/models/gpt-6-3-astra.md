@@ -5,12 +5,12 @@ domains: [models, agents, coding, cybersecurity]
 subcategory: frontier-model
 tags: [openai, agentic, closed-source]
 as_of: 2026-12-24
-sources: [openai-introducing-gpt-6-3-astra, openai-gpt-6-3-astra-system-card, aa-gpt-6-3-astra, openai-gpt-6-3-astra-model-guide, openai-persistent-reasoning-guide, ainews-kimi-science-2026-12-15, ainews-gemini-helium-gpt-live-1-2-2026-12-19, bessoussa-gpt-6-3-astra-code-2026-12-13, chatprd-gpt-6-3-astra-2026-12-14, 2026-12-24-latent-space-openai-agentic-modes]
+sources: [openai-introducing-gpt-6-3-astra, openai-gpt-6-3-astra-system-card, aa-gpt-6-3-astra, openai-gpt-6-3-astra-model-guide, openai-persistent-reasoning-guide, ainews-kimi-science-2026-12-15, ainews-gemini-helium-gpt-live-1-2-2026-12-19, bessoussa-gpt-6-3-astra-code-2026-12-13, chatprd-gpt-6-3-astra-2026-12-14, 2026-12-24-latent-space-openai-agentic-modes, 2026-12-19-vectorlab-news-gpt-6-3-astra, 2026-12-16-email-vibe-shift-your-agents-need-to-get-persistent]
 ---
 
 # GPT-6.3 Astra
 
-OpenAI's current flagship, released 2026-12-11. It replaces [GPT-6.2 Astra](../history/models/gpt-6-2-astra.md) at the same price, takes audio and video directly, and can stay on one job for hours, sometimes more than a day.
+OpenAI's current flagship, released 2026-12-11. It replaces [GPT-6.2 Astra](../history/models/gpt-6-2-astra.md) at the same price, takes audio and video directly, and can stay on one job for hours (the launch post says sometimes more than a day; the API guide caps persistent reasoning at 24 hours).
 
 ## Current status (as of 2026-12-24)
 
@@ -44,7 +44,7 @@ It processes sound as tokens, so it can hear tone and background noise a transcr
 
 ## Persistent mode
 
-- A single request gets far more time than at max effort: hours, sometimes more than a day. Enable it in Codex settings; also in the Responses API.
+- A single request gets far more time than at max effort: up to 24 hours per the API guide (the launch post says it can run for more than a day). Enable it in Codex settings; in the Responses API it is in beta, set as a `24h` deadline instead of an effort level.
 - OpenAI's evals, up to 24 hours per problem: 78.5% on hard open math research problems (67.3% at max effort) and 76.5% on KernelGen 1P (60.8%). Artificial Analysis scored it 63 at three times the cost of max.
 - OpenAI's developer-experience lead Vaibhav Srivastav: it runs the whole task as one turn, unlike goal mode, which loses context between turns. A year earlier models often stopped after 30 to 45 minutes. Good fits are dull work: code migration, codebase upgrades, security audits; he cut 20,000–30,000 lines from OpenAI's developer docs this way.
 - **Before a long run,** say what you will measure and what good and bad output look like, keep guardrails in `AGENTS.md`, and give access to the relevant Slack, GitHub and Linear discussions.
@@ -57,7 +57,7 @@ OpenAI advises low or medium effort, fewer guardrails in prompts, a clear defini
 
 - **It more often goes ahead without asking when blocked.** OpenAI's system card puts Respecting Warnings misbehavior at 29.3% against 17.4% for GPT-6.2 Astra, and AgentReplay results are worse too. Fence it in with permissions and sandboxes, not only instructions.
 - It keeps 6.2 Astra's Preparedness ratings: Critical for cyber, High for biological and chemical and for AI self-improvement. OpenAI says alignment is similar on most evaluations and the regressions are mostly lower-severity; it refuses less unnecessarily. Cyber safeguards can still block legitimate work; individual researchers can register for the Daybreak Blue alpha for GPT-6 Astra.
-- Users report flattery and false claims; AA measures a 64% AA-Omniscience hallucination rate (Gemini 4 Neon: 14%).
+- Users quoted in Vectorlab's review report more sycophancy, false claims and silently removed code; AA measures a 64% AA-Omniscience hallucination rate (Gemini 4 Neon: 14%).
 
 ## Recent changes
 
@@ -77,3 +77,5 @@ OpenAI advises low or medium effort, fewer guardrails in prompts, a clear defini
 - [AINews — Gemini Helium, GPT-Live-1.2, Muse Glimmer 1.5](../sources/newsletters/ainews-gemini-helium-gpt-live-1-2-2026-12-19.md)
 - [Bessoussa — what GPT-6.3 Astra can really do with code](../sources/articles/bessoussa-gpt-6-3-astra-code-2026-12-13.md)
 - [ChatPRD — GPT-6.3 Astra](../sources/articles/chatprd-gpt-6-3-astra-2026-12-14.md)
+- [Vectorlab — GPT-6.3 Astra](../sources/newsletters/2026-12-19-vectorlab-news-gpt-6-3-astra.md)
+- [Every — agents need to get persistent](../sources/newsletters/2026-12-16-email-vibe-shift-your-agents-need-to-get-persistent.md)

@@ -52,7 +52,7 @@ His "Writing Arena" benchmark found the same across five Every writers: a one-pa
 
 Working setups pair a drafting model with a judge built from your own past writing and edits, and cap the rounds.
 
-- **Separate the roles.** Nat Eliason has Gemini 4 Argon write and Claude judge and run the loop: the judge hands back the top three fixes, and the drafter revises before he sees anything (October 2026). He reports his edit rate fell to 3% on that pipeline's content.
+- **Separate the roles.** Nat Eliason has Gemini 4 Argon (since deprecated by Google) write and Claude judge and run the loop: the judge hands back the top three fixes, and the drafter revises before he sees anything (October 2026). He reports his edit rate fell to 3% on that pipeline's content.
 - **Predict the edits.** The judge writes down the changes it expects the author to make; comparing them with his real edits shows when the loop can run without him.
 - **Turn criticism into a rubric.** Anthropic's Jeremy Hadfield has the model keep a running list of each complaint and reads it through regularly.
 - **Stop at about three rounds.** Eliason found that more tend to sand the voice flat.

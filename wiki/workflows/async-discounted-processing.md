@@ -19,9 +19,8 @@ Flex processing (retired for new models).
 ## Current status (as of 2026-11-23)
 
 - Flex (`service_tier: flex`) remains for models released before GPT-6.2; GPT-6.2 Astra and Sol and later models do not offer it.
-- The replacement is a background request (`background: true`) with `background_options.completion_window` set to `2h` (30% below Standard token rates) or `8h` (40% below). OpenAI targets completion inside the window and retries capacity errors itself. The default `soonest` window has no discount.
+- Since 2026-11-18 the replacement is a background request (`background: true`) with `background_options.completion_window` set to `2h` (30% below Standard token rates) or `8h` (40% below). OpenAI targets completion inside the window and retries capacity errors itself. The default `soonest` window has no discount.
 - Discounted windows are in public beta on GPT-6.2 Astra, GPT-6.2 Sol, GPT-6.1 Terra and GPT-6 Luna.
-- OpenAI's Responses API discounts jobs that can wait by 30–40% (announced 2026-11-18).
 
 ## Current guidance
 

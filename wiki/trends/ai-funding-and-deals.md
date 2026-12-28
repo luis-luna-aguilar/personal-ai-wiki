@@ -11,7 +11,7 @@ sources: [2026-11-23-danijar-2124911019562811820, 2026-11-23-ibab-21249403471346
 
 Who is raising money, buying whom and hiring whom across AI. Valuations and revenue figures are the companies' own unless marked. Anthropic's listing is on [Anthropic's S-1 and IPO](anthropic-ipo.md); open-model hosting and tooling deals are on [AI infrastructure consolidation](ai-infrastructure-consolidation.md).
 
-## Current status (as of 2026-12-21)
+## Current status (as of 2026-12-23)
 
 ### Funding rounds
 

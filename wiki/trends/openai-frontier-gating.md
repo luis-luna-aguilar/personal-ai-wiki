@@ -3,27 +3,28 @@ title: OpenAI frontier-model gating
 type: trend
 domains: [models, agents]
 tags: [openai]
-as_of: 2026-12-24
-sources: [zawinskis-law-multiagents-2026-08-08, anthropic-riemann-hypothesis-2026-08-11, ainews-memory-prices-openai-pause-2026-08-19, openai-research-acceleration-2026-09-06, openai-introducing-gpt-6-2-astra-sol, openai-2113718797505036665-2026-10-23, openai-safety-cases-update-2026-12-22, ainews-agent-oversight-2026-12-24, openai-voyager-program-2026-12-21, openai-announces-voyager-2026-12-21, superhuman-opus-5-6-and-the-research-restriction-backlash-2026-12-22, gpt-ada-system-card-2026-12-21]
+as_of: 2026-12-22
+sources: [zawinskis-law-multiagents-2026-08-08, anthropic-riemann-hypothesis-2026-08-11, ainews-memory-prices-openai-pause-2026-08-19, openai-research-acceleration-2026-09-06, openai-introducing-gpt-6-2-astra-sol, openai-2113718797505036665-2026-10-23, openai-safety-cases-update-2026-12-22, ainews-agent-oversight-2026-12-24, openai-voyager-program-2026-12-21, openai-announces-voyager-2026-12-21, superhuman-opus-5-6-and-the-research-restriction-backlash-2026-12-22, gpt-ada-system-card-2026-12-21, openai-gpt-6-2-cyber]
 ---
 
 # OpenAI frontier-model gating
 
 How OpenAI has gated its own frontier models against its Preparedness Framework: classifying an unreleased model at a capability threshold, shipping a narrower defender-only variant in its place, pausing frontier training, restricting a model's internal research use, and, by November 2026, shipping models at the Critical cyber threshold publicly behind tighter safeguards. It is the most detailed lab-specific case of [Restricted frontier deployment](restricted-frontier-deployment.md).
 
-## Current status (as of 2026-11-23)
+## Current status (as of 2026-12-22)
 
-- The direction has reversed from withholding to shipping with safeguards: GPT-6 Astra's Critical-threshold classification led to a defender-only release in August, while the GPT-6.2 models at the same threshold reached paid users on day one.
-- The defender-only channel (Daybreak) now lags the public tier rather than leading it.
-- Gating also reaches inside the lab: a training-time pause and internal-use restrictions on Astra cut OpenAI's own RL compute.
+- The direction has moved from withholding to shipping with safeguards: GPT-6 Astra's Critical-threshold classification led to a defender-only release in August, while the GPT-6.2 models at the same threshold reached paid users on day one.
+- The defender channel (Daybreak) caught up on 2026-12-21: Red customers get GPT-6.3 Astra with fewer refusals and selected ones GPT-6.2 Cyber; Blue customers are testing GPT-6 Astra and GPT-6.1 Sol.
+- The strongest unreleased capability now goes to selected partners through the Voyager program (GPT-Ada).
+- Gating also reaches inside the lab: training pauses, internal-use restrictions and mandatory safety cases.
 
 ## Capability-threshold gating before release
 
-OpenAI's handling of its forthcoming Astra model is the clearest new example of the [restricted frontier deployment](restricted-frontier-deployment.md) trend since the GPT-5.6 Sol restriction lifted in July. OpenAI said internal evaluations of Astra show "significant advancements in agentic coding and cybersecurity" strong enough that it cannot rule out the Critical capability level under its own Preparedness Framework — the framework's strictest tier. Rather than treating this as a launch detail, OpenAI is pausing internal activities that don't meet strengthened controls and tightening network/tool access and weight security ahead of any release, while still stating an intent to get the model "into the hands of defenders."
+OpenAI's handling of its then-unreleased Astra model was, in August 2026, a clear example of the [restricted frontier deployment](restricted-frontier-deployment.md) trend after the GPT-5.6 Sol restriction lifted in July. OpenAI said internal evaluations of Astra show "significant advancements in agentic coding and cybersecurity" strong enough that it cannot rule out the Critical capability level under its own Preparedness Framework — the framework's strictest tier. Rather than treating this as a launch detail, OpenAI is pausing internal activities that don't meet strengthened controls and tightening network/tool access and weight security ahead of any release, while still stating an intent to get the model "into the hands of defenders."
 
 That stated intent resolved on 2026-08-11 as **GPT-5.6-Cyber**, launched under an expanded Daybreak initiative and restricted to "approved defenders" with extra controls and monitoring for higher-risk cyber tasks. This is a distinct pattern from the GPT-5.6 Sol and Fable 5 episodes tracked on the restricted-deployment page: rather than a broad model being restricted after launch by external pressure (a jailbreak report, a government export-control action), here a lab pre-announces a capability-threshold classification for an unreleased model and ships a narrower, defender-only variant instead of the full model. See [GPT-5.6 Sol](../history/models/gpt-5-6-sol.md).
 
-**Shipping at the threshold instead of withholding (November 2026):** By the GPT-6.2 launch, OpenAI's handling had moved from withholding to shipping with safeguards. [GPT-6.2 Astra](../history/models/gpt-6-2-astra.md) and [GPT-6.2 Sol](../models/gpt-6-2-sol.md) both meet the Critical cyber threshold, as GPT-6 Astra did, and reached paid ChatGPT, Codex and API users on day one. They are gated by tighter safeguards that OpenAI says also restrict some legitimate vulnerability research. The defender-only channel now lags behind the public tier: Daybreak still serves GPT-6-generation models, and 6.2 is only promised. GPT-6.2 Astra is also OpenAI's first external release at High for AI Self-improvement. OpenAI says it expanded internal access only after checking alignment and safeguards at each stage.
+**Shipping at the threshold instead of withholding (November 2026):** By the GPT-6.2 launch, OpenAI's handling had moved from withholding to shipping with safeguards. [GPT-6.2 Astra](../history/models/gpt-6-2-astra.md) and [GPT-6.2 Sol](../models/gpt-6-2-sol.md) both meet the Critical cyber threshold, as GPT-6 Astra did, and reached paid ChatGPT, Codex and API users on day one. They are gated by tighter safeguards that OpenAI says also restrict some legitimate vulnerability research. At that launch the defender-only channel lagged the public tier: Daybreak still served GPT-6-generation models, with 6.2 only promised, until [GPT-6.2 Cyber](../state-of/cybersecurity.md) joined Daybreak Red on 2026-12-21. GPT-6.2 Astra is also OpenAI's first external release at High for AI Self-improvement. OpenAI says it expanded internal access only after checking alignment and safeguards at each stage.
 
 ## Training-time safety pause as a restriction pattern
 
@@ -47,6 +48,7 @@ OpenAI's **Voyager** program gives selected companies and research organizations
 ## Recent changes
 
 - [2026-12-22] Added the September 20 to October 1 training pause and mandatory safety cases for research workloads
+- [2026-12-21] GPT-6.2 Cyber and GPT-6.3 Astra reach Daybreak, closing the defender channel's lag.
 - [2026-12-21] OpenAI opens unreleased capabilities to selected partners through Voyager (GPT-Ada).
 - [2026-11-23] GPT-6.2 Astra and Sol ship publicly at OpenAI's Critical cyber threshold with tighter safeguards, while the defender-only Daybreak program still serves GPT-6-generation models; 6.2 Astra is OpenAI's first external release at High for AI Self-improvement.
 - [2026-08-19] OpenAI pauses part of its frontier RL training for two weeks to harden workload/network isolation, security testing, and monitoring — a training-time pause distinct from the Astra capability-threshold classification below, affecting farther-out releases only.
@@ -73,3 +75,4 @@ OpenAI's **Voyager** program gives selected companies and research organizations
 - [OpenAI announces Voyager](../sources/tweets/openai-announces-voyager-2026-12-21.md)
 - [Superhuman: Opus 5.6 and the research restriction backlash](../sources/newsletters/superhuman-opus-5-6-and-the-research-restriction-backlash-2026-12-22.md)
 - [OpenAI: GPT-Ada system card](../sources/articles/gpt-ada-system-card-2026-12-21.md)
+- [OpenAI — Introducing GPT-6.2 Cyber](../sources/articles/openai-gpt-6-2-cyber.md)

@@ -11,7 +11,18 @@ sources: [claude-opus-sonnet-5-6-launch, restricted-frontier-deployment, anthrop
 
 The trend: frontier labs may increasingly stop treating "ship the latest model broadly" as the default endpoint. When a new system appears to cross a capability threshold in areas like cyber offense, labs may keep it restricted, deploy it selectively, or frame it more as a safety event than a normal product launch.
 
-## Current signal (as of 2026-07-09)
+## Current signal (as of 2026-12-21)
+
+- Restriction now also covers what a public model will do: Claude Opus 5.6 reroutes pretraining, cryptography and biology requests to an earlier model (below).
+- At OpenAI, models at the Critical cyber threshold ship publicly behind safeguards, while the strongest unreleased capability goes to selected partners; see [OpenAI frontier-model gating](openai-frontier-gating.md).
+
+## Blocking AI research itself (as of 2026-12-21)
+
+- Starting with the next Opus model, Anthropic blocks requests for LLM pretraining research, on top of training changes since Fable 5.2 meant to slow LLM R&D help. Coding and other machine learning are not targeted; blocks are visible and users can continue on an earlier model (automatic in apps, opt-in on the API). Internal research models do not carry these limits.
+- **Shipped with [Claude Opus 5.6](../models/claude-opus-5-6.md) (2026-12-21):** the classifier covers pretraining data, tokenizers, architectures, optimizers and scaling and reroutes to Opus 5.5; [Sonnet 5.6](../models/claude-sonnet-5-6.md) has none. Anthropic acknowledges criticism, says internal R&D should be limited too, and supports legislation requiring longer internal deployment delays for all frontier labs. Cryptography and biology requests are also rerouted.
+- Reaction: false refusals reported for ordinary ML engineering, criticism from Mistral's CEO, and a "MITNC" licence that excludes Anthropic from using the code, with 20,000 GitHub stars (newsletter reports).
+
+## First cases: Mythos Preview, Fable 5 and Sol
 
 Project Glasswing was the clearest public confirmation of this trend as of April 2026; later examples (Fable 5, Sol) are in the sections below, and OpenAI's Astra-era gating is on [OpenAI frontier-model gating](openai-frontier-gating.md). Anthropic disclosed that Claude Mythos Preview has been used internally and with partners (Cisco, AWS, Microsoft) to autonomously identify thousands of zero-day vulnerabilities in every major OS and web browser — without human steering. Notable examples:
 - 27-year-old OpenBSD flaw (remote crash via connection)
@@ -20,7 +31,7 @@ Project Glasswing was the clearest public confirmation of this trend as of April
 
 The model outperforms Claude Opus 4.6 by a substantial margin on the CyberGym benchmark. Vulnerabilities were disclosed responsibly; patched vulns released, others hashed pending patch.
 
-This is a restricted release: not available publicly, accessed via a partner program. Anthropic frames it as a safety event and an industry mobilization rather than a standard product launch. The model is above the public Opus 4.7 tier in capability, and Anthropic explicitly chose not to make it broadly available.
+This is a restricted release: not available publicly, accessed via a partner program. Anthropic frames it as a safety event and an industry mobilization rather than a standard product launch. The model was then above the public Opus 4.7 tier in capability, and Anthropic explicitly chose not to make it broadly available.
 
 Restricted deployment may also show up as customer-boundary enforcement, not only withheld public releases: Anthropic's late-February Pentagon dispute suggests labs may increasingly fight over allowed use cases and contract terms even when the model itself already exists.
 
@@ -36,7 +47,7 @@ This could become a major structural shift in frontier AI. If labs increasingly 
 
 ## Export controls as a restriction mechanism
 
-The Fable 5 ban introduced a mechanism distinct from voluntary capability gating: mandatory government compliance. Prior restricted deployments (Mythos Preview, the Pentagon dispute) were Anthropic's own choices about where to deploy. The Fable 5 suspension was forced by the US government under export control authority.
+The Fable 5 ban introduced a mechanism distinct from voluntary capability gating: mandatory government compliance. Prior restricted deployments (Mythos Preview, the Pentagon dispute) were Anthropic's own choices about where to deploy. The Fable 5 suspension (lifted 2026-07-02) was forced by the US government under export control authority.
 
 Key differences from prior examples:
 - **Scope:** all customers worldwide, not just a selective partner program
@@ -64,12 +75,6 @@ OpenAI's own gating history now has its own page, [OpenAI frontier-model gating]
 
 - Is Anthropic the first durable example of this pattern, or just an unusually public one?
 - How much of the Mythos story is actual deployment policy vs. launch-stage safety marketing?
-
-## Blocking AI research itself (as of 2026-12-21)
-
-- Starting with the next Opus model, Anthropic blocks requests for LLM pretraining research, on top of training changes since Fable 5.2 meant to slow LLM R&D help. Coding and other machine learning are not targeted; blocks are visible and users can continue on an earlier model (automatic in apps, opt-in on the API). Internal research models do not carry these limits.
-- **Shipped with [Claude Opus 5.6](../models/claude-opus-5-6.md) (2026-12-21):** the classifier covers pretraining data, tokenizers, architectures, optimizers and scaling and reroutes to Opus 5.5; [Sonnet 5.6](../models/claude-sonnet-5-6.md) has none. Anthropic acknowledges criticism, says internal R&D should be limited too, and supports legislation requiring longer internal deployment delays for all frontier labs. Cryptography and biology requests are also rerouted.
-- Reaction: false refusals reported for ordinary ML engineering, criticism from Mistral's CEO, and a "MITNC" licence that excludes Anthropic from using the code, with 20,000 GitHub stars (newsletter reports).
 
 ## Recent changes
 

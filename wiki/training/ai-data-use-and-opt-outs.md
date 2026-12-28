@@ -1,7 +1,7 @@
 ---
 title: 'Training-data use and opt-outs'
 type: training
-as_of: 2026-12-02
+as_of: 2026-12-21
 sources: [openai-help-how-your-data-is-used-to-improve-models-2026-12-01, anthropic-updates-to-consumer-terms-2025-08-28, github-copilot-interaction-data-policy-2026-03-25, search-engine-journal-shared-ai-training-opt-out-2026-11-01, the-verge-state-ags-oppose-sale-of-character-ai-chats-2026-11-26, openrouter-terms-of-service-2026-08-31, openrouter-privacy-policy-2026-12-02, latent-space-ainews-november-10-2026-11-10]
 ---
 
@@ -24,10 +24,11 @@ For anyone choosing plans or setting team policy: which AI tools train on what y
 ## Zero data retention has exceptions
 
 - **OpenRouter:** its terms allow screening inputs for child sexual abuse material and its privacy policy describes automated screening of uploaded files; neither says whether this overrides zero-data-retention routing. A circulated screenshot claims it may (unconfirmed).
-- **Claude API:** Claude Opus 5.6 requires 30-day retention unless the organization qualifies for zero data retention; see [Claude Platform](../tools/claude-platform.md).
+- **Claude API:** Claude Opus 5.6, like the Fable and Mythos models, is a Covered Model that requires 30-day prompt and output retention unless the organization qualifies for zero data retention; Bedrock and Google Cloud terms differ, and it is not HIPAA eligible. See [Claude Platform](../tools/claude-platform.md).
 
 ## Recent changes
 
+- [2026-12-17] Added the Claude API 30-day retention condition for Covered Models.
 - [2026-12-02] Page created.
 
 ## Sources

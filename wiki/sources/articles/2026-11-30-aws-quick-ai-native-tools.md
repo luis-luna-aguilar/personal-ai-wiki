@@ -16,8 +16,6 @@ Amazon, Microsoft and Perplexity added shared surfaces for people and agents.
 ## Influenced pages
 
 - [Amazon Quick](../../tools/amazon-quick.md)
-- [Microsoft Copilot](../../tools/microsoft-copilot.md)
-- [Perplexity Computer](../../tools/perplexity-computer.md)
 - [State of Agents](../../state-of/agents.md)
 
 ## Key claims extracted

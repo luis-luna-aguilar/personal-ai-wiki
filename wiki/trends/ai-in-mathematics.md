@@ -11,7 +11,7 @@ sources: [openai-erdos-unit-distance-2026-05, anthropic-riemann-hypothesis-2026-
 
 Split out from [AI in Science](ai-in-science.md) because pure-mathematics results now form a distinct, fast-moving cluster of their own: general-purpose frontier reasoning models (not math-specialized systems) are producing results on long-standing open problems, verified or partially verified by professional mathematicians, alongside a parallel track of dedicated math tooling (research workbenches, formal-verification/proof-checking systems). The throughline across both tracks is that intelligence applied to mathematics is starting to look less like a benchmark exercise and more like actual research contribution — with real caveats about verification, disclosure, and how much credit belongs to the base model versus the surrounding harness.
 
-## Current status (as of 2026-10-15)
+## Current status (as of 2026-12-22)
 
 ### Claimed results
 

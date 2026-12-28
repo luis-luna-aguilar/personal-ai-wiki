@@ -140,3 +140,4 @@ Patterns name their source inline where one company or practitioner is the main 
 - [XERJ — the search engine built for AI agents](../sources/articles/xerj-org.md)
 - [AINews — Perplexity: grep beats semantic search on financial documents](../sources/newsletters/ainews-perplexity-grep-vs-semantic-2026-10-13.md)
 - [Framer — Harness 2: executing agent code as it streams](../sources/articles/framer-harness-2-2026-11-02.md)
+- [The Folder Is the Agent](../sources/newsletters/every-folder-is-the-agent-2026-09-04.md)

@@ -18,6 +18,7 @@ README for gdp-ts, an MIT-licensed TypeScript library, linter preset, and agent 
 - [State of Coding](../../state-of/coding.md) — new "Coding discipline skills" section
 - [Acceptance contracts and test oracles](../../training/acceptance-contracts-and-test-oracles.md) — proof-carrying types added to "Oracles agents can't game"
 - [Software factory](../../workflows/software-factory.md) — new prerequisite: make unsafe agent code fail to compile
+- [Agent-ready repository and CI](../../workflows/agent-ready-repository.md)
 
 ## Key claims extracted
 

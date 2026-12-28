@@ -16,6 +16,7 @@ SenseNova-Loop-9B is an Apache 2.0 looped multimodal transformer.
 ## Influenced pages
 
 - [State of Open-weight and Local Models](../../state-of/open-models.md)
+- [GAIA](../../benchmarks/gaia.md)
 
 ## Key claims extracted
 

@@ -27,7 +27,7 @@ What the codebase and build system need so that agents can work in them well: en
 ## Enforced checks
 
 - **Make unsafe agent code fail to compile.** Rules an agent must follow at every call site, such as running the authorization check before a sensitive write, hold up better as type and lint errors than as review comments. [gdp-ts](../tools/gdp-ts.md) has data-layer functions demand a proof, minted only by a trusted module, that the check ran on those exact values; a bundled agent skill steers coding agents toward the pattern and a lint preset blocks forged proofs. It adds about 0.3 ms of type-check time per authorized call site and almost no runtime cost. *Source: gdp-ts README (2026-10-19)*
-- **Enforced rules over longer instructions.** Lauren Tan, shipping about 3,000 agent PRs a month, bans error-prone constructs with lint rules and types, cleans up outdated patterns, and merges most product code without deep human review (reverts about 0.5%). *Source: talk (2026-11-14)*
+- **Enforced rules over longer instructions.** Lauren Tan, shipping about 3,000 agent PRs a month, bans error-prone constructs with lint rules and types, cleans up outdated patterns, and merges most product code without deep human review (she says her team's revert rate holds at about 0.5%). *Source: talk (2026-11-14)*
 
 ## Instruction files
 
@@ -63,3 +63,7 @@ What the codebase and build system need so that agents can work in them well: en
 - [How We Made Our Monorepo Ergonomic for Agents](../sources/articles/2026-05-19-basis-monorepo-for-agents.md)
 - [Using AI to Delete Code: Agentic Tech Debt Cleanup at Uber](../sources/articles/2026-11-08-uber-agentic-code-cleanup.md)
 - [Owen: how I made our CI 20x faster](../sources/tweets/2026-10-30-owengretzinger-2116291924219060319.md)
+- [Sarah (@sarahfim) — How to build an anti-slop software factory for teams of 30+](../sources/tweets/composio-anti-slop-software-factory-2026-10-12.md)
+- [rauchg/gdp-ts — Ghosts of Departed Proofs for TypeScript (GitHub)](../sources/repos/rauchg-gdp-ts-2026-10.md)
+- [Thorsten Ball (@thorstenball) — How I work with Agents](../sources/tweets/thorstenball-how-i-work-with-agents-2026-10-25.md)
+- [Lauren Tan — All code is slop (talk transcript)](../sources/articles/lauren-tan-all-code-is-slop-transcript-2026-11-14.md)

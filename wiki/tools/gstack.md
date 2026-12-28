@@ -12,15 +12,14 @@ sources: [garrytan-gstack-repo, latent-space-how-y-combinator-reinvented-itself-
 
 Garry Tan's open-source Claude Code configuration. 23 slash commands that turn Claude Code into a virtual engineering team: CEO (product rethinking), designer (AI slop detection), eng manager (architecture lock), release manager, QA lead (real browser), security officer (OWASP/STRIDE), and more. Free, MIT-licensed.
 
-## Current status (as of 2026-04-22)
+## Current status (as of 2026-12-21)
 
-- 23 slash commands, all Markdown, all free, MIT license
+- 23 slash commands (April 2026), all Markdown, all free, MIT license
 - Roles included: CEO, designer, eng manager, doc engineer, QA lead, security officer, release manager
-- Garry Tan's reported productivity: 810× his 2013 coding pace (logical-code-change metric); 3 production services + 40+ features in 60 days part-time while running YC
+- Garry Tan's reported productivity (April 2026): 810× his 2013 coding pace (logical-code-change metric); 3 production services + 40+ features in 60 days part-time while running YC
 - More than one-third of his PRs from agents
 - Includes 8 "power tools" beyond the role slash commands
 - Methodology and LOC controversy addressed in `/docs/ON_THE_LOC_CONTROVERSY.md`
-
 - Jared Friedman of YC (December 2026) lists it with the QM harness and gbrain as [YC's first open-source projects](../trends/y-combinator-ai-native.md)
 
 ## Why it matters

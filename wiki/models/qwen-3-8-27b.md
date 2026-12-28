@@ -14,7 +14,11 @@ Alibaba's smaller sibling to [Qwen 3.8](qwen-3-8.md) (the Max variant), and the 
 
 [Qwen4-35B-A3B](qwen4-35b-a3b.md) has taken over as the local default: it scores higher on Artificial Analysis (25 vs 20 on v5.0.2) at about a sixth of the cost per task. This page remains for the fine-tunes built on 3.8-27B.
 
-## Current status (as of 2026-10-19)
+## Current status (as of 2026-12-18)
+
+- No longer the local default (see above); it remains a base for fine-tunes.
+
+## Reception at release
 
 - #1 local model in Cline within 4 days of availability
 - Scores near DeepSeek V4-Pro / GPT-5.6 Luna Max territory on the Artificial Analysis Intelligence Index — described as the first local model to reach that tier
@@ -24,7 +28,7 @@ Alibaba's smaller sibling to [Qwen 3.8](qwen-3-8.md) (the Max variant), and the 
 
 ## Why it matters
 
-Repeated, corroborated signal across three consecutive AINews issues (not a single hot take) that a 27B locally-runnable model is now credibly frontier-adjacent — directly relevant to [Open-weight momentum broadens](../trends/open-weight-momentum-broadens.md).
+Repeated, corroborated signal across three consecutive AINews issues (not a single hot take) that, in August 2026, a 27B locally-runnable model was credibly frontier-adjacent — directly relevant to [Open-weight momentum broadens](../trends/open-weight-momentum-broadens.md).
 
 A harness adapter trained for the pi harness raised its solves on the 51 hardest SWE-bench Pro tasks from 20 to 33 (39.2% to 64.7%), per Hugging Face (2026-11-20).
 

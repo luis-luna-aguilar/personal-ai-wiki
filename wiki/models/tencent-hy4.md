@@ -10,17 +10,17 @@ sources: [tencent-hy4-model-card, tencent-hy4-flash-readme, ainews-hy4-pricing-2
 
 # Tencent Hy4 and Hy4 Flash
 
-Tencent's open-weight models, with weights released in November 2026. Flash is one of the cheapest capable models listed.
+Tencent's open-weight models, with weights released in November 2026. Flash is the very cheap tier.
 
 ## Current status (as of 2026-11-21)
 
 | Model | Size (total / active) | Price per 1M (in / out) |
 |---|---|---|
 | Hy4 | ~770B / 49B | $0.834 / $2.501 |
-| Hy4 Flash | 220B / 12B (incl. 64B Engram) | $0.07 / $0.281 ($0.003 cached) |
+| Hy4 Flash | 220B / 12B (incl. 64B Engram) | $0.07 / $0.281 |
 
 - Hy4 is multimodal; Flash has 1M context.
-- Tencent says Flash matches [Claude Haiku 5.5](claude-haiku-5-5.md) on everyday tasks at 18x lower cost per task.
+- In Tencent's own blind test (85 internal users, 259 tasks), Flash scored 2.79 of 4 on satisfaction against 2.81 for [Claude Haiku 5.5](claude-haiku-5-5.md), at the lowest cost per task of the models compared.
 
 ## Recent changes
 

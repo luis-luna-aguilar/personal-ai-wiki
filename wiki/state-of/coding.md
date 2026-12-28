@@ -28,10 +28,10 @@ Tools where a structured natural-language spec is the primary input to AI coding
 Coding tools whose primary UI is built around managing one or more AI coding agents (local and cloud), rather than file-centric editing with AI assistance bolted on.
 
 - [Grok Build](../tools/grok-build.md) — SpaceXAI; the relaunched Cursor: rewritten multi-agent desktop app plus terminal interface, Projects, macOS and Android cloud agents; OpenAI models back, non-Grok models need credits *(as of 2026-12-17)*
-- [GitHub Copilot](../tools/github-copilot.md) — Copilot Fusion picks models per task and leads Artificial Analysis's Coding Agent Index v2.1 (60 at $4.13 per task, about a third of Claude Code with Opus 5.5) and the Terminal-Bench 4.1 leaderboard *(as of 2026-12-18)*
-- [ZCode](../tools/zcode.md) — Z.ai's official GLM-5.2 coding workspace; converts open coding model momentum into a first-party product surface for long-running coding sessions *(as of 2026-07-02)*
+- [GitHub Copilot](../tools/github-copilot.md) — Copilot Fusion picks models per task; at 60 it ties for first on Artificial Analysis's Coding Agent Index v2.1 and leads the Terminal-Bench 4.1 leaderboard; a desktop app runs parallel workstreams *(as of 2026-12-18)*
+- [ZCode](../tools/zcode.md) — Z.ai's official coding workspace, launched around GLM-5.2; Z.ai's current model is [GLM-5.4](../models/glm-5-4.md) *(as of 2026-07-02)*
 - [Orca](../tools/orca.md) — Open-source worktree IDE for running Claude Code, Codex, and other coding agents side by side with built-in terminals, file review, diff review, and CI/PR status tracking *(as of 2026-04-21)*
-- **GitHub Copilot App** (technical preview) — GitHub; desktop surface for parallel workstreams, PR/repo lifecycle management, and model flexibility; agent-first rather than IDE-first *(as of 2026-05-15)*
+- [T3 Code](../tools/t3-code.md) — open-source; one thread across models, harnesses and machines; telemetry is on by default *(as of 2026-11-25)*
 - **VS Code Agents window** — Microsoft; multi-agent, multi-project workflows from one window; browser/mobile access via vscode.dev/agents; BYOK and compressed terminal output *(as of 2026-05-15)*
 - [Windsurf](../tools/windsurf.md) — Cognition (Devin's parent); Adaptive model router auto-selects models to conserve quota at a flat per-token rate; transparent per-token pricing in the model picker; Max plan daily limits removed *(as of 2026-07-14)*
 
@@ -49,14 +49,13 @@ Tools that move AI coding systems closer to full software delivery by covering p
 CLI-based AI coding agents that still anchor in the terminal, but are increasingly expanding into supervised workspaces with repeatable workflows, background execution, and broader agent control surfaces.
 
 - [Claude Code](../tools/claude-code.md) — Anthropic; terminal-first agent expanding toward supervised multi-session workflows; most-used AI coding tool at 63% of respondents per Pragmatic Engineer's May 2025-Feb 2026 developer survey *(as of 2026-08-03)*; current models [Opus 5.6](../models/claude-opus-5-6.md) and [Sonnet 5.6](../models/claude-sonnet-5-6.md)
-- [Codex](../tools/codex.md) — OpenAI; folded into a new ChatGPT desktop "superapp" (Chat/Work/Codex modes) in July 2026, drawing power-user backlash; usage reportedly grew from ~6-7M to an estimated 10M users within a week of the GPT-5.6 Sol launch; remote SSH GA; parallel subagents keep the main context clean on independent task parts *(as of 2026-08-03)*
-- [Muse Code](../tools/muse-code.md) — Meta; terminal agent and the only surface for Muse Wonder Full; AA Coding Agents Index 68, tying Claude Code + Sonnet 5.5; subscription allowances drain fast *(as of 2026-10-13)*
+- [Codex](../tools/codex.md) — OpenAI; newest model is [GPT-6.3 Astra](../models/gpt-6-3-astra.md); since 2026-12-14 it shares one usage pool with ChatGPT and stays a separate experience; reusable cloud environments run tasks with the laptop closed *(as of 2026-12-16)*
+- [Muse Code](../tools/muse-code.md) — Meta; terminal agent and the only surface for Muse Wonder Full; AA Coding Agents Index 68 at launch, tying Claude Code + Sonnet 5.5; subscription allowances drain fast *(as of 2026-10-13)*
 - [Sakana Code](../tools/sakana-code.md) — Sakana AI; open-source agent and model router, strong cost figures by its own numbers *(as of 2026-12-23)*
-- [Kimi Code](../tools/kimi-code.md) — Moonshot AI; open-source; 1-line CLI; video-as-coding-context; ACP support; IDE integration; powered by Kimi K2.7-Code model; companion Kimi Work desktop agent added Goal Mode for long-running tasks that continue until the objective is reached *(as of 2026-06-19)*
-- [Devin](../tools/devin.md) — Cognition; SWE-2.1 (2026-11-24) scores 80 on ExploitBench; in-house SWE-2 model within a point of Fable 5.1 on FrontierCode 1.1 at 64% lower cost; Fusion lead+sidekick harness now in Desktop and CLI; Code Scans run Agentic MapReduce audits toward any goal *(as of 2026-09-16)*
-- [GPT-6.3 Astra](../models/gpt-6-3-astra.md) — OpenAI's newest model behind Codex *(as of 2026-12-11)*
+- [Kimi Code](../tools/kimi-code.md) — Moonshot AI; open-source; 1-line CLI, video as coding context, ACP, IDE integration; [K3.2 Flash](../models/kimi-k3-1-pro.md) is available in it; companion Kimi Work desktop agent *(as of 2026-12-22)*
+- [Devin](../tools/devin.md) — Cognition; in-house SWE-2.1 (2026-11-24); Fusion lead+sidekick harness in Cloud, Desktop and CLI; much of Devin's work moved from Opus to [Gemini 4 Neon](../models/gemini-4-neon.md) in December *(as of 2026-12-17)*
 - [MAI Code 2.1](../models/mai-code-2.md) — Microsoft; level with GPT-6.2 Astra max on the Coding Agent Index at about a tenth of the cost, promotional price *(as of 2026-12-12)*
-- **Multi-model setups lead:** Copilot Fusion and Perplexity's CLI (Gemini 4 Carbon checked by an Opus 5.5 critic) tie at 60 on Coding Agent Index v2.1 *(as of 2026-12-18)*
+- **Multi-model setups lead:** Copilot Fusion and Perplexity's CLI (Gemini 4 Carbon checked by an Opus 5.5 critic) tie at 60 on [Coding Agent Index](../benchmarks/artificial-analysis-coding-agent-index.md) v2.1 *(as of 2026-12-18)*
 - [Cline](../tools/cline.md) — open-source agent, being acquired by Replit; hosted services winding down *(as of 2026-12-16)*
 - [Factory](../tools/factory.md) — free for individuals who bring their own subscription or keys *(as of 2026-12-09)*
 - **North Code** — Cohere; model-agnostic enterprise coding platform with code and security review agents under central governance, managed first and on-premises from 2027 *(as of 2026-12-17)*
@@ -66,10 +65,6 @@ CLI-based AI coding agents that still anchor in the terminal, but are increasing
 Local or isolated environments where coding agents can run and test what they build.
 
 - [AWS Emulator](../tools/aws-emulator.md) — AWS; free local stand-in for over 200 services, no throttling or outage simulation *(as of 2026-11-12)*
-
-### Agentic coding workspaces
-
-- [T3 Code](../tools/t3-code.md) — open-source; one thread across models, harnesses and machines; telemetry is on by default *(as of 2026-11-25)*
 
 ### Agent toolkits
 

@@ -56,7 +56,7 @@ Navigation map for everything the wiki tracks as a moving trend, plus the applie
 ## Related maps
 - [Knowledge architectures](../concepts/knowledge-architectures.md) — hub for the knowledge, memory and "brain" terminology cluster
 - [AI adoption: evidence from practice](../training/ai-adoption-evidence.md) — practice-level adoption evidence behind the economy and organization trends
-- State-of dashboards for current leaders: [Agents](../state-of/agents.md), [Models](../state-of/models.md), [Coding](../state-of/coding.md), [Computer use](../state-of/computer-use.md), [Cybersecurity](../state-of/cybersecurity.md), [Science](../state-of/science.md), [Creative](../state-of/creative.md), [Voice](../state-of/voice.md), [Finance](../state-of/finance.md), [Healthcare](../state-of/healthcare.md), [Legal](../state-of/legal.md)
+- State-of dashboards for current leaders: [Agents](../state-of/agents.md), [Models](../state-of/models.md), [Coding](../state-of/coding.md), [Computer use](../state-of/computer-use.md), [Cybersecurity](../state-of/cybersecurity.md), [Science](../state-of/science.md), [Creative](../state-of/creative.md), [Video](../state-of/video.md), [Voice](../state-of/voice.md), [Finance](../state-of/finance.md), [Healthcare](../state-of/healthcare.md), [Legal](../state-of/legal.md)
 - [Agent design map](../concepts/agent-design-map.md)
 - [Evals and benchmarks map](../concepts/evals-and-benchmarks-map.md)
 - [Model research map](../concepts/model-research-map.md)

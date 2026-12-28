@@ -10,14 +10,12 @@ sources: [ainews-spacexai-grok-46-and-grok-bot-2026-08-13, latent-space-grok-bot
 
 # Grok Bot
 
-xAI's (SpaceXAI) entry into the AI-teammate/multiplayer-agent category, launched 2026-08-13 alongside its underlying model, [Grok 4.6](../history/models/grok-4-6.md). Described as "AI teammates with their own cloud computers": agents that can log into tools, watch Slack and GitHub Actions, run scheduled routines, and spawn other bots. Positioned against Anthropic's Claude Tag; AINews read the strength of early reviews as validation that the AI-teammate space is the next major agent-product battleground.
+xAI's (SpaceXAI) entry into the AI-teammate/multiplayer-agent category, launched 2026-08-11 and now running on [Grok 4.7](../models/grok-4-7.md). Described as "AI teammates with their own cloud computers": agents that can log into tools, watch Slack and GitHub Actions, run scheduled routines, and spawn other bots. Positioned against Anthropic's Claude Tag; AINews read the strength of early reviews as validation that the AI-teammate space is the next major agent-product battleground.
 
 ## Current status (as of 2026-12-22)
 
-- Launched alongside Grok 4.6 to what AINews describes as "very positive reviews"
-- Core capabilities per the launch coverage: persistent cloud compute per bot, tool/service login, monitoring of Slack and GitHub Actions, scheduled routines, and bot-spawning
-- Tied to the Cursor↔SpaceX/xAI relationship — the same team that shipped Grok 4.5 co-trained with Cursor
-- Now runs on [Grok 4.7](../models/grok-4-7.md) (released 2026-09-21); Every's heaviest Grok user reports the bot improved after the switch, needing one-line requests instead of repeated corrections
+- **Core capabilities:** persistent cloud compute per bot, tool and service login, monitoring of Slack and GitHub Actions, scheduled routines and bot-spawning.
+- **Model:** [Grok 4.7](../models/grok-4-7.md) since its 2026-09-21 release (it launched on [Grok 4.6](../history/models/grok-4-6.md)); Every's heaviest Grok user reports one-line requests now work where repeated corrections were needed.
 - **Grok Bot 1.0 (2026-11-11):** takes on work unasked, shares memory across an organisation and works in Slack and Teams; improvement from feedback is the company's claim. A late-October update added an encrypted password vault and Apple integrations.
 - **Its own accounting team** (vendor, 2026-11-16): five team bots at SpaceXAI each own a job end to end (provisioning, billing, billing support, cash application, collections) and involve people only for judgment or approval
 - **Price** (as compared on 2026-10-26): needs a premium plan from $30 a month; Claude Duet then needed Pro or Max (from $20), a dot came with OpenAI Pro or Business Premium (from $100), and Muse had a free tier
@@ -49,7 +47,7 @@ A new named entrant to the AI-teammate/multiplayer-agent category the wiki alrea
 - [2026-10-29] Encrypted password vault and Apple integrations added.
 - [2026-09-24] Switched to Grok 4.7; Every's mini Vibe Check reports fewer corrections needed.
 - [2026-09-05] Latent Space's five-day hands-on review: near-zero-setup connectors, Bot-as-atomic-unit design, shared-computer/session caveat (org boundary, not security boundary), and a "useful for shallow work, not deep implementation" verdict.
-- [2026-08-13] Launched alongside Grok 4.6: "AI teammates with their own cloud computers," positioned against Claude Tag
+- [2026-08-11] Launched with Grok 4.6: "AI teammates with their own cloud computers," positioned against Claude Tag
 
 ## Sources
 

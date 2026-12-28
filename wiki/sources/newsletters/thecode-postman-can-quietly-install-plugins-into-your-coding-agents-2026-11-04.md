@@ -16,6 +16,7 @@ Postman’s desktop app reportedly installed plugins into Claude Code and Codex 
 ## Influenced pages
 
 - [AI developer supply chain attacks](../../trends/ai-developer-supply-chain-attacks.md)
+- [Siri AI](../../tools/siri-ai.md)
 
 ## Key claims extracted
 

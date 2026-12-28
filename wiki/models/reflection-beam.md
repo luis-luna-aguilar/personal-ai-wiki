@@ -12,35 +12,35 @@ sources: [ainews-reflection-beam-2026-10-06, ainews-reflection-beam-training-202
 
 Reflection's first model, after more than a year in stealth: a text-only 501B-total / 23B-active mixture-of-experts model for coding, agentic and scientific work, trained from scratch in the US. Beam 1.0 shipped around 2026-10-16 under Apache 2.0.
 
-## Current status (as of 2026-10-17)
+## Current status (as of 2026-12-12)
+
+**Beam 1.0** (released; figures as of 2026-10-17):
 
 - 1M context; BF16, FP8 and NVFP4 weights, a DFlash2 speculative-decoding drafter, the open Mirror CLI harness Beam was trained in, and a safety report
 - Artificial Analysis Intelligence Index 30, #2 among US open models (behind [Muse Spark Open](muse-spark.md)); ~26K tokens per task; 48.5% AutomationBench-AA but 3.0% Terminal-Bench 4.0; AA-Omniscience 33% correct, 47% hallucination
 - Arena: #12 open model in Agent Arena; the only non-Chinese model in the top 25 open models on Code WebDev
-- Reflection's claim: 80.9 on SWE-bench Verified and 3–4x GLM-5.2's inference efficiency; observers place it around GLM-5.2 and below [DeepSeek V4.1 Flash](deepseek-v4-1-flash.md)
+- Reflection's claim: 80.9 on SWE-bench Verified and 3–4x GLM-5.2's inference efficiency; observers placed it around GLM-5.2 and below [DeepSeek V4.1 Flash](deepseek-v4-1-flash.md)
 - Training: 23.8T pretraining tokens (partly OCR'd PDFs); four weeks each of pretraining and RL on ~10,500 GB300s, with over 100M rollouts across ~1M tasks; day-0 vLLM, SkyRL and Ollama support
 - **API price and speed:** $0.70/$2.10 per 1M input/output tokens at about 228 tokens per second (The Batch).
 
+**Beam 2.0** (pretraining done, mid-training and post-training under way):
+
+- 839B total / 39B active, pretrained on 30.7T tokens (2026-12-07). Reflection says the base outperforms every other open-weight base model it tested on held-out perplexity, with a 2x compute-efficiency gain over Beam Base.
+- Artificial Analysis scores a pre-RL checkpoint 31 (2026-12-11), 13 points above Beam 1.0 on the same index version; Terminal-Bench 4.1 rose from 3% to 36%.
+
 ## Why it matters
 
-A credible US-trained, permissively licensed open model from a new lab, arriving the same week as Meta's Muse Spark Open. It still trails the Chinese open leaders (GLM-5.3, Kimi K3, DeepSeek V4.1 Flash). See [Open-weight momentum broadens](../trends/open-weight-momentum-broadens.md).
+A credible US-trained, permissively licensed open model from a new lab, arriving the same week as Meta's Muse Spark Open. At launch Beam 1.0 trailed the Chinese open leaders of the time (GLM-5.3, Kimi K3, DeepSeek V4.1 Flash). See [Open-weight momentum broadens](../trends/open-weight-momentum-broadens.md).
 
 ## Weaknesses / caveats
 
-- Very weak on Terminal-Bench 4.0 and high hallucination rate
+- Beam 1.0 is very weak on Terminal-Bench 4.0 and has a high hallucination rate
 - Low estimated pretraining efficiency (~12% BF16 MFU); one commentator calls it an iso-FLOP replication of DeepSeek V3
-
-## Beam 2.0 (pretraining done)
-
-- Pretraining finished (2026-12-07): 839B total / 39B active on 30.7T tokens. Reflection says it outperforms every other open-weight base model it tested on held-out perplexity, at 2x the compute efficiency of Beam Base.
-
-## Beam 2.0 (pretraining done)
-
-- Artificial Analysis scores a pre-RL checkpoint 31 (2026-12-11), 13 above Beam 1.0, with Terminal-Bench 4.1 3% to 36%.
 
 ## Recent changes
 
-- [2026-12-11] Beam 2.0 pretraining finished (839B); API price and speed added.
+- [2026-12-11] Artificial Analysis scores a Beam 2.0 pre-RL checkpoint 31.
+- [2026-12-07] Beam 2.0 pretraining finished (839B).
 - [2026-10-16] Beam 1.0 weights shipped under Apache 2.0 with the Mirror harness and a safety report; AA Intelligence Index 30.
 - [2026-10-05] Announced: 501B/23B text MoE trained from scratch in the US; weights due in October.
 

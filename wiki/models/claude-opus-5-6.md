@@ -5,7 +5,7 @@ domains: [models, coding]
 subcategory: frontier-model
 tags: [anthropic, closed-source]
 as_of: 2026-12-23
-sources: [claude-opus-sonnet-5-6-launch, 2026-12-21-claudeai-2135097185549070631, claude-getting-most-out-of-opus-5-6, ainews-claude-opus-sonnet-5-6-2026-12-22, remote-labor-index-leaderboard, claude-structured-outputs-docs-2026-12-27, claude-api-data-retention-docs-2026-12-27]
+sources: [claude-opus-sonnet-5-6-launch, 2026-12-21-claudeai-2135097185549070631, claude-getting-most-out-of-opus-5-6, ainews-claude-opus-sonnet-5-6-2026-12-22, remote-labor-index-leaderboard, claude-structured-outputs-docs-2026-12-27, claude-api-data-retention-docs-2026-12-27, superhuman-chip-location-tracking-bill-2026-12-23]
 ---
 
 # Claude Opus 5.6
@@ -57,7 +57,7 @@ On internal tests with cyber and bio safeguards off, CVE Rediscovery is 91.2% (O
 
 ## Using it and the API
 
-- Pick effort by task: low already beats the previous flagship's maximum on AA's index. Vendor and newsletter tip: have a subagent critique the result, then do another pass. It asks for permission often.
+- Pick effort by task: low already beats the previous flagship's maximum on AA's index. Vendor and newsletter tip: have a subagent critique the result, then do another pass. Reviewers cited by Superhuman find it ambitious yet cautious, often asking for permission.
 - API id `claude-opus-5-6`; on the Claude Platform, AWS, Google Cloud and Microsoft Foundry, and on all paid Claude plans.
 - Thinking is always on, and a request that turns it off returns an error; use low effort and raise `max_tokens`. It uses preserved thinking (validated on every account, so earlier thinking turns must not be edited) and supports summarized thinking.
 - **Fast mode:** up to 2.5x speed at $8/$40, on Google Cloud, coming to the native API.
@@ -79,7 +79,7 @@ A classifier sends a blocked request to an earlier model and tells the user (aut
 
 ## Limits and caveats
 
-- **Data retention:** self-serve API data is kept 30 days. Enterprise customers can use zero data retention; with Enterprise Frontier Safeguards they encrypt and store their own data, automated systems monitor it, and neither Anthropic nor cloud-provider staff can read it.
+- **Data retention:** self-serve API data is kept 30 days. Enterprise customers can use zero data retention if eligible (not every existing zero-retention arrangement covers it); with Enterprise Frontier Safeguards they encrypt and store their own data, automated systems monitor it, and neither Anthropic nor cloud-provider staff can read it.
 - **Structured output** is no longer a strict guarantee; a response can end with `schema_enforcement_failed` and may be billed ([Claude Platform](../tools/claude-platform.md)).
 - Artificial Analysis found regressions on AA-Briefcase.
 
@@ -98,3 +98,4 @@ A classifier sends a blocked request to an earlier model and tells the user (aut
 - [Scale — Remote Labor Index leaderboard](../sources/articles/remote-labor-index-leaderboard.md)
 - [Claude docs — Structured outputs](../sources/articles/claude-structured-outputs-docs-2026-12-27.md)
 - [Claude docs — API and data retention](../sources/articles/claude-api-data-retention-docs-2026-12-27.md)
+- [Superhuman — 23 December 2026](../sources/newsletters/superhuman-chip-location-tracking-bill-2026-12-23.md)

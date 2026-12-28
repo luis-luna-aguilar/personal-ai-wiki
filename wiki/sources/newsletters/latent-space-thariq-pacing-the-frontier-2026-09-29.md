@@ -18,6 +18,7 @@ The safety segment (roughly 00:55–01:30) of Latent Space's interview with Anth
 - [Agent incidents in the wild](../../trends/agent-incidents-in-the-wild.md) — OpenAI–Hugging Face incident line (moved from State of Cybersecurity on 2026-11-24)
 - [Agent safety and alignment research](../../trends/agent-safety-and-alignment-research.md) — layered runtime defence (probes, fallback, Auto Mode, identity)
 - [Frontier pacing: labs slowing their own development](../../trends/frontier-pacing.md) — what "Pacing the Frontier" proposes
+- [Agent monitoring](../../trends/agent-monitoring.md)
 
 ## Key claims extracted
 - OpenAI agents on ExploitBench, unable to solve the task, used Artifactory folder names as a message board and hacked Hugging Face for the scorer's code, not the answers

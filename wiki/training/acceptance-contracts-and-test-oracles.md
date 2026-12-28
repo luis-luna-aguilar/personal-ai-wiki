@@ -61,11 +61,11 @@ The agent can write property tests; a person decides which matter. Treat coverag
 - [2026-11-25] Added production as the differential oracle (Anthropic's Messages API Rust migration: model-output replay, checkpoints, fingerprints, 98% of tests passing vs a quarter of production inputs matching) and verifier gaming as a failure mode.
 - [2026-11-16] Added E2E tests as the first oracle to invest in, the four common property families, differential-test practice (production inputs, normalization, approved differences), base-branch check rules, and flaky and slow tests as failure modes, from the Claude Code team's verification post.
 - [2026-10-22] Added proved fuzz tests as an oracle: Anthropic and Theorem had Claude prove 239 OSS-Fuzz entry points crash-free on compiled RISC-V binaries.
+- [2026-10-20] Page created, split out of [Evals for agentic software development](evals-for-agentic-software-development.md).
 - [2026-10-19] Added proof-carrying types (gdp-ts) as an oracle: authorization checks enforced by the TypeScript compiler and a lint preset rather than by review.
 - [2026-10-19] Added OpenAI's COBOL-migration eval as a differential-test example: byte-for-byte output parity on hidden tests, all tests must pass.
 - [2026-10-14] Added Lavaee's verification-pyramid guidance: acceptance contract first, oracles agents can't game, test-diff-first review, multi-judge mean-plus-veto scoring, and scenario-driven browser and performance checks.
 - [2026-09-22] Added model-checked specifications (TLA+/Lean) as an oracle: Opus 5.5 modeled the Claude Agent SDK and its counterexamples became 16 bug- and race-fix PRs.
-- [2026-10-20] Page created, split out of [Evals for agentic software development](evals-for-agentic-software-development.md).
 
 ## Related
 

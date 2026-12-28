@@ -19,6 +19,7 @@ Leaderboard snapshot.
 - [Claude Fable 5.2 / Mythos 5.2](../../models/claude-fable-5-2.md)
 - [Claude Opus 5.6](../../models/claude-opus-5-6.md)
 - [AI adoption and productivity data](../../trends/ai-adoption-and-productivity.md)
+- [Evals and benchmarks map](../../concepts/evals-and-benchmarks-map.md)
 
 ## Key claims extracted
 

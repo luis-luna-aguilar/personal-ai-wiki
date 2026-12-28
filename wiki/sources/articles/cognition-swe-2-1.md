@@ -18,6 +18,7 @@ Launch post.
 - [State of Coding](../../state-of/coding.md)
 - [Devin](../../tools/devin.md)
 - [Devin](../../tools/devin.md) — SWE-2.1 benchmarks
+- [Devin security](../../tools/devin-security.md)
 
 ## Key claims extracted
 

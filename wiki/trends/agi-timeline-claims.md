@@ -48,8 +48,8 @@ For eval design this complements the benchmark-leakage caveat on [Agent evals](.
 
 ## Recent changes
 
-- [2026-11-18] Measured acceleration (METR at Anthropic, OpenAI November report) moved to AI acceleration of AI research
 - [2026-12-12] Measured-acceleration figures moved to AI acceleration of AI research; added Anthropic forecast (over 50% by end of 2028)
+- [2026-11-18] Measured acceleration (METR at Anthropic, OpenAI November report) moved to AI acceleration of AI research
 - [2026-11-18] OpenAI's second research-acceleration report: agents now complete 46% of two-to-four-hour research tasks alone (23% in March), uplift is uneven by task, and OpenAI does not yet claim its capability index is accelerating; September adoption figures replaced.
 - [2026-11-05] METR's high-access assessment finds Anthropic improving its models about 2x faster than in 2024–25 (range 1.3x–3x), mostly due to its own AI use, with no bottleneck in sight; most supporting evidence redacted by Anthropic.
 - [2026-10-19] Merged the "chart psychosis" benchmark-framing critique (Every, Dan Shipper) from [Agent evals](../concepts/agent-evals.md) as a lens for reading benchmark-based AGI claims.

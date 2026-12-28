@@ -15,6 +15,7 @@ Model card for the Inkling 2 Mini pi adapter.
 ## Influenced pages
 
 - [Harness vs model](../../concepts/harness-vs-model.md)
+- [Inkling](../../models/inkling.md)
 
 ## Key claims extracted
 

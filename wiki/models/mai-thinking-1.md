@@ -31,16 +31,16 @@ Microsoft's first frontier-class reasoning model, launched at Build 2026. The he
 ## Weaknesses / caveats
 
 - Claims are primarily from Microsoft's own sources; no independent third-party benchmark replication at time of writing
-- Blind human preference over Sonnet 4.6 is a relatively low bar given Sonnet 4.6 is not the current Anthropic frontier
-- SWE-Bench Pro 53% is competitive but below Claude Opus 4.8 and GPT-5.5 at their strongest
+- Blind human preference over Sonnet 4.6 is a low bar: Sonnet 4.6 has since been superseded
+- SWE-Bench Pro 53% was competitive at launch but below Claude Opus 4.8 and GPT-5.5
 
 ## MAI family members
 
 | Model | Size | Benchmark | Use case |
 |---|---|---|---|
 | MAI-Thinking-1 | 35B active / 1T MoE | 97% AIME 2025, 53% SWE-Pro | Reasoning, flagship |
-| MAI-Code-1-Flash | 5B active / 137B MoE | 51% SWE-Pro | GitHub Copilot, VS Code |
-| MAI-Image-2.7 | — | #1 AA Image Editing (2026-11-17) | Image generation and editing; follows MAI-Image-2.5 |
+| MAI Code 2 / 2.1 (replace MAI-Code-1-Flash) | — | [own page](mai-code-2.md) | GitHub Copilot, Foundry |
+| MAI-Image-2.7 | — | #1 AA Image Editing (2026-11-17) | Image generation and editing; follows MAI-Image-2.6 |
 
 Newer MAI coding models, MAI Code 2 and MAI Code 2 Flash (announced 2026-11-17), are the base for Microsoft's MAI Licensed Weights, which lets enterprises fine-tune and run MAI weights in their own Azure; see [Proprietary data becomes model moat](../trends/proprietary-data-becomes-model-moat.md). Their figures are on [MAI Code 2 / 2.1](mai-code-2.md).
 
@@ -50,7 +50,7 @@ Microsoft's audio models (MAI-Transcribe for speech recognition, MAI-Voice for t
 
 - [2026-12-12] MAI Code 2 and 2.1 got their own page.
 - [2026-11-23] MAI-Transcribe and MAI-Voice rows moved off the family table to their own page, [MAI-Transcribe and MAI-Voice](mai-transcribe-voice.md).
-- [2026-11-17] MAI-Image-2.7 replaced MAI-Image-2.5 in the family: #1 on AA image editing.
+- [2026-11-17] MAI-Image-2.7 replaced MAI-Image-2.6 in the family: #1 on AA image editing.
 - [2026-11-17] MAI Licensed Weights announced at Ignite, built on MAI Code 2 and Code 2 Flash; customers fine-tune and run the weights in their own Azure.
 - [2026-08-13] Reached general availability in Azure AI Foundry; Microsoft (Finbarr Timbers) specifically soliciting feedback on tool-use behavior
 - [2026-06-03] Launched at Microsoft Build 2026; initial benchmarks and tech report

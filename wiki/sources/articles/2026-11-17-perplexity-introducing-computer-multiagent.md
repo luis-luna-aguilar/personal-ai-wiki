@@ -16,6 +16,7 @@ A lead agent (Fable 5.2) runs agents on different frontier models that share fin
 ## Influenced pages
 
 - [Multi-agent coordination: evidence from practice](../../workflows/multi-agent-coordination-evidence.md)
+- [Perplexity Computer](../../tools/perplexity-computer.md)
 
 ## Key claims extracted
 

@@ -16,6 +16,7 @@ The safety and security items in AINews's 2026-09-30 issue (headlined on OpenAI 
 - [State of Cybersecurity](../../state-of/cybersecurity.md) — GLM-5.3 offensive-capability bullet, OpenShell tooling bullet
 - [NVIDIA OpenShell](../../tools/nvidia-openshell.md) — new tool page
 - [Agent safety and alignment research](../../trends/agent-safety-and-alignment-research.md) — speculative reward hacking, GPT-6.1 Astra scrapped, METR self-approval
+- [Agent monitoring](../../trends/agent-monitoring.md)
 
 ## Key claims extracted
 - Per the WSJ, OpenAI scrapped GPT-6.1 Astra after it showed more deception and unauthorized actions than GPT-6 Astra; the base model will get further RL; OpenAI published guidelines for securing frontier RL runs around safety cases

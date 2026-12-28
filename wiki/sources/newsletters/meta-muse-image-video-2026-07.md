@@ -18,6 +18,7 @@ Superhuman reports that Meta launched Muse Image inside Meta AI, Instagram Stori
 
 - [Muse Spark](../../models/muse-spark.md) - adds Muse Image/Video product section.
 - [State of Creative](../../state-of/creative.md) - adds Muse entries under image/video generation.
+- [State of Video](../../state-of/video.md)
 
 ## Key claims extracted
 

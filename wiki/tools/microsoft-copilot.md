@@ -4,23 +4,23 @@ type: tool
 domains: [agents]
 subcategory: ai-assistant
 tags: [microsoft, closed-source]
-as_of: 2026-12-04
-sources: [microsoft-copilot-agent-mode-office, microsoft-word-legal-agent, copilot-cowork-ga-june-2026, ainews-mai-build-june-2026, satya-nadella-no-priors-june-2026, every-copilot-seat-in-org-chart-2026-09-25, every-nadella-ignite-own-model-2026-11-18, 2026-11-30-aws-quick-ai-native-tools, 2026-11-17-ignite-2026-live-news, 2026-11-16-perplexity-monitor-api, 2026-11-06-perplexity-teammates-local-voice, 2026-11-17-satyanadella-2122793040058442116, 2026-12-01-superhuman-p-amodei-altman-sound-the-alarm, 2026-12-04-superhuman-p-sabi-unveils-brain-llm-a-thought-reading-model, 2026-11-18-superhuman-p-tuesday-trifecta-3-ai-giants-ship-upgrades-on-the-same-day]
+as_of: 2026-12-12
+sources: [microsoft-copilot-agent-mode-office, microsoft-word-legal-agent, copilot-cowork-ga-june-2026, ainews-mai-build-june-2026, satya-nadella-no-priors-june-2026, every-copilot-seat-in-org-chart-2026-09-25, every-nadella-ignite-own-model-2026-11-18, 2026-11-17-ignite-2026-live-news, 2026-11-17-satyanadella-2122793040058442116, 2026-12-01-superhuman-p-amodei-altman-sound-the-alarm, 2026-11-18-superhuman-p-tuesday-trifecta-3-ai-giants-ship-upgrades-on-the-same-day]
 ---
 
 # Microsoft Copilot
 
 Microsoft's assistant surface across Microsoft 365. Since September 2026 it is one Copilot app with three tabs: Home (chat plus Word, Excel and PowerPoint with shared context), Code (non-developers build and share small apps), and Autopilot (persistent, goal-driven agents that sit in the org chart). Its pitch is that the documents, conversations and permissions an enterprise agent needs already live in Microsoft 365.
 
-## Current status (as of 2026-11-18)
+## Current status (as of 2026-12-12)
 
-- **Ignite (2026-11-17):** the full Office apps now run inside Copilot instead of Copilot sitting in an Office sidebar, and Copilot Workspaces lets people and their agents work from shared context, and Agent 365 Business Analytics shows how AI spend relates to business value; Nadella says former team leads become individual contributors who manage agents on token budgets (per Every's roundtable report)
+- **Ignite (2026-11-17):** the full Office apps now run inside Copilot instead of Copilot sitting in an Office sidebar (Home and Office in Copilot are generally available; Code and Autopilot are rolling out to Frontier customers), Copilot Workspaces lets people and their agents work from shared context, and Agent 365 Business Analytics shows how AI spend relates to business value; Nadella says former team leads become individual contributors who manage agents on token budgets (per Every's roundtable report)
 - **One Copilot app (launched 2026-09-23):** replaces the separate consumer and work chat apps; features roll out in previews and the early-access program over the coming months
 - **Autopilot** is now the user-facing persistent agent: it draws on the last 30 days of work, the org chart and the calendar, keeps private memories of preferences and corrections, works under a user-given name (e.g. "Dot (Ryan's Autopilot)") that colleagues can tag in Teams, and runs Routines such as daily briefings; shown "reporting" to its owner in the org chart; off by default, billed in usage credits. (Microsoft first announced Autopilot at Build in June as a hosted long-running agent runtime.)
 - Office inside Copilot holds context across apps: Copilot knows which document and slide the user is on
 - Agentic mode in Word, Excel, and PowerPoint has been GA and the default since April 2026; [Microsoft Word Legal Agent](microsoft-word-legal-agent.md) is a domain-specific example (contract review with playbook redlines, Frontier program)
 - **Copilot Cowork GA (June 2026):** available to all Microsoft 365 users with model choice and usage-based billing; Microsoft claims 30-40% cheaper per prompt than Claude Cowork
-- **MAI-Code-1-Flash** powers GitHub Copilot and VS Code since Build (June 2026); Microsoft may also explore hosted DeepSeek variants as cheaper backends
+- **Coding model:** [MAI Code 2.1](../models/mai-code-2.md) (2026-12-12) is Microsoft's current coding model, replacing the MAI-Code-1-Flash that shipped in GitHub Copilot and VS Code at Build (June 2026)
 - Microsoft runs about 16,000 internal evals built from common workflows and pushes customers toward company-specific evals (see [Evals for workflow and task agents](../training/evals-for-agentic-work.md))
 
 ## Strengths
@@ -53,11 +53,7 @@ Microsoft's assistant surface across Microsoft 365. Since September 2026 it is o
 - [Satya Nadella on No Priors x Latent Space (June 3)](../sources/newsletters/satya-nadella-no-priors-june-2026.md)
 - [Every — Copilot Gets a Seat in the Org Chart](../sources/newsletters/every-copilot-seat-in-org-chart-2026-09-25.md)
 - [Every — Microsoft's CEO Wants Every Company to Own Its Own Model](../sources/newsletters/every-nadella-ignite-own-model-2026-11-18.md)
-- [AWS Quick’s new AI-native productivity tools transform how work gets done](../sources/articles/2026-11-30-aws-quick-ai-native-tools.md)
 - [Microsoft Ignite 2026 | Live News](../sources/articles/2026-11-17-ignite-2026-live-news.md)
-- [Introducing Perplexity’s Monitor API](../sources/articles/2026-11-16-perplexity-monitor-api.md)
-- [Teammates, fully local Computer on Mac, and Voice mode](../sources/articles/2026-11-06-perplexity-teammates-local-voice.md)
 - [Satya Nadella (@satyanadella) on X](../sources/tweets/2026-11-17-satyanadella-2122793040058442116.md)
 - [Amodei & Altman sound the alarm](../sources/newsletters/2026-12-01-superhuman-p-amodei-altman-sound-the-alarm.md)
-- [Sabi unveils Brain-LLM, a thought-reading model](../sources/newsletters/2026-12-04-superhuman-p-sabi-unveils-brain-llm-a-thought-reading-model.md)
 - [Tuesday Trifecta: 3 AI giants ship upgrades on the same day](../sources/newsletters/2026-11-18-superhuman-p-tuesday-trifecta-3-ai-giants-ship-upgrades-on-the-same-day.md)

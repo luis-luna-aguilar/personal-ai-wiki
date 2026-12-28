@@ -20,6 +20,7 @@ AINews recap covering three separate stories from the same issue: OpenAI's GPT-5
 - [state-of/models](../../state-of/models.md) — updated GPT-5.6 Sol and Inkling leader lines, Recent-changes entries
 - [models/inkling](../../models/inkling.md) — Inkling-Small shipped status, benchmarks, deployment support
 - [trends/open-weight-momentum-broadens](../../trends/open-weight-momentum-broadens.md) — Inkling-Small Recent-changes entry
+- [Robot foundation models](../../trends/robot-foundation-models.md)
 
 ## Key claims extracted
 

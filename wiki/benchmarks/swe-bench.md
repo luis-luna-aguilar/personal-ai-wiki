@@ -3,8 +3,8 @@ title: SWE-bench
 type: benchmark
 domains: [coding, models]
 tags: []
-as_of: 2026-07-09
-sources: [amazon-swe-polybench, kimi-k2-6-blog, ainews-2026-04-22, late-march-small-coding-models, agents-evals-deep-research]
+as_of: 2026-10-28
+sources: [amazon-swe-polybench, kimi-k2-6-blog, ainews-2026-04-22, late-march-small-coding-models, agents-evals-deep-research, huggingface-recursive-flint-2026-10-21, 2026-10-28-arxiv-2610-38095]
 ---
 
 # SWE-bench
@@ -25,7 +25,16 @@ The successor addressing this is **SWE-bench Pro**, which evaluates against priv
 
 **Practical implication:** When comparing agents on SWE-bench Verified, treat scores with skepticism, especially for models with large and recent pre-training corpora. SWE-bench Pro and SWE-bench Multilingual scores are better proxies for generalizable capability.
 
-## Current leaderboard (as of 2026-07-09)
+## Current status (as of 2026-10-28)
+
+No current cross-model leaderboard is captured, and the December 2026 Anthropic and OpenAI launch tables in this wiki do not report SWE-bench. Newer single-model, vendor-reported claims:
+
+- [Recursive Flint](../models/recursive-flint.md): 89.7% SWE-bench Pro v2, 74.2% Verified (2026-10-21).
+- [Nemotron 3.5 Super](../models/nemotron-35-lightning.md): 51.78% SWE-bench Pro (2026-10-28).
+
+## Last cross-model table (historical)
+
+Snapshot of 2026-07-09.
 
 Scores are % of issues resolved. Higher is better.
 
@@ -57,6 +66,7 @@ SWE-bench is the most widely cited benchmark for comparing coding model and codi
 
 ## Recent changes
 
+- [2026-12-27] July table relabelled as historical; newer single-model claims listed above it.
 - [2026-09-06] Repointed Claude Opus 4.8 to its archived page after Claude Opus 5 superseded it; score unchanged, link/label fix only.
 - [2026-07-09] Rebuilt the leaderboard from current model pages: added Claude Fable 5 (80.3% Pro) and Claude Opus 4.8 (69.2% Pro), both previously missing despite being current on `state-of/models.md`; repointed the Composer entry to Composer 2.5's supersession of Composer 2.
 - [2026-04-24] Added contamination warning for SWE-bench Verified; reframed SWE-bench Pro as the more meaningful successor
@@ -68,3 +78,5 @@ SWE-bench is the most widely cited benchmark for comparing coding model and codi
 - [Late-March small coding models](../sources/newsletters/late-march-small-coding-models.md)
 - [AINews — 2026-04-22 (GPT-Image-2, Hermes, Deep Research Max)](../sources/newsletters/ainews-2026-04-22.md)
 - [Comprehensive operational framework for agentic AI evaluation](../sources/deep-research/agents-evals-deep-research.md)
+- [RecursiveSI/flint model card](../sources/articles/huggingface-recursive-flint-2026-10-21.md)
+- [Nemotron 3.5 technical report](../sources/papers/2026-10-28-arxiv-2610-38095.md)

@@ -15,6 +15,7 @@ Superhuman: chip location tracking bill.
 
 ## Influenced pages
 - [AI chip export controls and diversion](../../trends/ai-chip-export-controls.md)
+- [Claude Opus 5.6](../../models/claude-opus-5-6.md)
 
 ## Key claims extracted
 - Both chambers of Congress unanimously passed a bill requiring chip makers to track chip locations; it was heading to the president

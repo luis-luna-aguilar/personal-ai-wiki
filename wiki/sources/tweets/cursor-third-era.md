@@ -20,6 +20,7 @@ Secondary source: Dan Shipper's vibe check (`raw/tweets/2026-04-22-danshipper-20
 - [Grok Build (formerly Cursor)](../../tools/grok-build.md) — third-era data added; vibe check caveats added
 - [Coding](../../state-of/coding.md) — Cursor line updated with third-era framing
 - [Agents reshape organizations (leverage moves from individual to org)](../../trends/agents-reshape-organizations.md) — Truell internal data added as concrete signal
+- [Agent scale inside companies](../../trends/agent-scale-inside-labs.md)
 
 ## Key claims extracted
 

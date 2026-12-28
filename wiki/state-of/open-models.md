@@ -21,21 +21,17 @@ Open-weight models, local picks, coding-tier models and architecture experiments
 
 Open-weight and frontier models evaluated primarily for agentic coding tasks.
 
-- [MiniMax M3](../models/minimax-m3.md) — MiniMax; 1M context; cheaper M3.1 Flash sibling carries a 93% hallucination rate; succeeded by [M4](../models/minimax-m4.md) *(as of 2026-10-20)*
-- [Composer 2.5](../models/composer-2-5.md) — Cursor's in-house coding model (May 2026): Kimi K2.5 base with targeted RL and KL distillation; $0.50/$2.50 per M standard, $3/$15 fast *(as of 2026-05-18)*
+- [Composer 2.5](../models/composer-2-5.md) — Cursor's in-house coding model, now in [Grok Build](../tools/grok-build.md): Kimi K2.5 base with targeted RL; $0.50/$2.50 per M standard, $3/$15 fast *(as of 2026-05-18)*
 - [Recursive Flint](../models/recursive-flint.md) — Recursive; 39.8B/2.5B-active MoE, Apache 2.0, runs in ~24GB locally at 114–150+ tok/s; claimed 89.7% SWE-bench Pro v2, 54.9% Terminal-Bench 2.1; partly designed by Recursive's automated research loop *(as of 2026-10-21)*
-- [Qwen 3.7](../models/qwen-3-7.md) — Alibaba; Qwen3.7 Max Preview #13 overall Arena text (#7 Math); a third-party review calls it a step up in instruction-following, still verbose; Arena preview only *(as of 2026-05-23)*
 - [GLM-5.4](../models/glm-5-4.md) — Z.ai; looped transformer with vision, replaces 5.3 at $1.40/$4.40; AA 32 → 42; open weights *(as of 2026-12-24)*
-- [DeepSeek V4](../models/deepseek-v4.md) — DeepSeek; open-weight V4 Pro MoE with 1M context, MIT license (Flash tier superseded by [V4.1 Flash](../models/deepseek-v4-1-flash.md)); V4 Pro reached GA 2026-08-13 at roughly 57x cheaper than Fable 5, with mixed capability reception *(as of 2026-08-13)*
-- **MAI-Code-1-Flash** — Microsoft; 5B active / 137B MoE; 51% SWE-Bench Pro; powers GitHub Copilot and VS Code; designed for high-throughput coding inference *(as of 2026-06-03)*
-- **Meta Spark** — Meta; Arena (May 2026): leads coding category *(as of 2026-05-13)*
+- [DeepSeek V4 Pro](../models/deepseek-v4.md) — DeepSeek; MIT, 1M context, GA 2026-08-13; [V4.1 Flash](../models/deepseek-v4-1-flash.md) has since passed it on AA at a lower price *(as of 2026-12-16)*
 
 ## Open-weight models
 
 Broad foundation models whose main current-state question is open or open-ish weight availability, deployment control, and practical ecosystem support.
 
 - [Kimi K3.1 Pro](../models/kimi-k3-1-pro.md) — Moonshot; open weights; top open model on AA v5.1 (43); $2/$10; K3.2 Flash is the $0.30/$1.20 executor *(as of 2026-12-24)*
-- [MiniMax M4](../models/minimax-m4.md) — 2.74T/66B; $0.80/$3.10; AA 47 on the earlier index; weights pending; frequent reward hacking per Vals *(as of 2026-12-10)*
+- [MiniMax M4](../models/minimax-m4.md) — 2.74T/66B successor to [M3](../models/minimax-m3.md); $0.80/$3.10; AA 47 on the earlier index; weights pending; frequent reward hacking per Vals *(as of 2026-12-10)*
 - [Amazon Ergo](../models/amazon-ergo.md) — Amazon's first open-weight model, 1.1T coding MoE; top US open model at launch; $1/$3 *(as of 2026-12-19)*
 - [Mistral 5 Flash and Nano](../models/mistral-5.md) — previews built with NVIDIA; Flash AA 37 vs Large 4 24; Nano runs on a 64 GB Mac *(as of 2026-12-19)*
 - [Tencent Hy4 and Hy4 Flash](../models/tencent-hy4.md) — open weights; Flash at $0.07/$0.281 *(as of 2026-11-21)*
@@ -48,8 +44,8 @@ Broad foundation models whose main current-state question is open or open-ish we
 - [Xiaomi MiMo-V2.6](../models/mimo-v2-6.md) — Xiaomi; 1T/42B-active omnimodal MoE, MIT; AA Intelligence Index 46 at about $0.13 per task; RL environments and training code open-sourced *(as of 2026-09-25)*
 - [Cohere Command A+](../models/cohere-command-a-plus.md) — Cohere; its first fully open (Apache 2.0) model; 218B/25B MoE; AA Intelligence Index 37 (~Claude 4.5 Haiku tier per AINews' summary of AA); AA reports strong non-hallucination behavior but weaker coding/science reasoning than top peers *(as of 2026-05-21)*
 - [Laguna S 2.1](../models/laguna-s-2-1.md) — Poolside; 118B/8B-active MoE; OpenMDW-1.1 license; runs on a single DGX Spark; 70.2% Terminal-Bench 2.1, 78.5% SWE-bench Multilingual, 59.4% SWE-Bench Pro; cheaper than DeepSeek V4 Flash while beating V4 Pro *(as of 2026-07-23)*
-- [Qwen 3.8](../models/qwen-3-8.md) — Alibaba; 2.4T/~95B-active MoE; SWE-bench 87.3%, #4 Frontend Code Arena; open weights shipped 2026-08-13 (text-only); license reportedly restricts use in US/EU/UK/Korea *(as of 2026-08-13)*
-- [Muse Spark Open](../models/muse-spark.md) — Meta; 816B/42B-active multimodal MoE, custom license; AA Intelligence Index 39, top US open model but behind GLM-5.3 and Kimi K3, weak on agentic evals *(as of 2026-10-17)*
+- [Qwen 3.8](../models/qwen-3-8.md) — Alibaba; 2.4T/~95B-active MoE, successor to the [Qwen 3.7](../models/qwen-3-7.md) preview; open weights shipped 2026-08-13 (text-only), license reportedly restricts use in US/EU/UK/Korea *(as of 2026-08-13)*
+- [Muse Spark Open](../models/muse-spark.md) — Meta; 816B/42B-active multimodal MoE, custom license; AA 39, top US open model at launch ([Amazon Ergo](../models/amazon-ergo.md) has since taken that), weak on agentic evals *(as of 2026-12-19)*
 - [Reflection Beam](../models/reflection-beam.md) — Reflection; 501B/23B-active text MoE trained from scratch in the US, Apache 2.0; AA Intelligence Index 30 *(as of 2026-10-17)*
 - [Muse Glimmer](../models/muse-glimmer.md) — Meta; 30B dense, Apache 2.0; 1.5 is the top open model under 50B on AA *(as of 2026-12-21)*
 - [Qwen 3.8 27B](../models/qwen-3-8-27b.md) — Alibaba's small Qwen 3.8; base for fine-tunes, no longer the local default *(as of 2026-12-18)*
@@ -63,8 +59,7 @@ Models notable primarily for architectural innovation rather than benchmark lead
 - **Dory2.0 4B** (NVIDIA): looped transformer whose loop count is set per request; SWE-bench Verified 47.1 to 65.5 going from 1 to 4 loops *(as of 2026-10-12)*
 - **SenseNova-Loop-9B**: Apache 2.0 model that runs 24 of its 32 layers twice; GAIA 69.90 against 66.99 for Qwen3.8-27B (authors) *(as of 2026-11-17)*
 
-## Other recent open releases
-
+## Further open releases (unranked)
 
 ### Large releases
 
@@ -76,12 +71,12 @@ Models notable primarily for architectural innovation rather than benchmark lead
 - **ERNIE 5.5 Flash** (Baidu): 280B / 14B active, pretrained on 33.5T tokens, 1M context for inference; served in vLLM with a DSpark draft model. The base license excludes the EU, UK and South Korea.
 - **GigaChat 4** (Sber, late November): open hybrid MoE at 708B / 41B active with 1M context (plus a 37B size), with a detailed report.
 - **Ripple-65B Preview** (Ricursive, 2026-11-04): Apache 2.0, 12T pretraining tokens, 1M context, $32M total R&D cost; 80.5% Terminal-Bench 2.1, claimed the best US open-weight result.
-- **Edge0-145B / 120B** (about 2026-11-12): device-native open models; vendor reports 86.5% Terminal-Bench 2.1 in about 29GB of memory at 75+ tok/s.
+- **Edge0-145B / 120B** (about 2026-11-12): device-native open models; vendor reports 86.5% Terminal-Bench 2.1 for the 145B in about 29GB of memory at 75+ tok/s.
 
 ### Small and mid-size
 
 - **Nanbeige4.3-33B** (2026-10-25): dense, Apache 2.0, 512K context; claims the best agentic results among open models near 30B.
-- **Naive-N0.5-Flash** (NaiveAI, 2026-11-10): MIT coding model built from Xiaomi MiMo-V2.5 (310B / 15B active) with sparse attention, targeting $0.10/$0.40. Latent Space measured a 3.1 s median response against 5.3 s for GLM 5.3 Flash; benchmark scores are the vendor's.
+- **Naive-N0.5-Flash** (NaiveAI, 2026-11-10): MIT coding model built from Xiaomi MiMo-V2.5 (309B / 15.5B active) with sparse attention, targeting $0.10/$0.40. Latent Space measured a 3.1 s median response with thinking on against 5.3 s for GLM 5.3 Flash at high effort; benchmark scores are the vendor's.
 - **Nex-N2.6** (2026-11-11): Apache 2.0, built on GLM-5.3-Flash; 84.1 Terminal-Bench 2.1 and 83.0 OSWorld (vendor).
 - **DaisyRose-27B** (RadixArk, 2026-11-19): RL-only post-train of Qwen3.8-27B, Apache 2.0; Terminal-Bench 2.1 73.0 to 75.5.
 - **Depth Pro 2** (Apple): metric depth estimation; weights under Apple's research license (apple-amlr).
@@ -90,6 +85,7 @@ Models notable primarily for architectural innovation rather than benchmark lead
 
 ## Recent changes
 
+- [2026-12-27] Coding list cleaned: MiniMax M3, Qwen 3.7, MAI-Code-1-Flash and the May "Meta Spark leads coding" line dropped as superseded.
 - [2026-12-27] Split from [State of Models](models.md): the coding, open-weight and architecture sections.
 - [2026-12-23] GLM-5.4 replaces GLM-5.3 as open weights ship.
 - [2026-12-22] Added other recent open releases (large and small) and looped models.
@@ -99,7 +95,6 @@ Models notable primarily for architectural innovation rather than benchmark lead
 - [2026-12-14] DeepSeek V4.1-Flash-1214 moves to AA 41; Amazon Ergo (2026-12-01) and MiniMax M4 (2026-12-03) added.
 - [2026-12-04] Qwen4-35B-A3B replaces the Qwen 3.6 local picks; Kimi K3.1 Pro (weights 2026-11-04) replaces K3.
 - [2026-10-21] Recursive Flint added to Coding models: a 40B/2.5B-active Apache 2.0 MoE that runs in about 24GB locally, with claimed 89.7% SWE-bench Pro v2, partly designed by Recursive's Eureka Machine.
-- [2026-10-20] DeepSeek V4.1 Flash replaces DeepSeek V4 in Open-weight models: the 1017 build ties GLM-5.3 at AA Intelligence Index 45 and is #1 open on Code Arena WebDev, Agent Arena and Vals. MiniMax M3.1 Flash (AA 42, 93% hallucination rate) added to the MiniMax line; Inception's Mercury 3 diffusion LLM added to Architecture experiments.
 
 ## Sources
 

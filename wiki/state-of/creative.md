@@ -45,7 +45,7 @@ Changing an existing image from an instruction, rather than generating one from 
 - **MAI-Image-2.7**: Microsoft; took #1 on AA image editing from the GPT-Image line *(as of 2026-11-17)*
 - [GPT-Image-2.6 Sunburst](../models/gpt-image-2-6.md): OpenAI; AA top two at launch, Arena #3 *(as of 2026-11-07)*
 - [Nano Banana 3](../models/nano-banana-3.md): #1 on AA for reasoning-dependent edits *(as of 2026-12-12)*
-- **Bria Fibo 2.0** — Bria; 8B open-weight family (Dev text-to-image, distilled Edit Turbo); Artificial Analysis' leading open-weight editing model; weights non-commercial (commercial use needs a Bria agreement); API $32 per 1,000 images. Newsletter coverage only *(as of 2026-10-21)*
+- **Bria Fibo 2.0** — Bria; 8B open-weight family (Dev text-to-image, distilled Edit Turbo); led AA open-weight editing at launch (MiniMax H3-Image has since taken the lead); weights non-commercial (commercial use needs a Bria agreement); API $32 per 1,000 images. Newsletter coverage only *(as of 2026-10-21)*
 - **Krea** — Krea 3 Ultra is a closed editing model ranked #4–#8 by board (AA #5; LMArena #4 multi-image, #8 single-image), 2K only, $0.27 per 2K edit; Krea 2 Raw / Turbo are open-weight generation checkpoints (undistilled for fine-tuning, distilled for speed). Newsletter coverage only *(as of 2026-10-21)*
 
 ### UI generation
@@ -90,7 +90,7 @@ Changing an existing image from an instruction, rather than generating one from 
 - [2026-12-09] Added Qwen-SVG and VeriPhy.
 - [2026-12-04] MagicPath Juice-1 design model added.
 - [2026-11-25] Added Tidal's removal of AI-generated songs and Getty's restructuring.
-- [2026-11-17] MAI-Image-2.7 takes #1 on AA image editing, replacing the MAI-Image-2.5 line; Seedream 5.5 and P-H3-Image added.
+- [2026-11-17] MAI-Image-2.7 takes #1 on AA image editing, following MAI-Image-2.6; Seedream 5.5 and P-H3-Image added.
 - [2026-11-04] GPT-Image-2.6 replaces GPT-Image-2.5.
 
 ## Sources

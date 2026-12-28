@@ -4,7 +4,7 @@ type: trend
 domains: [agents, coding]
 tags: [agentic]
 as_of: 2026-12-21
-sources: [, latent-space-how-y-combinator-reinvented-itself-for-ai-2026-12-21, 2026-12-21-email-how-y-combinator-reinvented-itself-for-ai-jared-friedma]
+sources: [latent-space-how-y-combinator-reinvented-itself-for-ai-2026-12-21, 2026-12-21-email-how-y-combinator-reinvented-itself-for-ai-jared-friedma]
 ---
 
 # Y Combinator as an AI-native company
@@ -33,6 +33,10 @@ How YC startups and YC itself work with agents, as told by Jared Friedman, a YC 
 - YC's first open-source projects: the QM harness, [gstack](../tools/gstack.md) and gbrain.
 - YC recently began post-training open models and running its own inference. The [Office Hours Simulator](synthetic-human-simulation.md) is built with YC companies.
 - Friedman's view: post-training is returning because open models such as GLM and DeepSeek are near the frontier, cheap, and coding agents can run it.
+
+## Recent changes
+
+- [2026-12-21] Page created from Jared Friedman's account.
 
 ## Sources
 

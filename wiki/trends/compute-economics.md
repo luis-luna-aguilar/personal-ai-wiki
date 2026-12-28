@@ -11,7 +11,7 @@ sources: [openai-economics-june-2026, latent-space-sf-compute-order-book-2026-10
 
 The economics behind frontier model access: what labs earn, what their subscriptions and compute cost them, and how much of it is contracted ahead, and how GPU time itself is starting to trade. The June 2026 leaks and estimates were the first rough picture, before [Anthropic's S-1](anthropic-ipo.md). Why compute scale matters competitively is on [Compute infrastructure as decisive competitive moat](compute-infrastructure.md).
 
-## Current status (as of 2026-11-18)
+## Current status (as of 2026-12-21)
 
 ### Leaks and analyst estimates before the S-1
 

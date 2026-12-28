@@ -4,8 +4,8 @@ type: tool
 domains: [agents]
 subcategory: agent-framework
 tags: [openai, closed-source, agentic]
-as_of: 2026-04-15
-sources: [openai-agents-sdk-evolution]
+as_of: 2026-05-06
+sources: [finance-agent-workflows-2026-05-06, openai-agents-sdk-evolution]
 ---
 
 # OpenAI Agents SDK
@@ -30,13 +30,15 @@ It also gives a concrete example of what "harness" now means in frontier agent s
 ## Weaknesses / caveats
 
 - The current source is a vendor product post; there is no third-party reliability or adoption data yet
-- Python launches first; TypeScript support is only planned
+- Python launched first; a TypeScript version with sandbox agents and an open-source harness followed (announced by 2026-05-06, per AINews)
 - This page captures the platform shape better than operational limits, pricing details by provider, or comparative performance
 
 ## Recent changes
 
+- [2026-05-06] Agents SDK for TypeScript announced.
 - [2026-04-15] OpenAI adds model-native harness and native sandbox execution; positions the SDK as standardized long-horizon agent infrastructure
 
 ## Sources
 
 - [The next evolution of the Agents SDK](../sources/articles/openai-agents-sdk-evolution.md)
+- [AINews — 6 May 2026 issue (Agents SDK for TypeScript)](../sources/newsletters/finance-agent-workflows-2026-05-06.md)

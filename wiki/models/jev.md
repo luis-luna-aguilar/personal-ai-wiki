@@ -4,7 +4,7 @@ type: model
 domains: [models]
 subcategory: decision-model
 tags: [closed-source]
-as_of: 2026-12-16
+as_of: 2026-12-17
 sources: [latent-space-jev-diogo-almeida-2026-09-21, every-how-to-get-most-out-of-jev-2026-09-23, ainews-jev-judge-clm-critique-2026-09-25, cloudflare-clef-decision-models-2026-10-02, ainews-decisions-api-beta-vals-jev-2026-10-07, ainews-decision-models-product-category-2026-10-10, ainews-aa-decision-index-2026-10-14, ainews-liquid-d1-ultra-pplx-decider-2026-10-17, tamaratran-fast-jev-compaction, typesafe-docs-images-2026-11-24, typesafe-docs-use-case-map-2026-11-23, 2026-12-16-email-vibe-shift-your-agents-need-to-get-persistent]
 ---
 
@@ -17,7 +17,7 @@ TypeSafe's API-only decision model, released 2026-09-15 and marketed as a "Syste
 - Price: $0.042 per 1M input tokens, output free; 32K context per Cloudflare's comparison. Images are an opt-in experiment ("Dreamer-ready", behind a `TypeSafe-Danger-Zone-Images: true` header): Jev 1.13 and 1.14 accept them in the state, instructions or criteria of any question, and Jev 1.14 adds Box questions that return a bounding box with a confidence. TypeSafe's examples read scanned records, check OCR fields on invoice photos and label video frames one at a time.
 - Trained with RLCD (reinforcement learning for calibrated decisions), an unpublished method that rewards honest probabilities rather than rater-preferred answers.
 - TypeSafe publishes no benchmark scores, never refuses a request, and freezes each version once it ships (current versions 1.13 and 1.14).
-- Artificial Analysis Decision Index: Jev 1.13 led at 58 at launch (2026-10-14); Liquid d1-ultra now leads at 65, with Jev 1.14 at 57.
+- Artificial Analysis Decision Index: Jev 1.13 led at 58 at launch (2026-10-14) and was soon passed by Liquid d1-ultra (65, Jev 1.14 at 57). Google, NVIDIA and Salesforce models have since gone higher, Salesforce's Koa preview leading at 81 on index v2.1 (2026-12-17); see [decision models](../concepts/decision-models.md).
 - AINews reports TypeSafe passed $100M ARR at a $7.5B valuation three weeks after launch.
 
 ## Independent results

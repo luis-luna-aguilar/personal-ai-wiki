@@ -17,6 +17,7 @@ Release notes for the Claude API, including Opus 5.6, Sonnet 5.6 and structured-
 - [Claude Platform](../../tools/claude-platform.md)
 - [Claude Managed Agents](../../tools/claude-managed-agents.md)
 - [Claude Managed Agents: architecture](../../tools/claude-managed-agents-architecture.md)
+- [Claude Sonnet 5.6](../../models/claude-sonnet-5-6.md)
 
 ## Key claims extracted
 

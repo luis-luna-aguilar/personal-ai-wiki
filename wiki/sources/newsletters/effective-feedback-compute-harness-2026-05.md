@@ -19,6 +19,7 @@ AINews summarizes a cluster of harness-engineering claims around Effective Feedb
 
 - [Harness](../../concepts/harness.md) - feedback-quality and model-specific harness profile additions
 - [Agent evals](../../concepts/agent-evals.md) - feedback quality as an eval dimension
+- [Harness design principles](../../concepts/harness-design-principles.md)
 
 ## Key claims extracted
 

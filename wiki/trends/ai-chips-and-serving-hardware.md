@@ -48,6 +48,10 @@ Which chips and systems train and serve models, and what measurements say about 
 - [AI chip export controls](ai-chip-export-controls.md)
 - [Inference efficiency research](../concepts/inference-efficiency-research.md)
 
+## Recent changes
+
+- [2026-12-27] Page created (newest item 2026-12-23).
+
 ## Sources
 
 - [(AINews) Perplexity hits a $1B revenue run rate, up 4x in 2026](../sources/newsletters/ainews-hy4-flash-pricing-2026-11-17.md)

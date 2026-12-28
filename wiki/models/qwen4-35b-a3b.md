@@ -17,7 +17,7 @@ Alibaba's small open-weight model and the current local pick in its size, releas
 - 35B parameters, 3B active, plus a 20B "Engram" lookup table that sits on SSD; text, image and video input; 1M context.
 - Runs from 18 GB of memory plus about 20 GB of SSD (3-bit, short context); 4-bit needs 21–25 GB.
 - Artificial Analysis Intelligence Index v5.0.2: 25, first among open models of 4B to 40B parameters, at $0.55 per task against $3.53 for Qwen3.8-27B. API price per token is about 88% lower.
-- Served by vLLM at launch; over 18M GGUF downloads in four days.
+- Served by vLLM at launch; Unsloth reported over 18M GGUF downloads in four days.
 
 ## Weaknesses / caveats
 

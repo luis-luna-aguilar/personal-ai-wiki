@@ -14,8 +14,8 @@ The security products of [Devin](devin.md), Cognition's coding agent: parallel a
 
 ## Current status (as of 2026-12-07)
 
-- **Devin Red Teaming (2026-12-07):** agent swarms run scheduled attacks against live systems, give video proof of each flaw and open a fix pull request. An early tester, Pylon, reported no false positives. One free assessment per organisation through January 2027 (Cognition's offer, which it puts at over $100M of free scans).
-- **Devin Security (2026-10-26)** runs on Claude Mythos.
+- **Devin Red Teaming (2026-12-07):** agent swarms attack live systems, on demand or on a recurring schedule, give video proof of each flaw and open a fix pull request. An early tester quoted by Cognition reported not a single false positive. One free assessment per organisation through January 2027 (Cognition's offer, which it puts at over $100M of free scans).
+- **Devin Security (2026-10-26)** can run managed scans with Claude Mythos and other frontier cyber models.
 - **SWE-2.1 (2026-11-24)** scores 80 on ExploitBench, against Claude Opus 5.5 at 91 and GPT-6.2 Sol at 100 (Cognition).
 
 ## Security Swarm, Code Scans and Agentic MapReduce

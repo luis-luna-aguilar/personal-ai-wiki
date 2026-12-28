@@ -3,7 +3,7 @@ title: Brain interfaces and neural decoding
 type: trend
 domains: [science]
 tags: []
-as_of: 2026-12-01
+as_of: 2026-12-14
 sources: [undated-universal-brain-model, 2026-10-30-aarushyadav-2116198463847408066, 2026-11-17-alljoined-2122736523007447048, 2026-12-01-tbenst-2127779433050501417, undated-sabi-brain-llm-intro, 2026-10-28-ocanasantero-2115442964574908902, 2026-10-08-cross-species-representation-learning-aligns-mouse-and-human, 2026-10-29-cb_doge-2115856757969015025, undated-ai-powered-bionic-eye-breakthrough-could-help-the-blind-see, 2026-11-21-neuralink-brain-implant-lets-paralyzed-participant-play-gta, 2026-11-26-neuralink-gets-fda-approval-for-first-pivotal-brain-implant]
 ---
 
@@ -38,7 +38,7 @@ All of these are company demos or previews without independent checks.
 
 ## Recent changes
 
-- [2026-12-14] New page (2026-12-27).
+- [2026-12-27] Page created (newest item 2026-12-14).
 
 ## Sources
 

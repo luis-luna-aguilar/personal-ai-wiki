@@ -2,7 +2,7 @@
 title: Training map
 type: training
 hub: true
-as_of: 2026-11-29
+as_of: 2026-12-27
 ---
 
 # Training map

@@ -27,7 +27,7 @@ A workflow for improving AI agents by studying **execution traces** and feedback
 5. **Validate offline** with repeatable test cases built from real failures.
 6. **Deploy** and use the new production traces as the starting point for the next cycle.
 
-**Eval-driven development** (LangChain, 2026-11-09) is the test-first version: write a short spec of good behaviour including what must not happen, write the eval before the change, compare experiments rather than single runs, then keep the evals running in CI and production and turn failures into new examples.
+**Eval-driven development** (LangChain, 2026-11-09) is the test-first version: write a short spec of good behaviour including what must not happen, write the eval before the change, compare experiments and check for regressions, then keep the evals running in CI and production and turn failures into new examples.
 
 ## Why traces matter
 

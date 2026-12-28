@@ -10,9 +10,9 @@ sources: [ainews-not-much-happened-2026-07-02, the-code-devin-security-2026-07-0
 
 # ZCode
 
-ZCode is Z.ai's official coding environment for GLM-5.2. It turns the model's long context into a product surface for planning, debugging, code review, and long-running coding sessions rather than leaving GLM-5.2 as only an API checkpoint.
+ZCode is Z.ai's official coding environment, launched around GLM-5.2. It turns the model's long context into a product surface for planning, debugging, code review, and long-running coding sessions rather than leaving GLM-5.2 as only an API checkpoint. Z.ai's current model is [GLM-5.4](../models/glm-5-4.md); no source in the wiki says which models ZCode uses now.
 
-## Current status (as of 2026-07-02)
+## At launch (as of 2026-07-02)
 
 - Cross-platform desktop app for Mac, Windows, and Linux.
 - Built around GLM-5.2's 1M-token context for longer coding sessions.
@@ -22,7 +22,7 @@ ZCode is Z.ai's official coding environment for GLM-5.2. It turns the model's lo
 
 ## Strengths
 
-- Gives GLM-5.2 a first-party coding workspace, improving product adoption beyond raw benchmark performance.
+- Gave GLM-5.2 a first-party coding workspace, improving product adoption beyond raw benchmark performance.
 - Good fit for long-running sessions where 1M context matters.
 
 ## Weaknesses / caveats

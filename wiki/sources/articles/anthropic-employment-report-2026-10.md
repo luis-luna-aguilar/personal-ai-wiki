@@ -16,6 +16,7 @@ Technical report by Nathan Wilmers, Regina Catipon, Maxim Massenkoff and Peter M
 - [AI labor-market effects](../../trends/ai-labor-market-effects.md) — junior hiring and within-person productivity (page created by splitting Agents reshape organizations)
 - [Agents reshape organizations](../../trends/agents-reshape-organizations.md) — attention bottleneck and meta-work
 - [AI-native hiring and the junior talent pipeline](../../training/ai-native-hiring-and-junior-talent.md) — junior talent data, hiring-manager priorities (page created by splitting AI enablement — software development)
+- [Agent scale inside companies](../../trends/agent-scale-inside-labs.md)
 
 ## Key claims extracted
 - Revenue per employee 2–4× Meta and Google at the same company age; company tripled in size in a year

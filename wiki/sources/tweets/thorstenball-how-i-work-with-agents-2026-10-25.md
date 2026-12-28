@@ -23,6 +23,7 @@ An X Article by Thorsten Ball, an engineer at Amp (Sourcegraph's coding agent), 
 - [Company brain implementations](../../concepts/company-brain-implementations.md) — Amp's commit-linked shared threads as company memory
 - [Knowledge architectures](../../concepts/knowledge-architectures.md) — Amp's shared threads added to the Company brain row's examples
 - [Knowledge term map](../../concepts/knowledge-term-map.md) — "company memory" mapped to Company brain
+- [Agent-ready repository and CI](../../workflows/agent-ready-repository.md)
 
 ## Key claims extracted
 

@@ -10,13 +10,13 @@ sources: [microsoft-mai-code-2-2026-11-17, microsoft-ignite-2026-2026-11-17, art
 
 # MAI Code 2 / 2.1
 
-Microsoft's in-house coding models, available in GitHub Copilot and Microsoft Foundry. They succeed the small MAI-Code-1-Flash; the family's reasoning flagship is [MAI-Thinking-1](mai-thinking-1.md).
+Microsoft's in-house coding models, available in GitHub Copilot and Microsoft Foundry (Microsoft's model post lists 2 Flash as a limited-access preview in Foundry). They succeed the small MAI-Code-1-Flash; the family's reasoning flagship is [MAI-Thinking-1](mai-thinking-1.md).
 
 ## Current status (as of 2026-12-12)
 
-- **MAI Code 2 and 2 Flash** shipped at Ignite (2026-11-17). Microsoft claims 96% of Opus 5.5 performance at 5% of the cost.
-- **MAI Code 2.1** scores 53 on Artificial Analysis's Coding Agent Index, level with GPT-6.2 Astra at max, at $0.52 per task against $5.12, on promotional $0.50/$2.50 per million tokens.
-- **Code Arena WebDev:** 1717 at debut (MAI Code, 2026-11-25), 1727 on 2026-12-11 at $0.34 per task.
+- **MAI Code 2 and 2 Flash** shipped at Ignite (2026-11-17). Microsoft claims MAI Code 2 reaches 96% of Claude Opus 5.5's performance at 5% of the cost, averaged over four coding benchmarks.
+- **MAI Code 2.1** scores 53 on Artificial Analysis's Coding Agent Index, level with GPT-6.2 Astra at max and behind Gemini 4 Neon, Claude Fable 5.2 and Claude Opus 5.5, at $0.52 per task on promotional $0.50/$2.50 per million tokens.
+- **Code Arena WebDev (MAI Code 2.1):** 1717 at debut, #13 overall (2026-11-25); 1727 on 2026-12-11 at $0.34 median cost per task.
 
 ## Weaknesses / caveats
 

@@ -26,6 +26,7 @@ Microsoft AI's audio model families: MAI-Transcribe for speech recognition and M
 | Model | Released | Benchmark / spec | Use case |
 |---|---|---|---|
 | MAI-Transcribe-2-Streaming | 2026-10-01 | #1 AA accuracy (partial and final transcripts); partials in ~100ms; 60 langs | Real-time transcription |
+| MAI-Transcribe-2.5 | 2026-12-03 | 1.95% word error (AA), 65 langs, $0.10/hr | Batch transcription |
 | MAI-Voice-2.1 / 2.1-Flash | 2026-10-01 | 23 langs, cross-language cloned voices; Flash 150ms end-to-end | Voice synthesis |
 | MAI-Transcribe-1.5 (previous) | 2026-06-03 (Build) | 276x realtime, 2.4% AA-WER, 43 langs, $6/1000 min | Transcription |
 | MAI-Voice-2 (previous) | 2026-06-03 (Build) | — | Voice synthesis |

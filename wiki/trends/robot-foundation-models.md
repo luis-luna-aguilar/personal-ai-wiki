@@ -20,6 +20,7 @@ Foundation models that drive robots: general vision-language-action and world-ac
 - **GR00T 2** (NVIDIA, 2026-11-10): world-action models with open weights, engines, hardware design and 100,000 hours of human video; on unseen tasks 40% success zero-shot and 95% after five demonstrations and a short fine-tune (NVIDIA's figures).
 - **FAR-1 Manipulation** (Amazon FAR, 2026-12-16): policy on a 60B omni model, four stations picked and barcode-scanned over 1,000 products for almost 4 hours; only 14 of 1,089 test barcodes had appeared in training.
 - **[Dyna-2](../robotics/dyna-robotics.md):** predicts future video together with actions, pre-trained on over a million hours of human video.
+- **Embo Cortex** (late November): a 35B dense humanoid-control model (newsletter report).
 
 ### Small and open
 
@@ -51,10 +52,6 @@ Results are mixed, and depend heavily on the test and the harness:
 
 - [Physical AI deployment curve](physical-ai-deployment.md)
 - [LeWorldModel](../concepts/leworldmodel.md) - world-model research relevant to simulation and embodied-agent planning.
-
-## Current signal
-
-- **Embo Cortex** (late November): a 35B dense humanoid-control model (newsletter report).
 
 ## Recent changes
 

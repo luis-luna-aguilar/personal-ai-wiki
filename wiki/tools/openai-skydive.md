@@ -16,7 +16,7 @@ OpenAI's near real-time computer use, steered by voice or text while it works, i
 
 - Launched on Mac 2026-12-14, built on [GPT-6.1 Terra](../models/gpt-6-1-terra.md); needs macOS 26 or later. Windows followed on 2026-12-18.
 - Mac access at launch: Pro outside the EEA, UK and Switzerland, and Business Premium globally.
-- OpenAI claims screen reaction 17x to 26x faster. The same model on OSWorld 2.1 went from about 11 minutes to about 2 per task at similar accuracy (vendor numbers).
+- OpenAI claims screen reaction 17x to 26x faster. The same model on OSWorld 2.1 went from about 11 minutes to about 2 per task at similar accuracy (vendor numbers; the reported human median is 1.6 hours).
 - Plus and Business Standard get free use, up to 60 minutes a week, until 2027-01-02 (Plus excluded in the EEA, UK and Switzerland).
 
 ## Limits and controls (OpenAI, 2026-12-14)
@@ -28,7 +28,7 @@ OpenAI's near real-time computer use, steered by voice or text while it works, i
 
 ## Use and gotchas
 
-- It can draw and annotate on an on-screen overlay, for example to teach a tool by circling where to click. OSWorld 2.1's reported human median is 1.6 hours per task.
+- It can draw and annotate on an on-screen overlay, for example to teach a tool by circling where to click.
 - OpenAI's Vaibhav Srivastav: the company's engineers use it to explore and orchestrate workflows and to QA across app versions; he had it find and delete large downloaded files. Latent Space flags privacy (a live desktop feed) and heavy token cost.
 
 ## Recent changes

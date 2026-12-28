@@ -16,6 +16,7 @@ A short item in AINews' 15 October issue relaying Artificial Analysis' descripti
 ## Influenced pages
 
 - [DeepSeek V4.1 Flash](../../models/deepseek-v4-1-flash.md) — architecture description, first-build score
+- [State of Open-weight and Local Models](../../state-of/open-models.md)
 
 ## Key claims extracted
 

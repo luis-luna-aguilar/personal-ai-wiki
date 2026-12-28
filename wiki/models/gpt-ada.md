@@ -5,7 +5,7 @@ domains: [models, coding, science]
 subcategory: frontier-model
 tags: [openai, closed-source, frontier, agentic]
 as_of: 2026-12-21
-sources: [, openai-announces-voyager-2026-12-21, openai-voyager-program-2026-12-21, gpt-ada-system-card-2026-12-21, 2026-12-21-openai-next-generation-game-development, 2026-12-21-openai-gpt-ada-physics]
+sources: [openai-announces-voyager-2026-12-21, openai-voyager-program-2026-12-21, gpt-ada-system-card-2026-12-21, 2026-12-21-openai-next-generation-game-development, 2026-12-21-openai-gpt-ada-physics]
 ---
 
 # GPT-Ada
@@ -28,7 +28,7 @@ GPT-Ada is an OpenAI model that is **not generally available**: it is reached on
 
 ### Software
 
-- One engineer (2,130 words in 88 messages) took a JavaScript engine, jillclimb, past 98% conformance in safe Rust with no standard library or external dependencies: about 70 agents at a time, over 3,000 agent-hours, about 270 CPUs and over 1 TiB of RAM, more than 375,000 lines in two days. OpenAI uses it internally and is preparing it for production, for secure in-process execution and versioned snapshots; it says it keeps finding V8 vulnerabilities with JIT disabled. Programmatic tool calling has been its default since GPT-5.6, with about 100 programs waiting for each one executing. The repository was not read.
+- One engineer (2,130 words in 88 messages) took a JavaScript engine, jillclimb, past 98% conformance in safe Rust with no standard library or external dependencies: about 70 agents at a time, over 3,000 agent-hours, about 270 CPUs and over 1 TiB of RAM, more than 375,000 lines in two days. OpenAI uses it internally and is preparing it for production. The aim is secure in-process execution and versioned snapshots: programmatic tool calling has been the default for its models since GPT-5.6, with about 100 programs waiting for each one executing, and OpenAI says it still finds vulnerabilities in the V8 engine it uses even with just-in-time compilation off. The repository was not read.
 
 ### Robotics, engineering and forecasting
 
@@ -39,7 +39,7 @@ GPT-Ada is an OpenAI model that is **not generally available**: it is reached on
 
 ### Games and physics
 
-- Two games in about two weeks. CRITTERZ, with Native Foreign and Amersia, ships as a research preview of about 1.8 GB with everything except music generated. Bite Size Town (Unreal Engine 5.9) has about 600 more objects with their own fracture patterns, at four hours per detailed asset against what might take an artist a full week. Quality rises with reasoning effort up to persistent runs of 2 to 12 hours.
+- Two games in about two weeks. CRITTERZ, with Native Foreign and Amersia, ships as a research preview of about 1.8 GB with everything except music generated. Bite Size Town (Unreal Engine 5.9) has about 600 more objects with their own fracture patterns, at four hours per detailed asset against what might take an artist a full week. OpenAI shows asset quality rising with reasoning effort; its animation examples come from a 12-hour Persistent run.
 - Two physics preprints (not peer reviewed): see [AI in Science](../trends/ai-in-science.md).
 
 ## Weaknesses / caveats

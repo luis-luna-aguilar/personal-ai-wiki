@@ -16,6 +16,7 @@ AINews' 29 September lead story: AMD acquired Fei-Fei Li's World Labs for $8.2B,
 ## Influenced pages
 
 - [Physical AI deployment curve](../../trends/physical-ai-deployment.md) — world models as robotics simulators
+- [Robot foundation models](../../trends/robot-foundation-models.md)
 
 ## Key claims extracted
 

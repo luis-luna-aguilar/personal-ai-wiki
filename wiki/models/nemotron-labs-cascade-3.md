@@ -5,7 +5,7 @@ domains: [models, coding]
 subcategory: open-weight-model
 tags: [open-weights, agentic]
 as_of: 2026-12-20
-sources: [, 2026-12-18-nemotron-labs-cascade-3-model-card, 2026-12-20-mafuzgm-2134587506578665519]
+sources: [2026-12-18-nemotron-labs-cascade-3-model-card, 2026-12-20-mafuzgm-2134587506578665519]
 ---
 
 # Nemotron-Labs Cascade 3

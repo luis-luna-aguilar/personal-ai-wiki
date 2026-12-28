@@ -27,14 +27,14 @@ ALE has at least three tiers of task difficulty, from standard occupational task
 
 ## Current results (as of 2026-11-23)
 
-- **Top agents on hardest tier:** 2.6% task completion
+- **Top agents on hardest tier, at launch (June 2026):** 2.6% task completion
 - **v1.1 (OpenAI, 2026-11-23):** [GPT-6.2 Astra](../history/models/gpt-6-2-astra.md) sets a new high, 5.2 points above GPT-6 Astra at under a third of the cost and 5.5 points above Claude Fable 5.2 at 5% of the cost. OpenAI notes the leaderboard's Fable 5.2 result excludes nine tasks that used a fallback model. Absolute scores and the tier were not captured.
 
 This is a significantly lower number than SWE-bench or similar coding benchmarks, suggesting that agent capability is highly domain-specific and does not automatically transfer from well-benchmarked domains (coding) to the broader landscape of knowledge work occupations.
 
 ## Why it matters
 
-ALE provides empirical grounding for the question "how displaced are knowledge workers right now?" The answer it suggests: less than coding benchmarks imply. Agents that score 80%+ on SWE-bench score ~2.6% on the hardest occupational tasks in other professions.
+ALE provides empirical grounding for the question "how displaced are knowledge workers right now?" The answer it suggests: less than coding benchmarks imply. At launch, agents that scored 80%+ on SWE-bench scored ~2.6% on the hardest occupational tasks in other professions.
 
 This does not mean agents are not impactful — it means the impact is concentrated in specific task types (code, structured data, document extraction) where agents were specifically trained and tested, rather than uniformly distributed across all professional knowledge work.
 

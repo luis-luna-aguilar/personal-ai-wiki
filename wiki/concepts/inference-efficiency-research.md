@@ -14,19 +14,19 @@ Methods and software that make running models faster or cheaper: decoding, atten
 ## Decoding and attention
 
 - **DCOCO** restores context to parallel drafters in speculative decoding, up to 6.6x faster than plain decoding.
-- **Parallel language models** emit mutually consistent tokens in one pass, with a reported 5.7x speedup; a sampler study took MNIST-Sudoku-Hard from 0.8% to 65.7% solved for a continuous diffusion model.
+- **Parallel language models** emit mutually consistent tokens in one pass, with a reported 2.3-5.7x speedup; a sampler study took MNIST-Sudoku-Hard from 0.8% to 65.7% solved for a continuous diffusion model.
 - **DSpark for Kimi K3.1 Pro** raises draft acceptance length by up to 30% and keeps draft memory bounded at 1M tokens.
 - **Latent Sparse Attention** reports 72.4x faster attention prefill at 10M tokens on an H200.
 - **TokenGate** learns to skip input tokens for up to 11.3x faster long-context prefill; it may break prefix caching.
 - **Zyphra subquadratic attention** reports 9–60x long-context speedups at 10M tokens.
-- **Activation Contexts** (MIT) injects information into a frozen model's internals using 9–19x fewer tokens than text; **MiniMax MSA2** makes agent RL steps 1.4–2.5x faster (both second-hand).
+- **Activation Contexts** (MIT) injects information into a frozen model's internals using 9–19x fewer tokens than text for the same retrieval-QA accuracy; **MiniMax MSA2** makes agent RL steps 1.4–2.5x faster (both second-hand).
 
 ## KV cache
 
 - **BeNice!** lets looped models share one KV cache across recurrences without quality loss; a related post reports 66.2% less GPU memory (second-hand).
 - **DeepSeek V4.1-Flash** needs about 890 bytes of cache per token against about 27kB for Kimi K3, which changes how it can be served; vLLM reports $38.96 revenue per GPU-hour at off-peak prices.
 - **DRAM offload** in SGLang adds 20–40% more cacheable tokens (SemiAnalysis).
-- **NVMe offload:** a 1.8 TB NVMe pool matched 1.8 TB of DRAM within 1%, and 4.6 TB gave 5.1x the throughput of 1 TB of DRAM.
+- **NVMe offload:** a 1.8 TB NVMe pool matched 1.8 TB of DRAM within 1%, and at 70 sessions a 4.6 TB NVMe pool gave 5.1x the throughput of a 1 TB DRAM pool.
 - **Pooled HBM and DRAM cache** gave 2.14x the throughput on MiniMax M3.1 Flash.
 - **MFlashKV** (MiniMax, open source) moves KV cache to SSD and matched all-HBM latency, 14.2ms median per token over 768 sessions; SSD costs about $1.25 per GB against $220 for HBM.
 
@@ -41,7 +41,7 @@ Methods and software that make running models faster or cheaper: decoding, atten
 
 ## Small open models released alongside
 
-Sakana Namazu Small (30B), Nemotron-Labs-Image (30B, 3B active), Ternary Bonsai 2.5 (Qwen3.8-27B in 5.93 GB), Ling-3.2-air Marin's 57 intermediate checkpoints of its 535B Mochi run, Apple's Depth Pro 2 depth models and the K2 Horizon training report (four model sizes on the same 22T tokens).
+Sakana Namazu Small (30B), Nemotron-Labs-Image (30B, 3B active), Ternary Bonsai 2.5 (Qwen3.8-27B in 5.93 GB), Ling-3.2-air, Marin's 57 intermediate checkpoints of its 535B Mochi run, Apple's Depth Pro 2 depth models and the K2 Horizon training report (four model sizes on the same 22T tokens).
 
 ## Related
 

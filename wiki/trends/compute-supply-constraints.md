@@ -10,7 +10,7 @@ sources: [2026-12-09-latent-p-ainews-nano-banana-3-editability-is-all-you-need, 
 
 The trend: compute is getting harder and costlier to obtain, through memory shortages, rising GPU rents and local or state resistance to new data centers. What compute costs the labs and how it trades is on [Compute economics](compute-economics.md); the moat argument is on [Compute infrastructure](compute-infrastructure.md).
 
-## Current status (as of 2026-12-11)
+## Current status (as of 2026-12-21)
 
 ### Prices and memory
 
@@ -28,7 +28,7 @@ The trend: compute is getting harder and costlier to obtain, through memory shor
 - **Power:** Boom sells gas turbines derived from its supersonic engine work to data centers (announced December 2025, first customer Crusoe).
 - **Bottlenecks named by a YC partner (December 2026):** TSMC, ASML, grid power, transformers and high-voltage equipment, and political opposition.
 - **Water and electricity:** OpenAI reports a median ChatGPT query uses 0.002 mL of water at the data center and 0.91 mL through US electricity generation; March–July averages fell 49% for data-center water and 27% for electricity (company figures).
-- **Orbit:** the FCC approved SpaceX's plan for up to one million data-center satellites, with full deployment allowed to 2040 (2026-11-25). Google's Project Suncatcher prototype booted a TPU in orbit and returned a Gemma response; two satellites are to test distributed computing in 2027.
+- **Orbit:** the FCC approved SpaceX's plan for up to one million data-center satellites, with deployment to start by November 2033, 10% due by November 2035 and half by November 2038 (2026-11-25). Google's Project Suncatcher prototype booted a TPU in orbit and returned a Gemma response; two satellites are to test distributed computing in 2027.
 
 ### Data-center opposition
 

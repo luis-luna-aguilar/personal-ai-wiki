@@ -16,6 +16,7 @@ The memory trap: language agents overgeneralize from benign interactions (paper)
 ## Influenced pages
 
 - [Writing and checking agent memory](../../concepts/agent-memory-writing.md) — memory driving unsafe or slanted behaviour
+- [Agent memory](../../concepts/agent-memory.md)
 
 ## Key claims extracted
 

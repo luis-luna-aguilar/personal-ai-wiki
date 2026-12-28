@@ -18,6 +18,7 @@ Latent Space interviews Gray Swan cofounders Zico Kolter and Matt Fredrikson abo
 - [State of Cybersecurity](../../state-of/cybersecurity.md) - adds indirect prompt injection and Gray Swan tooling.
 - [Harness](../../concepts/harness.md) - adds security boundary as harness boundary.
 - [Prompt injection](../../concepts/prompt-injection.md) - creates concept page.
+- [Harness design principles](../../concepts/harness-design-principles.md)
 
 ## Key claims extracted
 

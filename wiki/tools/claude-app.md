@@ -19,12 +19,12 @@ Formerly Claude Cowork (a separate app until 2026-09-16); Anthropic still uses "
 ## Current status (as of 2026-12-23)
 
 - **One Claude.** Cowork and chat merged on 2026-09-16. Anthropic says users struggled to decide where a task belonged and lost context moving between surfaces; Claude now works out what a task needs and uses the context, skills, and connectors already in the conversation.
-- **Rollout.** Pro and Max first, on web, desktop, and mobile, with nothing to turn on; Team and Free to follow. Generally available for Claude Enterprise since 2026-10-23.
+- **Rollout.** Pro and Max first (September), on web, desktop, and mobile, with nothing to turn on; Anthropic said Team and Free would follow. Generally available for Claude Enterprise since 2026-10-23.
 - **Background work.** Tasks keep running after the laptop closes, progress can be checked from a phone, and a task can be scheduled to recur ("every Monday"). By default Claude asks before taking an action; users can let it keep working and check in only when something needs a closer look.
 - **Docs, Slides, and Design in the conversation.** Claude Docs (co-written documents) and Claude Slides (Claude-drafted decks) launched with the merge, and [Claude Design](claude-design.md) now works inside conversations. Users edit directly, present from Claude, or download PowerPoint/PDF; each output lives at one shareable link. All three are in beta on paid plans, and Enterprise admins choose when to enable them.
 - **Carry-over.** Existing Cowork chats, projects, artifacts, connectors, and skills stay where users left them.
 
-**Voice (2026-12-17):** Quick Write (beta) takes dictation in almost any desktop program on Mac, Windows and Linux, on free and paid plans. Spoken live translation (beta) runs on phones for Pro, Max and Ultra. Dictation covers 60 languages (was 23) and voice mode 50 (was 15), and voice mode can run tasks.
+**Voice (2026-12-17):** Quick Write (beta) takes dictation in almost any desktop program on Mac, Windows and Linux, on Free, Pro, Max and Ultra (not Team or Enterprise). Spoken live translation (beta) runs on phones for Pro, Max and Ultra. Dictation covers 60 languages (was 23) and voice mode 50 (was 15), and voice mode can run tasks.
 
 ## Working surfaces (as of 2026-11-24)
 
@@ -32,39 +32,22 @@ Formerly Claude Cowork (a separate app until 2026-09-16); Anthropic still uses "
 - **Claude Meetings (beta, 2026-11-12):** Team and Enterprise, Google Meet first. Claude joins as a visible participant, takes notes, and builds docs and whiteboards while people talk.
 - **Artifacts as desktop apps (beta, 2026-11-24):** installable on Mac and Windows on all plans, with connectors and notifications. Guidance on keeping them alive is on [Agent-generated HTML artifacts](../workflows/agent-generated-html-artifacts.md).
 
-## Cowork capabilities (as of 2026-07-08)
+## Cowork capabilities
 
-Cowork's state as a separate app; its capabilities carried into the Claude app:
-
-- Desktop-first agent that works across local files, folders, and everyday applications; now expanded into a cross-device Cowork beta on web and mobile for Max subscribers.
-- Users can start delegated work at a desk, monitor it from a phone, and retrieve the final output from any device.
-- Scheduled tasks can now run even when the user's computer is closed, strengthening Cowork's position as a background-agent surface rather than only a local desktop app.
-- Anthropic extended Fable 5 access on paid plans through 2026-07-12 before moving it to usage credits, making Cowork's economics more usage-sensitive for frontier-model-backed work.
-- Positioned for high-effort, repeatable knowledge-work tasks rather than one-off prompt-response use.
-- Live Artifacts shipped in April 2026: dashboards, trackers, and reports wired to connectors that auto-refresh on open.
+Carried over from Cowork as a separate app (state at 2026-07): delegated work across local files, folders and everyday applications; start at a desk, monitor from a phone and collect the output on any device; scheduled tasks that run with the computer closed; and Live Artifacts (April 2026), connector-fed dashboards, trackers and reports that refresh on open. Since 2026-04 Cowork can also run through Amazon Bedrock (research preview), keeping prompts, files and responses inside the customer's AWS account.
 
 ## Industry bundles
 
 Prebuilt workflows, skills and connectors for small businesses, legal teams and manufacturing plants are on [Claude industry bundles](claude-industry-bundles.md).
 
-## AWS Bedrock deployment (as of 2026-04-23)
-
-Claude Cowork is now available via Amazon Bedrock in public research preview. The main enterprise implication is deployment shape rather than new end-user behavior: organizations can run Cowork through their own AWS environment, with prompts, files, and model responses kept within the customer's AWS account.
-
 ## Why it matters
 
-The merge turns Cowork from a destination into a capability of the main app: the user no longer picks "chat" or "agent", and outputs (docs, decks, designs) live next to the conversation that made them. It is the same direction as OpenAI's plan to fold ChatGPT Work into regular Chat (see [Codex](codex.md)).
-
-Cowork pushes agent UX beyond chat and toward delegated desktop work. Live Artifacts also puts competitive pressure on dashboard and internal-tool products by making connected reports and trackers much easier to create inside a general-purpose agent workflow. Alongside [Claude Design](claude-design.md), it also signals a broader Anthropic move toward artifact-first interfaces rather than chat-only interactions.
-
-Cowork now reads less like a one-off desktop shell around Claude and more like Anthropic's bet on a general delegated-computer workflow. The same week introduced persistent sessions and then Channels, which suggests the real product is not "desktop app" versus "terminal app" but a continuous agent that can move between local computer, remote session, and mobile supervision.
-
-Cowork also did not appear from nowhere. The earlier Claude for Word beta suggests Anthropic was already testing document-native, in-app productivity surfaces before the broader desktop knowledge-work push. That makes Cowork look more like expansion of a product direction than a sudden category jump.
+The merge turns Cowork from a destination into a capability of the main app: the user no longer picks "chat" or "agent", and outputs (docs, decks, designs) live next to the conversation that made them. OpenAI made the same move on 2026-12-14, folding ChatGPT Work into Chat (see [Codex](codex.md)). The broader bet is a general delegated-computer workflow and artifact-first interfaces rather than chat alone, with [Claude Design](claude-design.md) and Live Artifacts pressing on design and dashboard tools.
 
 ## Plans, routing and office connectors (as of 2026-12-21)
 
 - Max 5x is now **Max** ($100) and Max 20x **Ultra** ($200); verified Ultra accounts lost the 5-hour limit, weekly limits are unchanged.
-- **Auto** model routing is in beta on Enterprise once an admin enables it: it picks Haiku, Sonnet or Opus 5.5 and an effort level from the first message.
+- **Auto** model routing is in beta on Enterprise once an admin enables it: it picks a model and effort level from the first message (Haiku, Sonnet or Opus 5.5 at its 2026-12-14 launch).
 - **Auto** is not yet available to organizations using zero data retention, HIPAA-ready setups or customer-managed keys; Anthropic found it roughly cost neutral.
 - Holiday offer, 2026-12-21 11am PT to 2027-01-03 4pm PT: all plan usage counts half toward five-hour and weekly limits, for accounts or organizations created before December 21 10am PT on Pro, Max, Ultra, Team and seat-based Enterprise. Not Free, usage-based, HIPAA, government or public-education Enterprise, API or usage credits, or Bedrock and other clouds. Fable counts half too on Max, Ultra and premium seats. Eligible plans also get one limit reset, to use by December 24.
 - Max and Ultra subscribers of 31+ days who pay on the web also get one and two extra guest passes (not in the EU, UK and several other countries).
@@ -74,9 +57,9 @@ Cowork also did not appear from nowhere. The earlier Claude for Word beta sugges
 ## Phone, desktop and browser features (as of 2026-12-23)
 
 - **Phone and voice** (2026-10-29 to 2026-12-03): 24 more app languages (33 in all), voice mode over Apple CarPlay and on Apple Watch
-- **Home Screen widgets** (beta, 2026-12-14; Pro, Max, Ultra): described in chat, fed by connected apps; Lock Screen and Control Center support added 2026-12-21; on 12-23, styles made on request by Opus 5.6, the iPhone Action button, and settings such as city or temperature unit
+- **Home Screen widgets** (beta, 2026-12-14; Pro, Max, Ultra): described in chat, fed by connected apps; on iPhone and iPad, Lock Screen and Control Center support added 2026-12-21; on 12-23, styles made on request by Opus 5.6, the iPhone Action button, and settings such as city or temperature unit
 - **Quick write in Claude Desktop** (beta, 2026-12): hold a key to dictate at the cursor or have Claude write and edit there
-- **Saved logins** (beta, 2026-12-22): see [below](#saved-logins-beta-as-of-2026-12-22); the Messages API also gained resumable messages in public beta
+- **Saved logins** (beta, 2026-12-22): see [below](#saved-logins-beta-as-of-2026-12-22)
 - **Explore** (beta, 2026-12-09): a gallery of shared artifacts to remix; off by default on Enterprise, and the public page is not available in the EU or UK
 - **Personal Finance** (beta; launched 2026-11-05, rolled out to all US Pro, Max and Ultra users by 2026-12-03): connect bank and card accounts and ask about your money; read-only, it cannot move or invest funds
 

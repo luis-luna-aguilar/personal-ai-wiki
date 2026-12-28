@@ -26,6 +26,7 @@ Muse Video 2 generates 4-30 s 720p clips with synchronized audio and up to 20 re
 - [Decision models](../../concepts/decision-models.md)
 - [State of Open-weight and Local Models](../../state-of/open-models.md)
 - [AI chips and serving hardware](../../trends/ai-chips-and-serving-hardware.md)
+- [Gemini Titanium](../../models/gemini-titanium.md)
 
 ## Key claims extracted
 

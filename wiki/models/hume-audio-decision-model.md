@@ -17,8 +17,8 @@ Hume AI's audio-native [decision model](../concepts/decision-models.md), sold as
 - Question types: yes/no (`noul`), pick one (`choice`) and scale. Several questions can run against the same audio in one call. Questions can be in any language.
 - Agreement with a panel of human raters: 70.7%, against 56.5% for a single human rater.
 - Averages 0.82 across 10 audio benchmarks (MMAU, ParaPair, EmphAssess and others) at 0.23 s median latency, ahead of Gemini 3.8 Flash (78%), Qwen3.8-Omni-Flash (76%), Inkling-Small (67%), gpt-audio-1.5, Gemini 3.5 Flash Lite and Nemotron 3 Nano Omni.
-- Access is by request through Hume's API. No price is published.
-- Trained on more than 10M human judgments; access is by waitlist.
+- Access is by waitlist through Hume's API. No price is published.
+- Trained on more than 10M human judgments.
 
 ## Where it fits
 

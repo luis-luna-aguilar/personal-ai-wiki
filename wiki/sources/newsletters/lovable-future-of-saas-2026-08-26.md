@@ -16,6 +16,7 @@ A Latent Space interview with Lovable CTO Fabian Hedin, covering the company's e
 ## Influenced pages
 
 - [Model Context Protocol](../../concepts/mcp.md) — Lovable capabilities-pivot bullet
+- [Company brain implementations](../../concepts/company-brain-implementations.md)
 
 ## Key claims extracted
 

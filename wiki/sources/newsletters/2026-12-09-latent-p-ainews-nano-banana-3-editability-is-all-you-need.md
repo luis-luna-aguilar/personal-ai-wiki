@@ -19,6 +19,7 @@ Nano Banana 3 returns 2D segmentation, metric depth and 3D surface normals and t
 - [Post-quantum migration (AI-accelerated)](../../trends/post-quantum-migration.md) — AI-found cryptographic weaknesses and the accelerated post-quantum move
 - [Chain-of-thought monitorability](../../trends/cot-monitorability.md) — looped models in production
 - [Compute supply constraints: prices, memory and data-center opposition](../../trends/compute-supply-constraints.md)
+- [Muse Ember](../../models/muse-ember.md)
 
 ## Key claims extracted
 

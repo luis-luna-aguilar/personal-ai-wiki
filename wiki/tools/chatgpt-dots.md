@@ -10,13 +10,13 @@ sources: [ainews-openai-devday-2026-dots-2026-09-30, every-vibe-check-openai-dev
 
 # ChatGPT dots
 
-OpenAI's always-on personal agents inside ChatGPT, launched at DevDay on 2026-09-29. Each dot runs on [GPT-6 Astra](../history/models/gpt-6-astra.md) and has its own Linux virtual computer in the cloud, so it can run desktop applications and a browser, not only call APIs. It is OpenAI's entry in the always-on agent category alongside [Grok Bot](grok-bot.md), [Meta Muse](meta-muse.md), [Claude Duet](claude-duet.md) and [Claude Tag](claude-tag.md).
+OpenAI's always-on personal agents inside ChatGPT, launched at DevDay on 2026-09-29. At launch each dot ran on [GPT-6 Astra](../history/models/gpt-6-astra.md); OpenAI has since added more models (2026-12-02). Each dot has its own Linux virtual computer in the cloud, so it can run desktop applications and a browser, not only call APIs. It is OpenAI's entry in the always-on agent category alongside [Grok Bot](grok-bot.md), [Meta Muse](meta-muse.md), [Claude Duet](claude-duet.md) and [Claude Tag](claude-tag.md).
 
 ## Current status (as of 2026-12-24)
 
 - Connects to 4,000+ apps and sits in Slack and Teams; connecting the user's own machine is optional
 - The user sets three boundaries: what the dot may do on its own, what needs approval, and what it must never do
-- **Wider access (2026-12-02):** Plus, Pro, Business Standard, Business Premium and Enterprise worldwide, including the EU, UK, EEA and Switzerland, with an updated mobile experience, 1Password vault sign-in and temporary extra usage. The ChatGPT Wallet is open to eligible US Plus and Pro users. The primary dot's own work does not draw on plan usage, but Codex tasks it spawns (bug triage, failing builds, PRs) do. It no longer requires the $100 Pro plan.
+- **Wider access (2026-12-02):** Plus, Pro, Business Standard, Business Premium and Enterprise worldwide, including the EU, UK, EEA and Switzerland, with an updated mobile experience, 1Password vault sign-in and temporary extra usage. The ChatGPT Wallet is open to eligible US Plus and Pro users. The primary dot's own work does not draw on plan usage, but Codex tasks it spawns (bug triage, failing builds, PRs) do. It no longer requires the $100 Pro plan. Enterprise can try dots at no extra charge through 2027-01-13.
 - **Texting (late October 2026):** a dot can send and receive text messages (iMessage or RCS). Users send a task by text, photo or voice note and get a text back when something needs attention. OpenAI's Nick Baumann routes alerts by urgency: ChatGPT for updates, Slack for work, a text for anything urgent.
 - **ChatGPT Wallet (2026-11-13):** a dot can pay for purchases the user approves one by one with Face ID or a fingerprint, without the agent or merchant seeing the card number; US Pro subscribers at launch. See [Agentic commerce](../trends/agentic-commerce.md).
 - Launched with two companion shared human/agent surfaces, [ChatGPT Space](chatgpt-space.md) (where a dot can be tagged in a comment) and [ChatGPT Pages](chatgpt-pages.md).

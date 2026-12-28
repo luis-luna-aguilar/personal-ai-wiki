@@ -21,6 +21,7 @@ Cognition names and details the architecture behind Devin Security Swarm: a Plan
 - [Multi-agent coordination](../../workflows/multi-agent-coordination.md) — expanded Agentic MapReduce pattern entry
 - [Multi-agent coordination: evidence from practice](../../workflows/multi-agent-coordination-evidence.md) — the three whole-codebase-agent-limits studies the writeup cites
 - [State of Coding](../../state-of/coding.md) — Devin added to Terminal coding agent subcategory
+- [Devin security](../../tools/devin-security.md)
 
 ## Key claims extracted
 

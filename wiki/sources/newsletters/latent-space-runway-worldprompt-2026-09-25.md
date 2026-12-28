@@ -19,6 +19,8 @@ Latent Space article plus podcast transcript with Runway (CTO Kamil Sindi, resea
 - [State of Creative](../../state-of/creative.md) — GWM Worlds 2 line
 - [Physical AI deployment curve](../../trends/physical-ai-deployment.md) — GWM Robotics and world models as robotics simulators
 - [Knowledge term map](../../concepts/knowledge-term-map.md) — "interface world model" alias on the world-model row
+- [State of Video](../../state-of/video.md)
+- [Robot foundation models](../../trends/robot-foundation-models.md)
 
 ## Key claims extracted
 

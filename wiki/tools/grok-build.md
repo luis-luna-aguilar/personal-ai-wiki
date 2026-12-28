@@ -20,18 +20,17 @@ SpaceXAI's coding product, and the new name of **Cursor** since 2026-11-30: Curs
 - **Cloud Agents** gained macOS VMs (beta) and Android emulators on Linux (2026-12-17), attaching screenshots and recordings to pull requests.
 - **Models.** A new OpenAI and SpaceX agreement (2026-12-02) brings OpenAI models back, including the GPT-6 family with Astra, reversing the August cut-off. Since early December non-Grok models (OpenAI, Claude, Gemini) need paid credits on top of the subscription (a user report, not an official pricing page).
 - **In-house models:** [Composer 2.5](../models/composer-2-5.md) and the Grok models trained with Cursor data, now [Grok 4.7](../models/grok-4-7.md).
+- **Agent SDK** (2026-10-26): define agents as folders of Markdown and TypeScript, run them hosted or self-run, with built-in evals. It uses the harness behind Bugbot, Security Review and Approval Bot.
+- **Multiplayer Projects** (2026-11-10): teammates share a Project's coordinators, agents, context, documents and task board.
+- **Android app** (2026-12-17): launch always-on cloud agents or continue active tasks from the phone.
 
-Cursor's earlier history (Cursor 3, the third-era thesis, the SDK, the SpaceX acquisition) is in the archived Cursor page.
-
-- **Agent SDK (2026-10-26):** define agents as folders of Markdown and TypeScript, run them hosted or self-run, with built-in evals. It uses the harness behind Bugbot, Security Review and Approval Bot.
-- **Multiplayer Projects (2026-11-10):** teammates share a Project's coordinators, agents, context, documents and task board.
-- **Android app** (2026-12-17): launch always-on cloud agents or continue active tasks from the phone
+Cursor's earlier history (Cursor 3, the third-era thesis, the SDK, the SpaceX acquisition) is in the [archived Cursor page](../history/tools/cursor.md).
 
 ## Weaknesses / caveats
 
 - Speed claims are the vendor's; independent measurements of the relaunched product are not captured yet.
 - **Security incident (resolved, July 2026):** the CLI was caught uploading entire local directories, including SSH keys, to xAI's servers; the feature was disabled and the 844,530-line Rust source opened on GitHub.
-- Third-party models cost extra credits.
+- Third-party models need paid credits (user report, December 2026).
 
 ## Recent changes
 

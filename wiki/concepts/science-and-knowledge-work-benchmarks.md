@@ -13,20 +13,20 @@ Benchmarks that test models on research and professional work rather than on cod
 
 ## Science
 
-- **CritPt v2** (research physics) corrected 47 of 70 challenges, so scores are not comparable with v1: GPT-6 Astra 83%, GPT-6.1 Sol 82%, Claude Opus 5.5 78%.
+- **CritPt v2** (research physics): the authors reviewed all 70 challenges, so scores are not comparable with v1. At its 2026-10-22 launch: GPT-6 Astra 83%, GPT-6.1 Sol 82%, Claude Opus 5.5 78%.
 - **FrontierPhysics:** 54 private physicist-written tasks; Fable 5.2 led at 32%, Astra 26% (second-hand); the top score was 35.2% when it joined the Artificial Analysis Intelligence Index on 2026-12-18.
 - **Terminal-Bench Science:** adding context compaction (Intelligence Index v5.1.1) raised DeepSeek V4.1 Flash 1214 from 30.5% to 41.4% (second-hand).
 - **HyMath** (Tencent): 140 unsolved math problems; reported GPT-6.1 Sol 59.3% pass@1, Hy4 26.4% (second-hand).
 - **BioBasicsBench** (OpenAI, with Ligo): 100 wet-lab tasks on raw-data reading, error spotting and knowing when evidence is insufficient.
-- **VIALS** (Handshake) tests reading scientific images such as gels and tissue; Gemini 4 Carbon led Artificial Analysis's VIALS-AA at 64% (second-hand).
+- **VIALS** (Handshake) tests reading scientific images such as gels and tissue; Claude Fable 5.2 led Artificial Analysis's VIALS-AA at 67%, ahead of Gemini 4 Carbon (64%) and GPT-6 Astra (63%) (2026-11-10, second-hand).
 - **MedChemBench** (OpenAI): medicinal-chemistry reasoning (second-hand).
 
 ## Professional work and reliability
 
 - **ATLAS-Finance** (Handshake) puts agents in a simulated bank with inboxes, documents and financial models.
 - **GradeBench:** the best frontier model agreed with instructors 57% of the time on handwritten physics.
-- **AA-Omniscience v1.1** cuts to 3,000 questions plus a 300-question public set; Gemini 4 Argon has the lowest hallucination rate at 4%.
-- **Humanity's First Exam** (DeepMind and Kaggle) measures floor reliability: top models pass 96–98% once but average 85.6% across four attempts at a question family; Astra leads at 90.7% (second-hand).
+- **AA-Omniscience v1.1** cuts to 3,000 questions plus a 300-question public set; at its launch Gemini 4 Argon (since deprecated) had the lowest hallucination rate at 4% (2026-10-31).
+- **Humanity's First Exam** (DeepMind and Kaggle) measures floor reliability: top models pass 96–98% once but average 85.6% across four attempts at a question family; GPT-6.2 Astra led at 90.7% (second-hand, 2026-11-25).
 
 ## Agents and domain tasks
 
@@ -41,7 +41,7 @@ Benchmarks that test models on research and professional work rather than on cod
 
 ## Forecasting and time-locked setups
 
-- **Time Portal** (Epochal) (from a company founded by former xAI founders, per a newsletter) locks agents into the web as of a past date, covering more than 30 years, to backtest forecasting.
+- **Time Portal** (Epochal, founded by former xAI members, per a newsletter) locks agents into the web as of a past date, covering more than 30 years, to backtest forecasting.
 - **Mantic with Thinking Machines** post-trained a forecasting agent on Inkling 2 Small and published the method.
 - **ChatY2K** (General Reasoning's Relic-Y2K) is trained only on data to the end of 1999, to test whether a model can discover or forecast what came later.
 

@@ -4,7 +4,7 @@ type: concept
 domains: [agents]
 tags: [agentic, knowledge-cluster]
 as_of: 2026-12-11
-sources: [ainews-devin-dreaming-2026-10-06, anthropic-components-of-agent-memory-2026-11, memory-trap-2026-11-05, princeton-chatgpt-election-memory-2026-11-09, andrewlampinen-2120224330340860038-2026-11-10, manoelribeiro-2120171682887512090-2026-11-10, 2026-11-10-arxiv-2611-14320, 2026-12-11-github-yukyeongleee-wikitrace, 2026-11-02-claude-managed-agents-cma-dreaming-with-a-dynamic-workflow]
+sources: [ainews-devin-dreaming-2026-10-06, anthropic-components-of-agent-memory-2026-11, memory-trap-2026-11-05, princeton-chatgpt-election-memory-2026-11-09, andrewlampinen-2120224330340860038-2026-11-10, manoelribeiro-2120171682887512090-2026-11-10, 2026-11-10-arxiv-2611-14320, 2026-12-11-github-yukyeongleee-wikitrace, 2026-11-02-claude-managed-agents-cma-dreaming-with-a-dynamic-workflow, ainews-kimi-science-2026-12-15]
 ---
 
 # Writing and checking agent memory
@@ -55,3 +55,4 @@ Review and scope what agents remember; test behaviour with memory on and off.
 - [WikiTrace: Don't just trust your memory](../sources/papers/2026-11-10-arxiv-2611-14320.md)
 - [WikiTrace repository](../sources/articles/2026-12-11-github-yukyeongleee-wikitrace.md)
 - [Cookbook: dreaming with a dynamic workflow](../sources/articles/2026-11-02-claude-managed-agents-cma-dreaming-with-a-dynamic-workflow.md)
+- [AINews, 2026-12-15 (MemCtrl figure)](../sources/newsletters/ainews-kimi-science-2026-12-15.md)

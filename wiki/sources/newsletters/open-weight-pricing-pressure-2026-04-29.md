@@ -29,3 +29,4 @@ The Code argues that DeepSeek, Qwen, and Kimi are creating meaningful pricing pr
 
 - `wiki/trends/open-weight-momentum-broadens.md` — closed-frontier pricing pressure
 - `wiki/state-of/models.md` — caveated open-weight economics note
+- [State of Open-weight and Local Models](../../state-of/open-models.md)

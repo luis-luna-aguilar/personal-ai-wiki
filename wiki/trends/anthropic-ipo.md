@@ -3,7 +3,7 @@ title: 'Anthropic''s S-1 and IPO: the first audited frontier-lab accounts'
 type: trend
 domains: [models]
 tags: [anthropic]
-as_of: 2026-12-11
+as_of: 2026-12-14
 sources: [2026-10-26-anthropic-s1, 2026-11-10-anthropic-roadshow-launch, 2026-11-18-anthropic-prices-ipo, 2026-11-19-kobeissi-anthropic-employee-wealth, 2026-11-06-batch-anthropic-opens-its-books, 2026-10-30-anthropic-junk-rating, 2026-12-11-tom-brown-share-gift, latent-p-ainews-anthropic-s1-2026-10-27, 2026-10-27-email-how-anthropic-ships-claude-with-claude-separating-the-b, 2026-10-27-superhuman-p-openai-drops-3-discoveries-plus-a-new-model, latent-space-ainews-october-31-2026-10-31, 2026-11-07-latent-p-ainews-anthropic-ipo-whither-now, 2026-11-11-latent-p-ainews-mercor-750m-series-d-at-20b-valuation-3b-run-rate, 2026-11-12-latent-p-ainews-d-day-decision-models-day, batch-380-2026-11-20, 2026-11-20-latent-successfully-completes-largest-ipo-in-history-valued-at-1-5t, latent-ainews-situational-awareness-2-years-in-to-the-decade-ahead-2026-11-30, 2026-11-20-superhuman-p-a-new-model-turns-brainwaves-into-images, thecode-prime-intellect-endpoint-2026-11-20, anthropic-s1-filing-2026-10-26, anthropic-ipo-close-2026-11-20, every-anthropic-s1-2-trillion-2026-10-26, every-six-month-shelf-life-2026-10-28, every-anthropic-ipo-opens-2026-11-19]
 ---
 
