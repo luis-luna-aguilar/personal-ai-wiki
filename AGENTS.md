@@ -362,6 +362,7 @@ These rules decide what a digest proposes, for email and for any other feed. The
 - **New products and models are kept** even when the announcement is thin.
 - **Practical lessons count as news:** how teams reorganise around AI, engineering problems of multi-agent systems, verification techniques, knowledge management. Very basic tutorials and very general pieces are dropped.
 - **A sensible, specific take on how work or company value changes is kept as opinion**, even when it echoes a familiar argument.
+- **Use cases are kept.** Contrarian-for-its-own-sake takes, broad statements of principle and clumsy quotes are dropped. Specific takes on how software and services businesses change are kept as opinion.
 - **What cannot be loaded is dropped.** Try the original, then another open source for the same story (official document, repository, other coverage). If none works, drop it; no source is important enough to ask the user to check by hand, and a site's refusal is never worked around.
 - **Never drop silently.** What these rules leave out of a digest is named as a suggested skip, one short sentence each, so the user can overrule. Their answer outranks these rules; when the same correction repeats, change the rules.
 
@@ -487,11 +488,14 @@ Runs once a week as a Claude cloud scheduled task, or when the user says **"make
 - Never write the user's own views, notes or reactions, the list of people, or who the user follows. Audio and post copies are not committed.
 - When the question is how a take has changed, read `vibe/positions.md`; otherwise do not load `vibe/`.
 
-**The catch-up baseline** happens once, after the saved links have been sorted: one longer episode, up to 20 minutes (`--max-minutes 20`), on what mattered in opinion over the past months. Its material is the saved opinion links (the links sheet's "Vibe queue" tab, which lists every archived opinion) and the emails labelled `AI-Wiki-Vibe`, older ones included. After an item is used, write the vibe check's date in column L of its Archive row. X search cannot reach that far back, so say that it covers only what was saved or emailed. Keep what still matters or shows a position that may change, not every post. It becomes the first record and the start of `positions.md`.
+**The catch-up baseline** happens once, after the saved links have been sorted: one longer episode, up to 20 minutes (`--max-minutes 20`), on what mattered in opinion over the past months. Its material is the saved opinion links (the links sheet's "Vibe queue" tab, which holds every saved opinion; opinion rows are moved there, not to the archive) and the emails labelled `AI-Wiki-Vibe`, older ones included. After an item is used, write the vibe check's date in that tab's last column. X search cannot reach that far back, so say that it covers only what was saved or emailed. Keep what still matters or shows a position that may change, not every post. It becomes the first record and the start of `positions.md`.
 
 **Script rules** (the writing-for-the-ear rules of Workflow 1 apply; 10 minutes at most, and shorter in a quiet week):
-- Open with the mood in one sentence, then the three to five subjects people really cared about.
-- For each: who thinks what, in their own terms, and where they disagree. Name people; this audio is private.
+- **A story, never a list of claims.** Tell how the public discourse is moving: what the talk was about before, where it shifted, what is pushing it, which tensions are unresolved and where it seems to be heading. No numbered items and no roll-call of who said what.
+- Open with the mood in one sentence. Follow a few threads that people really cared about, and connect them.
+- Name a person only where they mark a turn or an opposing pole. This audio is private.
+- Say the talk moved only when dates in the material show it.
+- Sources are not read aloud. Put them after a line containing only `<!-- sources -->`: the page shows them, and the audio is made from the text before that line.
 - Weigh a person more on the area listed for them, and first-hand experience more than a guess. Say when someone is talking about their own product or investment.
 - Count honestly: "three of the ten", never "everyone". Several posts by one person are one voice. Likes are not agreement. Silence is not a view.
 - Include the strongest view against the majority, and where the mood and the evidence in the wiki disagree.
