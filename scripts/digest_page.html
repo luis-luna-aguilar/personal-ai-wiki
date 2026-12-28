@@ -179,6 +179,7 @@ async function open(e){
   for(const b of $('tabs').children)b.setAttribute('aria-pressed',b.dataset.id===e.id);
   $('title').textContent=e.title;
   $('when').textContent=e.date+(e.minutes?' · '+e.minutes+' minutes':'')+(e.audio||e.status||(e.chapters||[]).some(c=>c.audio)?'':' · no audio yet');
+  if(e.made&&e.kind==='Daily news'&&Date.now()-Date.parse(e.made)>30*3600e3)$('when').textContent+=' · ⚠ The daily run has not delivered since this episode.';
   $('chapters').replaceChildren();$('chapters').hidden=$('one').hidden=!e.chapters;
   (e.chapters||[]).forEach((c,i)=>{const b=document.createElement('button');b.onclick=()=>play(i,0,true);$('chapters').append(b)});
   let at={};try{at=JSON.parse(keep('pos-'+e.id))||{}}catch{}
