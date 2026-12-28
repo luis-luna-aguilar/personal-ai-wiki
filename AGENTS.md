@@ -483,6 +483,35 @@ Runs once a week as a Claude cloud scheduled task, or when the user says **"make
 - Never invent a debate. If the week had no clear mood, say so.
 - If a post reveals a real news item the wiki lacks, name it at the end. It reaches the wiki only if the user asks for it (Workflow 3).
 
+### 9. Learning from each round
+
+The goal is reports complete and trusted enough that the user no longer saves links by hand. Every round of feedback must leave a trace outside the session, or it is lost. A round is a digest reply, a review of saved links, or a correction made in chat.
+
+Where learnings live:
+
+| What | Where |
+|---|---|
+| General rules for what to keep | "What is worth keeping" (Workflow 1) |
+| Each correction: link, what Claude thought, the answer, the reason | the user's links sheet, tab "Feedback log" |
+| Score per round and what changed | same sheet, tab "Rounds" |
+| Each source: what it brought, what was kept, what is known about it | same sheet, tab "Source notes" |
+
+The sheet's address and anything personal stay out of this repo.
+
+In the same session as the feedback, before reporting done:
+1. Log each correction in "Feedback log". Read the digest page's saved replies for ones not yet logged.
+2. Add a "Rounds" row with a number that can be compared: how many proposals the user accepted, and how many of their newly saved links the reports already had. Trace each miss to a cause (source not followed, not read, filtered out) and record it.
+3. Update "Source notes" counts and notes.
+4. When a correction repeats or clearly generalizes, change the rules here, without names or quotes.
+
+Before judging new links or changing how feeds are read, read those three tabs first. A cloud run cannot write to the sheet; its feedback waits in the digest page's replies for the next session.
+
+### Reading sources: known limits
+
+- Some company blogs and news sites refuse plain requests (seen with Microsoft, Axios and Perplexity pages). Try `fetch_url.py`, the repository or the docs; a search summary is not a source.
+- Paid newsletters show only a preview on the web; use the emailed issue, or leave the story out and say so.
+- `t.co` links hide the real address; resolve them before matching or deduplicating.
+
 ## History handling
 
 **Default:** never read `wiki/history/`. Main pages are the only thing you load on queries and ingests.
