@@ -2,6 +2,10 @@
 """List what the official sites in config.yml (`sites`) published since a date.
 
     python3 scripts/site_posts.py --since 2026-12-26 [--out digests/<date>/sites.json]
+        [--previous <the last episode.json>]
+
+Sites give dates, not times, so --previous leaves out the links listed by the last run
+(its `site_seen`). The output's `seen` is every link found, to be kept as the next `site_seen`.
 
 It only lists: date, site, title, link. Open each link in full before it becomes an item.
 Sites with a feed are read from the feed. The others are read from their news pages, with
@@ -104,10 +108,12 @@ def main() -> int:
     ap.add_argument("--since", required=True, type=date.fromisoformat)
     ap.add_argument("--only", help="one site, by its key in config.yml")
     ap.add_argument("--out", type=Path)
+    ap.add_argument("--previous", type=Path, help="the last episode.json, to skip what it already listed")
     args = ap.parse_args()
     since = args.since.isoformat()
     sites = {k: v for k, v in load_config()["sites"].items() if args.only in (None, k)}
-    posts, problems, answered = [], [], 0
+    posts, problems, answered, seen = [], [], 0, []
+    before = set(json.loads(args.previous.read_text(encoding="utf-8")).get("site_seen") or []) if args.previous else set()
     for cfg in sites.values():
         try:
             found, notes = from_feed(cfg, since) if "feed" in cfg else from_pages(cfg, since)
@@ -116,6 +122,8 @@ def main() -> int:
             continue
         answered += 1
         problems += [f"{cfg['name']}: {n}" for n in notes]
+        seen += [p["url"] for p in found]
+        found = [p for p in found if p["url"] not in before]
         print(f"# {cfg['name']}: {len(found)} since {since}")
         for p in sorted(found, key=lambda p: p["date"], reverse=True):
             print(f"{p['date']} {p['title']} | {p['url']}")
@@ -124,7 +132,7 @@ def main() -> int:
         print("MISSING: " + p, file=sys.stderr)
     if args.out:
         args.out.parent.mkdir(parents=True, exist_ok=True)
-        args.out.write_text(json.dumps({"since": since, "posts": posts, "missing": problems}, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+        args.out.write_text(json.dumps({"since": since, "posts": posts, "seen": seen, "missing": problems}, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
     return 1 if not answered else 3 if problems else 0
 
 

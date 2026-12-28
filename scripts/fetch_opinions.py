@@ -176,6 +176,7 @@ def main() -> int:
     ap.add_argument("--people", type=Path, default=ROOT / "opinion-people.csv")
     ap.add_argument("--list", default="", help="address or file of the list, instead of OPINION_PEOPLE")
     ap.add_argument("--out", type=Path)
+    ap.add_argument("--since", default="", help="date or ISO time of the last run (never more than 7 days back)")
     ap.add_argument("--max-posts", type=int, default=WEEKLY_CAP, help="spending cap, in posts (at most 300, $1.50)")
     ap.add_argument("--dry-run", action="store_true")
     args = ap.parse_args()
@@ -201,7 +202,11 @@ def main() -> int:
         return 0
 
     # A few minutes inside X's 7-day limit, so a slow start is not refused.
-    since = (datetime.now(timezone.utc) - timedelta(days=7) + timedelta(minutes=5)).strftime("%Y-%m-%dT%H:%M:%SZ")
+    oldest = datetime.now(timezone.utc) - timedelta(days=7) + timedelta(minutes=5)
+    last = datetime.fromisoformat(args.since.replace("Z", "+00:00")) if args.since else oldest
+    if not last.tzinfo:
+        last = last.replace(tzinfo=timezone.utc)
+    since = max(last, oldest).astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     found, problems = search_all(searches, since, args.max_posts)
 
     by_handle: dict[str, list[str]] = {p["handle"].lower(): [] for p in people}
