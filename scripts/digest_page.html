@@ -51,7 +51,7 @@ body.playing-bar{padding-bottom:calc(132px + env(safe-area-inset-bottom,0px))}
   <div class="row" id="speeds" role="group" aria-label="Playback speed" hidden></div>
 </header>
 <section id="list" hidden>
-  <h2>Catch-up checklist</h2>
+  <h2>Waiting for you</h2>
   <p id="left"></p>
   <ul id="todo"></ul>
 </section>
@@ -75,6 +75,8 @@ const keep=(k,v)=>{try{if(v===undefined)return localStorage.getItem(k);v===null?
 const SPEEDS=[1,1.15,1.3,1.5],savedSpeed=()=>{const s=Number(keep('speed'))||1;return SPEEDS.includes(s)?s:s>1.5?1.5:s>1?1.3:1};
 const setSpeed=s=>{audio.playbackRate=audio.defaultPlaybackRate=s;keep('speed',String(s));for(const b of $('speeds').children)b.setAttribute('aria-pressed',b.dataset.s===String(s))};
 for(const s of SPEEDS){const b=document.createElement('button');b.textContent=s+'×';b.dataset.s=s;b.onclick=()=>setSpeed(s);$('speeds').append(b)}
+// Daily episodes are named by their date, so an unanswered day stays apart from today's.
+const tab=e=>{const m=/^daily-(\d{4}-\d\d-\d\d)$/.exec(e.id||'');return m?'News '+new Date(m[1]+'T12:00').toLocaleDateString('en-US',{month:'short',day:'numeric'}):e.kind||e.title};
 const chapters=()=>ep&&ep.chapters||null, cur=()=>chapters()?chapters()[ch]:ep;
 // A chapter keeps its own number after others have been added to the wiki and removed.
 const num=(c,i)=>c.n||i+1;
@@ -140,11 +142,11 @@ function checklist(){
   const rows=[];let left=0,minutes=0;
   for(const e of eps){
     if(!e.reply&&!e.ingested)continue;
-    const r=replies[e.id],label=e.kind||e.title;
+    const r=replies[e.id],label=tab(e);
     for(const c of e.ingested||[])rows.push({e,label,n:c.n,name:c.name,state:'done'});
     (e.chapters||(e.reply?[e]:[])).forEach((c,i)=>{
       const n=e.chapters?num(c,i):0,ok=r&&(r.approved||(r.chapters||[]).includes(n));
-      rows.push({e,label,n,i,name:c.name||e.title,m:c.minutes,state:ok?'approved':'todo'});
+      rows.push({e,label,n,i,name:c.name||(e.kind==='Daily news'?e.date:e.title),m:c.minutes,state:ok?'approved':'todo'});
       if(!ok){left++;minutes+=Number(c.minutes)||0}
     });
   }
@@ -179,7 +181,7 @@ async function open(e){
   for(const b of $('tabs').children)b.setAttribute('aria-pressed',b.dataset.id===e.id);
   $('title').textContent=e.title;
   $('when').textContent=e.date+(e.minutes?' · '+e.minutes+' minutes':'')+(e.audio||e.status||(e.chapters||[]).some(c=>c.audio)?'':' · no audio yet');
-  if(e.made&&e.kind==='Daily news'&&Date.now()-Date.parse(e.made)>30*3600e3)$('when').textContent+=' · ⚠ The daily run has not delivered since this episode.';
+  if(e.made&&!e.older_day&&e.kind==='Daily news'&&Date.now()-Date.parse(e.made)>30*3600e3)$('when').textContent+=' · ⚠ The daily run has not delivered since this episode.';
   $('chapters').replaceChildren();$('chapters').hidden=$('one').hidden=!e.chapters;
   (e.chapters||[]).forEach((c,i)=>{const b=document.createElement('button');b.onclick=()=>play(i,0,true);$('chapters').append(b)});
   let at={};try{at=JSON.parse(keep('pos-'+e.id))||{}}catch{}
@@ -201,7 +203,12 @@ audio.addEventListener('error',async()=>{ // some phones need the whole file fir
 (async()=>{
   const all=(await Promise.all(['episode.json','vibe.json','backlog.json','newsletters.json'].map(load))).filter(Boolean);
   if(!all.length){$('when').textContent='No episode could be loaded. Reload the page to try again.';return}
-  if(all.length>1){$('tabs').hidden=false;for(const e of all){const b=document.createElement('button');b.textContent=e.kind||e.title;b.dataset.id=e.id;b.onclick=()=>open(e);$('tabs').append(b)}}
+  // Earlier days that nobody has answered yet, newest first, right after the latest one.
+  const names=((all.find(e=>e.kind==='Daily news')||{}).older||[]).filter(n=>/^day-\d{4}-\d\d-\d\d$/.test(n)).sort().reverse();
+  const older=(await Promise.all(names.map(n=>load(n+'.json')))).filter(Boolean);
+  for(const e of older)e.older_day=true;
+  all.splice(all[0].kind==='Daily news'?1:0,0,...older);
+  if(all.length>1){$('tabs').hidden=false;for(const e of all){const b=document.createElement('button');b.textContent=tab(e);b.dataset.id=e.id;b.onclick=()=>open(e);$('tabs').append(b)}}
   eps=all;checklist();
   await open(all[0]);
   db=db||(window.claude?await claude.use('db'):null);
