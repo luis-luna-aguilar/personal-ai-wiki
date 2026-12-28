@@ -5,7 +5,7 @@ domains: [agents]
 subcategory: agent-orchestration
 tags: [anthropic, agentic]
 as_of: 2026-12-23
-sources: [claude-cowork-launch, aakash-gupta-cowork, claude-design-launch, claude-productivity-surfaces, anthropic-desktop-agent-expansion-late-march, anthropic-persistent-workflow-surfaces-february, awsai-cowork-bedrock-2026-04-23, claude-cowork-mobile-2026-07, claude-cowork-is-now-claude-2026-09-16, claudeai-cowork-chat-merge-2026-09-16, claude-for-manufacturing-2026-11-12, claude-talk-instead-of-type, 2026-11-10-claude-sheets-whiteboards-connectors, 2026-11-10-claudeai-2120206365759094857, 2026-11-12-claude-meetings, 2026-11-12-claudeai-2120973994191094179, 2026-11-24-artifacts-install-as-app, 2026-12-27-claude-code-team-uses-artifacts, 2026-11-24-claudedevs-2125315491522650299, 2026-12-17-claudedevs-2133640119160598638, claude-max-plans-renamed-max-and-ultra-2026-10-30, claude-auto-model-router-2026-12-14, claude-help-center-holiday-usage-increase-2026-12-21, claude-intuit-quickbooks-plugins-2026-12-08, claude-salesforce-in-claude-2026-12-15, claude-for-microsoft-365-2026-12-16, anthropic-expanded-gsa-partnership-2026-10-27, 2026-10-29-claudeai-2115859377488072879, 2026-12-03-claudeai-2128507514912407674, 2026-12-22-claude-home-screen-widgets-from-claude, 2026-12-14-claude-make-widgets, 2026-12-14-claudeai-2132534213522149429, 2026-12-22-claude-18981055-use-quick-write-in-claude-desktop, 2026-12-22-claude-19073289, 2026-12-22-claudeai-2135407515081064800, ainews-openhands-micro1-2026-12-23, 2026-12-09-claude-explore-artifacts, 2026-12-09-claudeai-2130738235211129256, 2026-11-05-claude-introducing-personal-finance-in-claude, 2026-12-03-claudeai-2128554320027066723]
+sources: [claude-cowork-launch, aakash-gupta-cowork, claude-design-launch, claude-productivity-surfaces, anthropic-desktop-agent-expansion-late-march, anthropic-persistent-workflow-surfaces-february, awsai-cowork-bedrock-2026-04-23, claude-cowork-mobile-2026-07, claude-cowork-is-now-claude-2026-09-16, claudeai-cowork-chat-merge-2026-09-16, claude-talk-instead-of-type, 2026-11-10-claude-sheets-whiteboards-connectors, 2026-11-10-claudeai-2120206365759094857, 2026-11-12-claude-meetings, 2026-11-12-claudeai-2120973994191094179, 2026-11-24-artifacts-install-as-app, 2026-12-27-claude-code-team-uses-artifacts, 2026-11-24-claudedevs-2125315491522650299, 2026-12-17-claudedevs-2133640119160598638, claude-max-plans-renamed-max-and-ultra-2026-10-30, claude-auto-model-router-2026-12-14, claude-help-center-holiday-usage-increase-2026-12-21, claude-intuit-quickbooks-plugins-2026-12-08, claude-salesforce-in-claude-2026-12-15, claude-for-microsoft-365-2026-12-16, anthropic-expanded-gsa-partnership-2026-10-27, 2026-10-29-claudeai-2115859377488072879, 2026-12-03-claudeai-2128507514912407674, 2026-12-22-claude-home-screen-widgets-from-claude, 2026-12-14-claude-make-widgets, 2026-12-14-claudeai-2132534213522149429, 2026-12-22-claude-18981055-use-quick-write-in-claude-desktop, 2026-12-22-claude-19073289, 2026-12-22-claudeai-2135407515081064800, ainews-openhands-micro1-2026-12-23, 2026-12-09-claude-explore-artifacts, 2026-12-09-claudeai-2130738235211129256, 2026-11-05-claude-introducing-personal-finance-in-claude, 2026-12-03-claudeai-2128554320027066723, 2026-12-23-claudeai-2135828725987987575]
 ---
 
 # Claude app
@@ -43,15 +43,9 @@ Cowork's state as a separate app; its capabilities carried into the Claude app:
 - Positioned for high-effort, repeatable knowledge-work tasks rather than one-off prompt-response use.
 - Live Artifacts shipped in April 2026: dashboards, trackers, and reports wired to connectors that auto-refresh on open.
 
-## Vertical workflow bundles (as of 2026-11-12)
+## Industry bundles
 
-Anthropic packages prebuilt workflows, skills, and connectors for specific industries, aimed at end users rather than developers. The first two launched as Cowork-based bundles; Claude for Manufacturing is described as a Claude plugin for Team and Enterprise plans, without naming the surface it runs in.
-
-- **Claude for Small Business** — 15 ready-to-run agentic workflows + 15 skills; integrations with QuickBooks, PayPal, DocuSign; automates payroll planning, invoice chasing, campaign launch, and similar repeatable tasks
-- **Claude for Legal Professionals** — 12 one-click workflows for legal document and workflow automation
-- **Claude for Manufacturing** (2026-11-12) — 17 skills for plant teams: quoting a new job, investigating a failed inspection, diagnosing a breakdown, sourcing from another supplier, comparing designs in Autodesk Fusion, and production reporting. Connectors to Autodesk Fusion, Infor, Microsoft 365, and Oracle NetSuite; systems without a connector are covered by saving regular exports to Microsoft 365. Every skill ends in a person's review, with figures linked back to source data. The Infor connector only reads; changes in Infor go through Infor's own plugin, after the user approves, within that user's Infor permissions. Does not operate equipment (Anthropic points to its [Model Hardware Standard](../concepts/model-hardware-standard.md) research preview for that). Setup: install on a Team or Enterprise plan and say "Set us up"; Claude asks which systems the team uses, tests the connectors, and reports which skills can't fully run yet.
-
-Together the bundles are the clearest signal yet of Anthropic shifting from developer API tools toward direct end-user vertical automation products.
+Prebuilt workflows, skills and connectors for small businesses, legal teams and manufacturing plants are on [Claude industry bundles](claude-industry-bundles.md).
 
 ## AWS Bedrock deployment (as of 2026-04-23)
 
@@ -72,31 +66,40 @@ Cowork also did not appear from nowhere. The earlier Claude for Word beta sugges
 - Max 5x is now **Max** ($100) and Max 20x **Ultra** ($200); verified Ultra accounts lost the 5-hour limit, weekly limits are unchanged.
 - **Auto** model routing is in beta on Enterprise once an admin enables it: it picks Haiku, Sonnet or Opus 5.5 and an effort level from the first message.
 - **Auto** is not yet available to organizations using zero data retention, HIPAA-ready setups or customer-managed keys; Anthropic found it roughly cost neutral.
-- Holiday usage is doubled on paid plans from 2026-12-21 to 2027-01-03, plus one limit reset (seat-based Enterprise plans created before December 21 included).
+- Holiday offer, 2026-12-21 11am PT to 2027-01-03 4pm PT: all plan usage counts half toward five-hour and weekly limits, for accounts or organizations created before December 21 10am PT on Pro, Max, Ultra, Team and seat-based Enterprise. Not Free, usage-based, HIPAA, government or public-education Enterprise, API or usage credits, or Bedrock and other clouds. Fable counts half too on Max, Ultra and premium seats. Eligible plans also get one limit reset, to use by December 24.
+- Max and Ultra subscribers of 31+ days who pay on the web also get one and two extra guest passes (not in the EU, UK and several other countries).
 - Connectors: QuickBooks and Accountant Suite (12-08), Salesforce with 37 skills (12-15), and Microsoft 365 with Outlook on all paid plans, Word tracked changes and PowerPoint templates (12-16).
 - US government buyers at all levels get 40% off Claude Enterprise, Claude for Government and the API through GSA OneGov.
 
 ## Phone, desktop and browser features (as of 2026-12-23)
 
 - **Phone and voice** (2026-10-29 to 2026-12-03): 24 more app languages (33 in all), voice mode over Apple CarPlay and on Apple Watch
-- **Home Screen widgets** (beta, 2026-12-14; Pro, Max, Ultra): described in chat, fed by connected apps; Lock Screen and Control Center support added 2026-12-21
+- **Home Screen widgets** (beta, 2026-12-14; Pro, Max, Ultra): described in chat, fed by connected apps; Lock Screen and Control Center support added 2026-12-21; on 12-23, styles made on request by Opus 5.6, the iPhone Action button, and settings such as city or temperature unit
 - **Quick write in Claude Desktop** (beta, 2026-12): hold a key to dictate at the cursor or have Claude write and edit there
-- **Saved logins** (beta, 2026-12-22; US, Mac, iOS and web): each sign-in needs passkey approval by default; the Messages API also gained resumable messages in public beta
+- **Saved logins** (beta, 2026-12-22): see [below](#saved-logins-beta-as-of-2026-12-22); the Messages API also gained resumable messages in public beta
 - **Explore** (beta, 2026-12-09): a gallery of shared artifacts to remix; off by default on Enterprise, and the public page is not available in the EU or UK
 - **Personal Finance** (beta; launched 2026-11-05, rolled out to all US Pro, Max and Ultra users by 2026-12-03): connect bank and card accounts and ask about your money; read-only, it cannot move or invest funds
 
+## Saved logins (beta, as of 2026-12-22)
+
+- Rolling out gradually on Pro, Max and Ultra in the US: web, Mac (macOS 15+), iOS and [Claude Duet](claude-duet.md); not Android, Windows or Claude in Chrome. Used in the cloud browser and the Mac built-in browser, one login per site.
+- **Ask every time** (default): each sign-in is approved with a passkey, and Anthropic does not hold the key that unlocks the password.
+- **Always allow:** encrypted with a key Anthropic holds; Claude can sign in without asking. Scheduled tasks using the cloud browser can then act as you while you are away. You approve each task the first time, and again if you edit it or the login, log out of all devices or go about 45 days without using Claude.
+- The password goes to the site, not the chat, and password fields are hidden from Claude (it may see a password the site displays). Stored with AES-256-GCM, expires 90 days after saving; removed ones can stay in encrypted backups about three weeks. The cloud browser can stay signed in up to seven days.
+- Anthropic sees the site and username. It emails you about passkey setup, "Always allow" and removals, monthly per device, and up to daily for scheduled sign-ins.
+
 ## Recent changes
 
+- [2026-12-23] Split: industry bundles moved to [Claude industry bundles](claude-industry-bundles.md).
+- [2026-12-23] Widget styles, Action button and settings.
 - [2026-12-22] Saved logins, widgets, quick write, Explore, Apple Watch and CarPlay voice, and Personal Finance added.
 - [2026-12-21] Max and Ultra plan names, Auto routing, holiday usage, office connectors and government discount.
 - [2026-12-17] Quick Write desktop dictation, live translation, more voice languages.
 - [2026-11-24] Artifacts installable as desktop apps (beta).
-- [2026-11-12] Claude for Manufacturing launched: 17-skill plugin for plant teams (quoting, failed-inspection investigation, breakdown diagnosis, sourcing, Fusion design comparison, production reporting) with Autodesk Fusion, Infor, Microsoft 365, and Oracle NetSuite connectors; every skill ends in human review; Infor writes via Infor's own plugin under the user's permissions; Team and Enterprise plans.
 - [2026-11-12] Claude Meetings (beta) joins Google Meet calls.
 - [2026-11-10] Claude Data generally available; Sheets and Whiteboards in beta.
 - [2026-10-23] Unified Claude (chat plus Cowork) generally available for Claude Enterprise.
 - [2026-09-16] Cowork and chat merged into one Claude app (Pro/Max rollout over several weeks); Claude Docs and Claude Slides launched and Claude Design moved into conversations, all three in beta on paid plans; existing Cowork work carried over. Page renamed from Claude Cowork to Claude app on 2026-11-23.
-- [2026-07-08] Cowork beta expands to web/mobile for Max subscribers; scheduled tasks can run while the user's computer is closed; Fable 5 access extended through 2026-07-12.
 
 ## Sources
 
@@ -110,7 +113,6 @@ Cowork also did not appear from nowhere. The earlier Claude for Word beta sugges
 - [Claude Cowork web/mobile beta](../sources/newsletters/claude-cowork-mobile-2026-07.md)
 - [Claude Cowork and chat are now one Claude](../sources/articles/claude-cowork-is-now-claude-2026-09-16.md)
 - [Claude (@claudeai) — Claude Cowork and chat are merging into one Claude](../sources/tweets/claudeai-cowork-chat-merge-2026-09-16.md)
-- [Claude for Manufacturing: AI plugin for plant teams](../sources/articles/claude-for-manufacturing-2026-11-12.md)
 - [Claude — Talk instead of type](../sources/articles/claude-talk-instead-of-type.md)
 - [Working with Claude Sheets, Whiteboards, and Interactive Connectors](../sources/articles/2026-11-10-claude-sheets-whiteboards-connectors.md)
 - [Claude (@claudeai) on X](../sources/tweets/2026-11-10-claudeai-2120206365759094857.md)
@@ -135,6 +137,7 @@ Cowork also did not appear from nowhere. The earlier Claude for Word beta sugges
 - [Help: quick write in Claude Desktop](../sources/articles/2026-12-22-claude-18981055-use-quick-write-in-claude-desktop.md)
 - [Help: saved logins in Claude](../sources/articles/2026-12-22-claude-19073289.md)
 - [Claude saved logins announcement](../sources/tweets/2026-12-22-claudeai-2135407515081064800.md)
+- [Claude (@claudeai) — widget styles and lock screen](../sources/tweets/2026-12-23-claudeai-2135828725987987575.md)
 - [AINews — 23 December 2026 recap (Kimi K3.2 Flash, GPT-6.2 Cyber)](../sources/newsletters/ainews-openhands-micro1-2026-12-23.md)
 - [Find and build on artifacts (Claude Explore)](../sources/articles/2026-12-09-claude-explore-artifacts.md)
 - [Claude Explore announcement](../sources/tweets/2026-12-09-claudeai-2130738235211129256.md)

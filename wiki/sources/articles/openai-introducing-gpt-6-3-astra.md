@@ -19,6 +19,7 @@ Launch post for GPT-6.3 Astra.
 - [State of Coding](../../state-of/coding.md)
 - [State of Models](../../state-of/models.md)
 - [Codex](../../tools/codex.md)
+- [Agent safety and alignment research](../../trends/agent-safety-and-alignment-research.md)
 
 ## Key claims extracted
 

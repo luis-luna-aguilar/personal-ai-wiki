@@ -30,3 +30,7 @@
 ## Archived from current page on 2026-12-27
 
 - [2026-11-23] GPT-6.2 Astra and Sol replace the pre-launch GPT-6 Astra line: both meet OpenAI's Critical cyber threshold and shipped publicly with tighter safeguards, while Daybreak still serves GPT-6-generation models.
+
+## Archived from current page on 2026-12-27
+
+- [2026-11-23] OpenAI and Cisco open-sourced Shirudo, an eBPF runtime that shields running Linux services from a known exploit while the patch is prepared; added to AI security tooling.

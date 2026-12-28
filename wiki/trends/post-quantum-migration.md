@@ -4,7 +4,7 @@ type: trend
 domains: [cybersecurity]
 tags: [anthropic, openai]
 as_of: 2026-12-23
-sources: [cirg-statement-lattice-findings-2026-11-30, anthropicai-2127538548119339339-2026-11-30, anthropic-joint-statement-post-quantum-2026-12-02, anthropic-joint-statement-cryptography-2026-12-05, claude-cryptanalysis-safeguards-2026-12-08, filippo-nsa-advisory-2026-12-02, cloudflare-post-quantum-2027-2026-12-03, zhihufrontier-2133550346207428772-2026-12-17, kimmonismus-2135685664200884693-2026-12-23, ainews-minimax-m4-aa-2026-12-08, 2026-12-09-latent-p-ainews-nano-banana-3-editability-is-all-you-need, sam-mccandlish-2130348692603597277-2026-12-08, kimmonismus-2127421018402681303-2026-11-30, anthropicai-2129264898932899987-2026-12-05]
+sources: [cirg-statement-lattice-findings-2026-11-30, anthropicai-2127538548119339339-2026-11-30, anthropic-joint-statement-post-quantum-2026-12-02, anthropic-joint-statement-cryptography-2026-12-05, claude-cryptanalysis-safeguards-2026-12-08, filippo-nsa-advisory-2026-12-02, cloudflare-post-quantum-2027-2026-12-03, zhihufrontier-2133550346207428772-2026-12-17, kimmonismus-2135685664200884693-2026-12-23, ainews-minimax-m4-aa-2026-12-08, 2026-12-09-latent-p-ainews-nano-banana-3-editability-is-all-you-need, sam-mccandlish-2130348692603597277-2026-12-08, kimmonismus-2127421018402681303-2026-11-30, anthropicai-2129264898932899987-2026-12-05, claude-opus-sonnet-5-6-launch]
 ---
 
 # Post-quantum migration (AI-accelerated)
@@ -28,6 +28,8 @@ In late 2026, AI-found mathematical weaknesses turned the move to post-quantum c
 
 Anthropic's Usage Policy now bans using Claude to develop new or improved ways to break widely used cryptography (bug-finding in cryptographic code stays allowed).
 
+On [Claude Opus 5.6](../models/claude-opus-5-6.md) and Sonnet 5.6 (2026-12-21), classifiers send most cryptography, number theory, complexity and quantum-algorithm research, and some algebraic geometry and combinatorics, to the 5.5 models. Anthropic has strictly limited similar internal use of its latest models, except a small defensive team that consults the US government, again recommends moving to stronger encryption, and says it will soon set out a framework for disclosing cryptographic findings in stages.
+
 ## Related
 
 - [State of Cybersecurity](../state-of/cybersecurity.md)
@@ -36,9 +38,11 @@ Anthropic's Usage Policy now bans using Claude to develop new or improved ways t
 ## Recent changes
 
 - [2026-12-23] Page created: labs confirmed AI-found cryptographic weaknesses, the NSA urged immediate post-quantum migration, and vendors pulled their dates into 2027
+- [2026-12-21] Claude 5.6 cryptography classifiers and Anthropic’s internal limits.
 
 ## Sources
 
+- [Anthropic — Claude Opus 5.6 and Sonnet 5.6](../sources/articles/claude-opus-sonnet-5-6-launch.md)
 - [Cryptography Incident Review Group — Initial assessment of Anthropic's lattice findings](../sources/articles/cirg-statement-lattice-findings-2026-11-30.md)
 - [Anthropic thread on four lattice cryptography papers](../sources/tweets/anthropicai-2127538548119339339-2026-11-30.md)
 - [Joint statement by nine technology companies on post-quantum migration](../sources/articles/anthropic-joint-statement-post-quantum-2026-12-02.md)

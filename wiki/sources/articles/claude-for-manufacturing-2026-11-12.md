@@ -14,7 +14,7 @@ domains: [agents, training]
 Anthropic's launch post for Claude for Manufacturing, a Claude plugin for plant teams on Team and Enterprise plans. Its 17 skills carry manufacturing jobs (quoting, failed-inspection investigation, breakdown diagnosis, sourcing, design comparison, production reporting) up to the point where a responsible person reviews and approves the work. It works from a manufacturer's own records through connectors to Autodesk Fusion, Infor, Microsoft 365, and Oracle NetSuite. Changes in Infor go through a separate plugin released by Infor, gated by the user's approval and Infor permissions. The plugin does not operate equipment.
 
 ## Influenced pages
-- [Claude app](../../tools/claude-app.md) — third industry bundle in the vertical-bundles section
+- [Claude industry bundles](../../tools/claude-industry-bundles.md) — third industry bundle
 - [Agent autonomy and governance](../../training/agent-autonomy-and-governance.md) — read/write split with write access under the user's own permissions
 
 ## Key claims extracted

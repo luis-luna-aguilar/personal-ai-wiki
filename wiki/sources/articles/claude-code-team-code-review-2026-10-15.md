@@ -16,6 +16,7 @@ Changes are risk-tiered by a classifier; lighter paths only for trusted authors;
 ## Influenced pages
 
 - [Risk-tiered merge approval](../../workflows/risk-tiered-merge-approval.md)
+- [AI PR and code review](../../workflows/ai-pr-code-review.md)
 
 ## Key claims extracted
 

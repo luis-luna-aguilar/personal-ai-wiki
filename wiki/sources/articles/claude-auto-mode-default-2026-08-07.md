@@ -18,6 +18,7 @@ In a study of 1,053 paid testers, people caught a swapped-in dangerous command i
 - [Claude Code security](../../tools/claude-code-security.md)
 - [Claude Code](../../tools/claude-code.md)
 - [Claude Code practices](../../workflows/claude-code-practices.md)
+- [Agent safety and alignment research](../../trends/agent-safety-and-alignment-research.md)
 
 ## Key claims extracted
 

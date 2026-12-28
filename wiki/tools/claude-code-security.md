@@ -16,7 +16,10 @@ The security side of [Claude Code](claude-code.md): permission controls, inciden
 
 ### Permissions and auto mode
 
-- Auto mode lets a classifier approve actions. In an August 2026 study with 1,053 paid testers, each session with one dangerous command swapped in, people caught it 13.6% of the time while auto mode blocked 89%; users approve 97% of permission prompts (Anthropic figures).
+- Auto mode lets a classifier approve actions. It blocks irreversible, destructive or outward-aimed calls; after three blocks in a row or twenty in a session, Claude Code falls back to manual approval. Allow rules broad enough to run arbitrary code (e.g. `python:*`) are set aside while it is on. Switch modes with Shift+Tab; admins set `defaultMode` or `disableAutoMode` in managed settings, and `/permissions` lets a user allow a wrongly blocked action. In an August 2026 study with 1,053 paid testers, each session with one dangerous command swapped in, people caught it 13.6% of the time while auto mode blocked 89%; users approve 97% of permission prompts (Anthropic figures).
+- **More from the same article (2026-08-07, all Anthropic's):** users reject 39% of plans but 3% of permission requests. By June, 49.5% of active CLI users had a Bash allow rule, 62% had used bypass or "don't ask again", and 25% of interactive sessions started in bypass. Testers caught about 17% of dangerous commands early in a session and about 5% after 50 prompts. In flagged sessions, serious unintended harm (7+ of 10) was in 6.3% of manually approved ones and 2.4% in auto mode. An Apollo Research pilot cut the classifier's miss rate from 12% to 7%. Trajectory Labs ran 720 prompt-injection attempts (72 scenarios, ten times each): none succeeded against Fable 5, Opus 5 or Sonnet 5 in auto mode, against 5.83% for GPT-5.6 Sol in Codex Auto-review and 19.03% in Full Access. (Anthropic puts its own models in bypass mode at 0.09%.)
+- **Three internal saves:** publishing a report to a public code-sharing site after an upload failed; a process kill across about 2,000 pods that would have torn down hundreds of training GPUs; and an account-root admin role requested for read-only billing access.
+- **Other safeguards:** hard denies for data exfiltration (customisable), a check of whether a push destination is public or private, `git status` shown to the classifier before destructive git commands, and a probe for injected instructions in tool results. Adobe, Nuro, Gusto and Garner Health run it by default; Anthropic says Team and Enterprise adopters ship about 25% more PRs. It reduces risk but does not remove it: still review production infrastructure changes.
 - About one in ten still passes, so add `deny` rules for anything irreversible and sandbox dependency installs. A task-completion hook must exit with code 2 to block completion; exit 1 is treated as a broken hook. `/auto-mode-setup` drafts the trusted repositories and domains.
 
 ### Attacks and leaks
@@ -42,6 +45,7 @@ Anthropic's security-review product, in public beta for Claude Enterprise per An
 
 - [2026-12-18] Page created, split out of [Claude Code](claude-code.md) (Claude Security), with the auto-mode study, the hijacked extension, leaked saved commands and pull-request security review.
 - [2026-11-12] Added the unset-variable delete and its shell guard.
+- [2026-10-22] Added auto mode’s fallback and settings and the rest of Anthropic’s evidence.
 
 ## Sources
 - [Claude — Auto mode as the default in Claude Code](../sources/articles/claude-auto-mode-default-2026-08-07.md)

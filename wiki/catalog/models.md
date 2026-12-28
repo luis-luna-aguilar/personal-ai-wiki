@@ -27,8 +27,8 @@ Foundation models. One page per model family or generation.
 - [models/qwen-3-7](../models/qwen-3-7.md) — Alibaba Qwen 3.7 preview; #13 Arena text overall, #7 Math; first Alibaba model in top-15 overall *(as_of: 2026-05-23)*
 - [models/qwen-3-8](../models/qwen-3-8.md) — Alibaba's flagship; Qwen3.8-Max ships in full at 2.4T/~95B active; #4 Frontend Code Arena; open weights promised for Max + 27B sibling; license reportedly restricts US/EU/UK/Korea *(as_of: 2026-11-16)*
 - [models/claude-opus-5-6](../models/claude-opus-5-6.md) — Anthropic flagship (2026-12-21), replaces Opus 5.5 at $4/$20; #1 AA Intelligence Index; low effort beats 5.5 max; 30-day retention, research reroutes *(as_of: 2026-12-23)*
-- [models/claude-sonnet-5-6](../models/claude-sonnet-5-6.md) — Anthropic middle tier, replaces Sonnet 5.5 at $2/$10; preserved thinking on all accounts *(as_of: 2026-12-21)*
-- [models/gpt-6-3-astra](../models/gpt-6-3-astra.md) — OpenAI flagship, replaces 6.2 Astra; native audio/video, persistent mode, Respecting Warnings regression *(as_of: 2026-12-15)*
+- [models/claude-sonnet-5-6](../models/claude-sonnet-5-6.md) — Anthropic middle tier, replaces Sonnet 5.5 at $2/$10; preserved thinking on all accounts *(as_of: 2026-12-27)*
+- [models/gpt-6-3-astra](../models/gpt-6-3-astra.md) — OpenAI flagship, replaces 6.2 Astra; native audio/video, persistent mode, Respecting Warnings regression *(as_of: 2026-12-24)*
 - [models/qwen4-max](../models/qwen4-max.md) — Alibaba closed, API-only flagship; $1.50/$4.50, AA 43 *(as_of: 2026-11-16)*
 
 ### Open weight model

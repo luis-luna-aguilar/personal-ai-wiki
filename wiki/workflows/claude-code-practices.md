@@ -4,8 +4,8 @@ type: workflow
 domains: [coding, agents]
 subcategory: agentic-orchestration-patterns
 tags: [anthropic, agentic]
-as_of: 2026-12-18
-sources: [anthropic-claude-code-best-practices-2026-05, claude-code-ultrareview, claudedev-claude-code-team-verification-2026-11-25, claude-auto-mode-default-2026-08-07, rethinking-claude-code-best-practices-2026-12-16, which-claude-model-to-build-with-2026-11-09, claude-code-costs-docs-2026-12-27, claude-code-eval-builder-docs-2026-12-27, latent-p-cs146s-2026-11-08, 2026-12-08-agents-break-owner-rules, 2026-12-08-dair_ai-2130313457052655873, 2026-11-29-email-where-does-your-attention-go-when-ai-does-your-work]
+as_of: 2026-12-27
+sources: [2026-12-27-claude-code-review-product-page, 2026-12-23-bcherny-2135821781680509089, anthropic-claude-code-best-practices-2026-05, claude-code-ultrareview, claudedev-claude-code-team-verification-2026-11-25, claude-auto-mode-default-2026-08-07, rethinking-claude-code-best-practices-2026-12-16, which-claude-model-to-build-with-2026-11-09, claude-code-costs-docs-2026-12-27, claude-code-eval-builder-docs-2026-12-27, latent-p-cs146s-2026-11-08, 2026-12-08-agents-break-owner-rules, 2026-12-08-dair_ai-2130313457052655873, 2026-11-29-email-where-does-your-attention-go-when-ai-does-your-work]
 ---
 
 # Claude Code practices
@@ -63,6 +63,18 @@ On the Claude Code team, Claude writes and reviews about 90% of the code. The te
 - Use auto mode with `deny` rules for irreversible actions and a sandbox for dependencies; a completion hook must exit 2, not 1, to block (details on [Claude Code security](../tools/claude-code-security.md)).
 - Newer models need less forceful prompts: trim rules written for older ones.
 
+## How Boris Cherny works (2026-12-23)
+
+Claude Code's creator, describing his own current setup:
+
+- About 95% of work in [Projects](../tools/claude-code-projects.md) (big goals; a coordinator runs subagents and asks when stuck), 5% tagging Claude in Slack, little CLI. For about six months everything but local-only tasks has run in the cloud, unattended for hours to weeks.
+- Auto mode for everything, and a `verify` skill so Claude can check its own work.
+- Routines for weekly upkeep: dead code, fuzzing, inlining shipped experiments, flaky tests, CI speed, bundle size, docs.
+- High-level prompts, as to a colleague ("fix the root causes for all our flakies, use CI data, do it weekly"), not step-by-step scripts.
+- GitHub, Datadog, Slack, BigQuery and Google Docs connected in every session; `docs/PRODUCT.md`, `docs/DESIGN.md` and `docs/SECURITY.md` hold product, design and threat-model principles, which stop Claude assuming the worst.
+- At Anthropic most code review, stewarding (fixing builds and review comments) and PR approval is done by Claude. He runs reviews in CI; `/code-review` takes an effort level.
+- Optimisation with a measurable target ("p90 CI under 5 minutes, keep tuning weekly"), explanatory artifacts and videos to learn a codebase, and asking for bigger tasks than seem possible.
+
 ## /ultrareview
 
 Cloud multi-agent code review, introduced in v2.1.86 as a research preview. Unlike `/review` (single-pass, seconds, runs locally), ultrareview launches a fleet of reviewer agents in a remote sandbox that independently reproduces and verifies each finding before reporting it — so results focus on real bugs rather than style suggestions.
@@ -70,6 +82,7 @@ Cloud multi-agent code review, introduced in v2.1.86 as a research preview. Unli
 - Runs entirely in a remote cloud sandbox; terminal stays free while it runs
 - Many reviewer agents explore the change in parallel, surfacing issues a single-pass review would miss
 - Runs as a background task (~5-10 minutes); findings appear as a notification in your session
+- Also started with `/code-review ultra`, on a branch or a github.com pull request; still a research preview (product page, 2026-12-27)
 - Can review the diff between your current branch and the default branch (including uncommitted and staged changes), or a GitHub PR by number (`/ultrareview <PR-number>`)
 - Requires authentication with a Claude.ai account — not available with API key only, and not available on Amazon Bedrock, Google Cloud Vertex AI, or Microsoft Foundry
 - Not available to organizations with Zero Data Retention enabled
@@ -92,6 +105,7 @@ Repeat a rule that matters in the task itself. In a December 2026 study on an op
 
 ## Recent changes
 
+- [2026-12-23] Added Boris Cherny’s current setup.
 - [2026-12-18] Added auto-mode, deny-rule and hook exit-code advice, the model/effort default, subagent effort and `/eval-builder`.
 - [2026-12-08] Added: restate important rules just before the task.
 - [2026-11-29] Added habits for running several agents at once.
@@ -107,6 +121,8 @@ Repeat a rule that matters in the task itself. In a December 2026 study on an op
 
 ## Sources
 
+- [Claude Code Review product page](../sources/articles/2026-12-27-claude-code-review-product-page.md)
+- [Boris Cherny — how I use Claude Code today](../sources/tweets/2026-12-23-bcherny-2135821781680509089.md)
 - [Claude Code at scale — Anthropic engineering best practices](../sources/articles/anthropic-claude-code-best-practices-2026-05.md)
 - [Find bugs with ultrareview](../sources/articles/claude-code-ultrareview.md)
 - [How the Claude Code team thinks about verification](../sources/articles/claudedev-claude-code-team-verification-2026-11-25.md)

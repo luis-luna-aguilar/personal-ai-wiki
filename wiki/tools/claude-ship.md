@@ -4,8 +4,8 @@ type: tool
 domains: [coding, agents]
 subcategory: ai-code-review
 tags: [anthropic, agentic]
-as_of: 2026-12-08
-sources: [claude-ship-launch-2026-11-23, anthropic-prs-doubled-code-review-2026-12-08]
+as_of: 2026-12-27
+sources: [claude-ship-launch-2026-11-23, anthropic-prs-doubled-code-review-2026-12-08, 2026-12-27-claude-code-review-product-page]
 ---
 
 # Claude Ship
@@ -21,6 +21,12 @@ Anthropic's product for everything after a pull request is opened: it reviews th
 - Two entry points: `/ship` in [Claude Code](claude-code.md) for a developer's own PRs, or per-repository enablement by an admin (review level, when reviews run, monthly spend limit). Works with existing branch protection and required checks.
 - Eligible Claude Enterprise organizations can claim at least $10,000 in credits, usable for 30 days after claiming, by 2027-01-15.
 - **Availability:** Claude Team and Enterprise plans, for GitHub repositories.
+
+## Code Review details (product page, read 2026-12-27)
+
+- Most reviews take 6 to 10 minutes; anyone with write access can comment `@claude review`, on drafts and forks too. It reads the diff and surrounding code read-only, without building or running it.
+- GitHub only (including Enterprise Server); not GitLab or self-hosted environments, and not for organizations with zero data retention, HIPAA configuration or customer-managed keys.
+- Billed on tokens through usage credits, separately from plan usage, with a monthly spend limit; the model cannot be chosen. On other plans, `/code-review` reviews your own branch.
 
 ## Evidence from practice
 
@@ -42,10 +48,12 @@ By its own account (2026-12-08), Anthropic built Claude Approvals to make PR app
 
 ## Recent changes
 
+- [2026-12-27] Added Code Review timing, access and exclusions from the product page.
 - [2026-12-08] Anthropic described how it uses Claude Approvals to let low-risk changes merge with no human approval.
 - [2026-11-23] Launched in beta: Code Review (GA) plus PR Steward and Claude Approvals; `/ship` in Claude Code; per-repository admin enablement; Enterprise launch credits.
 
 ## Sources
 
+- [Claude Code Review product page](../sources/articles/2026-12-27-claude-code-review-product-page.md)
 - [Introducing Claude Ship](../sources/articles/claude-ship-launch-2026-11-23.md)
 - [Anthropic — Our PRs doubled every 45 days](../sources/articles/anthropic-prs-doubled-code-review-2026-12-08.md)

@@ -1008,3 +1008,10 @@ grep "^- \[" wiki/log.md | tail -20
 - [2026-12-27] **ingest** | Gemini agent split, account suspensions and product updates | 12 pages updated, 1 created
 - [2026-12-27] **ingest** | Devices, adoption, labor, voice and creative items | 8 pages updated, 0 created
 - [2026-12-27] **lint** | refactor trends/compute-economics, trends/compute-infrastructure, tools/gemini | S-1 and IPO to trends/anthropic-ipo; compute in orbit to trends/compute-supply-constraints; Gemini agent and computer use to tools/gemini-agent
+- [2026-12-27] **ingest** | Claude Opus and Sonnet 5.6 launch detail | 9 pages updated, 0 created
+- [2026-12-27] **ingest** | GPT-6.3 Astra and persistent mode | 2 pages updated, 0 created
+- [2026-12-27] **ingest** | OpenAI Skydive and dots routine | 2 pages updated, 0 created
+- [2026-12-27] **ingest** | Claude Code auto mode, Boris Cherny setup and code review | 6 pages updated, 0 created
+- [2026-12-27] **ingest** | Claude saved logins, widgets, holiday terms, Duet and Projects | 3 pages updated, 0 created
+- [2026-12-27] **ingest** | Claude 5.6 cryptography, pretraining and biology safeguards | 4 pages updated, 0 created
+- [2026-12-27] **lint** | refactor tools/claude-app | industry bundles moved to tools/claude-industry-bundles

@@ -16,7 +16,7 @@ Projects is [Claude Code](claude-code.md)'s multi-thread mode: one coordinator c
 
 - **Projects:** a Claude Tag-style supervising agent for individual users without Slack admin setup. You set a goal and connect repos or documents; a coordinator chat scopes the request and routes it to parallel threads, each a full cloud session on its own branch and repo copy that opens PRs and runs tests, with overlapping edits resolved as ordinary merge conflicts. Threads share one project memory, and a library keeps added files and Claude's artifacts (each artifact with its own database several agents can read and write). Coordinator and workers take separate model and effort settings, and projects reach usage limits faster. Beta since 2026-09-17 for select Pro/Max cloud-session users (waitlist); chat, Cowork, Team and Enterprise follow. Single-player; threads were cloud-only at launch, and local runs followed.
 - **Team and Enterprise (2026-11-30):** an Owner must turn Projects on. The coordinator splits work and checks results, with `/btw` and `/fork` (2026-11-13). Cloud projects cannot see local threads.
-- **Cross-project messaging** on Pro, Max and Ultra (2026-12-23).
+- **Cross-project messaging** on Pro, Max and Ultra (2026-12-23): ask one project for something in another and it messages it and brings the answer back. Claude shows you the first message before sending; messaging can be turned off per project.
 
 ## Related
 

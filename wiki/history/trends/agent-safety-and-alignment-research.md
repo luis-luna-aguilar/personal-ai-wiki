@@ -8,3 +8,7 @@ Older recent-change entries spilled from [Agent safety and alignment research](.
 ## Archived from current page on 2026-12-27
 
 - [2026-09-08] Anthropic alignment researcher Jacob Hilton resigns, arguing both Anthropic and OpenAI are racing toward self-improving superintelligence irresponsibly.
+
+## Archived from current page on 2026-12-27
+
+- [2026-09-18] Anthropic and Accenture (Faculty-led) partner on embedded frontier-model evaluation, each expecting to invest at least $1B over five years; AI Evaluator Forum's AEF-1 recorded as the baseline for evaluator independence.

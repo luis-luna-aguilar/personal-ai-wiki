@@ -5,7 +5,7 @@ domains: [coding, agents]
 subcategory: agentic-orchestration-patterns
 tags: [agentic]
 as_of: 2026-12-17
-sources: [ai-code-review-eval-integrity-2026-06, agent-review-artifacts-2026-05-13, dashbench-code-review-understanding-2026-07, crabbox-remote-execution-2026-07, cognition-async-agents-testing-2026-05, lavaee-verification-pyramid-2026-10, agents-evals-deep-research, thorstenball-how-i-work-with-agents-2026-10-25, claude-ship-launch-2026-11-23, claudedev-claude-code-team-verification-2026-11-25, belay-coding-agent-models-2026-12-27, aws-emulator-built-by-agents-2026-11-11, 2026-10-12-poteto-2109436202554372476, 2026-12-17-googlecloudtech-2133604470655180843, 2026-10-24-no-mistakes-push-gate, 2026-11-18-coderabbit-verify, 2026-07-02-understanding-is-the-new-bottleneck, 2026-10-31-do-coding-agents-catch-their-own-bugs, 2026-11-04-shaswat_patel-2118043824270238022, 2026-12-01-dboskovic-2127800138802266148, 2026-12-02-obvious-home]
+sources: [ai-code-review-eval-integrity-2026-06, agent-review-artifacts-2026-05-13, dashbench-code-review-understanding-2026-07, crabbox-remote-execution-2026-07, cognition-async-agents-testing-2026-05, lavaee-verification-pyramid-2026-10, agents-evals-deep-research, thorstenball-how-i-work-with-agents-2026-10-25, claude-ship-launch-2026-11-23, claudedev-claude-code-team-verification-2026-11-25, belay-coding-agent-models-2026-12-27, aws-emulator-built-by-agents-2026-11-11, 2026-10-12-poteto-2109436202554372476, 2026-12-17-googlecloudtech-2133604470655180843, 2026-10-24-no-mistakes-push-gate, 2026-11-18-coderabbit-verify, 2026-07-02-understanding-is-the-new-bottleneck, 2026-10-31-do-coding-agents-catch-their-own-bugs, 2026-11-04-shaswat_patel-2118043824270238022, 2026-12-01-dboskovic-2127800138802266148, 2026-12-02-obvious-home, claude-code-team-code-review-2026-10-15]
 ---
 
 # AI PR and code review
@@ -27,6 +27,17 @@ This page covers both sides of the workflow: automated review execution and huma
 - Review from a session that never saw the implementer's transcript, since a reviewer reading the implementer's reasoning tends to continue it. The reviewer picks its checks from the acceptance criteria before reading the diff, tags findings P0–P2, and approval is decided in code (e.g. two independent approvals, discarded if the same review lists a blocker), with a cap on review rounds and a hand-off to a person when it runs out. Before merge, map every change to the criterion it satisfies; a change that maps to nothing is scope creep.
 - **Tune one reviewer instead of stacking more.** The Claude Code team finds adding a second, costlier reviewer often does worse than tuning the first through a REVIEW.md saying what to look for in this code. Each round gets earlier rounds' context and past failures instead of starting over. Review only a fixed commit, and read the rules from the base branch so a change can't edit its own check.
 - **Trigger checklist items from the diff.** The team keeps a 39-item reliability checklist; each item has a diff-readable trigger, a check, and the incidents behind it (e.g. when message types change, does a new field load from old transcripts?). Claude checks only the matching items, usually 3 to 10. Code owners write the checks for their code and make each say why it pulled in a reviewer.
+
+## Making review converge (Claude Code team, 2026-10-15)
+
+Anthropic's own account. Changes landing per day in its monorepo went from about 2,500 (May) to over 30,000 (September); the goal is that most Claude Code PRs merge with at most one human, who can be the author, with no more reverts or incidents.
+
+- **Before the PR:** Claude runs tests, the build or a screenshot comparison and shows the output, then a fresh-context subagent reviews the diff. Repeated findings are fixed at the source (skill, lint rule, CLAUDE.md, or a short REVIEW.md that says what failure looks like and caps nits).
+- **On every PR:** several agents hunt bugs, another group votes on each finding and only agreed ones are posted, tagged Important, Nit or Pre-existing; each must be fixed or closed with a reason. A security review and CI also block. Substantive comments went from 16% to 54% of internal PRs.
+- **It must converge.** One CLI PR went through over fifty rounds overnight, and about 59% of what kept being flagged was code present at the first pass. Now: after three rounds the reviewer asks the author to rethink the approach, re-review covers only the new diff, it flags the class of bug, and nothing is posted twice. Nightly agents review existing code.
+- **Improving it:** past incidents, with their fixes and reverts, form an eval run daily; comments are sorted by how people responded; rounds-to-pass is tracked next to recall.
+- **Humans keep** whether to build it, risky code, architecture that others will copy, reading the evidence, and owning the outcome.
+- **To adopt:** put "Testing", "Risk" and "How to revert" in the PR template, require every thread resolved, keep auth, billing, CI and installers behind CODEOWNERS, dismiss approvals on new commits, and use a merge queue, flags and staged releases.
 
 ## Review execution stack
 
@@ -120,12 +131,13 @@ Artifacts should make review faster and more accurate. They should not become de
 - [2026-11-16] Added the Claude Code team's review practice: tune one reviewer via REVIEW.md, base-branch rules, commit-pinned review, a diff-triggered reliability checklist, reviewer grading (reverts, answer-key eval, per-stage recall, severity tags), and turning misses into rules.
 - [2026-10-25] Added review-by-blast-radius guidance from Thorsten Ball (Amp): read only central files and migrations, and gate the rest on four questions (works, understood at diagram level, tested end to end, changeable in a month).
 - [2026-10-19] Added Judge calibration (calibrated rubrics, reference answers, 5–10% human audits with inter-rater agreement), moved from [Evals for agentic software development](../training/evals-for-agentic-software-development.md)'s "LLM-as-judge for code review" section.
+- [2026-10-15] Added the Claude Code team’s convergence rules: three-round cap, diff-only re-review, voted findings, incidents as evals.
 - [2026-10-14] Added fresh-session review guidance: criteria-first checks, P0–P2 findings, coded two-reviewer approval, capped review rounds, and change-to-criterion mapping.
 - [2026-07-08] Added remote execution and proof artifacts as first-class PR-review infrastructure for agent-authored work.
-- [2026-07-08] Created dedicated AI PR/code-review workflow from DashBench and understanding-preserving review coverage.
 
 ## Sources
 
+- [Anthropic — How the Claude Code team does code review](../sources/articles/claude-code-team-code-review-2026-10-15.md)
 - [AI code review and benchmark integrity](../sources/newsletters/ai-code-review-eval-integrity-2026-06.md)
 - [Purpose-built review artifacts for agent work](../sources/tweets/agent-review-artifacts-2026-05-13.md)
 - [DashBench and understanding-preserving AI code review](../sources/newsletters/dashbench-code-review-understanding-2026-07.md)

@@ -14,6 +14,7 @@ Opus 5.6 (like Fable and Mythos) is a Covered Model needing 30-day retention unl
 
 ## Influenced pages
 
+- [Claude Sonnet 5.6](../../models/claude-sonnet-5-6.md)
 - [Claude Platform](../../tools/claude-platform.md)
 - [Claude Opus 5.6](../../models/claude-opus-5-6.md)
 
