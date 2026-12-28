@@ -15,7 +15,7 @@ Launch thread for Devin Outposts: Devin's planning/inference loop stays in Cogni
 
 ## Influenced pages
 
-- [Devin](../../tools/devin.md) — Devin Outposts bullet
+- [Devin Cloud](../../tools/devin-cloud.md) — Devin Outposts bullet
 
 ## Key claims extracted
 

@@ -4,7 +4,7 @@ type: concept
 domains: [agents]
 tags: [agentic]
 as_of: 2026-12-18
-sources: [trace-agent-improvement-loop, langchain-better-harness, cursor-bugbot-learning, self-improving-skills, agents-evals-deep-research, langchain-interrupt-may-2026, autoresearch-agent-recipes-2026-07, agent-memory-systems-layer-2026-06, ainews-eating-finance-aie-nyc-2026-07-29, palantir-autoresearch-fine-tuning-ontology-2026-10-24, latent-space-socher-recursive-2026-09-14, ainews-recursive-flint-2026-10-22, weight-space-programming-takehi-2026-11, cmpnd-dspy-wsp-2026-11-13, mlexpert-2026-10-15, google-model-specializer-2026-12-18, 2026-11-09-langchain-what-is-eval-driven-development]
+sources: [trace-agent-improvement-loop, langchain-better-harness, cursor-bugbot-learning, self-improving-skills, agents-evals-deep-research, langchain-interrupt-may-2026, autoresearch-agent-recipes-2026-07, agent-memory-systems-layer-2026-06, ainews-eating-finance-aie-nyc-2026-07-29, palantir-autoresearch-fine-tuning-ontology-2026-10-24, latent-space-socher-recursive-2026-09-14, ainews-recursive-flint-2026-10-22, weight-space-programming-takehi-2026-11, cmpnd-dspy-wsp-2026-11-13, mlexpert-2026-10-15, google-model-specializer-2026-12-18, 2026-11-09-langchain-what-is-eval-driven-development, 2026-12-02-pablorpalafox-2128187508022464812]
 ---
 
 # Agent improvement loop
@@ -39,6 +39,8 @@ In a normal app, logs usually tell you whether something broke. In an AI system,
 - **Offline evals** test proposed fixes against curated datasets before release.
 
 The practical pattern is: use online signals to discover failure modes, then encode those failures into offline tests so future changes can be measured and regressions caught before shipping.
+
+**A/B tests on live traffic.** HappyRobot describes running new versions of a customer's inbound support agent against real calls, across nine countries and five languages, with more than 10 experiments over 20 variables, each logging what changed and what worked (vendor's own story, no results, 2026-12-02).
 
 ## Role of human review
 
@@ -102,6 +104,7 @@ An eval suite that is not actively maintained will betray you. If you run the sa
 ## Recent changes
 
 - [2026-12-18] Added Model Specializer and MLExpert
+- [2026-12-02] Added A/B testing of a live support agent (HappyRobot).
 - [2026-11-29] Split: the autoresearch-over-weights section (Palantir AutoResearch loop, weight-space programming, Recursive and Flint) moved to [Autoresearch over models and AI research](autoresearch-over-models.md), with its three Recent-changes entries; a pointer remains.
 - [2026-11-09] Added eval-driven development.
 - [2026-10-19] Split the harness-optimization sections (Better-Harness, self-improving skills) out to [Automated harness optimization](automated-harness-optimization.md), which also takes the new Harness² material.
@@ -110,7 +113,6 @@ An eval suite that is not actively maintained will betray you. If you run the sa
 - [2026-07-01] Added autoresearch as an outer-loop pattern: agents study and improve the primary agent system using traces, evals, human signals, and cost data.
 - [2026-05-15] LangSmith Engine added: actively clusters trace failures and proposes fixes/evals — observability as improvement loop, not passive logging. SmithDB: purpose-built agent-trace database, 12-15× faster, Apache DataFusion + Vortex
 - [2026-04-24] Added eval suite hygiene section: holdout sets, trace mining, periodic refresh, and retiring stale tests
-- [2026-04-10] Added Cursor Bugbot as a production example of live feedback turning into agent rules
 
 ## Related
 
@@ -143,3 +145,4 @@ An eval suite that is not actively maintained will betray you. If you run the sa
 - [MLExpert: autonomous machine learning engineering (paper)](../sources/papers/mlexpert-2026-10-15.md)
 - [Google Research — Model Specializer](../sources/articles/google-model-specializer-2026-12-18.md)
 - [What is eval-driven development (LangChain)](../sources/articles/2026-11-09-langchain-what-is-eval-driven-development.md)
+- [Pablo Palafox — A/B testing a live support agent](../sources/tweets/2026-12-02-pablorpalafox-2128187508022464812.md)

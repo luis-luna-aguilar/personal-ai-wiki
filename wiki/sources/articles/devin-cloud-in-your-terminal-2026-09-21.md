@@ -15,7 +15,7 @@ Cognition's launch post for running and steering Devin Cloud sessions from the D
 
 ## Influenced pages
 
-- [Devin](../../tools/devin.md) — new "Devin Cloud in the terminal" subsection
+- [Devin Cloud](../../tools/devin-cloud.md) — new "Devin Cloud in the terminal" subsection
 - [Agent runtime platforms](../../concepts/agent-runtime-platforms.md) — cloud-resident agents
 
 ## Key claims extracted

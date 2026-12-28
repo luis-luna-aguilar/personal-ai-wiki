@@ -3,8 +3,8 @@ title: Proprietary data becomes model moat
 type: trend
 domains: [models]
 tags: []
-as_of: 2026-11-27
-sources: [market-for-making-ai-better, ainews-2026-04-21, ai-strategy-explicit-bets-2026-06, palantir-autoresearch-fine-tuning-ontology-2026-10-24, mai-licensed-weights-2026-11-17, every-nadella-ignite-own-model-2026-11-18, brendan-foody-mercor-series-d-2026-11-10, latent-space-inside-the-ai-training-data-market-g2i-2026-11-27, ainews-openhands-micro1-2026-12-23]
+as_of: 2026-12-01
+sources: [market-for-making-ai-better, ainews-2026-04-21, ai-strategy-explicit-bets-2026-06, palantir-autoresearch-fine-tuning-ontology-2026-10-24, mai-licensed-weights-2026-11-17, every-nadella-ignite-own-model-2026-11-18, brendan-foody-mercor-series-d-2026-11-10, latent-space-inside-the-ai-training-data-market-g2i-2026-11-27, ainews-openhands-micro1-2026-12-23, 2026-12-01-fortune-ooak-run-rate]
 ---
 
 # Proprietary data becomes model moat
@@ -59,13 +59,15 @@ Microsoft's [MAI](../models/mai-thinking-1.md) Licensed Weights, announced at Ig
 - Will the durable moat be the underlying proprietary dataset, the evaluation framework built on top of it, or the production loop that keeps refreshing both?
 - How much of this market stays with frontier labs versus shifting to companies training narrower models on open bases?
 
-## A market for company data (as of 2026-11-27)
+## A market for company data (as of 2026-12-01)
 
 - A bankruptcy judge approved Google buying Spirit Airlines' data for $10M, and startups' codebases sell for about $25K plus about $15K for records (newsletter reports).
 - **Training-data suppliers:** Mercor raised a $750M Series D at $20B with a $3B run rate, and G2i describes demand for task design and verifiers rather than raw labelling.
+- **OOAK (Paris, 2026-12-01)** licenses email, chat and project files, removes identities (the supplier approves each release) and rebuilds them as agent practice environments for US AI labs. It reports about 70 organizations signed, $50K to $1M per deal, and a run rate above $100M (its own figure, from two months).
 
 ## Recent changes
 
+- [2026-12-01] Added OOAK, which licenses company work records to AI labs.
 - [2026-11-27] Company data is being bought for training; Mercor raises at $20B.
 - [2026-11-17] Added Microsoft's MAI Licensed Weights (Ignite) as the hyperscaler version of the flywheel: enterprises fine-tune and run MAI weights in their own Azure; AT&T, Woven by Toyota and Alaska Airlines results; Nadella's "as many models as firms".
 - [2026-10-24] Added Palantir AutoResearch as a productized version of the data-to-owned-model flywheel, including licensing and white-labeling of datasets and weights.
@@ -84,3 +86,4 @@ Microsoft's [MAI](../models/mai-thinking-1.md) Licensed Weights, announced at Ig
 - [Brendan Foody: Mercor Series D](../sources/tweets/brendan-foody-mercor-series-d-2026-11-10.md)
 - [Latent Space: inside the AI training data market (G2i)](../sources/articles/latent-space-inside-the-ai-training-data-market-g2i-2026-11-27.md)
 - [AINews — 23 December 2026 recap (Kimi K3.2 Flash, GPT-6.2 Cyber)](../sources/newsletters/ainews-openhands-micro1-2026-12-23.md)
+- [Fortune — OOAK sells company work data to AI labs](../sources/articles/2026-12-01-fortune-ooak-run-rate.md)

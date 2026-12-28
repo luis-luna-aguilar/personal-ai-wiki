@@ -4,7 +4,7 @@ type: trend
 domains: [agents, models]
 tags: [anthropic, openai, frontier]
 as_of: 2026-12-23
-sources: [metr-anthropic-rd-acceleration-2026-11-05, 2026-12-15-evidence-from-scaling-agents, 2026-12-15-anthropicai-2132907661876142081, kimmonismus-2114729823033590134-2026-10-26, openai-research-acceleration-2026-11-18, latent-p-ainews-template-substack-style-c0d3c3f9f64c1b07-2026-12-12, metr-evals-2123864981506798012-2026-11-20, scaling01-2123882452938871241-2026-11-20, openai-perplexity-and-intelligence-2026-11-22, mustafasuleyman-2124663594449318173-2026-11-23, anthropic-measuring-capabilities-pacing-2026-12-04, microsoft-frontier-pretraining-2026-10-15, metr-anthropic-ai-rd-acceleration-2026-11-05, openai-research-acceleration-jagged-frontier-2026-11-18, every-metr-ai-2027-ahead-2026-11-13, 2026-12-17-openai-pbc-impact-report-2026, ainews-koa-mistral-5-2026-12-18]
+sources: [metr-anthropic-rd-acceleration-2026-11-05, 2026-12-15-evidence-from-scaling-agents, 2026-12-15-anthropicai-2132907661876142081, kimmonismus-2114729823033590134-2026-10-26, openai-research-acceleration-2026-11-18, latent-p-ainews-template-substack-style-c0d3c3f9f64c1b07-2026-12-12, metr-evals-2123864981506798012-2026-11-20, scaling01-2123882452938871241-2026-11-20, openai-perplexity-and-intelligence-2026-11-22, mustafasuleyman-2124663594449318173-2026-11-23, anthropic-measuring-capabilities-pacing-2026-12-04, microsoft-frontier-pretraining-2026-10-15, metr-anthropic-ai-rd-acceleration-2026-11-05, openai-research-acceleration-jagged-frontier-2026-11-18, every-metr-ai-2027-ahead-2026-11-13, 2026-12-17-openai-pbc-impact-report-2026, ainews-koa-mistral-5-2026-12-18, 2026-11-28-kimmonismus-2126609077388063056]
 ---
 
 # AI acceleration of AI research
@@ -25,6 +25,8 @@ What is measured, as opposed to claimed, about AI speeding up the work of buildi
 - **Anthropic's own figures:** about 43,000 agents running at once beside about 5,300 employees (October 2026); agent work hours up about 500-fold since late 2025; Claude led 26% of its AI R&D in August, under 1% in February; over 90% of September code contributions written by Claude (IPO filing, as reported). AECI reportedly rose from 133 to 186 over two years.
 - **OpenAI (updated 2026-12-23):** logged experiments per active experimenter reached 2.83x the 2025 baseline in late November, and its capability index rose about 22 points in 2026 against 9 in 2025.
 
+- **Investor letter (second hand, 2026-11-28):** Leopold Aschenbrenner, who also runs a fund that bets on AI, is relayed as saying algorithmic progress runs 2–3x faster (overall progress 1.5–2x), Anthropic agents log 19 hours of work per human researcher hour, and code shipped per engineer there is up more than 45x since 2024. The letter was not checked directly.
+
 ### Task length
 
 - **METR (2026-11-20):** AI R&D-relevant capabilities are improving fast and getting harder to measure. Across its task suites horizons have doubled roughly every 3.6 months (95% CI 2.1 to 4.9). Posted time horizons are about 40 hours for GPT-6 Astra and 39 for Opus 5.5, with a very wide 95% interval (about 12 hours to 110 days); agents are far stronger on easy-to-verify tasks.
@@ -43,6 +45,7 @@ What is measured, as opposed to claimed, about AI speeding up the work of buildi
 
 - [2026-12-23] Page created: measured acceleration figures from METR, Anthropic and OpenAI, METR time horizons, and pretraining-loss pacing proposals
 - [2026-12-18] Added Google's reported compute shift and OpenAI's impact-report wording.
+- [2026-11-28] Added second-hand figures from the Situational Awareness letter.
 
 ## Sources
 
@@ -61,3 +64,4 @@ What is measured, as opposed to claimed, about AI speeding up the work of buildi
 - [Every — METR finding and AI 2027 reaction (Nov 13)](../sources/newsletters/every-metr-ai-2027-ahead-2026-11-13.md)
 - [OpenAI Public Benefit Impact Report 2026](../sources/articles/2026-12-17-openai-pbc-impact-report-2026.md)
 - [AINews — Koa Decisions, Mistral 5 previews](../sources/newsletters/ainews-koa-mistral-5-2026-12-18.md)
+- [Chubby — figures from the Situational Awareness letter](../sources/tweets/2026-11-28-kimmonismus-2126609077388063056.md)

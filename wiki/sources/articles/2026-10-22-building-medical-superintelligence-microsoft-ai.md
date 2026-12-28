@@ -18,3 +18,5 @@ MAI-DxO is 1.7 times more accurate than physicians on emergency-department cases
 
 ## Key claims extracted
 - MAI-DxO is 1.7 times more accurate than physicians on emergency-department cases from MIMIC-IV-ED.
+- On 304 NEJM complex cases: 83% against 36% for physicians with references and 22% without; half to one third of the cost
+- Microsoft is open-sourcing SDBench for select NEJM cases

@@ -16,6 +16,7 @@ Benchmark pages. Current leaderboards and methodology.
 - [benchmarks/frontiercode](../benchmarks/frontiercode.md) — Cognition's benchmark for mergeable code quality; FrontierCode 2.0 (Claude Opus 5.6 57.6%), Diamond tier, Extended cost-aware set, FrontierCode 1.1 Main (GPT-6 Astra 53.3%, SWE-2 50.0%), 2.0 in GPT-6.2 launch *(as_of: 2026-12-21)*
 - [benchmarks/artificial-analysis-coding-agent-index](../benchmarks/artificial-analysis-coding-agent-index.md) — Coding Agent Index v2.0 and v2.1: model plus harness scores and versions *(as_of: 2026-12-18)*
 - [benchmarks/swe-marathon](../benchmarks/swe-marathon.md) — long-horizon software engineering benchmark; 1B-token budget and multi-day project tasks *(as_of: 2026-06-06)*
+- [benchmarks/enterprise-intelligence-index](../benchmarks/enterprise-intelligence-index.md) — Factory's 61-task index of long agentic tasks in its own harness; GPT-6.3 Astra 54.1%, Claude Sonnet 5.6 53.6% *(as_of: 2026-12-21)*
 - [benchmarks/remote-labor-index](../benchmarks/remote-labor-index.md) — share of real freelance projects agents complete; Claude Opus 5.6 leads *(as_of: 2026-12-23)*
 - [benchmarks/swe-bench](../benchmarks/swe-bench.md) — de facto standard software engineering benchmark; leaderboard of model SWE-bench Verified/Pro/Multilingual scores *(as_of: 2026-10-28)*
 - [benchmarks/swe-polybench](../benchmarks/swe-polybench.md) — Amazon Science benchmark for multilingual and broader software engineering evaluation *(as_of: 2026-04-23)*

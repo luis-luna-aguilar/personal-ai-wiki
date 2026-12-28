@@ -18,7 +18,7 @@ How agents are built and run: the harness around the model, loop and multi-agent
 - [Agent tool surface](agent-tool-surface.md) — bash or typed tools? Microsoft bash study, programmatic tool calling, Freehand.
 - [Harness evolution research](harness-evolution-research.md) — can a harness evolve itself? Harness², OO-Harness, Agent S4, ByteDance HarnessDev, harness-level forgetting.
 - [Automated harness optimization](automated-harness-optimization.md) — how to hill-climb a harness with evals: LangChain Better-Harness, `/claude-api hillclimb`, self-improving skills, meta-skill loop.
-- [Agent improvement loop](agent-improvement-loop.md) — how to improve agents from traces: online vs offline evals, Bugbot learned rules, LangSmith Engine, SmithDB, eval-suite hygiene, Cline/Kimi K3 run.
+- [Agent improvement loop](agent-improvement-loop.md) — how to improve agents from traces: online vs offline evals, A/B tests on live traffic (HappyRobot), Bugbot learned rules, LangSmith Engine, SmithDB, eval-suite hygiene, Cline/Kimi K3 run.
 - [RL harness quality](rl-harness-quality.md) — why RL environments fail: the 5% failure-rate rule, stale cache, reward hacking, false resolution, Ultramarine environment choices.
 - [Skillify](../workflows/skillify-agent-reliability.md) — turning each agent failure into a tested skill: Garry Tan's "thin harness, fat skills", latent vs deterministic work.
 

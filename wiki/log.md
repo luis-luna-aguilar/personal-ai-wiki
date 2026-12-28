@@ -1070,3 +1070,19 @@ grep "^- \[" wiki/log.md | tail -20
 - [2026-12-27] **ingest** | ChatGPT dots email address | 1 page updated, 0 created
 - [2026-12-27] **ingest** | Gemini smart glasses on sale | 1 page updated, 0 created
 - [2026-12-27] **ingest** | Grok Bot point at screen | 1 page updated, 0 created
+- [2026-12-27] **ingest** | Enterprise Intelligence Index | 1 page updated, 1 created
+- [2026-12-27] **ingest** | Claude Frontier Academy | 1 page updated, 0 created
+- [2026-12-27] **ingest** | Applicant AI use and entry-level hiring | 1 page updated, 0 created
+- [2026-12-27] **ingest** | METR investigation of the Hugging Face incident | 1 page updated, 0 created
+- [2026-12-27] **ingest** | OpenAI energy and emissions per query | 1 page updated, 0 created
+- [2026-12-27] **ingest** | OpenAI and AWS at re:Invent | 2 pages updated, 0 created
+- [2026-12-27] **ingest** | OpenEvidence Enterprise | 2 pages updated, 0 created
+- [2026-12-27] **ingest** | Wharton game-building pipeline | 2 pages updated, 0 created
+- [2026-12-27] **ingest** | MAI-DxO on NEJM cases | 1 page updated, 0 created
+- [2026-12-27] **ingest** | AI speeding up AI research (investor letter) | 1 page updated, 0 created
+- [2026-12-27] **ingest** | Pfizer on AI in drug development | 1 page updated, 0 created
+- [2026-12-27] **ingest** | OOAK company work data | 1 page updated, 0 created
+- [2026-12-27] **ingest** | Accenture and Databricks federal lab | 1 page updated, 0 created
+- [2026-12-27] **ingest** | Late-2026 tech job market | 1 page updated, 0 created
+- [2026-12-27] **ingest** | A/B testing a live support agent | 1 page updated, 0 created
+- [2026-12-27] **lint** | refactor tools/devin | deployment, cloud VMs, terminal hand-off, /cloud-setup and GPU sessions moved to new tools/devin-cloud

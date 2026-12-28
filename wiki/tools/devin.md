@@ -35,10 +35,9 @@ Cognition's autonomous coding agent, initially positioned as one of the first "f
 - **Devin Review 2.0 (2026-11-05):** pull-request review with a guided tour of the change. Cognition says cost per review fell 82% since August to a typical $0.25-0.75, median time went from 139 to 94 seconds and bugs found per PR rose from 1.22 to 1.32 (its own figures).
 - Re-runs review only what changed, with a per-PR spend limit. A thorough **Ultra** effort level and **custom reviewers** (beta) run a team's own checks.
 
-### Cloud setup and smaller updates
+### Smaller updates
 
-- **`/cloud-setup` (2026-12-05):** from Devin Desktop, sends the local skills, rules, subagents, MCPs, plugins, secrets, memory and a draft environment blueprint to Devin Cloud. It reads setups from Claude Code, Codex, Copilot, Gemini CLI, Antigravity and Grok Build; you choose what is sent.
-- **2026-12-09:** sessions with a dedicated NVIDIA T4 GPU, ready-made Automation templates (PR review, Linear or Jira ticket to PR), a plugin upload API for CI (beta) and Ask Devin from any Mac app.
+- **2026-12-09:** ready-made Automation templates (PR review, Linear or Jira ticket to PR), a plugin upload API for CI (beta) and Ask Devin from any Mac app.
 
 ### Security
 
@@ -58,17 +57,9 @@ Since 2026-12-17 Cognition routes many tasks that went to Opus 5.5 to [Gemini 4 
 - **Teams plan (2026-11-12):** Devin Desktop for every member, a Free mode on SWE-2 with 2 concurrent sessions per user, SSO, usage limits and a standard BAA.
 - **Outside case (2026-12-08):** OpenMBEE and NASA JPL built OpenSysML, a SysML v2 runtime, in 10 weeks; Devin authored 80.8% of 17,228 commits and the work exposed three bugs in the standards body's own implementation.
 
-### Deployment: Outposts, AWS and cross-OS VMs
+### Devin Cloud and deployment
 
-- **Devin Outposts (July 2026):** Devin's planning/inference loop continues running in Cognition's cloud, but command execution, file edits, and repository access can now run on infrastructure the customer controls — a Mac mini, a lab GPU box, a private-network VM, or a Kubernetes cluster. Launch-partner deployment guides ship with Cloudflare (isolated edge sandbox), Daytona (sub-90ms snapshot-started sandboxes), E2B (fast configurable cloud sandboxes reaching into a private cloud), Modal (same GPU infra used for training/serving, so Devin can reproduce failures on production hardware), and Namespace (M5-powered Mac with Xcode/computer use for Apple-platform apps).
-- **AWS single-tenant (2026-09-15):** a multi-year Strategic Collaboration Agreement with AWS. Devin is sold on AWS Marketplace, uses the Agent Toolkit for AWS, and can be deployed single-tenant in a customer-chosen AWS region inside a dedicated VPC; each session runs in its own disposable VM and audit-log APIs feed the customer's monitoring. Cognition cites Mercedes-Benz analysing 200K+ lines of COBOL (an estimated eight-month project done in eight days) and another automaker moving a 25K-line COBOL workflow to Lambda at an estimated 73% lower cost.
-- **Cross-OS cloud VMs (September 2026):** Devin runs as a cloud agent on macOS, Windows and Linux, including Mac VMs for end-to-end iOS work from Slack or the web; its VM, networking, VNC and computer-use infrastructure was rebuilt in Rust, with Dioxus Labs joining Cognition to work on it.
-
-### Devin Cloud in the terminal
-
-- **Devin Cloud in the CLI (2026-09-21):** `devin --cloud` or `/cloud` creates, steers, resumes and watches cloud sessions from the terminal; sessions outlive the terminal that started them, and `devin --cloud --resume <url>` reopens one.
-- **Two-way `/handoff`:** sends a local Devin CLI task to Devin on its own cloud VM; run in a cloud session, it fetches the session's PR branch, checks it out locally, and starts a local session on it. `/open web|desktop` switches the view to the web app or Devin Desktop.
-- **`devin ssh`:** connects to the agent's VM to edit code, run dev servers with port forwarding, and copy files with scp.
+Outposts (execution on your own machines), single-tenant AWS, cross-OS cloud VMs, the terminal hand-off and `/cloud-setup` are on [Devin Cloud](devin-cloud.md).
 
 ### Memory
 
@@ -93,13 +84,13 @@ Cognition raised more than $3B at a $78B valuation led by Founders Fund; its run
 
 ## Recent changes
 
+- [2026-12-27] Split: deployment and cloud sessions moved to [Devin Cloud](devin-cloud.md).
 - [2026-12-22] iOS app.
 - [2026-12-17] Many tasks previously routed to Opus 5.5 now go to Gemini 4 Neon.
 - [2026-12-14] Devin Outcomes added (metric, baseline, budget).
-- [2026-12-09] Added GPU sessions, Automation templates, plugin upload API and Ask Devin on Mac.
+- [2026-12-09] Added Automation templates, plugin upload API and Ask Devin on Mac.
 - [2026-12-08] Added the OpenSysML case, SWE-2 Flash, SWE-2.1 figures and the Teams plan.
 - [2026-12-07] Split: security products moved to [Devin security](devin-security.md), which adds Devin Red Teaming.
-- [2026-12-05] Added `/cloud-setup`.
 - [2026-12-03] Cognition raises over $3B at $78B; Corridor joins.
 - [2026-11-24] Devin Oncall (Responders, Incidents, review agent, context layers, SREGym-Lite and customer results) split out to its own page, [Devin Oncall](devin-oncall.md).
 - [2026-11-24] SWE-2.1: ExploitBench 80.

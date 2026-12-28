@@ -4,7 +4,7 @@ type: training
 domains: [agents]
 tags: [agentic]
 as_of: 2026-12-15
-sources: [fde-race-may-2026, eng-leadership-openai-fde-2026-09-14, eugenalpeza-fde-boom-product-gap-2026-09-29, every-fde-openings-trueup-2026-11-13, every-ode-field-evidence-2026-11-11, every-rollouts-fail-on-people-2026-11-19, latent-space-ganesh-fde-best-practices-2026-09-12, 2026-12-27-infrastructure-slows-agent-builds, 2026-12-09-mardehaym-2130668540495864295, 2026-12-15-ambricken-2132880941995413784, jesse-zhang-decagon-on-forward-deployed-work-2026-08-11, anthropic-partner-path-forward-deployed-engineer-2026-11-24, openai-academy-new-learning-paths-2026-09-21]
+sources: [fde-race-may-2026, eng-leadership-openai-fde-2026-09-14, eugenalpeza-fde-boom-product-gap-2026-09-29, every-fde-openings-trueup-2026-11-13, every-ode-field-evidence-2026-11-11, every-rollouts-fail-on-people-2026-11-19, latent-space-ganesh-fde-best-practices-2026-09-12, 2026-12-27-infrastructure-slows-agent-builds, 2026-12-09-mardehaym-2130668540495864295, 2026-12-15-ambricken-2132880941995413784, jesse-zhang-decagon-on-forward-deployed-work-2026-08-11, anthropic-partner-path-forward-deployed-engineer-2026-11-24, openai-academy-new-learning-paths-2026-09-21, 2026-10-02-claude-frontier-academy, openai-aws-reinvent-2026, 2026-11-30-accenture-databricks-lakehouse-lab]
 ---
 
 # Forward-deployed engineering (FDE)
@@ -19,6 +19,7 @@ Forward-deployed engineering is the deployment model in which an AI provider emb
 - Deloitte State of AI 2026: the share of companies with 40%+ of AI projects in production is set to double in six months; the "AI skills gap" is the #1 reported barrier to integration.
 - Software development job postings linked to AI were up 14% YoY in April 2026 (Indeed Hiring Lab).
 - A counter-thesis from two former Palantir FDE leads (September 2026): FDE demand is a sign of a missing product, because the work is translating operators' judgment into agent instructions, which operators could maintain themselves (see "The product-gap argument" below).
+- Labs and integrators are now building FDE capacity jointly and training it at scale (see the last two sections).
 
 ## Why it matters
 
@@ -69,12 +70,21 @@ This agrees with OpenAI's "make yourself unneeded" norm above and with the produ
 - Jesse Zhang (Decagon) says two-thirds of deployment work is now done autonomously by its Duet agent: use FDEs to discover the workflow, then remove them from it.
 - Training routes appeared: an Anthropic partner path for forward-deployed engineers and new OpenAI Academy learning paths.
 
+## Training and joint delivery programs (as of 2026-12-03)
+
+- **Claude Frontier Academy (Anthropic, 2026-10-02):** a $100M commitment to train 10,000 forward-deployed engineers by the end of 2027. Organizations nominate strong software engineers, each with a named Claude project. A multi-day in-person program with a graded practical is followed by a 12-week residency leading that use case at their own employer, with a second assessment. First cohorts include Accenture, Bain, Capgemini, Commonwealth Bank of Australia, Deloitte, McKinsey, Morgan Stanley and Novo Nordisk; the first full credentials are expected in early 2027.
+- **Accenture Federal Services and Databricks (2026-11-30):** Lakehouse Lab, to move US federal agencies from pilots to production, draws on more than 600 cleared engineers and Databricks-trained forward-deployed engineers (vendor announcement, no results).
+- **OpenAI and AWS (2026-12-01):** a joint program in which FDEs from AWS, OpenAI and OpenAI Deployment Company work inside customers' own AWS environments, data and controls.
+
 ## Recent changes
 
 - [2026-12-14] Added Anthropic's field evidence that agent projects stall on data access and tool servers.
 - [2026-12-08] Decagon automates most deployment work; FDE training paths appear.
+- [2026-12-01] Added the joint OpenAI and AWS forward-deployed engineering program.
+- [2026-11-30] Added the Accenture Federal Services and Databricks Lakehouse Lab.
 - [2026-11-19] Added role-demand data (FDE openings 4.6x; front-end −51%, iOS −46%), field evidence from Ode (onboarding ~100 → ~30 hours, no layoffs across six clients; rollouts fail on people), and Vinoo Ganesh's test for a real FDE role (nouns and verbs, product output, report to product, not sales).
 - [2026-10-19] Page created, split out of [Company-wide AI enablement](company-wide-ai-enablement.md)'s "Forward-deployed engineer (FDE) model" section.
+- [2026-10-02] Added Claude Frontier Academy: $100M to train 10,000 forward-deployed engineers by end of 2027.
 - [2026-09-29] Added "The product-gap argument" (Eugen Alpeza, Edra): FDE work as translation operators could own, ContextOps, executable coverage, the escalation-to-procedure learning loop, and the case against fine-tuning on company history.
 - [2026-09-14] Added OpenAI's FDE org in practice (Colin Jarvis interview): 2->140 headcount growth, the ~200-person OpenAI Deployment Company spinout, the outcome-focused/domain-expert-mixing staffing philosophy, a Japan COBOL-to-Java migration example, and the specific customer-failure-to-training-data feedback loop.
 
@@ -100,3 +110,6 @@ This agrees with OpenAI's "make yourself unneeded" norm above and with the produ
 - [Jesse Zhang (Decagon) on forward-deployed work](../sources/tweets/jesse-zhang-decagon-on-forward-deployed-work-2026-08-11.md)
 - [Anthropic partner path: forward-deployed engineer](../sources/articles/anthropic-partner-path-forward-deployed-engineer-2026-11-24.md)
 - [OpenAI Academy: new learning paths](../sources/articles/openai-academy-new-learning-paths-2026-09-21.md)
+- [Anthropic: Claude Frontier Academy](../sources/articles/2026-10-02-claude-frontier-academy.md)
+- [OpenAI — AWS re:Invent 2026](../sources/articles/openai-aws-reinvent-2026.md)
+- [Accenture and Databricks Lakehouse Lab](../sources/articles/2026-11-30-accenture-databricks-lakehouse-lab.md)

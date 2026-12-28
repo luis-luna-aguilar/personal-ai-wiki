@@ -21,3 +21,6 @@ Median ChatGPT query: 0.002 mL water at the data center, 0.91 mL through electri
 
 - Median ChatGPT query: 0.002 mL water at the data center, 0.91 mL through electricity generation.
 - March to July, data-center water per query fell 49% and electricity 27%.
+- Electricity per query: median 0.33 Wh, average 2.9 Wh, 90th percentile 2.7 Wh
+- Emissions (US sites only): median 0.15 g CO₂e, average and 90th percentile 1.5 g
+- July 2026 data covering just over a quarter of inference capacity; excludes training and API traffic

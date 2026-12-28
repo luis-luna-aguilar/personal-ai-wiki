@@ -15,7 +15,7 @@ Cognition's documentation for `/cloud-setup`, which sends a local coding-agent s
 
 ## Influenced pages
 
-- [Devin](../../tools/devin.md) — added cloud setup
+- [Devin Cloud](../../tools/devin-cloud.md) — added cloud setup
 
 ## Key claims extracted
 

@@ -14,6 +14,7 @@ domains: [coding, agents]
 Cognition's launch thread for Code Scans, codebase-wide audits toward a stated goal, powered by Agentic MapReduce. AINews mentioned the launch on 2026-09-17 (`raw/newsletters/2026-09-17-ainews-reality-checks-on-ai-news-yegge-shuts-do.md`). AINews on 2026-09-16 (`raw/newsletters/2026-09-16-ainews-jev-a-system-one-model-that-only-decid.md`) relayed the same week's cross-OS VM news from @jeffwang and @jkelleyrtp, and that item is recorded here too.
 
 ## Influenced pages
+- [Devin Cloud](../../tools/devin-cloud.md) — cross-OS VMs
 - [Devin](../../tools/devin.md) — Code Scans and cross-OS VM bullets
 - [State of Coding](../../state-of/coding.md) — refreshed Devin leader line
 - [Devin security](../../tools/devin-security.md)

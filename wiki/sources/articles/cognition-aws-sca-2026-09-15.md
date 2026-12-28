@@ -14,7 +14,7 @@ domains: [coding, agents]
 Cognition's post on a multi-year Strategic Collaboration Agreement with AWS, aimed at legacy migration and security and engineering backlogs. The publication date comes from the live page's `datePublished` metadata; the saved copy has none.
 
 ## Influenced pages
-- [Devin](../../tools/devin.md) — AWS single-tenant deployment bullet
+- [Devin Cloud](../../tools/devin-cloud.md) — AWS single-tenant deployment bullet
 
 ## Key claims extracted
 - Devin is sold through AWS Marketplace and uses the Agent Toolkit for AWS inside Devin.

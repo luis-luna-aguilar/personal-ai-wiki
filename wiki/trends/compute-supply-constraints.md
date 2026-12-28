@@ -28,6 +28,7 @@ The trend: compute is getting harder and costlier to obtain, through memory shor
 - **Power:** Boom sells gas turbines derived from its supersonic engine work to data centers (announced December 2025, first customer Crusoe).
 - **Bottlenecks named by a YC partner (December 2026):** TSMC, ASML, grid power, transformers and high-voltage equipment, and political opposition.
 - **Water and electricity:** OpenAI reports a median ChatGPT query uses 0.002 mL of water at the data center and 0.91 mL through US electricity generation; March–July averages fell 49% for data-center water and 27% for electricity (company figures).
+- **Energy and emissions per query (OpenAI, July 2026 data):** a median ChatGPT or Codex query uses 0.33 Wh and the average 2.9 Wh (90th percentile 2.7), because a few long agent jobs use far more; median emissions are 0.15 g CO₂e (US sites only; 90th percentile 1.5 g). The sample covers just over a quarter of inference capacity and leaves out training, API traffic and hardware manufacture.
 - **Orbit:** the FCC approved SpaceX's plan for up to one million data-center satellites, with deployment to start by November 2033, 10% due by November 2035 and half by November 2038 (2026-11-25). Google's Project Suncatcher prototype booted a TPU in orbit and returned a Gemma response; two satellites are to test distributed computing in 2027.
 
 ### Data-center opposition
@@ -43,6 +44,7 @@ The trend: compute is getting harder and costlier to obtain, through memory shor
 ## Recent changes
 
 - [2026-12-27] Added contract-price falls, the YC cluster, construction, power, water and orbital capacity (the orbit section came from [Compute infrastructure](compute-infrastructure.md)).
+- [2026-12-09] Added OpenAI's energy and emissions per query.
 - [2026-12-09] Page created.
 
 ## Sources

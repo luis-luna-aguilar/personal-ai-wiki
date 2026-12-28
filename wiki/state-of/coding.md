@@ -53,7 +53,7 @@ CLI-based AI coding agents that still anchor in the terminal, but are increasing
 - [Muse Code](../tools/muse-code.md) — Meta; terminal agent and the only surface for Muse Wonder Full; AA Coding Agents Index 68 at launch, tying Claude Code + Sonnet 5.5; subscription allowances drain fast *(as of 2026-10-13)*
 - [Sakana Code](../tools/sakana-code.md) — Sakana AI; open-source agent and model router, strong cost figures by its own numbers *(as of 2026-12-23)*
 - [Kimi Code](../tools/kimi-code.md) — Moonshot AI; open-source; 1-line CLI, video as coding context, ACP, IDE integration; [K3.2 Flash](../models/kimi-k3-1-pro.md) is available in it; companion Kimi Work desktop agent *(as of 2026-12-22)*
-- [Devin](../tools/devin.md) — Cognition; in-house SWE-2.1 (2026-11-24); Fusion lead+sidekick harness in Cloud, Desktop and CLI; much of Devin's work moved from Opus to [Gemini 4 Neon](../models/gemini-4-neon.md) in December *(as of 2026-12-17)*
+- [Devin](../tools/devin.md) — Cognition; in-house SWE-2.1 (2026-11-24); Fusion lead+sidekick harness in [Devin Cloud](../tools/devin-cloud.md), Desktop and CLI; much of Devin's work moved from Opus to [Gemini 4 Neon](../models/gemini-4-neon.md) in December *(as of 2026-12-17)*
 - [MAI Code 2.1](../models/mai-code-2.md) — Microsoft; level with GPT-6.2 Astra max on the Coding Agent Index at about a tenth of the cost, promotional price *(as of 2026-12-12)*
 - **Multi-model setups lead:** Copilot Fusion and Perplexity's CLI (Gemini 4 Carbon checked by an Opus 5.5 critic) tie at 60 on [Coding Agent Index](../benchmarks/artificial-analysis-coding-agent-index.md) v2.1 *(as of 2026-12-18)*
 - [Cline](../tools/cline.md) — open-source agent, being acquired by Replit; hosted services winding down *(as of 2026-12-16)*

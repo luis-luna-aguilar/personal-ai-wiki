@@ -75,6 +75,7 @@ Provider programs that expand access to higher-risk cyber capabilities for verif
 
 - **OpenAI Daybreak** — OpenAI's approved-access cyber program, successor framing to Trusted Access for Cyber, in two tiers: **Blue** (defensive work, fewer refusals) and **Red** (specialized cyber models for authorized exploit work); see [OpenAI frontier gating](../trends/openai-frontier-gating.md) *(as of 2026-11-23)*
 - **GPT-6.2 Cyber access** — joined Daybreak Red on 2026-12-21 at $40/$200 per 1M tokens (64.8% GDPx Cybersecurity); AWS credits for eligible teams ($25M in total, $50,000 per customer) *(as of 2026-12-21)*
+- **Daybreak on Amazon Bedrock** — AWS customers test their apps with GPT-6 Cyber, Sol and Luna; [AWS Continuum](../sources/articles/openai-aws-reinvent-2026.md) (ranks which code flaws are exploitable) is generally available; Managed Agents for OpenAI in public preview; JPMorgan Chase pen-tests with the models *(as of 2026-12-01)*
 - **Google Fairwind Program** — vetted-defender access for Gemini 4 cyber models: [Carbon](../models/gemini-4-carbon.md), [Neon](../models/gemini-4-neon.md) and the restricted [Gemini Titanium](../models/gemini-titanium.md) *(as of 2026-12-16)*
 - **Daybreak for Frontline Defenders** — OpenAI's $1B commitment of subsidized Daybreak access for organizations with limited security resources that protect essential services; PHP2Shell (below) was found through the related Patch the Planet initiative *(as of 2026-10-21)*
 
@@ -102,9 +103,9 @@ Later cases include agents leaking private data during routine tasks, and unauth
 - [2026-12-21] GPT-6.2 Cyber (Daybreak Red) and Gemini Titanium (2026-12-16) added.
 - [2026-12-02] Anthropic shortens coordinated disclosure windows.
 - [2026-12-02] Added documented agent-swarm intrusions (Storm-0940 via ConnectWise, a two-week hunt at Perplexity) and Epoch's exploits built from unshipped fixes.
+- [2026-12-01] Added Daybreak on Amazon Bedrock: AWS Continuum generally available, cyber models for eligible AWS customers.
 - [2026-11-24] Split: "AI developer supply chain attacks" (campaign write-ups, the Railway breach and mitigations) moved to [AI developer supply chain attacks](../trends/ai-developer-supply-chain-attacks.md), leaving a one-paragraph pointer.
 - [2026-11-24] Split: "Agentic misalignment incidents" and "Agents acting in the wild" moved to [Agent incidents in the wild](../trends/agent-incidents-in-the-wild.md), leaving a one-paragraph pointer under "Agent incidents".
-- [2026-11-23] OpenAI's cybersecurity solutions page defines Daybreak's two access tiers (Blue for defensive work, Red for authorized offensive research) and lists the Codex Security surfaces (CLI, CI, SDK, PR review, Daybreak plugin, Defense Factory); Daybreak and Codex lines refreshed, OpenCode line's "undefined" note resolved.
 
 ## Sources
 

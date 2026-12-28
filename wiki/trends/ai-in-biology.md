@@ -4,7 +4,7 @@ type: trend
 domains: [science]
 tags: []
 as_of: 2026-12-18
-sources: [noetik-cancer-trials, gpt-rosalind-launch, chai-discovery-bioai-phase-shift-2026-08-11, anthropic-claude-art-enzyme-system-2026-09, ainews-claude-art-amodei-2026-09-24, ainews-art-critique-2026-09-25, anthropic-early-progress-drug-development-2026-10-27, anthropic-claude-conjectures-2026-12-17, ainews-koa-mistral-5-2026-12-18, 2026-11-11-latent-p-ainews-mercor-750m-series-d-at-20b-valuation-3b-run-rate, ainews-muse-ember-1-1-2026-12-12, 2026-12-16-diagenstech-2133231639040004557, 2026-11-04-investigating-vault-particles-with-claude]
+sources: [noetik-cancer-trials, gpt-rosalind-launch, chai-discovery-bioai-phase-shift-2026-08-11, anthropic-claude-art-enzyme-system-2026-09, ainews-claude-art-amodei-2026-09-24, ainews-art-critique-2026-09-25, anthropic-early-progress-drug-development-2026-10-27, anthropic-claude-conjectures-2026-12-17, ainews-koa-mistral-5-2026-12-18, 2026-11-11-latent-p-ainews-mercor-750m-series-d-at-20b-valuation-3b-run-rate, ainews-muse-ember-1-1-2026-12-12, 2026-12-16-diagenstech-2133231639040004557, 2026-11-04-investigating-vault-particles-with-claude, 2026-12-04-mit-tech-review-pfizer-ai]
 ---
 
 # AI in Biology
@@ -37,6 +37,10 @@ Anthropic's life-sciences team argues that drug-development bottlenecks are spre
 - **Partner results by stage:** design (Generate Biomedicines: a CAR T-cell component about 70% shorter that performed better in lab tests), hit generation (Divergence Labs: ~35,000 antibody designs in a month, hits for both arms of a food-allergy drug), lead optimization (BigHat: ~1,010 variants tested in 10 weeks with its automated lab; >10x tighter binding), and manufacturing paperwork (Enveda: all 11 human-found issues plus 7 missed ones in 1,061 pages, review time down 89%). Bristol Myers Squibb is testing Claude on clinical-trial planning.
 - **Caveat:** nearly all of this is preclinical; no drug from these programs has been tested in humans.
 
+## Big pharma from the inside (Pfizer)
+
+Pfizer's R&D president says AI is used across drug development, from drafting documents to summarizing safety reports from 140 countries, and the company has its own generative model, FLOWR, for proposing drug molecules (presented May 2026). The stated goal is to double the number of promising drugs it can successfully test in late-stage trials; he calls progress gradual. This is the company's own account with no results yet (2026-12-04).
+
 ## AI-native drug design (Chai Discovery)
 
 Most AI-for-pharma startups have historically ended up building their own drug pipelines rather than selling tools, because convincing a pharma partner to license a tool required proof only a real pipeline could provide. Chai Discovery's cofounders trace a shift starting around January 2026's JPM Healthcare conference: the underlying models crossed a threshold from structural prediction (a molecule's shape) to binding prediction (how strongly two molecules bind), which unlocks actual molecule design rather than analysis. That reframes drug discovery closer to an engineering problem — getting good candidate molecules "right out of the gate" cuts the iteration time that otherwise requires years of lab trial and error, such as engineering an antibody to trigger a precise molecular cascade.
@@ -62,6 +66,7 @@ Protein world models, genomic language models, virtual cells and cell-response p
 
 - [2026-12-17] Added Claude Conjectures; genomics, protein and cell models split out to a new page
 - [2026-12-16] Added AlphaFold Kinome, NovaAtom-Lite, the bacterial vault structure and DIAGENS' marketed body model.
+- [2026-12-04] Added Pfizer's account of AI across its drug development.
 - [2026-10-27] Added Claude across the drug pipeline: Anthropic acquired one-person Mithril Medicine (Claude coordinated 11 outside labs; mouse results in under 18 months) and reported preclinical results with Generate, Divergence, BigHat, Enveda, The Column Group and BMS.
 - [2026-10-21] Page split out from [AI in Science](ai-in-science.md): protein world models, virtual cells, AI-native drug design, ART, and genomic language models moved here.
 - [2026-09-24] Anthropic's life-sciences lab reported ART, a CRISPR-like phage reverse-transcriptase system found by ~950 Claude agents (21 hours, 210M tokens); array confirmed transcribed into short RNAs, function unknown; critics and Amodei both call its significance unclear.
@@ -82,3 +87,4 @@ Protein world models, genomic language models, virtual cells and cell-response p
 - [(AINews) TRACE Act tracks Open Weights Downloads](../sources/newsletters/ainews-muse-ember-1-1-2026-12-12.md)
 - [DIAGENS (@DiagensTech) on X](../sources/tweets/2026-12-16-diagenstech-2133231639040004557.md)
 - [Investigating vault particles with Claude](../sources/articles/2026-11-04-investigating-vault-particles-with-claude.md)
+- [MIT Technology Review — Pfizer on AI in drug development](../sources/articles/2026-12-04-mit-tech-review-pfizer-ai.md)

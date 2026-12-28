@@ -32,6 +32,7 @@ The Artificial Analysis Intelligence Index has no page of its own; current stand
 - [TinkerBench](../benchmarks/tinkerbench.md) — can agents fine-tune a model end to end? Thinking Machines, Tinker, $250 budget, Pareto lift, TinkerBench-AA.
 
 ## Agents, tool use and knowledge work
+- [Enterprise Intelligence Index](../benchmarks/enterprise-intelligence-index.md) — how do models do on long enterprise-style agent tasks? Factory harness, Terminal-Bench 4.1, DeepSWE 1.1, SlopCodeBench, DevOps-Gym, SkillsBench, credits per task.
 - [Agents' Last Exam (ALE)](../benchmarks/agents-last-exam.md) — how well do agents do real professional work? 1,500+ tasks across 55 occupations mapped to US labor taxonomy; labor-displacement framing.
 - [GDPx](../benchmarks/gdpx.md) — SemiAnalysis's agentic work benchmark across 11 high-value domains, including legal.
 - [tau-bench](../benchmarks/tau-bench.md) — are policy-bound customer-service agents reliable? Simulated users, airline/retail refunds, pass^k vs pass@k metric.
