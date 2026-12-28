@@ -35,7 +35,6 @@ MODEL = "hexgrad/kokoro-82m"
 VOICE = "af_heart"               # the voice its authors grade highest
 USD_PER_CHAR = 0.99 / 1_000_000   # list price read 2026-12-25; OpenRouter also has a host at $4
 WORDS_PER_MINUTE = 150
-MAX_MINUTES = 10
 
 
 def to_speech(text: str) -> str:
@@ -95,7 +94,7 @@ def main() -> int:
     ap.add_argument("--chunk-chars", type=int, default=1500,
                     help="Kokoro starts to rush in long passages, so keep the pieces short")
     ap.add_argument("--dry-run", action="store_true")
-    ap.add_argument("--max-minutes", type=float, default=MAX_MINUTES, help="only for a backlog chapter the user asked to be long")
+    ap.add_argument("--max-minutes", type=float, help="refuse a longer script (the weekly vibe check passes 10)")
     ap.add_argument("--sources-checked", action="store_true",
                     help="only for a backlog chapter: check_sources.py already passed where the sources are")
     args = ap.parse_args()
@@ -105,7 +104,7 @@ def main() -> int:
     minutes = words / WORDS_PER_MINUTE
     print(f"{words} words, about {minutes:.1f} min, {len(text)} characters, "
           f"{len(parts)} request(s), about ${len(text) * USD_PER_CHAR:.3f}")
-    if minutes > args.max_minutes:
+    if args.max_minutes and minutes > args.max_minutes:
         print(f"Too long: the episode limit is {args.max_minutes:g} minutes. Shorten the script.", file=sys.stderr)
         return 2
     if args.dry_run:

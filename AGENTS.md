@@ -343,11 +343,11 @@ Runs every morning as a Claude cloud scheduled task, or when the user says **"ma
    - Decide this yourself. Do not mention held opinion in the episode or ask the user to check the sorting.
 4. **Compare with the wiki.** Read `wiki/index.md`, the relevant catalog file and the pages each item touches. Decide what would change, and whether the item **replaces** anything already in the wiki (Workflow 5).
 5. **Write the script** to `digests/<date>/digest.md` (rules below).
-6. **Make the audio:** `python3 scripts/make_audio.py digests/<date>/digest.md`. It refuses scripts over 10 minutes, and any digest where `check_sources.py` finds an email or link that was not handled. Fix the cause; never edit `sources.json` just to pass.
+6. **Make the audio:** `python3 scripts/make_audio.py digests/<date>/digest.md`. It refuses any digest where `check_sources.py` finds an email or link that was not handled. Fix the cause; never edit `sources.json` just to pass.
 7. **Deliver** by updating the digest page with `episode.mp3` and `episode.json`: `id` (`daily-<date>`), `kind` ("Daily news"), `title`, `date`, `minutes`, `audio` ("episode.mp3"), `reply` (true), `text` (the script), and `items`: for each spoken number, the email ids, the links, the pages that would change and what would be done. The next run starts on a fresh machine, so `items` is all it will know. Read the page back to check it. In a local session, also show the text in chat.
 
 **Script rules:**
-- 10 minutes at most, about 1,500 words; aim for 6. On a heavy day, shorten the small items, never the important ones.
+- No length limit. Include every relevant item that is new to the wiki; leave out what the wiki already says. Keep small items short.
 - Written for the ear: short sentences, no Markdown, no URLs, no file paths, numbers said naturally. English, unless the user asks otherwise.
 - Every item has a **spoken number**, so the user can answer "number three, skip it".
 - Order: what changes the wiki's current picture first, then small updates, then suggested skips, then pages that look replaced.
@@ -364,7 +364,7 @@ The user replies once, usually dictated, on the digest page or in the session. A
 
 - **"Approve"** approves every item as the digest described it, including suggested skips, new vocabulary and archiving. Notes on single items override that for those items.
 - **Notes with no general approval** approve only the items they accept. If it is unclear whether the rest is approved, ask one short question.
-- **No reply:** apply nothing and label nothing. The emails stay unprocessed and return in the next digest, merged with newer news under the same time limit.
+- **No reply:** apply nothing and label nothing. The emails stay unprocessed and return in the next digest, merged with newer news.
 
 **Steps:**
 1. `git pull` first. Then, for each approved item, save its sources to `raw/` (move the files from `digests/<date>/`) and write one source page each.
@@ -458,7 +458,7 @@ Runs once a week as a Claude cloud scheduled task, or when the user says **"make
 2. **Their week.** `python3 scripts/fetch_opinions.py --out digests/vibe-<date>/people.md`. It leaves out reposts and replies to other people. If it reports something missing, say so in the episode.
 3. **The emails** labelled `AI-Wiki-Vibe` and not `AI-Wiki-Vibe-Done`, received since the last vibe check (its date is in `vibe.json`; the past 7 days if there is none). Older ones come from the backlog: leave them out and leave them alone. Open their links and fill `sources.json` as in Workflow 1, using only what was read in full (`{"found": 0, "emails": []}` if there are none).
 4. **Nothing else.** Do not read public replies, comments or trending posts.
-5. **Write the script** to `digests/vibe-<date>/vibe.md`, make the audio with `scripts/make_audio.py`, and put `vibe.json` (`id` `vibe-<date>`, `kind` "Vibe check", `reply` false) and `vibe.mp3` on the digest page, leaving the daily files alone.
+5. **Write the script** to `digests/vibe-<date>/vibe.md`, make the audio with `scripts/make_audio.py --max-minutes 10`, and put `vibe.json` (`id` `vibe-<date>`, `kind` "Vibe check", `reply` false) and `vibe.mp3` on the digest page, leaving the daily files alone.
 6. After delivery, label the emails you used `AI-Wiki-Vibe-Done`.
 
 **Script rules** (the writing-for-the-ear rules of Workflow 1 apply; 10 minutes at most, and shorter in a quiet week):

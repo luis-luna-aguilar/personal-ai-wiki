@@ -231,10 +231,10 @@ gmail:
   accounts:
     ai:
       label: AI Gmail
-      email: [email removed]
+      email: ai-feed@example.com
     personal:
       label: Personal Gmail
-      email: [email removed]
+      email: personal@example.com
   # Both accounts use gmail.modify scope. The script only calls read and
   # messages.modify methods — it never composes or sends.
   processed_label: AI-Wiki-Processed
