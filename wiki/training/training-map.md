@@ -29,6 +29,9 @@ Every practical enablement page in the wiki, grouped by who it is for. Training 
 - [AI-native product building](ai-native-product-building.md) — for product builders and founders: cheap prototyping, polish as a step, cognitive debt, AI sandwich, distribution over building.
 - [Zero Trust for AI agents](zero-trust-for-ai-agents.md) — for security architects and platform engineers: securing deployed agents; Foundation/Enterprise/Advanced tiers, eight-phase rollout, tool poisoning and rug pulls, confused deputy, memory and RAG poisoning, least agency, spotlighting, constitutional classifiers, Agentic SOAR, the "impossible or tedious" test.
 
+## Outside learning resources
+- [Second Brain OS](../sources/repos/2026-12-27-second-brain-os-readme.md) ([site](https://secondbrainos.dev/)): for AI engineers; free MIT-licensed course on building agents, handbooks on knowledge graphs, gates, harnesses, loops and evals, and a project where an agent keeps your notes.
+
 ## Everyday chat users and writers
 - [Managing chat context](chat-context-management.md) — for everyday Claude/ChatGPT users: when to start a fresh thread; seven context failures (distraction, confusion, neglect, drift, clash, poisoning, underspecification).
 - [AI style guides](ai-style-guides.md) — for editorial and content teams: teaching a model your house voice; real samples, anti-pattern lists, instruction bloat, DSPy/GEPA optimization, trusted judges.

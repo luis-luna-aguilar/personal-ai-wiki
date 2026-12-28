@@ -111,3 +111,7 @@
 - [2026-10-28] Added [Open Ontologies](../../tools/open-ontologies.md) to Knowledge platforms: open-source plan/apply/rollback for production ontologies, with derivation certificates an auditor can re-check offline.
 - [2026-11-03] Added [Siri AI](../../tools/siri-ai.md) developer preview.
 - [2026-11-03] Added [NVIDIA Auto Ontology](../../tools/nvidia-auto-ontology.md) to Knowledge platforms.
+
+## Archived from current page on 2026-12-27
+
+- [2026-10-01] Added [Hyperknow](../../tools/hyperknow.md).

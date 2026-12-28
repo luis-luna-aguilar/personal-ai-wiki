@@ -25,8 +25,8 @@ Tools and products built on top of models. One page per tool.
 - [tools/claude-platform](../tools/claude-platform.md) — Anthropic's developer platform (Claude API, Console, Marketplace): linked billing with per-platform spend limits (beta), API version 2026-10-21 (removes temperature/top_p/top_k; SDK default; bearer auth), Usage and Cost Analytics API, API tools GA (computer use, browser, Skills, Files), Console cache diagnostics and MCP-tunnel settings, Max/Team API credits; async tools, 128 MB requests, 5.6 structured-output and retention conditions *(as_of: 2026-12-22)*
 - [tools/claude-tag](../tools/claude-tag.md) — Anthropic's Slack-native team agent product; Claude joins selected channels as a named participant with scoped channel/tool/data/codebase access and async thread work *(as_of: 2026-12-08)*
 - [tools/devin-bots](../tools/devin-bots.md) — Cognition's engineering-focused AI teammates: a persistent Bot splits a goal across parallel Devin sessions on separate VMs until PRs are mergeable; text/Slack/phone, schedules, triggers, bot-to-bot handoff; All Bots view (Needs you / Working / Done) *(as_of: 2026-12-22)*
-- [tools/grok-bot](../tools/grok-bot.md) — xAI/SpaceXAI's AI-teammate product, launched alongside Grok 4.6 and now on Grok 4.7; persistent cloud compute per bot, tool/Slack/GitHub Actions monitoring, scheduled routines, bot-spawning *(as_of: 2026-12-22)*
-- [tools/microsoft-foundry-agents](../tools/microsoft-foundry-agents.md) — Microsoft's hosted enterprise agent runtime with per-session VM isolation, persistent resume, and governance controls *(as_of: 2026-04-23)*
+- [tools/grok-bot](../tools/grok-bot.md) — xAI/SpaceXAI's AI-teammate product, launched alongside Grok 4.6 and now on Grok 4.7; persistent cloud compute per bot, tool/Slack/GitHub Actions monitoring, scheduled routines, bot-spawning *(as_of: 2026-12-27)*
+- [tools/microsoft-foundry-agents](../tools/microsoft-foundry-agents.md) — Microsoft's hosted enterprise agent runtime with per-session VM isolation, persistent resume, and governance controls *(as_of: 2026-10-28)*
 - [tools/multica](../tools/multica.md) — open-source managed agents platform; treats coding agents (Claude Code, Codex, and 9 others) as project-board teammates with Squads routing and reusable skill compounding *(as_of: 2026-05-18)*
 - [tools/openclaw](../tools/openclaw.md) — user-owned agent gateway platform; OpenClaw 2.0 adds Claude Code/Codex login reuse, native Codex runtime, one-click Hostinger managed deployment *(as_of: 2026-09-05)*
 - [tools/openrouter](../tools/openrouter.md) — model-routing/aggregation API acquired by Stripe for a reported $7B; over 800T tokens/month; serves Hugging Face Inference Providers language-model requests *(as_of: 2026-11-30)*
@@ -47,9 +47,9 @@ Tools and products built on top of models. One page per tool.
 - [tools/mastra](../tools/mastra.md) — YC-backed open-source TypeScript agent framework; model routing, graph-based workflows, human-in-the-loop suspend/resume, Observational Memory *(as_of: 2026-09-09)*
 - [tools/mecatl](../tools/mecatl.md) — Stacklok's open-source cloud-native harness; agent loop separated from client, model provider, state store, and execution for central enterprise governance; ToolHive and AI Gateway alongside *(as_of: 2026-10-07)*
 - [tools/openai-agents-sdk](../tools/openai-agents-sdk.md) — OpenAI's agent SDK with native sandbox, checkpoints and provider-neutral manifests; Python first, then TypeScript *(as_of: 2026-05-06)*
-- [tools/pi](../tools/pi.md) — Earendil's open-source minimal coding-agent harness that Flue and Prime Agent build on; Pi 1.0 plus Pi Durable, a checkpointed crash-resuming rewrite *(as_of: 2026-10-06)*
+- [tools/pi](../tools/pi.md) — Earendil's open-source minimal coding-agent harness that Flue and Prime Agent build on; Pi 1.0 plus Pi Durable, a checkpointed crash-resuming rewrite *(as_of: 2026-12-10)*
 - [tools/shepherd](../tools/shepherd.md) — open-source live-agent checkpoint, rollback, and forking tool described as Git-like version control for agent runs *(as_of: 2026-07-06)*
-- [tools/stagehand](../tools/stagehand.md) — browser automation framework for AI agents and browser self-verification loops *(as_of: 2026-04-24)*
+- [tools/stagehand](../tools/stagehand.md) — browser automation framework for AI agents and browser self-verification loops *(as_of: 2026-09-21)*
 
 ### Terminal coding agent
 
@@ -138,6 +138,7 @@ Tools and products built on top of models. One page per tool.
 - [tools/microsoft-copilot](../tools/microsoft-copilot.md) — Microsoft's assistant surface across Microsoft 365; one Copilot app (Home, Code, Autopilot) since September 2026, with named, persistent Autopilot agents in the org chart; full Office apps inside Copilot and Copilot Workspaces since Ignite (November 2026) *(as_of: 2026-12-12)*
 - [tools/siri-ai](../tools/siri-ai.md) — Apple's Siri acting inside apps through App Intents (developer preview) *(as_of: 2026-11-08)*
 - [tools/chatgpt](../tools/chatgpt.md) — OpenAI's general assistant: iCloud Mail and Calendar plugins, Finances, Health, Live Dictation, dot meeting notes *(as_of: 2026-12-23)*
+- [tools/hyperknow](../tools/hyperknow.md) — AI tutor that turns a goal or course files into a course with practice and exams, taught on a whiteboard *(as_of: 2026-12-27)*
 
 ### Computer use
 
@@ -243,3 +244,4 @@ Tools and products built on top of models. One page per tool.
 - [tools/stitch](../tools/stitch.md) — Google's UI-generation surface at the design-to-code boundary; Stitch Loop, a product agent that opens pull requests from live metrics *(as_of: 2026-11-18)*  ·  _ui-generation_
 - [tools/tester-army-e2e](../tools/tester-army-e2e.md) — TesterArmy's open-source agent-driven end-to-end testing framework for web and mobile: natural-language agent steps plus deterministic assertions, verified steps replayed without model calls *(as_of: 2026-10-19)*  ·  _ai-e2e-testing_
 - [tools/openai-prebuilt-agents](../tools/openai-prebuilt-agents.md) — OpenAI Agents API code review, CI diagnosis and security review agents *(as_of: 2026-12-23)*
+- [tools/context-dev](../tools/context-dev.md) — web data API for agents (formerly Brand.dev): scrape, crawl, search, monitor; people and company search *(as_of: 2026-12-27)*  ·  _web-data-extraction_

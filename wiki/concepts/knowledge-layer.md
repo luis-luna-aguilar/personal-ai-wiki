@@ -4,7 +4,7 @@ type: concept
 domains: [agents]
 tags: [agentic, knowledge-cluster]
 as_of: 2026-12-10
-sources: [knowledge-layer-architecture, llm-wikis-paperwiki-2026-07-06, ainews-not-much-happened-2026-07-02, agent-memory-systems-layer-2026-06, karpathy-llm-wiki-gist, rvaniaaaa-second-brain-compiler-2026-08-20, eugenalpeza-fde-boom-product-gap-2026-09-29, anthropic-components-of-agent-memory-2026-11, conduct-company-site-2026-12]
+sources: [knowledge-layer-architecture, llm-wikis-paperwiki-2026-07-06, ainews-not-much-happened-2026-07-02, agent-memory-systems-layer-2026-06, karpathy-llm-wiki-gist, rvaniaaaa-second-brain-compiler-2026-08-20, eugenalpeza-fde-boom-product-gap-2026-09-29, anthropic-components-of-agent-memory-2026-11, conduct-company-site-2026-12, 2026-10-27-ontosmith-jev-came-first]
 ---
 
 # Knowledge layer
@@ -28,6 +28,10 @@ LLM wiki (Karpathy's name for the pattern), second brain (personal scope), Paper
 - Maintained memory is distinct from retrieval-only memory. Engram/Context Hub-style systems point toward extracting candidate memories, reconciling them against existing knowledge, and committing cleaned facts before query time rather than retrieving every plausible old fragment.
 - The common design direction is inspectable, editable, permission-aware knowledge that agents can share across sessions instead of hidden vector recall or one giant transcript.
 
+## Judged knowledge graphs
+
+[OntoSmith](https://github.com/Dongbumlee/ontosmith) (MIT, version 0.1.0, 2026-10-27) builds a knowledge graph from documents under an [ontology](ontology-agent-guardrails.md) a person has approved (domain packs ship for general text, legal contracts and biomedical papers, and it can draft a new one for review). A cheap model such as Claude Haiku 5.5 proposes facts, the [Jev](../models/jev.md) decision model judges each one before it is written, and a frontier model can optionally take the hard calls. The author argues that reading is cheap and verification is where the money goes. He reports 3.8 cents per document over 500 documents (about 7 cents projected for judging alone in the default setup) and 91.1% of facts correct after his own re-audit. The graph raised recall on long contracts (0.631 to 0.712 on 116 questions) and added nothing on short abstracts. All figures are the author's.
+
 ## Why it matters
 
 The core claim is not just retrieval quality. A maintained knowledge layer changes the agent's starting point from "guess from whatever I can find right now" to "act from a curated, versioned memory of this domain." That makes agent behavior more cumulative, more inspectable, and easier to improve over time.
@@ -50,6 +54,7 @@ A practitioner elaboration (@rvaniaaaa, August 2026) builds the same pattern spe
 ## Recent changes
 
 - [2026-11-07] Added Anthropic's dreamed-wiki results: a wiki built over 2→128 dreaming sessions (13%→48%), wiki plus search beating search alone, no gain on single-document tasks, and instruction rewriting lifting a brief from 72% to 100%.
+- [2026-10-27] Added OntoSmith, a knowledge graph whose facts a decision model judges.
 - [2026-09-29] Added Edra's ContextOps as a named discipline for the operating-rules layer: evidence-backed proposals, owner approval, versioned and tested instructions, executable coverage.
 - [2026-09-09] Terminology reorganization: added the `## Also called` alias line, corrected the Current-status stamp to match the page date, and rewrote the Related lines to agree with the new [Knowledge architectures](knowledge-architectures.md) hub.
 - [2026-08-20] Restructured the LLM Wiki section to lead with Karpathy's own original gist (the pattern's primary source, previously uncited here) rather than only the secondary PaperWiki example, and added a practitioner elaboration (@rvaniaaaa) built around Claude Desktop — with an explicit caveat that the elaboration misattributes two quotes to Karpathy.
@@ -71,3 +76,4 @@ A practitioner elaboration (@rvaniaaaa, August 2026) builds the same pattern spe
 - [The Second Brain Is Not a Storage System. It's a Compiler.](../sources/tweets/rvaniaaaa-second-brain-compiler-2026-08-20.md)
 - [Eugen Alpeza on X — The FDE boom is a product gap](../sources/tweets/eugenalpeza-fde-boom-product-gap-2026-09-29.md)
 - [Anthropic — The components of agent memory](../sources/articles/anthropic-components-of-agent-memory-2026-11.md)
+- [Jev Came First: ontology, knowledge graphs, and the decision model that judges them](../sources/articles/2026-10-27-ontosmith-jev-came-first.md)

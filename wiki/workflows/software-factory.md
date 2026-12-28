@@ -5,7 +5,7 @@ domains: [agents, coding]
 subcategory: agentic-orchestration-patterns
 tags: [agentic]
 as_of: 2026-12-27
-sources: [gas-city-software-factory-2026-05, aiewf-loops-debate-2026-07-03, software-factories-fde-2026-07, aiewf-2026-five-trends-latentspace, latent-space-pr-not-welcome-2026-09-01, ubereng-software-factory-2026-08-28, composio-anti-slop-software-factory-2026-10-12, rauchg-gdp-ts-2026-10, thorstenball-how-i-work-with-agents-2026-10-25, claude-ai-native-sdlc-playbook-2026-08-21, zachlloyd-software-factory-adoption-2026-11-16, lauren-tan-all-code-is-slop-transcript-2026-11-14, gumloop-software-factory-2026-12-27, snyk-software-factory-2026-12-16, 2026-12-17-ai-native-sdlc-how-to-start, 2026-12-09-compound-engineering-plugin, 2026-12-09-email-the-nsa-asked-ai-labs-to-please-stop, 2026-12-11-warp-open-factory-spec, 2026-12-09-kalfactory-home, 2026-12-27-warp-factories, 2026-11-27-0xblacklight-2126369126629433769]
+sources: [gas-city-software-factory-2026-05, aiewf-loops-debate-2026-07-03, software-factories-fde-2026-07, aiewf-2026-five-trends-latentspace, latent-space-pr-not-welcome-2026-09-01, ubereng-software-factory-2026-08-28, composio-anti-slop-software-factory-2026-10-12, rauchg-gdp-ts-2026-10, thorstenball-how-i-work-with-agents-2026-10-25, claude-ai-native-sdlc-playbook-2026-08-21, zachlloyd-software-factory-adoption-2026-11-16, lauren-tan-all-code-is-slop-transcript-2026-11-14, gumloop-software-factory-2026-12-27, snyk-software-factory-2026-12-16, 2026-12-17-ai-native-sdlc-how-to-start, 2026-12-09-compound-engineering-plugin, 2026-12-09-email-the-nsa-asked-ai-labs-to-please-stop, 2026-12-11-warp-open-factory-spec, 2026-12-09-kalfactory-home, 2026-12-27-warp-factories, 2026-11-27-0xblacklight-2126369126629433769, 2026-09-26-himarkyi-2103688241904046369]
 ---
 
 # Software factory
@@ -53,6 +53,8 @@ Anthropic's AI-native SDLC playbook (also called the agentic SDLC, AI SDLC or ag
 
 A factory's quality lives in the repository's own machinery: co-located code, end-to-end types, lint rules and fast CI, so that any agent finds it hard to write bad code. Those patterns, including compile-time guards, are on [Agent-ready repository and CI](agent-ready-repository.md).
 
+A verification skill, with which the agent runs the app and proves its work, is the other prerequisite; see the pstack method on the same page.
+
 ### Lifecycle legibility
 
 - **Make the whole lifecycle legible to the agent.** Thorsten Ball (Amp) argues that tool calls are what stopped hallucination, because they let agents touch reality, and that whatever an agent cannot see it makes up. So let it run what it builds end to end, read production logs, deploy, watch the rollout, cut the release, flip the feature flag, triage the bug report, and email the customer: anything an engineer can see, the agent should see too. Amp's team backs this with custom plugins for bug reports, emailing users, an "is our system healthy?" check, and granting feature flags. It hands agents the deploy and release actions that the control-layer prerequisite above, and fleet policies such as Shopify's deny-list for `push` and `deploy` ([AI enablement — software development](../training/ai-enablement-software-development.md)), keep gated.
@@ -90,7 +92,7 @@ Named company results (Shopify, Uber, Gumloop, Snyk) and the forward-deployed ex
 - [2026-10-19] Added the "make unsafe agent code fail to compile" prerequisite, with gdp-ts as the example.
 - [2026-10-19] Page created, split out of [Agentic orchestration patterns](agentic-orchestration-patterns.md): the dark/light factory, control-layer, software-factory-loop, and PRs-closed-by-default patterns, plus the AI Engineer World's Fair FDE examples.
 - [2026-10-12] Added "Repository as the factory": Composio's seven-step ordering (co-location, end-to-end types, duplication, 38 lint rules instead of skills, global E2E tests, review bots last, fast CI) before a shared cloud agent (Zen, 1,300+ merged PRs since February), plus the "slop compounds" failure mode.
-- [2026-09-01] Added the "PRs closed by default" software-factory pattern with three named production examples (Vercel AI SDK, Astro/Flue, tldraw) and their concrete PR/issue-closure numbers.
+- [2026-09-26] Pointed to verification skills (pstack).
 
 ## Related
 
@@ -124,3 +126,4 @@ Named company results (Shopify, Uber, Gumloop, Snyk) and the forward-deployed ex
 - [KalFactory home page](../sources/articles/2026-12-09-kalfactory-home.md)
 - [Warp Factories product page](../sources/articles/2026-12-27-warp-factories.md)
 - [Kyle Mistele on X — a software factory that secures itself](../sources/tweets/2026-11-27-0xblacklight-2126369126629433769.md)
+- [The Complete Guide to pstack, parts 1 and 2 (poteto, shared by @himarkyi)](../sources/tweets/2026-09-26-himarkyi-2103688241904046369.md)

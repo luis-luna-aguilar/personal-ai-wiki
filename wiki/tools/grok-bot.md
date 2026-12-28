@@ -4,15 +4,15 @@ type: tool
 domains: [agents]
 subcategory: agent-orchestration
 tags: [xai, agentic]
-as_of: 2026-12-22
-sources: [ainews-spacexai-grok-46-and-grok-bot-2026-08-13, latent-space-grok-bot-openclaw-2026-09-05, every-grok-47-mini-vibe-check-2026-09-24, 2026-11-11-grok-bot-1-0, 2026-10-27-mattyp-2115111897397628974, 2026-10-29-thecode-p-google-s-new-frontier-model-hunts-bugs-across-codebases, 2026-11-16-x-grok-bot-accounting, 2026-08-11-x-introducing-grok-bot, 2026-10-26-superhuman-k3-1-pro-is-here-plus-dessa-an-eerily-realistic-voice-model, 2026-12-22-grok-home, 2026-12-08-superhuman-p-spacexsi-debuts-grok-university-with-21-total-resources, 2026-11-02-grok-data-bot, 2026-11-01-elon-musk-grok-bot-cost, 2026-12-11-grok-bot-point-at-screen]
+as_of: 2026-12-27
+sources: [ainews-spacexai-grok-46-and-grok-bot-2026-08-13, latent-space-grok-bot-openclaw-2026-09-05, every-grok-47-mini-vibe-check-2026-09-24, 2026-11-11-grok-bot-1-0, 2026-10-27-mattyp-2115111897397628974, 2026-10-29-thecode-p-google-s-new-frontier-model-hunts-bugs-across-codebases, 2026-11-16-x-grok-bot-accounting, 2026-08-11-x-introducing-grok-bot, 2026-10-26-superhuman-k3-1-pro-is-here-plus-dessa-an-eerily-realistic-voice-model, 2026-12-22-grok-home, 2026-12-08-superhuman-p-spacexsi-debuts-grok-university-with-21-total-resources, 2026-11-02-grok-data-bot, 2026-11-01-elon-musk-grok-bot-cost, 2026-12-11-grok-bot-point-at-screen, 2026-12-27-grok-bot-docs-routines, 2026-12-27-grok-bot-docs-security]
 ---
 
 # Grok Bot
 
 xAI's (SpaceXAI) entry into the AI-teammate/multiplayer-agent category, launched 2026-08-11 and now running on [Grok 4.7](../models/grok-4-7.md). Described as "AI teammates with their own cloud computers": agents that can log into tools, watch Slack and GitHub Actions, run scheduled routines, and spawn other bots. Positioned against Anthropic's Claude Tag; AINews read the strength of early reviews as validation that the AI-teammate space is the next major agent-product battleground.
 
-## Current status (as of 2026-12-22)
+## Current status (as of 2026-12-27)
 
 - **Core capabilities:** persistent cloud compute per bot, tool and service login, monitoring of Slack and GitHub Actions, scheduled routines and bot-spawning.
 - **Model:** [Grok 4.7](../models/grok-4-7.md) since its 2026-09-21 release (it launched on [Grok 4.6](../history/models/grok-4-6.md)); Every's heaviest Grok user reports one-line requests now work where repeated corrections were needed.
@@ -23,6 +23,8 @@ xAI's (SpaceXAI) entry into the AI-teammate/multiplayer-agent category, launched
 - **Grok University** (beta, 2026-12): free courses and guides on Grok Bot and Grok Build
 - **Cost:** Elon Musk wrote that serving Grok Bot was unsustainably high relative to revenue, without figures *(as of 2026-11-01)*
 - **Internal use:** SpaceXAI's data science team estimates its Data Bot handled about 70 hours of work in one week *(as of 2026-11-02)*
+- **Routine test runs are live:** a test run does real work, including changing files and calling connected tools, so use safe inputs and keep write actions behind approval (official docs)
+- **Compliance:** a SOC 2 Type 1 report and in the scope of ISO/IEC 27001 and 42001; the audit log is on Enterprise plans (official docs, read 2026-12-27)
 
 ## Hands-on review (as of 2026-09-05)
 
@@ -41,6 +43,7 @@ A new named entrant to the AI-teammate/multiplayer-agent category the wiki alrea
 
 ## Recent changes
 
+- [2026-12-27] Added from the official docs: test runs are live, SOC 2 Type 1.
 - [2026-12-22] Added Grok University.
 - [2026-12-11] Bot can be pointed at anything on screen.
 - [2026-11-16] Added SpaceXAI's own five-bot accounting team and pricing.
@@ -67,3 +70,5 @@ A new named entrant to the AI-teammate/multiplayer-agent category the wiki alrea
 - [Giving every team a data scientist with Grok Bot](../sources/articles/2026-11-02-grok-data-bot.md)
 - [Elon Musk on Grok Bot serving cost](../sources/articles/2026-11-01-elon-musk-grok-bot-cost.md)
 - [Grok Bot: point it at anything on your screen](../sources/tweets/2026-12-11-grok-bot-point-at-screen.md)
+- [Grok Bot docs: skills, routines and automations](../sources/articles/2026-12-27-grok-bot-docs-routines.md)
+- [Grok Bot docs: security](../sources/articles/2026-12-27-grok-bot-docs-security.md)

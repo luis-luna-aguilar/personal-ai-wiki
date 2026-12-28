@@ -15,3 +15,11 @@
 
 - [2026-08-13] Added Google's ResidencyRL — RL training over simulated telehealth encounters lifted diagnostic accuracy under adversarial conditions from 81% to 88% (secondary source; no primary writeup).
 - [2026-10-19] Added OpenMed, the first open-source, on-device entry: clinical NER and de-identification across Python, Apple, Android, browser, and REST runtimes.
+
+## Archived from current page on 2026-12-27
+
+- [2026-10-19] Added MedDecider-27B, the first medical-specialized model on the dashboard: calibrated per-option probabilities for clinical decisions, strongest on robustness and planted-instruction resistance.
+
+## Archived from current page on 2026-12-27
+
+- [2026-03-25] Added AssemblyAI Medical Mode.

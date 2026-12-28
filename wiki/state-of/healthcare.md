@@ -4,7 +4,7 @@ type: state-of
 domains: [healthcare]
 tags: []
 as_of: 2026-12-16
-sources: [legacy-ai-tools-roadmap-xlsx, dragon-copilot-launch, hippocratic-ai-homepage, tempus-homepage, zocdoc-zo, open-evidence-homepage, konko-kora-homepage, elevenlabs-scribe, 2026-06-16-metalearn-mystery-fatigue-ai, midjourney-medical-scanner-2026-06, ai-healthcare-triage-doctronic-2026-05, mistral-document-ai, bfl-flux-3-2026-07-24, ainews-spacexai-grok-46-and-grok-bot-2026-08-13, lion-ai-meddecider-27b, maziyarpanahi-openmed, artificial-analysis-healthbench-2026-11, ainews-healthbench-leaderboards-2026-10-21, nolla-visual-medicine-benchmark, openai-chatgpt-for-healthcare-2026-11-16, openai-computer-use-healthcare-2026-11-16, medgemma-2-launch, ainews-mai-transcribe-medgemma-2026-12-04, 2026-10-22-building-medical-superintelligence-microsoft-ai, 2026-10-22-mustafasuleyman-2113332931423039945, 2026-11-02-hippocratic-polaris-6-ultra, 2026-12-03-openevidence-enterprise, 2026-10-22-microsoft-mai-dxo-verge]
+sources: [legacy-ai-tools-roadmap-xlsx, dragon-copilot-launch, hippocratic-ai-homepage, tempus-homepage, zocdoc-zo, open-evidence-homepage, konko-kora-homepage, elevenlabs-scribe, 2026-06-16-metalearn-mystery-fatigue-ai, midjourney-medical-scanner-2026-06, ai-healthcare-triage-doctronic-2026-05, mistral-document-ai, bfl-flux-3-2026-07-24, ainews-spacexai-grok-46-and-grok-bot-2026-08-13, lion-ai-meddecider-27b, maziyarpanahi-openmed, artificial-analysis-healthbench-2026-11, ainews-healthbench-leaderboards-2026-10-21, nolla-visual-medicine-benchmark, openai-chatgpt-for-healthcare-2026-11-16, openai-computer-use-healthcare-2026-11-16, medgemma-2-launch, ainews-mai-transcribe-medgemma-2026-12-04, 2026-10-22-building-medical-superintelligence-microsoft-ai, 2026-10-22-mustafasuleyman-2113332931423039945, 2026-11-02-hippocratic-polaris-6-ultra, 2026-12-03-openevidence-enterprise, 2026-10-22-microsoft-mai-dxo-verge, 2026-12-27-futureclinic-home, 2026-10-26-usamasyed-2114735275242832202, 2026-03-25-assemblyai-medical-mode, 2026-12-27-assemblyai-pricing]
 ---
 
 # State of Healthcare
@@ -24,6 +24,7 @@ Current state of AI in healthcare — clinical documentation, medical knowledge 
 - [AI-assisted healthcare triage](../use-cases/ai-assisted-healthcare-triage.md) — prescription-renewal and patient-side self-triage workflows where AI does first-pass recommendation or question generation while clinicians retain final judgment *(as of 2026-05-31)*
 - **Google ResidencyRL** — RL-trained Gemini 3.5 Flash over 49,870 simulated telehealth encounters; diagnostic accuracy under adversarial conditions rose from 81% to 88%, missed red flags down 31%; known only via a secondary summary thread, no primary Google writeup yet *(as of 2026-08-13)*
 - **Microsoft MAI-DxO** — Microsoft's own diagnostic system, published in Science: about 83% on complex NEJM cases against 36% for generalists with references (22% without), and 80% against 47% on emergency cases, at lower estimated test cost; Microsoft's own benchmark, past cases only, not a product *(as of 2026-10-22)*
+- **FutureClinic**: US telehealth by text, also reachable from your own AI assistant; the AI only collects the history and a licensed doctor makes every medical decision. Doctors set prices, typically $25-100 a consultation; 39 states and DC; Y Combinator backed *(as of 2026-12-27)*
 
 ### Clinical agent benchmarks
 
@@ -59,6 +60,7 @@ AI products specialized for extracting, structuring, querying, or reasoning over
 ### Speech to text
 
 - [ElevenLabs Scribe](../tools/elevenlabs-scribe.md) — enterprise-oriented transcription stack with relevance for medical and operational documentation workflows *(as of 2026-04-22)*
+- **AssemblyAI Medical Mode**: transcription add-on that better catches drug names, procedures and clinical terms, in English, Spanish, German and French; $0.15 per audio hour on top of the base price *(as of 2026-03-25)*
 
 ### Patient-side AI
 
@@ -75,9 +77,9 @@ AI products specialized for extracting, structuring, querying, or reasoning over
 - [2026-11-24] Added HealthBench, the first medical-knowledge benchmark on the dashboard: Sonnet 5.5 leads the general set and Fable 5.2 the clinician set on Artificial Analysis' length-adjusted scores, and the length adjustment alone moves Opus 5.5 from first to mid-table.
 - [2026-11-16] Added [ChatGPT for Healthcare](../tools/chatgpt-for-healthcare.md): OpenAI brings computer-use agents, cited clinical search and 20+ plugins to healthcare teams; its API healthcare configuration of GPT-6.2 Astra reports 74.4% on HealthBench Professional with search.
 - [2026-11-02] Hippocratic AI releases Polaris 6 Ultra for its patient-facing voice agents.
+- [2026-10-26] Added FutureClinic.
 - [2026-10-22] Added MAI-DxO's results on complex NEJM cases.
 - [2026-10-22] Added MAI-DxO's emergency-department results.
-- [2026-10-19] Added MedDecider-27B, the first medical-specialized model on the dashboard: calibrated per-option probabilities for clinical decisions, strongest on robustness and planted-instruction resistance.
 
 ## Sources
 
@@ -104,3 +106,7 @@ AI products specialized for extracting, structuring, querying, or reasoning over
 - [Hippocratic AI — Polaris 6 Ultra](../sources/articles/2026-11-02-hippocratic-polaris-6-ultra.md)
 - [OpenEvidence Enterprise announcement](../sources/articles/2026-12-03-openevidence-enterprise.md)
 - [The Verge — Microsoft on medical superintelligence](../sources/articles/2026-10-22-microsoft-mai-dxo-verge.md)
+- [FutureClinic](../sources/articles/2026-12-27-futureclinic-home.md)
+- [FutureClinic launch (@usamasyed)](../sources/tweets/2026-10-26-usamasyed-2114735275242832202.md)
+- [Introducing Medical Mode (AssemblyAI)](../sources/articles/2026-03-25-assemblyai-medical-mode.md)
+- [AssemblyAI pricing](../sources/articles/2026-12-27-assemblyai-pricing.md)

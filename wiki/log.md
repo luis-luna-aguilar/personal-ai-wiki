@@ -1087,3 +1087,18 @@ grep "^- \[" wiki/log.md | tail -20
 - [2026-12-27] **ingest** | A/B testing a live support agent | 1 page updated, 0 created
 - [2026-12-27] **lint** | refactor tools/devin | deployment, cloud VMs, terminal hand-off, /cloud-setup and GPU sessions moved to new tools/devin-cloud
 - [2026-12-27] **lint** | fact check of the saved-links ingest | corrected wording, attributions and missing caveats against raw sources
+- [2026-12-27] **ingest** | Stagehand v4 and Jev in act() | 2 pages updated, 0 created
+- [2026-12-27] **ingest** | Zeabur breach and shutdown | 1 page updated, 0 created
+- [2026-12-27] **ingest** | FurtherAI AI-native engineering org | 2 pages updated, 0 created
+- [2026-12-27] **ingest** | pstack and verification skills | 2 pages updated, 0 created
+- [2026-12-27] **ingest** | OntoSmith knowledge graphs | 3 pages updated, 0 created
+- [2026-12-27] **ingest** | Day AI company brain | 1 page updated, 0 created
+- [2026-12-27] **ingest** | Living Brain shared memory | 1 page updated, 0 created
+- [2026-12-27] **ingest** | Multiagent engineering problems | 2 pages updated, 0 created
+- [2026-12-27] **ingest** | Context.dev people search | 1 page updated, 1 created
+- [2026-12-27] **ingest** | FutureClinic | 1 page updated, 0 created
+- [2026-12-27] **ingest** | AssemblyAI Medical Mode | 2 pages updated, 0 created
+- [2026-12-27] **ingest** | Grok Bot test runs and SOC 2 | 1 page updated, 0 created
+- [2026-12-27] **ingest** | Karpathy on understanding model output | 1 page updated, 0 created
+- [2026-12-27] **ingest** | Hyperknow AI tutor | 1 page updated, 1 created
+- [2026-12-27] **ingest** | Second Brain OS resource | 1 page updated, 0 created

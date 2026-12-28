@@ -4,7 +4,7 @@ type: training
 domains: [cybersecurity, agents]
 tags: [agentic]
 as_of: 2026-12-18
-sources: [anthropic-zero-trust-for-ai-agents-guide, 2026-12-08-workload-authorization-grant, 2026-12-08-claudedevs-2130359349377986909, 2026-11-03-jackhcable-2117731409246978489, 2026-10-23-vercel-how-vercel-agent-accesses-production-safely, 2026-11-01-dl_weekly-2116983961586896903, ainews-koa-mistral-5-2026-12-18]
+sources: [anthropic-zero-trust-for-ai-agents-guide, 2026-12-08-workload-authorization-grant, 2026-12-08-claudedevs-2130359349377986909, 2026-11-03-jackhcable-2117731409246978489, 2026-10-23-vercel-how-vercel-agent-accesses-production-safely, 2026-11-01-dl_weekly-2116983961586896903, ainews-koa-mistral-5-2026-12-18, 2026-10-26-katelyn_lesse-2114542280535318557]
 ---
 
 # Zero Trust for AI agents
@@ -21,6 +21,16 @@ How security architects and platform engineers secure the agents their organizat
 - **Give each agent its own short-lived credential.** The Workload Authorization Grant (WAG, proposed 2026-12-08) is an OAuth-based draft for the IETF by Anthropic, Defakto, Okta, OpenAI and Ping Identity: each agent gets a traceable credential instead of a shared API key, so one can be identified or cut off. Public beta in Claude Tag, private beta in Claude Managed Agents; Defakto supports it and Okta is building support.
 - **Scope credentials to an approved plan.** Vercel Agent runs read-only investigation automatically; anything beyond that waits for approval of a written plan, and the approval grants only the scopes the plan names (2026-10-23).
 - **Let the identity provider authorize agent connectors.** OpenAI's beta Managed Authorization covers more than 20 enterprise plugins through Okta Cross App Access (2026-12-17).
+
+## Multiagent checklist
+
+Open problems to settle before many long-running agents work together (Katelyn Lesse, 2026-10-26):
+
+- **Infrastructure:** workloads that are isolated, stateful, often idle and then bursty; platforms built for stateless replicas fit them poorly.
+- **Identity:** tell an agent's action from the person whose credentials it uses; give short-lived workload identities.
+- **Consent and trust:** decide how a person approves work that runs for weeks, and how one agent may trust a request from another.
+- **Isolation:** strong sandboxes, so one compromised agent cannot spread instructions to others or into shared memory.
+- **Monitoring and halting:** OpenTelemetry traces that no agent can edit, and a kill switch that monitoring can trigger, which stops the whole system and cuts its credentials.
 
 ## Threats and their mitigations
 
@@ -109,6 +119,7 @@ A November 2026 guide by Jack Cable, written after a run of incidents, treats th
 - [2026-12-17] Added plan-scoped agent credentials (Vercel) and Okta-based connector authorization (OpenAI).
 - [2026-12-08] Added the Workload Authorization Grant: per-agent short-lived credentials instead of shared API keys.
 - [2026-11-03] Added developer-machine steps from a November 2026 security guide.
+- [2026-10-26] Added a multiagent checklist: bursty infrastructure, agent identity and consent, isolation, tamper-proof traces and kill switches.
 - [2026-05-27] Page created from Anthropic's Zero Trust for AI agents guide: threat table, three tiers (Foundation, Enterprise, Advanced), eight-phase workflow and defensive operations.
 
 ## Related
@@ -127,3 +138,4 @@ A November 2026 guide by Jack Cable, written after a run of incidents, treats th
 - [How Vercel Agent accesses production safely](../sources/articles/2026-10-23-vercel-how-vercel-agent-accesses-production-safely.md)
 - [Deep Learning Weekly on plan-scoped credentials](../sources/tweets/2026-11-01-dl_weekly-2116983961586896903.md)
 - [AINews — Koa Decisions, Mistral 5 previews](../sources/newsletters/ainews-koa-mistral-5-2026-12-18.md)
+- [The new set of problems for engineers to solve (Katelyn Lesse)](../sources/tweets/2026-10-26-katelyn_lesse-2114542280535318557.md)

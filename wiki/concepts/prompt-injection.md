@@ -4,7 +4,7 @@ type: concept
 domains: [cybersecurity, agents]
 tags: [agentic]
 as_of: 2026-10-31
-sources: [gray-swan-ai-security-2026-06, lennysan-simonw-interview, anthropic-zero-trust-for-ai-agents-guide, 2026-12-27-1password-for-agents, 2026-10-22-1password-2113276767582498943, 2026-10-31-github-heads-of-security, 2026-10-27-arxiv-2610-37657, 2026-10-30-_igorshilov-2116202831803723885]
+sources: [gray-swan-ai-security-2026-06, lennysan-simonw-interview, anthropic-zero-trust-for-ai-agents-guide, 2026-12-27-1password-for-agents, 2026-10-22-1password-2113276767582498943, 2026-10-31-github-heads-of-security, 2026-10-27-arxiv-2610-37657, 2026-10-30-_igorshilov-2116202831803723885, 2026-10-26-katelyn_lesse-2114542280535318557]
 ---
 
 # Prompt injection
@@ -19,6 +19,7 @@ Prompt injection is an attack where instructions from untrusted content override
 - Measured defenses help but do not close the gap: Microsoft's Spotlighting, which marks untrusted content so the model treats it as data rather than instructions, cut indirect-injection success from over 50% to under 2%, and Anthropic's constitutional classifiers (AI filters trained against a written set of rules) blocked 95% of jailbreak attempts in testing. Anthropic pairs them with input isolation, escalation triggers and limiting who can reach the agent; the full control set is on [Zero Trust for AI agents](../training/zero-trust-for-ai-agents.md).
 - **Keep credentials out of the agent's reach.** [1Password](https://1password.com/personal-ai-agent-integrations) for Agents (2026-10-22) verifies the agent, asks the user to approve each login and fills passwords and one-time codes without the model seeing them, so injected instructions cannot read them.
 - **A model-side defence with measured gains (2026-10-27 paper).** Heads of Security trains small gates on individual attention heads so the model can read untrusted content without obeying it. On GPT-OSS-20B, one black-box attack succeeded 10% of the time, against 85% for the finetuned SecAlign defence and 97% with none; the authors say every defence they tried is still breakable.
+- **It spreads in multiagent systems.** A compromised agent can pass injected instructions to the agents it works with, or write them into memory that later agents trust, so isolation between agents matters as much as filtering at the door (Katelyn Lesse, 2026-10-26).
 
 ## The lethal trifecta
 
@@ -37,6 +38,7 @@ Prompt injection turns useful agent behavior into an attack surface. The same ca
 ## Recent changes
 
 - [2026-10-27] Added Heads of Security, learned attention gates against prompt injection.
+- [2026-10-26] Added spread between agents and into shared memory.
 
 ## Sources
 
@@ -48,3 +50,4 @@ Prompt injection turns useful agent behavior into an attack surface. The same ca
 - [Heads of Security project page](../sources/articles/2026-10-31-github-heads-of-security.md)
 - [Heads of Security: learned attention gates for prompt injection (paper)](../sources/papers/2026-10-27-arxiv-2610-37657.md)
 - [Heads of Security thread](../sources/tweets/2026-10-30-_igorshilov-2116202831803723885.md)
+- [The new set of problems for engineers to solve (Katelyn Lesse)](../sources/tweets/2026-10-26-katelyn_lesse-2114542280535318557.md)

@@ -3,8 +3,8 @@ title: State of Computer Use
 type: state-of
 domains: [computer-use]
 tags: []
-as_of: 2026-12-18
-sources: [perplexity-computer-plaid, open-weight-momentum-early-april, claude-computer-use-late-march, perplexity-personal-computer, desktop-mobile-computer-use-february, pig-homepage, legacy-ai-tools-roadmap-xlsx, codex-for-work-2026-05-01, amazon-quick-work-context-assistant-2026-04-29, gemini-downloadable-files-2026-04-30, knowledge-work-os-agent-apps-2026-04-28, peekaboo-repo-2026-05-13, website-future-agent-readable-2026-07-02, vercel-agents-new-software-2026-07-03, codex-general-work-agents-2026-07, agent-ready-saas-mcp-2026-06, gemini-computer-use-aside-2026-06, cloudflare-agent-internet-monetization-2026-07, expand-fetch-launch-2026-10, weinstein-computer-use-180-degrees-2026-09-30, cua-spaces-connect-your-agent-docs, trycua-cua-repo-2026-11, ainews-cua-s1-forms-2026-09-19, perplexity-computer-local-mac-2026-10-20, vals-cua-bench-2026-10-13, openai-computer-use-healthcare-2026-11-16, 2026-12-14-meet-skydive, 2026-12-27-skydive-help-mac-windows, 2026-12-18-chatgpt-2134029835479499198, 2026-11-17-gemini-tasks, 2026-11-19-gemini-use-your-mac, 2026-12-09-gemini-agent-expansion, 2026-12-09-gemini-agent-and-minis-workspace, 2026-12-09-whats-new-gemini-agent-cloud, 2026-12-14-new-gemini-agent-consumer, 2026-11-17-sundarpichai-2122741728247738688, 2026-12-16-geminiapp-2133238511910396355, 2026-12-27-agent-desktop-readme, 2026-12-27-nvidia-noca-overview, 2026-12-07-ramp-browser-automation-code, 2026-10-23-build-2113661506634305834, 2026-12-10-michael_chomsky-2130920904154910951, 2026-10-31-huggingface-mage-vl-cowork, 2026-10-30-huggingpapers-2116207128411005054, 2026-10-28-farzatv-2115593097044426997, 2026-12-17-nvidia-labs-open-computer-agent-noca-secure-scalable-compute, undated-gamer-a-generalist-game-agent, latent-l-is-better-and-20-600-cheaper-but-has-mixed-reviews-2026-11-18, 2026-12-04-aside-2-0]
+as_of: 2026-12-27
+sources: [perplexity-computer-plaid, open-weight-momentum-early-april, claude-computer-use-late-march, perplexity-personal-computer, desktop-mobile-computer-use-february, pig-homepage, legacy-ai-tools-roadmap-xlsx, codex-for-work-2026-05-01, amazon-quick-work-context-assistant-2026-04-29, gemini-downloadable-files-2026-04-30, knowledge-work-os-agent-apps-2026-04-28, peekaboo-repo-2026-05-13, website-future-agent-readable-2026-07-02, vercel-agents-new-software-2026-07-03, codex-general-work-agents-2026-07, agent-ready-saas-mcp-2026-06, gemini-computer-use-aside-2026-06, cloudflare-agent-internet-monetization-2026-07, expand-fetch-launch-2026-10, weinstein-computer-use-180-degrees-2026-09-30, cua-spaces-connect-your-agent-docs, trycua-cua-repo-2026-11, ainews-cua-s1-forms-2026-09-19, perplexity-computer-local-mac-2026-10-20, vals-cua-bench-2026-10-13, openai-computer-use-healthcare-2026-11-16, 2026-12-14-meet-skydive, 2026-12-27-skydive-help-mac-windows, 2026-12-18-chatgpt-2134029835479499198, 2026-11-17-gemini-tasks, 2026-11-19-gemini-use-your-mac, 2026-12-09-gemini-agent-expansion, 2026-12-09-gemini-agent-and-minis-workspace, 2026-12-09-whats-new-gemini-agent-cloud, 2026-12-14-new-gemini-agent-consumer, 2026-11-17-sundarpichai-2122741728247738688, 2026-12-16-geminiapp-2133238511910396355, 2026-12-27-agent-desktop-readme, 2026-12-27-nvidia-noca-overview, 2026-12-07-ramp-browser-automation-code, 2026-10-23-build-2113661506634305834, 2026-12-10-michael_chomsky-2130920904154910951, 2026-10-31-huggingface-mage-vl-cowork, 2026-10-30-huggingpapers-2116207128411005054, 2026-10-28-farzatv-2115593097044426997, 2026-12-17-nvidia-labs-open-computer-agent-noca-secure-scalable-compute, undated-gamer-a-generalist-game-agent, latent-l-is-better-and-20-600-cheaper-but-has-mixed-reviews-2026-11-18, 2026-12-04-aside-2-0, 2026-12-27-context-dev-llms]
 ---
 
 # State of Computer Use
@@ -59,6 +59,7 @@ Web surfaces optimized for agents rather than only for humans.
 The reader side of the agent-readable web: APIs that fetch and clean arbitrary pages for agents.
 
 - [Expand Fetch](../tools/expand-fetch.md) — renders the page like a browser, keeps tables and icons as Markdown, extracts hidden JSON, and snapshots every fetch for citation *(as of 2026-10-14)*
+- [Context.dev](../tools/context-dev.md): scrape, crawl, search and monitor API with people and company search *(as of 2026-12-27)*
 
 ## Recent changes
 
@@ -70,8 +71,8 @@ The reader side of the agent-readable web: APIs that fetch and clean arbitrary p
 - [2026-11-24] Added [Cua](../tools/cua.md): Cua Spaces lets coding agents create and drive their own macOS/Linux desktops over MCP, and its open CUA-S1-FORMS model scores form-filling decisions for computer use.
 - [2026-11-16] OpenAI ships computer-use agents for healthcare: EHR and payer-portal work in ChatGPT for Healthcare, Codex and the API; CVS Health clears backlogs and runs tens of thousands of consults a day through them.
 - [2026-10-30] Added Mage-VL-Cowork and Heyclicky.
+- [2026-10-23] Added [Context.dev](../tools/context-dev.md).
 - [2026-10-20] Perplexity Computer can run fully local on Apple-silicon Macs: model, harness and execution on-device across local files and Mac apps, no credits used, open to Pro, Max and Enterprise.
-- [2026-10-14] Added `Agent web data extraction` with [Expand Fetch](../tools/expand-fetch.md), the reader-side counterpart to sites serving agent-native Markdown.
 
 ## Sources
 
@@ -116,3 +117,4 @@ The reader side of the agent-readable web: APIs that fetch and clean arbitrary p
 - [Gamer: A Generalist Game Agent](../sources/articles/undated-gamer-a-generalist-game-agent.md)
 - [(AINews) GPT-6.2 Astra, the #2 Frontier Model is better and 20%-600% cheaper, but has mixed reviews; 6.2 Sol likely main workhorse](../sources/newsletters/latent-l-is-better-and-20-600-cheaper-but-has-mixed-reviews-2026-11-18.md)
 - [Aside 2.0: Redefining the personal browser for agents](../sources/articles/2026-12-04-aside-2-0.md)
+- [Context.dev llms.txt](../sources/articles/2026-12-27-context-dev-llms.md)

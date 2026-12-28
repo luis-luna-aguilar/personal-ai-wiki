@@ -21,3 +21,7 @@ Organizational-design signal bullets from the March 2026 OpenClaw reporting, rem
 ## Archived from current page on 2026-12-27
 
 - [2026-05-05] Workflow-container switching costs emerging: Every argues that left-sidebar desktop apps with agentic terminals (Codex, Claude, Cursor) are converging on a common interface shape; sticky workflow state across sessions creates platform-lock dynamics as organizations commit to one knowledge-work container
+
+## Archived from current page on 2026-12-27
+
+- [2026-05-13] Added frontier-lab deployment-services framing and AI-native operating-model signal: the bottleneck is increasingly workflow design, context, permissions, evals, handoffs, and human attention allocation.

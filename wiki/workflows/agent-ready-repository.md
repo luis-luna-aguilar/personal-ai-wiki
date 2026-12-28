@@ -5,7 +5,7 @@ domains: [agents, coding]
 subcategory: agentic-orchestration-patterns
 tags: [agentic]
 as_of: 2026-12-01
-sources: [composio-anti-slop-software-factory-2026-10-12, rauchg-gdp-ts-2026-10, thorstenball-how-i-work-with-agents-2026-10-25, lauren-tan-all-code-is-slop-transcript-2026-11-14, 2026-10-28-vercel-ci-beta, 2026-12-01-charliermarsh-2127815087645671513, 2026-12-01-ty-1-0, 2026-10-23-googlecloudtech-2113443701938884710, 2026-05-19-basis-monorepo-for-agents, 2026-11-08-uber-agentic-code-cleanup, 2026-10-30-owengretzinger-2116291924219060319, 2026-10-02-exhale-ruby-readme]
+sources: [composio-anti-slop-software-factory-2026-10-12, rauchg-gdp-ts-2026-10, thorstenball-how-i-work-with-agents-2026-10-25, lauren-tan-all-code-is-slop-transcript-2026-11-14, 2026-10-28-vercel-ci-beta, 2026-12-01-charliermarsh-2127815087645671513, 2026-12-01-ty-1-0, 2026-10-23-googlecloudtech-2113443701938884710, 2026-05-19-basis-monorepo-for-agents, 2026-11-08-uber-agentic-code-cleanup, 2026-10-30-owengretzinger-2116291924219060319, 2026-10-02-exhale-ruby-readme, 2026-09-26-himarkyi-2103688241904046369, 2026-12-27-pstack-readme]
 ---
 
 # Agent-ready repository and CI
@@ -30,6 +30,11 @@ What the codebase and build system need so that agents can work in them well: en
 - **Enforced rules over longer instructions.** Lauren Tan, shipping about 3,000 agent PRs a month, bans error-prone constructs with lint rules and types, cleans up outdated patterns, and merges most product code without deep human review (she says her team's revert rate holds at about 0.5%). *Source: talk (2026-11-14)*
 - **Gate duplication and complexity.** Agents tend to copy what they find. [exhale](https://github.com/tools4imps/exhale-ruby) (Ruby, version 0.1) fails a pull request that leaves duplicated Ruby or ERB code, unless the duplicate is declared with a reason, or that makes a method harder to follow. *Source: exhale README (2026-10-02)*
 
+## A verification skill
+
+- **Let the agent prove its own work.** Lauren Tan (poteto) calls a high-quality verification skill the most important one a team can have and says to maintain it like critical infrastructure: the agent runs the app, drives it, debugs it and shows evidence. Give it a small command-line tool for those actions instead of prose, plus a searchable map of the app's features, and refresh both daily (2026-09-26).
+- **[pstack](https://github.com/cursor/plugins/tree/main/pstack)** is her open set of skills and playbooks, with `/create-verification-skill` and `/maintain-verification-skill`, and playbooks for bug fixes, performance, reviews and unattended overnight runs. It installs in Cursor and in Claude Code. She reports shipping 2,000 PRs a month with it (self-reported; a later talk says about 3,000).
+
 ## Instruction files
 
 - **Three files by concern.** Google Cloud suggests `AGENTS.md` for project context (setup, tests, what a new teammate would need), `DESIGN.md` for the design system, and `SKILL.md` files for step-by-step procedures that load only when used. It cites a July 2026 Agentic AI Foundation benchmark in which `AGENTS.md` cut diff size 26%, run time 27% and tokens 25% on loosely defined tasks, mostly by preventing worst-case loops.
@@ -49,6 +54,7 @@ What the codebase and build system need so that agents can work in them well: en
 
 - [2026-12-01] Page created, split out of [Software factory](software-factory.md) with its repository and compile-time-check material; added CI speed, instruction files and monorepo results.
 - [2026-10-02] Added exhale, a duplication and complexity gate for Ruby.
+- [2026-09-26] Added verification skills and pstack.
 
 ## Related
 
@@ -70,3 +76,5 @@ What the codebase and build system need so that agents can work in them well: en
 - [Thorsten Ball (@thorstenball) — How I work with Agents](../sources/tweets/thorstenball-how-i-work-with-agents-2026-10-25.md)
 - [Lauren Tan — All code is slop (talk transcript)](../sources/articles/lauren-tan-all-code-is-slop-transcript-2026-11-14.md)
 - [tools4imps/exhale-ruby (GitHub)](../sources/repos/2026-10-02-exhale-ruby-readme.md)
+- [The Complete Guide to pstack, parts 1 and 2 (poteto, shared by @himarkyi)](../sources/tweets/2026-09-26-himarkyi-2103688241904046369.md)
+- [pstack README](../sources/repos/2026-12-27-pstack-readme.md)

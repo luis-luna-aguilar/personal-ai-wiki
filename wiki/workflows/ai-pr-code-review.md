@@ -5,7 +5,7 @@ domains: [coding, agents]
 subcategory: agentic-orchestration-patterns
 tags: [agentic]
 as_of: 2026-12-23
-sources: [ai-code-review-eval-integrity-2026-06, agent-review-artifacts-2026-05-13, dashbench-code-review-understanding-2026-07, crabbox-remote-execution-2026-07, cognition-async-agents-testing-2026-05, lavaee-verification-pyramid-2026-10, agents-evals-deep-research, thorstenball-how-i-work-with-agents-2026-10-25, claude-ship-launch-2026-11-23, claudedev-claude-code-team-verification-2026-11-25, belay-coding-agent-models-2026-12-27, aws-emulator-built-by-agents-2026-11-11, 2026-10-12-poteto-2109436202554372476, 2026-12-17-googlecloudtech-2133604470655180843, 2026-10-24-no-mistakes-push-gate, 2026-11-18-coderabbit-verify, 2026-07-02-understanding-is-the-new-bottleneck, 2026-10-31-do-coding-agents-catch-their-own-bugs, 2026-11-04-shaswat_patel-2118043824270238022, 2026-12-01-dboskovic-2127800138802266148, 2026-12-02-obvious-home, claude-code-team-code-review-2026-10-15, openaidevs-2135824420178682339-2026-12-23, 2026-12-27-openai-agents-api-code-review-agent, 2026-12-09-github-next-projections-readme]
+sources: [ai-code-review-eval-integrity-2026-06, agent-review-artifacts-2026-05-13, dashbench-code-review-understanding-2026-07, crabbox-remote-execution-2026-07, cognition-async-agents-testing-2026-05, lavaee-verification-pyramid-2026-10, agents-evals-deep-research, thorstenball-how-i-work-with-agents-2026-10-25, claude-ship-launch-2026-11-23, claudedev-claude-code-team-verification-2026-11-25, belay-coding-agent-models-2026-12-27, aws-emulator-built-by-agents-2026-11-11, 2026-10-12-poteto-2109436202554372476, 2026-12-17-googlecloudtech-2133604470655180843, 2026-10-24-no-mistakes-push-gate, 2026-11-18-coderabbit-verify, 2026-07-02-understanding-is-the-new-bottleneck, 2026-10-31-do-coding-agents-catch-their-own-bugs, 2026-11-04-shaswat_patel-2118043824270238022, 2026-12-01-dboskovic-2127800138802266148, 2026-12-02-obvious-home, claude-code-team-code-review-2026-10-15, openaidevs-2135824420178682339-2026-12-23, 2026-12-27-openai-agents-api-code-review-agent, 2026-12-09-github-next-projections-readme, 2026-10-02-karpathy-2105819303471976479]
 ---
 
 # AI PR and code review
@@ -70,6 +70,15 @@ A practical pattern is **explain-diff review**:
 - The reviewer does not approve until they can explain the change back in their own words.
 
 This is different from asking for a prettier PR summary. The goal is to preserve the human's ability to participate in the next loop.
+
+### Ways to make output understandable
+
+Andrej Karpathy expects more human work to move to oversight and understanding, and suggests asking the model for throwaway aids that were never worth making before, each step easier to take in than the last (2026-10-02):
+
+1. An explanation in ASD-STE100, the Simplified Technical English of aerospace maintenance manuals, or "80% of the way" to it.
+2. A diagram.
+3. An interactive web page.
+4. A custom explainer video with narration.
 
 ## Review artifacts
 
@@ -166,3 +175,4 @@ Artifacts should make review faster and more accurate. They should not become de
 - [OpenAI Developers on X — prebuilt agents](../sources/tweets/openaidevs-2135824420178682339-2026-12-23.md)
 - [OpenAI docs: prebuilt code review agent](../sources/articles/2026-12-27-openai-agents-api-code-review-agent.md)
 - [githubnext/projections — review code changes through views (GitHub)](../sources/repos/2026-12-09-github-next-projections-readme.md)
+- [Karpathy on understanding model outputs](../sources/tweets/2026-10-02-karpathy-2105819303471976479.md)

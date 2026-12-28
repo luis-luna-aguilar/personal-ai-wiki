@@ -3,8 +3,8 @@ title: State of Agent infrastructure
 type: state-of
 domains: [agents]
 tags: []
-as_of: 2026-11-09
-sources: [2026-11-09-aws-nitro-sandboxes]
+as_of: 2026-12-27
+sources: [2026-11-09-aws-nitro-sandboxes, 2026-12-27-context-dev-llms]
 ---
 
 # State of Agent infrastructure
@@ -20,6 +20,7 @@ What agents run on and operate through: sandboxes and compute, DevOps control pl
 APIs that fetch, clean, and extract web pages for agents, so agents read sites that don't serve agent-native formats. See [Agent-readable web](../concepts/agent-readable-web.md) for the publisher side.
 
 - [Expand Fetch](../tools/expand-fetch.md) — URL → Markdown via a trained page-reading model (Iris), plus hidden-JSON extraction, citable snapshots, Crawl and WebSync; vendor-run benchmark puts it ahead of Exa and Firecrawl *(as of 2026-10-14)*
+- [Context.dev](../tools/context-dev.md): scrape, crawl, search and monitor API with people and company search *(as of 2026-12-27)*
 
 ### Agentic DevOps
 
@@ -49,9 +50,11 @@ Managed compute providers whose core product is execution environments purpose-b
 
 - [2026-11-09] Added [AWS Nitro Sandboxes](../tools/aws-nitro-sandboxes.md).
 - [2026-10-28] Added Supabase (acquiring Turso).
+- [2026-10-23] Added [Context.dev](../tools/context-dev.md).
 - [2026-10-19] Devin added to Agentic DevOps: Devin Oncall (GA) investigates and mitigates production incidents, 100% end-to-end on SREGym-Lite; the Agent orchestration line now names Oncall Responders as Auto-Triage's successor.
 - [2026-10-14] Added `Agent web data extraction` subcategory with [Expand Fetch](../tools/expand-fetch.md): agent-oriented fetch API with trained Markdown (Iris) and hidden-JSON (X-Ray) models; vendor-run MDBench 74.1% vs Exa 55.3%, Firecrawl 27.2%.
 
 ## Sources
 
 - [Introducing AWS Nitro Sandboxes on Amazon EKS, ECS and EC2](../sources/articles/2026-11-09-aws-nitro-sandboxes.md)
+- [Context.dev llms.txt](../sources/articles/2026-12-27-context-dev-llms.md)
