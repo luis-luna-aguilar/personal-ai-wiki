@@ -20,7 +20,7 @@ Usage:
     python3 scripts/fetch_opinions.py --out digests/vibe-2026-12-27/people.md
     python3 scripts/fetch_opinions.py --dry-run       # people and highest cost only
 
-At most 300 posts are billed per run; --max-posts can only lower that.
+At most 1,000 posts are billed per run; --max-posts can only lower that.
 
 Exit code: 0 complete, 1 nothing collected, 3 partly collected (the file says what is missing).
 Standard library only.
@@ -48,7 +48,7 @@ SEARCH = "https://api.x.com/2/tweets/search/recent"
 USD_PER_POST = 0.005    # list price read 2026-12-25
 MAX_QUERY = 512         # X's limit for one search
 SUFFIX = " -is:retweet -is:reply"
-WEEKLY_CAP = 300        # posts billed; the most one vibe check may spend
+WEEKLY_CAP = 1000       # posts billed; the most one vibe check may spend
 FIELDS = "created_at,conversation_id"
 
 
@@ -178,7 +178,7 @@ def main() -> int:
     ap.add_argument("--list", default="", help="address or file of the list, instead of OPINION_PEOPLE")
     ap.add_argument("--out", type=Path)
     ap.add_argument("--since", default="", help="date or ISO time of the last run (never more than 7 days back)")
-    ap.add_argument("--max-posts", type=int, default=WEEKLY_CAP, help="spending cap, in posts (at most 300, $1.50)")
+    ap.add_argument("--max-posts", type=int, default=WEEKLY_CAP, help="spending cap, in posts (at most 1000, $5.00)")
     ap.add_argument("--dry-run", action="store_true")
     args = ap.parse_args()
     args.max_posts = min(args.max_posts, WEEKLY_CAP)
