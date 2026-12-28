@@ -21,7 +21,7 @@ Launch post for GPT-6.3 Astra.
 - [Codex](../../tools/codex.md)
 - [Agent safety and alignment research](../../trends/agent-safety-and-alignment-research.md)
 - [Harvey LAB (Legal Agent Benchmark)](../../benchmarks/harvey-lab.md)
-- [GPT-5.5](../../models/gpt-5-5.md)
+- [GPT-5.5](../../history/models/gpt-5-5.md)
 - [ChatGPT](../../tools/chatgpt.md)
 - [AI cyber capabilities](../../trends/ai-cyber-capabilities.md)
 

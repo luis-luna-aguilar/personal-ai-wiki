@@ -15,7 +15,7 @@ AINews coverage of Qwen3.7 Arena debut: Qwen3.7 Max Preview at #13 overall text 
 
 ## Influenced pages
 
-- [Qwen 3.7](../../models/qwen-3-7.md) — new page created
+- [Qwen 3.7](../../history/models/qwen-3-7.md) — new page created
 - [State of Open-weight and Local Models](../../state-of/open-models.md) — Qwen 3.7 added to coding/frontier subcategory
 
 ## Key claims extracted

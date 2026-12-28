@@ -2,7 +2,7 @@
 
 ## Archived from current page on 2026-10-21
 
-- [2026-04-23] Added `Frontier models used in science` with [GPT-5.5](../../models/gpt-5-5.md); OpenAI is now making explicit science-performance claims rather than only general-reasoning claims
+- [2026-04-23] Added `Frontier models used in science` with [GPT-5.5](../models/gpt-5-5.md); OpenAI is now making explicit science-performance claims rather than only general-reasoning claims
 
 ## Archived from current page on 2026-09-05
 

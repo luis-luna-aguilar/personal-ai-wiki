@@ -99,4 +99,4 @@ See `wiki/sources/` — source summaries are not indexed here. Use `grep` or Glo
 - use-cases: 6
 - robotics: 1
 
-**Total content pages: 407.**
+**Total content pages: 405.**

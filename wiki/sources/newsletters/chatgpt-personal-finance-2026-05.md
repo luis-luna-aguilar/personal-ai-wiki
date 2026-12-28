@@ -14,7 +14,8 @@ Newsletter coverage of OpenAI's @Finances personal finance agent launch inside C
 
 ## Influenced pages
 
-- [GPT-5.5](../../models/gpt-5-5.md) — @Finances section added
+- [ChatGPT](../../tools/chatgpt.md) — Finances agent
+- [GPT-5.5](../../history/models/gpt-5-5.md) — @Finances section added
 - [State of Finance](../../state-of/finance.md) — @Finances added to Personal finance AI
 
 ## Key claims extracted

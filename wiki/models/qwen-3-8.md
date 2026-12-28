@@ -25,7 +25,7 @@ Qwen 3.8 entered live preview 2026-07-20, shipped as a full launch on 2026-08-04
 
 ## Why it matters
 
-Succeeds [Qwen 3.7](qwen-3-7.md) as Alibaba's flagship, moving from preview to a real open-weight-committed launch just over two weeks after Kimi K3. If the license restrictions hold as reported, this complicates the "open weights as sovereignty infrastructure" argument tracked on [Model sovereignty](../trends/model-sovereignty.md) — the weights may not be legally usable by the Western teams that argument targets.
+Succeeds [Qwen 3.7](../history/models/qwen-3-7.md) as Alibaba's flagship, moving from preview to a real open-weight-committed launch just over two weeks after Kimi K3. If the license restrictions hold as reported, this complicates the "open weights as sovereignty infrastructure" argument tracked on [Model sovereignty](../trends/model-sovereignty.md) — the weights may not be legally usable by the Western teams that argument targets.
 
 - At Apsara 2026 Qwen showed a slide saying its models will stay open source (against rumors that Qwen 4 would be the last open release), with 3B+ downloads and 300,000+ derivative models (vendor figures, seen through a newsletter recap).
 

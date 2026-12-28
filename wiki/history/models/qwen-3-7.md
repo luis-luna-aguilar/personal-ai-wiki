@@ -8,9 +8,11 @@ as_of: 2026-12-04
 sources: [qwen-3-7-arena-2026-05, ainews-all-model-labs-are-now-agent-labs]
 ---
 
+> Archived 2026-12-27: replaced by [Qwen 3.8](../../models/qwen-3-8.md) and then [Qwen4-Max](../../models/qwen4-max.md) and [Qwen4-35B-A3B](../../models/qwen4-35b-a3b.md), the released successors of this preview.
+
 # Qwen 3.7
 
-A May 2026 generation of Alibaba's Qwen line, since superseded by [Qwen 3.8](qwen-3-8.md) and then [Qwen4-Max](qwen4-max.md) and [Qwen4-35B-A3B](qwen4-35b-a3b.md). It was previewed on the Chatbot Arena in May 2026. Builds on Qwen 3.6 (27B and 35B-A3B) with a substantially larger scale targeting the top-15 overall Arena bracket.
+A May 2026 generation of Alibaba's Qwen line, since superseded by [Qwen 3.8](../../models/qwen-3-8.md) and then [Qwen4-Max](../../models/qwen4-max.md) and [Qwen4-35B-A3B](../../models/qwen4-35b-a3b.md). It was previewed on the Chatbot Arena in May 2026. Builds on Qwen 3.6 (27B and 35B-A3B) with a substantially larger scale targeting the top-15 overall Arena bracket.
 
 ## Current status (as of 2026-05-23)
 
@@ -37,5 +39,5 @@ Qwen 3.7 was the first Alibaba model to reach top-15 overall in Chatbot Arena te
 
 ## Sources
 
-- [Qwen 3.7 Arena preview — AINews (May 2026)](../sources/newsletters/qwen-3-7-arena-2026-05.md)
-- [AINews — All model labs are now agent labs (Qwen3.7-Max review)](../sources/newsletters/ainews-all-model-labs-are-now-agent-labs.md)
+- [Qwen 3.7 Arena preview — AINews (May 2026)](../../sources/newsletters/qwen-3-7-arena-2026-05.md)
+- [AINews — All model labs are now agent labs (Qwen3.7-Max review)](../../sources/newsletters/ainews-all-model-labs-are-now-agent-labs.md)

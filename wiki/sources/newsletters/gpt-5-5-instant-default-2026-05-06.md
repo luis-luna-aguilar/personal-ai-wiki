@@ -14,7 +14,7 @@ Several May 6 newsletters report that GPT-5.5 Instant replaced GPT-5.3 Instant a
 
 ## Influenced pages
 
-- [GPT-5.5](../../models/gpt-5-5.md)
+- [GPT-5.5](../../history/models/gpt-5-5.md)
 - [State of Models](../../state-of/models.md)
 
 ## Key claims extracted

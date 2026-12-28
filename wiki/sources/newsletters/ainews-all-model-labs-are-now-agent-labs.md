@@ -19,7 +19,7 @@ AINews/Latent Space digest (2026-05-23) covering the "model alone is no longer t
 - [Claude Mythos Preview](../../models/claude-mythos-preview.md) — Glasswing 10,000+ vulnerabilities figure
 - [State of Cybersecurity](../../state-of/cybersecurity.md) — Glasswing figure
 - [DeepSeek V4](../../models/deepseek-v4.md) — permanent pricing update
-- [Qwen 3.7](../../models/qwen-3-7.md) — third-party review addition
+- [Qwen 3.7](../../history/models/qwen-3-7.md) — third-party review addition
 - [State of Models](../../state-of/models.md) — leader-line refresh
 - [Open-weight momentum broadens](../../trends/open-weight-momentum-broadens.md) — China price/capability bullet
 - [Cartesia](../../tools/cartesia.md) — added as a second independent benchmark corroborating the existing Together AI #1 TTS claim
