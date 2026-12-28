@@ -74,7 +74,8 @@ const setSpeed=s=>{audio.playbackRate=audio.defaultPlaybackRate=s;keep('speed',S
 for(const s of SPEEDS){const b=document.createElement('button');b.textContent=s+'×';b.dataset.s=s;b.onclick=()=>setSpeed(s);$('speeds').append(b)}
 // Daily episodes are named by their date, so an unanswered day stays apart from today's.
 const tab=e=>{const m=/^daily-(\d{4}-\d\d-\d\d)$/.exec(e.id||'');return m?'News '+new Date((e.covers||m[1])+'T12:00').toLocaleDateString('en-US',{month:'short',day:'numeric'}):e.kind||e.title};
-const show=r=>{state.textContent=r?(r.approved&&!r.text?'Approved.':r.text?'Saved: “'+r.text+'”':'')+' It will be applied in the next run. You can still change it.':''};
+// An approved day keeps its approve button off; notes can still be changed.
+const show=r=>{const ok=!!(r&&r.approved);$('approve').disabled=ok;$('approve').textContent=ok?'✓ Approved':'Approve all';state.textContent=r?(ok&&!r.text?'Approved.':r.text?'Saved: “'+r.text+'”':'')+' It will be applied in the next run. You can still add or change notes.':''};
 const where=()=>{if(ep&&ep.audio&&audio.currentTime>0)keep('pos-'+ep.id,JSON.stringify({t:Math.floor(audio.currentTime)}))};
 function play(t){
   blob=false;audio.pause();audio.removeAttribute('src');$('text').replaceChildren();
@@ -117,10 +118,10 @@ async function save(approved){
   if(!approved&&!text){state.textContent='Write or dictate your notes first.';notes.focus();return}
   if(!db){state.textContent='Replies are not available in this view. Open the page on claude.ai while signed in.';return}
   busy=true;$('approve').disabled=$('send').disabled=true;state.textContent='Saving…';
-  const r={episode:ep.id,approved,text,at:new Date().toISOString()};
+  const r={episode:ep.id,approved:approved||!!(replies[ep.id]&&replies[ep.id].approved),text,at:new Date().toISOString()};
   try{await db.doc('replies/'+ep.id).set(r);keep('draft-'+ep.id,null);replies[ep.id]=r;show(r);waiting()}
   catch(e){state.textContent='Not saved: '+(e&&e.message||'unknown error')+'. Your text is still in the box.'}
-  busy=false;$('approve').disabled=$('send').disabled=false;
+  busy=false;$('send').disabled=false;$('approve').disabled=!!(replies[ep.id]&&replies[ep.id].approved);
 }
 $('approve').onclick=()=>save(true);$('send').onclick=()=>save(false);
 notes.oninput=()=>ep&&keep('draft-'+ep.id,notes.value);
@@ -155,7 +156,7 @@ addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'
 const load=async f=>{try{const r=await fetch(f,{cache:'no-store'});return r.ok?await r.json():null}catch{return null}};
 async function open(e){
   if(ep&&busy)return;
-  audio.pause();audio.removeAttribute('src');$('bar').hidden=true;ep=e;state.textContent='';
+  audio.pause();audio.removeAttribute('src');$('bar').hidden=true;ep=e;show(null);
   for(const b of $('tabs').children)b.setAttribute('aria-pressed',b.dataset.id===e.id);
   $('title').textContent=e.title;
   $('when').textContent=e.date+(e.minutes?' · '+e.minutes+' minutes':'');
@@ -167,7 +168,7 @@ async function open(e){
   notes.value=keep('draft-'+e.id)||'';
   db=db||(window.claude?await claude.use('db'):null);
   if(!db||ep!==e)return;
-  try{const s=await db.doc('replies/'+e.id).get();if(s.exists&&ep===e){const r=s.data();show(r);if(!notes.value)notes.value=r.text||''}}catch{}
+  try{const s=await db.doc('replies/'+e.id).get();if(s.exists&&ep===e){const r=replies[e.id]=s.data();show(r);if(!notes.value)notes.value=r.text||''}}catch{}
 }
 audio.addEventListener('error',async()=>{ // some phones need the whole file first
   if(!ep||!ep.audio||blob||!audio.getAttribute('src'))return;
