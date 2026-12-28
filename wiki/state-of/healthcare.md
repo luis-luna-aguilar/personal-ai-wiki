@@ -32,7 +32,7 @@ Current state of AI in healthcare — clinical documentation, medical knowledge 
 ### Healthcare AI
 
 - [Dragon Copilot](../tools/dragon-copilot.md) — Microsoft's clinician-facing voice assistant for documentation, retrieval, and healthcare workflow automation *(as of 2026-04-22)*
-- [Hippocratic AI](../tools/hippocratic-ai.md) — safety-checked voice agents for patient calls; Polaris 6 Ultra plans speech mid-sentence, in four tiers *(as of 2026-11-02)*
+- [Hippocratic AI](../tools/hippocratic-ai.md) — safety-checked voice agents for patient calls; Polaris 6 Ultra plans speech mid-sentence; Polaris 6.0 ships in four tiers, Ultra to Nano *(as of 2026-11-02)*
 - [Tempus](../tools/tempus.md) — larger clinical-data and precision-medicine platform with AI workflow surfaces *(as of 2026-04-22)*
 - [Zo](../tools/zo.md) — Zocdoc's patient-access and scheduling phone assistant *(as of 2026-04-22)*
 - [OpenEvidence](../tools/open-evidence.md) — medical answers for doctors; free enterprise deployment with EHR integration for US practices, over 500 health systems and provider groups (company figure) *(as of 2026-12-03)*

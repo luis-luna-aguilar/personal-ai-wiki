@@ -11,7 +11,7 @@ domains: [science]
 
 # Google DeepMind — AlphaGenome Atlas
 
-A precomputed database of predicted effects for every single-letter variant in the human genome, with a free web portal.
+A precomputed database of predicted effects for every single-letter variant in the human genome, with a no-code web portal.
 
 ## Influenced pages
 

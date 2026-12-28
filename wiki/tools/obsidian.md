@@ -20,7 +20,7 @@ A note-taking app whose notes are files on the user's own machine, often used to
 
 ## Weaknesses / caveats
 
-- Whatever the agent reads is sent to and processed by the model provider.
+- Notes the agent reads become part of the conversation and are processed by whichever model it uses.
 - The CLI skill needs the desktop app running and an agent that can run commands locally.
 
 ## Related

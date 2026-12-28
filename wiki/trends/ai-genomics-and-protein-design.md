@@ -14,7 +14,7 @@ Models that read and write DNA, design proteins and predict how cells respond. S
 ## Current status (as of 2026-12-01)
 
 - **Variant effects (DeepMind, 2026-11-11):** AlphaGenome 2 identifies 30% of causal variants against 16% on TenK10K, and 43% against 23% on effect direction; the API is non-commercial.
-- **Precomputed variant map (DeepMind, 2026-09-08):** AlphaGenome Atlas holds predicted effects for all 9 billion single-letter variants (1 petabyte) with one AlphaGenome Variant Impact score for coding and non-coding DNA and a free web portal. A Broad Institute team used it as supporting evidence to solve a rare-disease case; on 54,000+ UK Biobank participants it found 22% more non-coding associations.
+- **Precomputed variant map (DeepMind, 2026-09-08):** AlphaGenome Atlas holds predicted effects for all 9 billion single-letter variants (1 petabyte) with one AlphaGenome Variant Impact score for coding and non-coding DNA and a no-code web portal. A Broad Institute team used it as supporting evidence to solve a rare-disease case; on 54,000+ UK Biobank participants it found 22% more non-coding associations.
 - **Cell response (Google, 2026-12-01):** CellGemma, an open model on Gemma 4 E4B trained on 564M+ cell states, predicts drug and perturbation responses on one workstation GPU; some predictions held up in a lab proof of concept.
 - **Protein design with general models (OpenAI, 2026-11-24):** GPT-6 models designed proteins that bound in the lab: 14 of 107 from new sequences, 128 of 182 redesigned antibodies, 179 of 272 fragments (OpenAI's preprint).
 - **First clinical use of AI-designed phages (Radical Numerics, 2026-10-20):** given to one patient under compassionate use, not in a trial; efficacy unknown.

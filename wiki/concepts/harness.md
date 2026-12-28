@@ -54,7 +54,7 @@ Self-rewriting harnesses are on [Automated harness optimization](automated-harne
 
 ### Plugin-based harnesses
 
-Ramp's in-house agent platform, Laminar, makes every part a swappable plugin, including how sessions are stored: a team can replace the default database with its own store and encryption key without touching other agents. The reason given is that better models and patterns keep making harness code obsolete (compaction logic, orchestration), so changing one part should be cheap. Ramp says it runs millions of sessions a day across 100+ agents (2026-12-09). The design follows DeepSeek's Cordis, which Ramp ported to Python as the open-source Pydis.
+Ramp's in-house agent platform, Laminar, makes every part a swappable plugin, including how sessions are stored: a team can replace the default database with its own store and encryption key without touching other agents. The reason given is that better models and patterns keep making harness code obsolete (compaction logic, orchestration), so changing one part should be cheap. Ramp says it runs millions of sessions a day across 100+ agents (2026-12-09). The author builds on a DeepSeek paper on composability, and ported the Cordis library to Python as the open-source Pydis to study it.
 
 ### Scaffolding can expire in months
 

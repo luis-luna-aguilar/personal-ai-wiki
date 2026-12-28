@@ -25,7 +25,7 @@ What is measured, as opposed to claimed, about AI speeding up the work of buildi
 - **Anthropic's own figures:** about 43,000 agents running at once beside about 5,300 employees (October 2026); agent work hours up about 500-fold since late 2025; Claude led 26% of its AI R&D in August, under 1% in February; over 90% of September code contributions written by Claude (IPO filing, as reported). AECI reportedly rose from 133 to 186 over two years.
 - **OpenAI (updated 2026-12-23):** logged experiments per active experimenter reached 2.83x the 2025 baseline in late November, and its capability index rose about 22 points in 2026 against 9 in 2025.
 
-- **Investor letter (second hand, 2026-11-28):** Leopold Aschenbrenner, who also runs a fund that bets on AI, is relayed as saying algorithmic progress runs 2–3x faster (overall progress 1.5–2x), Anthropic agents log 19 hours of work per human researcher hour, and code shipped per engineer there is up more than 45x since 2024. The letter was not checked directly.
+- **Investor letter (second hand, 2026-11-28):** Leopold Aschenbrenner, who also runs a [fund that bets on AI](ai-funding-and-deals.md), is relayed as saying algorithmic progress runs 2–3x faster (overall progress 1.5–2x), Anthropic agents log 19 hours of work per human researcher hour, and code shipped per engineer there is up more than 45x since 2024. The letter was not checked directly.
 
 ### Task length
 

@@ -72,7 +72,7 @@ This agrees with OpenAI's "make yourself unneeded" norm above and with the produ
 
 ## Training and joint delivery programs (as of 2026-12-03)
 
-- **Claude Frontier Academy (Anthropic, 2026-10-02):** a $100M commitment to train 10,000 forward-deployed engineers by the end of 2027. Organizations nominate strong software engineers, each with a named Claude project. A multi-day in-person program with a graded practical is followed by a 12-week residency leading that use case at their own employer, with a second assessment. First cohorts include Accenture, Bain, Capgemini, Commonwealth Bank of Australia, Deloitte, McKinsey, Morgan Stanley and Novo Nordisk; the first full credentials are expected in early 2027.
+- **Claude Frontier Academy (Anthropic, 2026-10-02):** a $100M commitment to train 10,000 Frontier Deployed Engineers by the end of 2027. Organizations nominate strong software engineers, each with a named Claude project. A multi-day in-person program with a graded practical is followed by a 12-week residency leading that use case at their own employer, with a second assessment. First cohorts include Accenture, Bain, Capgemini, Commonwealth Bank of Australia, Deloitte, McKinsey, Morgan Stanley and Novo Nordisk; the first full credentials are expected in early 2027.
 - **Accenture Federal Services and Databricks (2026-11-30):** Lakehouse Lab, to move US federal agencies from pilots to production, draws on more than 600 cleared engineers and Databricks-trained forward-deployed engineers (vendor announcement, no results).
 - **OpenAI and AWS (2026-12-01):** a joint program in which FDEs from AWS, OpenAI and OpenAI Deployment Company work inside customers' own AWS environments, data and controls.
 
@@ -84,7 +84,7 @@ This agrees with OpenAI's "make yourself unneeded" norm above and with the produ
 - [2026-11-30] Added the Accenture Federal Services and Databricks Lakehouse Lab.
 - [2026-11-19] Added role-demand data (FDE openings 4.6x; front-end −51%, iOS −46%), field evidence from Ode (onboarding ~100 → ~30 hours, no layoffs across six clients; rollouts fail on people), and Vinoo Ganesh's test for a real FDE role (nouns and verbs, product output, report to product, not sales).
 - [2026-10-19] Page created, split out of [Company-wide AI enablement](company-wide-ai-enablement.md)'s "Forward-deployed engineer (FDE) model" section.
-- [2026-10-02] Added Claude Frontier Academy: $100M to train 10,000 forward-deployed engineers by end of 2027.
+- [2026-10-02] Added Claude Frontier Academy: $100M to train 10,000 Frontier Deployed Engineers by end of 2027.
 - [2026-09-29] Added "The product-gap argument" (Eugen Alpeza, Edra): FDE work as translation operators could own, ContextOps, executable coverage, the escalation-to-procedure learning loop, and the case against fine-tuning on company history.
 - [2026-09-14] Added OpenAI's FDE org in practice (Colin Jarvis interview): 2->140 headcount growth, the ~200-person OpenAI Deployment Company spinout, the outcome-focused/domain-expert-mixing staffing philosophy, a Japan COBOL-to-Java migration example, and the specific customer-failure-to-training-data feedback loop.
 

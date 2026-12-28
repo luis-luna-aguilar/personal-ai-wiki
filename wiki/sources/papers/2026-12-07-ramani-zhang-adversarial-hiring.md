@@ -31,5 +31,5 @@ Two MIT economists study what happens to hiring when AI makes application text s
 
 - Panel of nearly 10,000 firms (at least 12% of US employment) with 700,000 Glassdoor interview reports
 - AI-written LinkedIn profile edits cut the text's incremental R² for predicting next-job wage by 17.5%; human edits show no such fall
-- For entry-level roles, one standard deviation lower occupational legibility is associated with a 5.7% fall in hiring; little or no effect on experienced workers
+- For entry-level roles, one standard deviation lower occupational legibility is associated with a 5.7% fall in hiring (not significant after multiple-testing correction); little or no effect on experienced workers
 - Signal erosion explains about 20% of the decline in entry-level relative to experienced hiring since 2023

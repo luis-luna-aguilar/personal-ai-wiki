@@ -10,7 +10,7 @@ sources: [open-evidence-homepage, legacy-ai-tools-roadmap-xlsx, 2026-12-03-opene
 
 # OpenEvidence
 
-OpenEvidence is an AI medical answer platform for doctors: source-backed answers to clinical questions and, since December 2026, patient context from the health record.
+OpenEvidence is an AI medical answer platform for doctors: source-backed answers to clinical questions, with patient context from the health record (offered to every US health system and practice since 2026-12-03).
 
 ## Current status (as of 2026-12-03)
 

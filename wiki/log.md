@@ -1086,3 +1086,4 @@ grep "^- \[" wiki/log.md | tail -20
 - [2026-12-27] **ingest** | Late-2026 tech job market | 1 page updated, 0 created
 - [2026-12-27] **ingest** | A/B testing a live support agent | 1 page updated, 0 created
 - [2026-12-27] **lint** | refactor tools/devin | deployment, cloud VMs, terminal hand-off, /cloud-setup and GPU sessions moved to new tools/devin-cloud
+- [2026-12-27] **lint** | fact check of the saved-links ingest | corrected wording, attributions and missing caveats against raw sources

@@ -14,7 +14,7 @@ A personal browser built for agents, which act in the user's logged-in sites.
 
 ## Current status (as of 2026-12-04)
 
-- **Aside 2.0:** the company says its automation engine is up to 8x faster and uses 30% less memory.
+- **Aside 2.0:** the company says its browser automation engine is up to 8x faster and that it has cut memory use by 30%.
 - **Agent Activity** shows live views of the tabs agents are controlling.
 - **Sub-profiles** with separate cookies and storage let agents work across several accounts at once.
 - Chat history and memory sync across devices, encrypted.

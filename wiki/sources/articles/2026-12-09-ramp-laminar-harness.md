@@ -21,4 +21,4 @@ The lead of Laminar, Ramp's in-house agent platform, argues for a harness in whi
 
 - Every component, including session persistence, is a plugin.
 - Ramp says Laminar runs millions of sessions a day across 100+ agents.
-- Pydis, an open-source Python port of Cordis, shows the design.
+- The author ported the Cordis library to Python as the open-source Pydis to study the framework.

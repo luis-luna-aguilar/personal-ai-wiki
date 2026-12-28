@@ -21,7 +21,7 @@ Google's always-on agent in [Gemini](gemini.md), for consumers and for businesse
 
 ## Business governance (2026-12-09)
 
-- **One admin console:** policies for behavior, data access, compliance and network egress; inspect or block any agent, connector, skill or plugin; control model availability; watch usage and spend.
+- **One admin console:** Google says admins will be able to set policies for behavior, data access, compliance and network egress; inspect, manage or block any agent, owner, connector, skill or plugin; control model availability; and watch usage and spend.
 - **Identity:** every mini has its own identity, an agent badge, a named human owner, an agent registry entry, least-privilege access and human approval before sensitive actions. Works with Google Cloud Identity, Microsoft Entra ID and Okta federation; native Entra ID for team minis is still to come.
 - **Runtime:** each task runs in its own ephemeral micro-VM sandbox; Agent Gateway screens outbound tool calls and Model Armor screens inputs and outputs; actions are logged to the agent's identity.
 

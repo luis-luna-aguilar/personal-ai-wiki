@@ -18,7 +18,8 @@ All performance figures are the company's own.
 
 - **Polaris 6 Ultra** (2026-11-02): a 671B primary model checked by 30 specialist supervisors and 142 monitors, 7.4T parameters in total (Polaris 5: 5.0T)
 - **Voice behaviour:** plans each sentence while the previous one is still playing; 278 ms to first sentence for the LLM. Each plan is logged and shown to clinicians in the Safety Portal
-- **Hearing patients:** misheard medications or symptoms fell from 1.19 to 0.20 per 100 calls on 2,778 reviewed calls; +18 points on its internal healthcare benchmark over its base model and +11 over the best frontier model
+- **Hearing patients:** misheard medications or symptoms fell from 1.19 to 0.20 per 100 calls on 2,778 reviewed calls
+- **Reasoning:** reinforcement learning on the primary model added 18 points on its internal healthcare benchmark over its own base, 11 points past the best frontier model
 - **Tiers:** Ultra (patient-facing clinical), Pro, Flash and Nano, with new flexible pricing that is lower but not published
 - **Scope:** agents do not diagnose or prescribe
 

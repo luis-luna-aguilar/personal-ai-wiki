@@ -32,7 +32,7 @@ Anthropic's core idea is that these pieces should be decoupled so the system can
 ### On Amazon Bedrock (public preview, 2026-12-02)
 
 - AWS operates and bills it, under the customer's IAM policies and audit logs. Built-in tools run in the customer's account (AgentCore Runtime, one container per session) or on their own machine; MCP tools come through AgentCore Gateway. Anthropic's docs call it beta.
-- It is not the Anthropic-operated service (also sold as Claude Platform on AWS). Missing: web search and fetch in the agent toolset, dynamic workflows, Dreams, credential vaults, session budgets, webhooks, the Skills and Files APIs, scheduled deployments, session outcomes, GitHub resources and fast mode. Only the `coordinator` multi-agent type is available.
+- It is separate from the Anthropic-operated service, offered on the Claude API and on Claude Platform on AWS. Missing: web search and fetch in the agent toolset, dynamic workflows, Dreams, credential vaults, session budgets, webhooks, the Skills and Files APIs, scheduled deployments, session outcomes, GitHub resources and fast mode. Only the `coordinator` multi-agent type is available.
 - **Defaults to check:** the memory toolset writes and deletes without approval, and other toolsets default to `auto`, so a call can run unapproved.
 
 ### Dynamic workflows (flows)

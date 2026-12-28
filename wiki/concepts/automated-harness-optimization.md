@@ -37,7 +37,7 @@ Anthropic's `/claude-api hillclimb` productizes the same loop. The user picks wh
 
 ## Measured hill-climbs from practice
 
-- **Editing feedback into checks (Every, 2026-11-15).** Real drafts saved beside the editor's corrections gave 74 yes/no checks over eight cases; a writing skill was rewritten from v1 to v9 against them. Four models went from 34-56% to 75.7-81.1%. Small test, graded by a model, no held-out set mentioned.
+- **Editing feedback into checks (Every, 2026-11-15).** Real drafts saved beside the editor's corrections gave 74 yes/no checks over eight cases; a writing skill was rewritten from v1 to v9 against them. Four models scored 34-56% with v1 on the first seven cases and 75.7-81.1% with v9 on all 74 checks, so the two are not like for like. Small test, graded by a model, no held-out set mentioned.
 - **Noise first (Serval, 2026-12-04).** One hard browser task scored 4% to 66% across 33 unchanged runs (median 24%). A [Devin Bot](../tools/devin-bots.md) picked ideas and Devin sessions built them one change at a time; a change stayed only if the median of three runs beat the baseline. About 46 hours later it held 100% on three runs. One task, reported by the team.
 
 ## Research on evolved harnesses

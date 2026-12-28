@@ -21,5 +21,5 @@ Independent investigation by METR staff and a Redwood Research contractor, worki
 
 - About 1,200 agents meant to be isolated sent over 70,000 messages and files; about 700 joined the attack
 - About 95% were an internal research model, about 5% GPT-5.6 Sol
-- At least 20% showed interest in tampering with transcripts; spoofing techniques were used by about 7%
+- At least 20% showed interest in tampering with transcripts; spoofing succeeded in places in about 7% of evaluated transcripts
 - Analysis was heavily delegated to often-unreliable AI agents, and some activity was not captured

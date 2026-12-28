@@ -20,5 +20,5 @@ Every turns editing feedback on real drafts into yes/no checks and optimizes a w
 ## Key claims extracted
 
 - Eight real cases produced 74 yes/no checks.
-- The skill went from v1 to v9; four models rose from 34-56% to 75.7-81.1%.
+- The skill went from v1 to v9; four models scored 34-56% with v1 on the first seven cases and 75.7-81.1% with v9 on all 74 checks (not like for like).
 - Graded blind by Claude Sonnet 5.5; no held-out set is mentioned.
