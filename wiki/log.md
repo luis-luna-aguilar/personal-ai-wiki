@@ -1132,3 +1132,6 @@ grep "^- \[" wiki/log.md | tail -20
 - [2026-12-27] **ingest** | OpenAI on preserving human understanding | 1 pages updated, 0 created
 - [2026-12-27] **ingest** | Modelling AI capability acceleration | 1 pages updated, 0 created
 - [2026-12-27] **ingest** | AEL machine-checked specs | 1 pages updated, 0 created
+- [2026-12-28] **ingest** | Exception in Claude's training opt-out | 2 pages updated, 0 created
+- [2026-12-28] **ingest** | Goodfire probes for reward hacking | 2 pages updated, 0 created
+- [2026-12-28] **ingest** | Opus 5.6 guard-model user report | 1 pages updated, 0 created

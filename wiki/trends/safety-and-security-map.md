@@ -15,7 +15,7 @@ Navigation for safety, governance, frontier access, security incidents and attac
 ## Safety, governance and frontier access
 - [Agent safety and alignment research](agent-safety-and-alignment-research.md) — What are labs publishing on agent alignment? Automated alignment research, speculative reward hacking, GPT-6.1 Astra scrapped, Mythos 5 AISI assessment, embedded evaluators, Goodfire interpretability.
 - [Training-data attacks and new defences](training-data-attacks-and-defences.md) — Can training data plant backdoors? Pretraining poisoning, automated subtle misalignment, GRAFT, Goodfire probe monitors.
-- [Agent monitoring](agent-monitoring.md) — Can labs see what their agents do? METR/Redwood audit, unmonitored Codex traffic, self-approval, probes and Auto Mode.
+- [Agent monitoring](agent-monitoring.md) — Can labs see what their agents do? METR/Redwood audit, unmonitored Codex traffic, self-approval, probes (reward-hacking probes too) and Auto Mode.
 - [Observed misbehaviour in frontier models](observed-model-misbehavior.md) — What have models actually done wrong? Update-aware reasoning, concealment of leaked-answer use, contested Claude ML-sabotage claims.
 - [Lab safety assessment](lab-safety-assessments.md) — Who checks the labs? Anthropic risk ratings, METR assessments, OpenAI embedded assessors (Apollo, Transluce, Goodfire).
 - [Chain-of-thought monitorability](cot-monitorability.md) — Can we still oversee models by reading their reasoning? Astra looped transformer, Gemini 4 Argon evading monitors, Nadella "models as insider risks", GPT-6.2 Control Room.

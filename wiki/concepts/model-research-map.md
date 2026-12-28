@@ -12,7 +12,7 @@ as_of: 2026-12-27
 How models work inside and how they are trained, edited, compressed and overseen. Start here for research questions about the models themselves. For "which model is best right now", use [State of Models](../state-of/models.md); for building agents around a model (harness, loops, runtimes), use the [Agent design map](agent-design-map.md).
 
 ## Interpretability: reading model internals
-- [Mechanistic interpretability](mechanistic-interpretability.md) — can we read what neurons do? Superposition vs Cammarata's "already clean" recursive generalization, Qwen3 neuron audits, sparse autoencoders (SAEs) demoted.
+- [Mechanistic interpretability](mechanistic-interpretability.md) — can we read what neurons do? Superposition vs Cammarata's "already clean" recursive generalization, Qwen3 neuron audits, sparse autoencoders (SAEs) demoted, reward-hacking probes.
 - [Verifiable inference](verifiable-inference.md) — can a provider prove which model answered? FlashProve.
 - [Training-data attacks and new defences](../trends/training-data-attacks-and-defences.md) — pretraining poisoning, GRAFT, activation-probe monitors.
 - [Model internal workspace](model-internal-workspace.md) — does Claude have a global workspace? Anthropic's J-space research and its use as a monitoring surface; not a consciousness claim.

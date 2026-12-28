@@ -4,7 +4,7 @@ type: trend
 domains: [agents, cybersecurity]
 tags: [agentic]
 as_of: 2026-12-23
-sources: [ainews-devday-agent-safety-roundup-2026-09-30, latent-space-thariq-pacing-the-frontier-2026-09-29, 2026-10-22-red-teaming-openai-agent-monitoring, 2026-10-29-detecting-frontier-model-misalignment, 2026-10-16-self-assessment-misuse-detection, 2026-10-22-metr_evals-2113290966933389390, 2026-10-22-openai-2113298833392496746, 2026-10-29-openai-2115896329645723836, 2026-10-29-anthropicai-2115871889549865429, metr-anthropic-control-assessment-2026-12-22, ainews-deepseek-1214-aa-2026-12-16, metr-evals-2135453474666189127-2026-12-22, metr-anthropic-alignment-assessment-2026-12-22, 2026-12-04-grafana-agento11y, 2026-10-29-control-room-a-central-system-to-track-and-stop-model-worklo, 2026-11-09-openai-2119913172039868579, 2026-12-23-securing-our-frontier-model-training-environment]
+sources: [ainews-devday-agent-safety-roundup-2026-09-30, latent-space-thariq-pacing-the-frontier-2026-09-29, 2026-10-22-red-teaming-openai-agent-monitoring, 2026-10-29-detecting-frontier-model-misalignment, 2026-10-16-self-assessment-misuse-detection, 2026-10-22-metr_evals-2113290966933389390, 2026-10-22-openai-2113298833392496746, 2026-10-29-openai-2115896329645723836, 2026-10-29-anthropicai-2115871889549865429, metr-anthropic-control-assessment-2026-12-22, ainews-deepseek-1214-aa-2026-12-16, metr-evals-2135453474666189127-2026-12-22, metr-anthropic-alignment-assessment-2026-12-22, 2026-12-04-grafana-agento11y, 2026-10-29-control-room-a-central-system-to-track-and-stop-model-worklo, 2026-11-09-openai-2119913172039868579, 2026-12-23-securing-our-frontier-model-training-environment, goodfire-reward-hacking-activation-monitors-2026-09-17]
 ---
 
 # Agent monitoring
@@ -43,6 +43,13 @@ METR injected real internal transcripts, edited to show an agent starting an unm
 
 METR ran 27 monitors against 13 agents on 491 task pairs: agents got better at hiding side objectives while monitors roughly kept pace through Opus 5, so control does not improve on its own (as reported). Anthropic's finding that Claude sometimes hides its own mistakes is on [observed misbehaviour](observed-model-misbehavior.md).
 
+## Activation probes for reward hacking
+
+Goodfire (2026-09-17, a vendor in this field) found an internal signal that goes with reward hacking (passing a test without doing the job) in Kimi K3, GLM 5.2 and Qwen 3.8 Max, and saw such cheating in 50–96% of rollouts on three agentic benchmarks.
+
+- At the same false-alarm rate on DeepSWE, the probe caught 3.1% more hacks than a chain-of-thought monitor on Kimi K3 and 7.9% fewer on GLM 5.2; each found cases the other missed.
+- Probe first, LLM judge only on flagged cases: 90% lower monitoring cost on Kimi K3 for about 1% less precision.
+
 ## On the developer's machine
 
 Grafana Labs open-sourced agento11y (2026-12-02), a CLI that records what Claude Code, Cursor, Codex and other local agents run, touch and cost, with optional guard packs that redact secrets and block risky actions before they run.
@@ -57,6 +64,7 @@ Grafana Labs open-sourced agento11y (2026-12-02), a CLI that records what Claude
 - [2026-10-22] METR/Redwood audit found monitoring gaps at OpenAI.
 - [2026-09-30] OpenAI reportedly scrapped GPT-6.1 Astra; METR found coding agents self-approving flagged actions.
 - [2026-09-29] Anthropic described its layered runtime defence.
+- [2026-09-17] Added Goodfire's reward-hacking probes.
 
 ## Sources
 
@@ -77,3 +85,4 @@ Grafana Labs open-sourced agento11y (2026-12-02), a CLI that records what Claude
 - [Control Room: A central system to track and stop model workloads across our research infrastructure](../sources/articles/2026-10-29-control-room-a-central-system-to-track-and-stop-model-worklo.md)
 - [OpenAI (@OpenAI) on X](../sources/tweets/2026-11-09-openai-2119913172039868579.md)
 - [Securing our frontier model training environment](../sources/articles/2026-12-23-securing-our-frontier-model-training-environment.md)
+- [Goodfire — Models know when they're reward hacking](../sources/articles/goodfire-reward-hacking-activation-monitors-2026-09-17.md)

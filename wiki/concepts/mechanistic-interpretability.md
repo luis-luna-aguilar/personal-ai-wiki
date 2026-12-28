@@ -4,7 +4,7 @@ type: concept
 domains: [models]
 tags: []
 as_of: 2026-12-23
-sources: [goodfire-already-clean-2026-10, goodfire-neurons-interpretable-basis-2026-11, 2026-11-11-latent-p-ainews-mercor-750m-series-d-at-20b-valuation-3b-run-rate, latent-p-ainews-anthropic-s1-2026-10-27, 2026-10-22-building-oversight-tools-into-a-model-s-weights, 2026-10-28-divagr1925-2115537067149316236, undated-returning-to-the-neuron-basis-for-interpretability-part-1-an, undated-returning-to-the-neuron-basis-for-interpretability-part-2-us, 2026-12-23-neuron-based-attention-might-just-work]
+sources: [goodfire-already-clean-2026-10, goodfire-neurons-interpretable-basis-2026-11, 2026-11-11-latent-p-ainews-mercor-750m-series-d-at-20b-valuation-3b-run-rate, latent-p-ainews-anthropic-s1-2026-10-27, 2026-10-22-building-oversight-tools-into-a-model-s-weights, 2026-10-28-divagr1925-2115537067149316236, undated-returning-to-the-neuron-basis-for-interpretability-part-1-an, undated-returning-to-the-neuron-basis-for-interpretability-part-2-us, 2026-12-23-neuron-based-attention-might-just-work, goodfire-reward-hacking-activation-monitors-2026-09-17]
 ---
 
 # Mechanistic interpretability
@@ -30,6 +30,7 @@ If networks are mostly legible as they are, interpretability becomes ordinary sc
 
 Probes on internal activations are moving into production safety: see Goodfire's monitors on [training-data attacks and new defences](../trends/training-data-attacks-and-defences.md) (over 95% of violations flagged at 1.2% extra compute).
 
+- **Reward-hacking probes (Goodfire, 2026-09-17, vendor research):** a simple difference-of-means probe reads an internal signal that goes with cheating in Kimi K3, GLM 5.2 and Qwen 3.8 Max, which reward-hacked in 50–96% of agentic benchmark rollouts. Details on [agent monitoring](../trends/agent-monitoring.md).
 - **Detector built into weights:** a lie detector embedded in Qwen3.5 weights flags 91% of lies with no false positives over 28k tokens (author's test).
 - **Neuron basis (Anthropic Fellows):** neurons are less polysemantic than assumed and, in open models, can detect harmful text and surface hidden fine-tuned behaviour without training.
 
@@ -44,6 +45,7 @@ Probes on internal activations are moving into production safety: see Goodfire's
 - [2026-12-23] Added built-in detectors, the Fellows' neuron results and Goodfire's sparse attention and funding.
 - [2026-11-15] Goodfire's companion report, "Neurons as an Interpretable Basis": on Qwen3.6-35B-A3B, 92.2% of weak activations can be dropped, most neurons have one dominant mode, and agent-written descriptions predict firing 95% of the time in the strongest range.
 - [2026-10-19] Page created from Cammarata's "Neural Networks Are Already Clean" (Goodfire): challenges superposition as the explanation for messy neurons.
+- [2026-09-17] Added Goodfire's reward-hacking probes.
 
 ## Sources
 - [Neural Networks Are Already Clean — Nick Cammarata (Goodfire)](../sources/articles/goodfire-already-clean-2026-10.md)
@@ -55,3 +57,4 @@ Probes on internal activations are moving into production safety: see Goodfire's
 - [Returning to the neuron basis for interpretability, part 1: Answering three objections](../sources/articles/undated-returning-to-the-neuron-basis-for-interpretability-part-1-an.md)
 - [Returning to the neuron basis for interpretability, part 2: Using neurons for safety applications](../sources/articles/undated-returning-to-the-neuron-basis-for-interpretability-part-2-us.md)
 - [Neuron-Based Attention Might Just Work](../sources/articles/2026-12-23-neuron-based-attention-might-just-work.md)
+- [Goodfire — Models know when they're reward hacking](../sources/articles/goodfire-reward-hacking-activation-monitors-2026-09-17.md)

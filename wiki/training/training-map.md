@@ -17,7 +17,7 @@ Every practical enablement page in the wiki, grouped by who it is for. Training 
 - [Taking an agent from idea to production](agent-idea-to-production.md) — for teams building one business-process agent: Anthropic's 5 phases and 13 steps, agent-shaped checklist, Agent Requirement Document, locked acceptance criteria, production snapshots, shadow mode, go/no-go.
 - [Forward-deployed engineering (FDE)](forward-deployed-engineering.md) — for AI providers and enterprise buyers: embedded engineers in customer orgs; OpenAI's FDE org, Palantir lineage, TrueUp role growth, spotting relabelled FDE roles.
 - [AI spend controls](ai-spend-controls.md) — what should we cap, and how? Apple, Accenture, Goldman, Uber limits, tokenmaxxing, Claudeonomics leaderboard, billing shock.
-- [Training-data use and opt-outs](ai-data-use-and-opt-outs.md) — does this tool train on our data? ChatGPT, Claude, Copilot settings, robots.txt opt-out, Character.AI sale, OpenRouter CSAM screening.
+- [Training-data use and opt-outs](ai-data-use-and-opt-outs.md) — does this tool train on our data? ChatGPT, Claude, Copilot settings, robots.txt opt-out, Character.AI sale, OpenRouter CSAM screening, Claude safety-review exception to the opt-out.
 
 ## Engineering teams
 - [AI enablement — software development](ai-enablement-software-development.md) — for engineering leaders: rolling out coding agents; parallel-session ceilings, review loops, fleet configuration, CI cost, Shopify near-100% adoption.
