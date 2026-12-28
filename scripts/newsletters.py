@@ -22,6 +22,7 @@ from __future__ import annotations
 
 import argparse
 import difflib
+import gzip
 import json
 import re
 import sys
@@ -44,7 +45,10 @@ SILENT = {"script", "style", "svg", "noscript", "button", "form", "iframe", "nav
 def get(url: str, timeout: int = 30) -> str:
     req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
     with urllib.request.urlopen(req, timeout=timeout) as r:
-        return r.read().decode("utf-8", "replace")
+        body = r.read()
+    if body[:2] == b"\x1f\x8b":     # some servers compress even when not asked to
+        body = gzip.decompress(body)
+    return body.decode("utf-8", "replace")
 
 
 def written_date(text: str) -> str:

@@ -6,6 +6,8 @@ Area, and comes from the first of these that exists:
   1. the OPINION_PEOPLE environment variable: the address of an online table that opens without
      a login, such as a Google Sheets tab shared by link, or any CSV file
   2. opinion-people.csv in the repo folder (gitignored; copy opinion-people.example.csv)
+--list (an https address or a file) overrides both. A table without the header row is read
+as name, profile, area.
 
 For the weekly vibe check. The official X API finds the posts (it bills per post
 returned); the free reader in fetch_x.py then supplies the full text, threads,
@@ -17,6 +19,8 @@ api.x.com, so no key appears here. On a computer, set X_BEARER_TOKEN instead.
 Usage:
     python3 scripts/fetch_opinions.py --out digests/vibe-2026-12-27/people.md
     python3 scripts/fetch_opinions.py --dry-run       # people and highest cost only
+
+At most 300 posts are billed per run; --max-posts can only lower that.
 
 Exit code: 0 complete, 1 nothing collected, 3 partly collected (the file says what is missing).
 Standard library only.
@@ -44,6 +48,8 @@ SEARCH = "https://api.x.com/2/tweets/search/recent"
 USD_PER_POST = 0.005    # list price read 2026-12-25
 MAX_QUERY = 512         # X's limit for one search
 SUFFIX = " -is:retweet -is:reply"
+WEEKLY_CAP = 300        # posts billed; the most one vibe check may spend
+FIELDS = "created_at,conversation_id"
 
 
 def csv_address(url: str) -> str:
@@ -55,24 +61,33 @@ def csv_address(url: str) -> str:
     return f"https://docs.google.com/spreadsheets/d/{m.group(1)}/export?format=csv&gid={gid.group(1) if gid else 0}"
 
 
-def load_rows(path: Path) -> list[dict]:
-    """Columns: Name, X Profile, Area. The profile may be a link or a handle."""
-    url = os.environ.get("OPINION_PEOPLE", "").strip()
-    if url:
-        if not url.startswith("https://"):
-            raise ValueError("OPINION_PEOPLE must be the https address of an online table")
+def load_rows(path: Path | None, env: str = "OPINION_PEOPLE", source: str = "") -> list[dict]:
+    """Columns: Name, X Profile, Area, with or without that header row.
+
+    The table is `source` (an https address or a file), else the address in `env`, else `path`.
+    """
+    url = source.strip() or os.environ.get(env, "").strip()
+    if url.startswith("https://"):
         req = urllib.request.Request(csv_address(url), headers={"User-Agent": "Mozilla/5.0"})
         with urllib.request.urlopen(req, timeout=30) as r:
             text = r.read().decode("utf-8-sig", "replace")
-    elif path.exists():
+    elif source:
+        text = Path(source).read_text(encoding="utf-8-sig")
+    elif url:
+        raise ValueError(f"{env} must be the https address of an online table")
+    elif path and path.exists():
         text = path.read_text(encoding="utf-8-sig")
     else:
         return []
-    rows = [{(k or "").strip().lower(): (v or "").strip() for k, v in row.items() if isinstance(v, str)}
-            for row in csv.DictReader(io.StringIO(text))]
-    if rows and "x profile" not in rows[0]:
-        raise ValueError("the list has no 'X Profile' column. If it is online, check that it opens without a login")
-    return rows
+    table = [[c.strip() for c in row] for row in csv.reader(io.StringIO(text)) if any(c.strip() for c in row)]
+    if table and table[0][0].startswith("<"):
+        raise ValueError("the address returned a web page, not a table. Check that it opens without a login")
+    header = [c.lower() for c in table[0]] if table else []
+    if "x profile" in header:
+        table = table[1:]
+    else:
+        header = ["name", "x profile", "area"]
+    return [dict(zip(header, row)) for row in table]
 
 
 def read_people(rows: list[dict]) -> list[dict]:
@@ -91,14 +106,14 @@ def read_people(rows: list[dict]) -> list[dict]:
     return people
 
 
-def queries(handles: list[str]) -> list[str]:
+def queries(handles: list[str], suffix: str = SUFFIX) -> list[str]:
     out, cur = [], []
     for h in handles:
-        if cur and len("(" + " OR ".join(cur + [f"from:{h}"]) + ")" + SUFFIX) > MAX_QUERY:
+        if cur and len("(" + " OR ".join(cur + [f"from:{h}"]) + ")" + suffix) > MAX_QUERY:
             out.append(cur)
             cur = []
         cur = cur + [f"from:{h}"]
-    return ["(" + " OR ".join(c) + ")" + SUFFIX for c in out + ([cur] if cur else [])]
+    return ["(" + " OR ".join(c) + ")" + suffix for c in out + ([cur] if cur else [])]
 
 
 def search_page(params: dict) -> dict:
@@ -110,20 +125,43 @@ def search_page(params: dict) -> dict:
         return json.load(r)
 
 
-def find_posts(query: str, since: str, limit: int) -> tuple[list[dict], bool]:
-    """Newest first. The second value is True when the limit left posts behind."""
+def find_posts(query: str, since: str, limit: int, fields: str = FIELDS) -> tuple[list[dict], bool, str]:
+    """Newest first, never more than `limit` posts.
+
+    The second value is True when the limit left posts behind, the third says what failed.
+    Posts already returned are kept on failure, because they are already billed.
+    """
     posts, token = [], None
     while limit - len(posts) >= 10:     # 10 is the smallest page X accepts
         params = {"query": query, "start_time": since, "max_results": min(100, limit - len(posts)),
-                  "tweet.fields": "created_at,conversation_id"}
+                  "tweet.fields": fields}
         if token:
             params["next_token"] = token
-        page = search_page(params)
+        try:
+            page = search_page(params)
+        except urllib.error.HTTPError as e:
+            return posts, False, f"X refused a search ({e.code}): {e.read()[:200].decode('utf-8', 'replace')}"
+        except (urllib.error.URLError, TimeoutError, json.JSONDecodeError) as e:
+            return posts, False, f"A search failed: {e}"
         posts += page.get("data") or []
         token = (page.get("meta") or {}).get("next_token")
         if not token:
-            return posts, False
-    return posts, True
+            return posts, False, ""
+    return posts, True, ""
+
+
+def search_all(searches: list[str], since: str, budget: int, fields: str = FIELDS) -> tuple[list[dict], list[str]]:
+    """Run the searches under one shared cap. What one leaves unused goes to the next."""
+    found, problems = [], []
+    for n, q in enumerate(searches):
+        posts, cut, error = find_posts(q, since, (budget - len(found)) // (len(searches) - n), fields)
+        found += posts
+        if error:
+            problems.append(error)
+        if cut:
+            problems.append(f"CUT OFF: the post limit was reached in search {n + 1} of {len(searches)}, "
+                            "so its oldest posts are missing.")
+    return found, problems
 
 
 def read_thread(post: dict) -> tuple[dict, list[dict]]:
@@ -136,14 +174,16 @@ def read_thread(post: dict) -> tuple[dict, list[dict]]:
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--people", type=Path, default=ROOT / "opinion-people.csv")
+    ap.add_argument("--list", default="", help="address or file of the list, instead of OPINION_PEOPLE")
     ap.add_argument("--out", type=Path)
-    ap.add_argument("--max-posts", type=int, default=300, help="spending cap, in posts (default 300, $1.50)")
+    ap.add_argument("--max-posts", type=int, default=WEEKLY_CAP, help="spending cap, in posts (at most 300, $1.50)")
     ap.add_argument("--dry-run", action="store_true")
     args = ap.parse_args()
+    args.max_posts = min(args.max_posts, WEEKLY_CAP)
     if not args.dry_run and not args.out:
         ap.error("--out is required")
     try:
-        rows = load_rows(args.people)
+        rows = load_rows(args.people, source=args.list)
     except (ValueError, OSError) as e:
         print(f"The list of people could not be read: {e}", file=sys.stderr)
         return 1
@@ -162,19 +202,7 @@ def main() -> int:
 
     # A few minutes inside X's 7-day limit, so a slow start is not refused.
     since = (datetime.now(timezone.utc) - timedelta(days=7) + timedelta(minutes=5)).strftime("%Y-%m-%dT%H:%M:%SZ")
-    found, problems = [], []
-    for q in searches:
-        try:
-            posts, cut = find_posts(q, since, args.max_posts // len(searches))
-        except urllib.error.HTTPError as e:
-            problems.append(f"X refused a search ({e.code}): {e.read()[:200].decode('utf-8', 'replace')}")
-            continue
-        except (urllib.error.URLError, TimeoutError, json.JSONDecodeError) as e:
-            problems.append(f"A search failed: {e}")
-            continue
-        found += posts
-        if cut:
-            problems.append("The post limit was reached, so the oldest posts of the week are missing.")
+    found, problems = search_all(searches, since, args.max_posts)
 
     by_handle: dict[str, list[str]] = {p["handle"].lower(): [] for p in people}
     unread, seen = [], set()

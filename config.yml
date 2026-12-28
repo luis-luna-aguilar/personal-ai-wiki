@@ -222,6 +222,48 @@ newsletters:
     check_only: true          # the site limits free reading, so only titles are compared
 
 # ---------------------------------------------------------------------------
+# Official sites read by the daily digest (scripts/site_posts.py). Free.
+# feed: an RSS or Atom feed. pages: news pages to read, for sites with no feed; `paths` are the
+# folders their post links live in, `skip` the category links that look like posts.
+# A site that refuses automated requests (an error, or robots.txt closed to Claude) stays out.
+# Left out for that reason: newsletter.pragmaticengineer.com (robots.txt refuses ClaudeBot);
+# the free blog at blog.pragmaticengineer.com, which allows it, is read instead.
+# ---------------------------------------------------------------------------
+sites:
+  openai:
+    name: OpenAI
+    feed: https://openai.com/news/rss.xml
+  deepmind:
+    name: Google DeepMind
+    feed: https://deepmind.google/blog/rss.xml
+  metr:
+    name: METR
+    feed: https://metr.org/feed.xml
+  pragmatic:
+    name: Pragmatic Engineer blog
+    feed: https://blog.pragmaticengineer.com/rss/
+  claudedev:
+    name: claude.dev
+    feed: https://claude.dev/rss.xml
+  anthropic:
+    name: Anthropic
+    pages: [https://www.anthropic.com/news, https://www.anthropic.com/research, https://www.anthropic.com/engineering]
+    paths: [/news, /research, /engineering]
+    skip: [announcements, claude, features, partnerships, policy, product, safeguards, security, societal-impacts]
+  thinkingmachines:
+    name: Thinking Machines
+    pages: [https://thinkingmachines.ai/news/, https://thinkingmachines.ai/blog/]
+    paths: [/news, /blog]
+  devin:
+    name: Devin
+    pages: [https://devin.ai/blog]
+    paths: [/blog]
+  cognition:
+    name: Cognition
+    pages: [https://cognition.com/blog]
+    paths: [/blog]
+
+# ---------------------------------------------------------------------------
 # Gmail fetch settings (used by scripts/gmail_fetch.py).
 # ---------------------------------------------------------------------------
 gmail:
