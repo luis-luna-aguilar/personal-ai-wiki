@@ -5,7 +5,7 @@ domains: [agents]
 subcategory: agent-orchestration
 tags: [anthropic, closed-source, agentic]
 as_of: 2026-12-22
-sources: [managed-agents, every-managed-agents-vibe-check, anthropic-platform-expansion-april-2026, claude-managed-agents-memory, anthropic-spacex-dreams-2026-05-07, claude-managed-agents-feature-parity-2026-05-13, claude-managed-agents-updates-2026-05, anthropic-is-onto-something, ainews-openai-agi-bar-2026-08-28, every-agent-claude-managed-agents-2026-10-08, every-agent-token-efficiency-2026-10-07, ainews-cma-flows-agent-teams-2026-10-10, latent-space-claude-dynamic-workflows-2026-10-12, 2026-12-08-workload-authorization-grant, 2026-12-08-claudedevs-2130359349377986909, 2026-11-12-self-hosted-managed-agents, 2026-12-09-async-tools, 2026-12-27-managed-agents-risk-detection, 2026-12-22-claude-changelog-late-december, claude-platform-release-notes-2026-12-27, 2026-11-12-claudedevs-2120938988165091693, 2026-12-09-claudedevs-2130723893526552608]
+sources: [managed-agents, every-managed-agents-vibe-check, anthropic-platform-expansion-april-2026, claude-managed-agents-memory, anthropic-spacex-dreams-2026-05-07, claude-managed-agents-feature-parity-2026-05-13, claude-managed-agents-updates-2026-05, anthropic-is-onto-something, ainews-openai-agi-bar-2026-08-28, every-agent-claude-managed-agents-2026-10-08, every-agent-token-efficiency-2026-10-07, ainews-cma-flows-agent-teams-2026-10-10, latent-space-claude-dynamic-workflows-2026-10-12, 2026-12-08-workload-authorization-grant, 2026-12-08-claudedevs-2130359349377986909, 2026-11-12-self-hosted-managed-agents, 2026-12-09-async-tools, 2026-12-27-managed-agents-risk-detection, 2026-12-22-claude-changelog-late-december, claude-platform-release-notes-2026-12-27, 2026-11-12-claudedevs-2120938988165091693, 2026-12-09-claudedevs-2130723893526552608, 2026-12-02-claudedevs-managed-agents-bedrock, 2026-12-02-claude-managed-agents-amazon-bedrock-docs]
 ---
 
 # Claude Managed Agents
@@ -28,6 +28,12 @@ Anthropic's core idea is that these pieces should be decoupled so the system can
 - **General availability (August 2026):** computer use, the browser tool, the Skills API (versioned reusable procedures), and the Files API (now with expiration control, 5x higher rate limits to 500 RPM, and 1 TB/org), plus an AG-UI adapter that maps chat threads to managed sessions and streams text, tool calls, and thinking into custom UIs. A Vercel Chat SDK cookbook packages a chat layer with server-side harness, sessions, and memory as a reusable recipe.
 - **November–December 2026:** fully self-hosted agents (private beta), per-agent credentials (private beta) and async tools, so Claude keeps working during long tool calls; see [the architecture page](claude-managed-agents-architecture.md).
 - In production at Spiral and at Every, which runs its company-wide Slack agent on it; see In production below.
+
+### On Amazon Bedrock (public preview, 2026-12-02)
+
+- AWS operates and bills it, under the customer's IAM policies and audit logs. Built-in tools run in the customer's account (AgentCore Runtime, one container per session) or on their own machine; MCP tools come through AgentCore Gateway. Anthropic's docs call it beta.
+- It is not the Anthropic-operated service (also sold as Claude Platform on AWS). Missing: web search and fetch in the agent toolset, dynamic workflows, Dreams, credential vaults, session budgets, webhooks, the Skills and Files APIs, scheduled deployments, session outcomes, GitHub resources and fast mode. Only the `coordinator` multi-agent type is available.
+- **Defaults to check:** the memory toolset writes and deletes without approval, and other toolsets default to `auto`, so a call can run unapproved.
 
 ### Dynamic workflows (flows)
 
@@ -83,6 +89,7 @@ Session, harness and sandboxes are decoupled; secrets stay outside the sandbox; 
 ## Recent changes
 
 - [2026-12-09] Split: architecture, customer infrastructure and latency figures moved to [Claude Managed Agents: architecture](claude-managed-agents-architecture.md). Async tools and per-agent credentials added.
+- [2026-12-02] Public preview on Amazon Bedrock, operated by AWS, without several Anthropic-hosted features.
 - [2026-11-23] Trimmed: Current status cut to five bullets; memory, customer-infrastructure, and production detail moved into new Architecture subsections (Memory, Customer infrastructure) and an "In production" section.
 - [2026-11-12] Fully self-hosted agents in private beta.
 - [2026-10-12] Dynamic workflows ("flows") in public beta: the lead agent writes its own multi-agent orchestration, up to 1,000 agents per run; session budgets, shared filesystem, Console payload graph.
@@ -91,7 +98,6 @@ Session, harness and sandboxes are decoupled; secrets stay outside the sandbox; 
 - [2026-05-20] Anthropic shipped self-hosted sandboxes (public beta) and MCP tunnels (research preview): tool execution can run on customer infrastructure or through Cloudflare/Daytona/Modal/Vercel while Anthropic keeps the orchestration loop; MCP tunnels reach private MCP servers without exposing them publicly.
 - [2026-05-13] Anthropic says Managed Agents receives new Claude API capabilities such as advisor strategy, code execution, and web search on the same day they ship.
 - [2026-05-07] Dreams feature added (research preview): periodic session reflection producing consolidated memory stores for long-term pattern recognition across sessions; available via research preview access request
-- [2026-04-24] Built-in memory launched in public beta: file-backed stores, scoped sharing, audit logs, rollback/redaction controls, and Claude Console event visibility
 
 ## Sources
 
@@ -116,3 +122,5 @@ Session, harness and sandboxes are decoupled; secrets stay outside the sandbox; 
 - [Claude Platform release notes](../sources/articles/claude-platform-release-notes-2026-12-27.md)
 - [ClaudeDevs (@ClaudeDevs) on X](../sources/tweets/2026-11-12-claudedevs-2120938988165091693.md)
 - [ClaudeDevs (@ClaudeDevs) on X](../sources/tweets/2026-12-09-claudedevs-2130723893526552608.md)
+- [ClaudeDevs: Claude Managed Agents on Amazon Bedrock](../sources/tweets/2026-12-02-claudedevs-managed-agents-bedrock.md)
+- [Claude Managed Agents for Amazon Bedrock (docs)](../sources/articles/2026-12-02-claude-managed-agents-amazon-bedrock-docs.md)

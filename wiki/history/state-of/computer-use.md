@@ -37,3 +37,4 @@
 - [2026-06-29] Added agent-ready SaaS framing: products should expose docs, APIs, auth, and MCP servers for external agents.
 - [2026-07-08] Cloudflare Monetization Gateway adds an agent-internet monetization signal: metered access for pages, datasets, APIs, and MCP tools.
 - [2026-09-30] OpenAI's Ari Weinstein calls computer use "180 degrees different" from a year ago: self-debugging agents, multi-modal input (accessibility trees, DOM, App Shots), code-writing multi-action steps, GPT-6.1 Sol at ~1/7 of Astra's computer-use cost, and agents testing the software they build.
+- [2026-10-13] Vals AI's CUA-bench: real-time play of six commercial games (three held out) from pixels only; no tested model averages 20 of 100.

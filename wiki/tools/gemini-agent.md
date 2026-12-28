@@ -19,6 +19,12 @@ Google's always-on agent in [Gemini](gemini.md), for consumers and for businesse
 - **Mac computer use:** launched 2026-11-19 for paid AI Plus, Pro and Ultra subscribers and made free on 2026-12-16 (computer use in English in the US, India, Japan and South Korea); native app connectors for Apple apps in US English.
 - **Business (introduced October 2026, opened globally 2026-12-09):** a Gemini agent that runs around the clock, inside Google Workspace and connected to systems such as Microsoft 365, Salesforce and Slack, with **minis**, small specialised agents (in preview, optimised for Gemini 4 Neon). Personal Minis act under the user's login; Team Minis get their own email and Drive. Admins can opt in to Claude Opus and Sonnet 5.5; OpenAI models were announced as a preview.
 
+## Business governance (2026-12-09)
+
+- **One admin console:** policies for behavior, data access, compliance and network egress; inspect or block any agent, connector, skill or plugin; control model availability; watch usage and spend.
+- **Identity:** every mini has its own identity, an agent badge, a named human owner, an agent registry entry, least-privilege access and human approval before sensitive actions. Works with Google Cloud Identity, Microsoft Entra ID and Okta federation; native Entra ID for team minis is still to come.
+- **Runtime:** each task runs in its own ephemeral micro-VM sandbox; Agent Gateway screens outbound tool calls and Model Armor screens inputs and outputs; actions are logged to the agent's identity.
+
 ## Computer use in the API
 
 Since June 2026, when Gemini 3.5 Flash gained it, computer use has been a built-in Gemini API capability across browser, desktop and mobile. It has human confirmation for sensitive actions and automatic shutdown when prompt injection is detected (newsletter coverage).
@@ -33,6 +39,7 @@ Since June 2026, when Gemini 3.5 Flash gained it, computer use has been a built-
 - [2026-12-18] Helium became the default model for the new consumer agent.
 - [2026-12-16] Mac computer use became free.
 - [2026-12-14] Free consumer agent with one continuous thread.
+- [2026-12-09] Added business governance: admin console, agent identity, sandboxes and gateway.
 - [2026-12-09] Business agent opened globally, with minis.
 
 ## Sources

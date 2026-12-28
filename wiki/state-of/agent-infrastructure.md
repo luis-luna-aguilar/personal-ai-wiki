@@ -3,8 +3,8 @@ title: State of Agent infrastructure
 type: state-of
 domains: [agents]
 tags: []
-as_of: 2026-10-28
-sources: []
+as_of: 2026-11-09
+sources: [2026-11-09-aws-nitro-sandboxes]
 ---
 
 # State of Agent infrastructure
@@ -41,11 +41,17 @@ Managed compute providers whose core product is execution environments purpose-b
 - [Railway](../tools/railway.md) — bare-metal deployment platform with copy-on-write production forks, progressive rollouts, and a CLI-first agent interface *(as of 2026-05-20)*
 - [E2B](../tools/e2b.md) — isolated sandbox runtime for AI agents; disposable Linux VMs exposed as a programmable execution layer via SDK; command execution, SSH/terminal access, persistence/snapshots, BYOC deployment *(as of 2026-04-24)*
 - [DigitalOcean Managed Agents](../tools/digitalocean-managed-agents.md) — public preview; runs your own harness (Claude Code, Codex CLI, OpenCode) in pausable Firecracker microVMs billed on active CPU, with an MCP gateway that keeps credentials out of the sandbox *(as of 2026-09-22)*
+- [AWS Nitro Sandboxes](../tools/aws-nitro-sandboxes.md) — AWS; per-pod, per-task or per-agent VMs on a shared EC2 instance for EKS, ECS or plain EC2, at no extra charge *(as of 2026-11-09)*
 - [NVIDIA OpenShell](../tools/nvidia-openshell.md) — NVIDIA; open-source, self-run runtime sandbox for local and open agents rather than a managed provider; 100+ firms joined its safety platform; telemetry on by default *(as of 2026-09-30)*
 - [Supabase](../tools/supabase.md) — database backend agents provision; acquiring Turso *(as of 2026-10-28)*
 
 ## Recent changes
 
+- [2026-11-09] Added [AWS Nitro Sandboxes](../tools/aws-nitro-sandboxes.md).
 - [2026-10-28] Added Supabase (acquiring Turso).
 - [2026-10-19] Devin added to Agentic DevOps: Devin Oncall (GA) investigates and mitigates production incidents, 100% end-to-end on SREGym-Lite; the Agent orchestration line now names Oncall Responders as Auto-Triage's successor.
 - [2026-10-14] Added `Agent web data extraction` subcategory with [Expand Fetch](../tools/expand-fetch.md): agent-oriented fetch API with trained Markdown (Iris) and hidden-JSON (X-Ray) models; vendor-run MDBench 74.1% vs Exa 55.3%, Firecrawl 27.2%.
+
+## Sources
+
+- [Introducing AWS Nitro Sandboxes on Amazon EKS, ECS and EC2](../sources/articles/2026-11-09-aws-nitro-sandboxes.md)

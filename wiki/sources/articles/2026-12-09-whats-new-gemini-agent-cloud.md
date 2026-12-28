@@ -22,3 +22,4 @@ Gemini Tasks (2026-11-17), a Workspace Gemini agent with minis (2026-12-09) and 
 ## Key claims extracted
 
 - Gemini Tasks (2026-11-17), a Workspace Gemini agent with minis (2026-12-09) and a free consumer Gemini agent (2026-12-14); Mac computer use made free on 2026-12-16.
+- Governance: one admin console, per-mini identity with a human owner and registry entry, approval checkpoints, ephemeral micro-VM sandboxes, Agent Gateway and Model Armor; Google, Microsoft Entra ID and Okta identity.

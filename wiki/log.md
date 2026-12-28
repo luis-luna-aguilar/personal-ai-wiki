@@ -1056,3 +1056,17 @@ grep "^- \[" wiki/log.md | tail -20
 - [2026-12-27] **ingest** | Workers IO | 1 pages updated, 0 created
 - [2026-12-27] **ingest** | Claude Code Projects thread updates | 1 pages updated, 0 created
 - [2026-12-27] **ingest** | Devin cloud setup and updates | 1 pages updated, 0 created
+- [2026-12-27] **ingest** | Microsoft Copilot harness in Foundry | 3 pages updated, 0 created
+- [2026-12-27] **ingest** | Gemini agent business governance | 1 page updated, 0 created
+- [2026-12-27] **ingest** | Claude Managed Agents on Amazon Bedrock | 1 page updated, 0 created
+- [2026-12-27] **ingest** | AWS Nitro Sandboxes | 1 page updated, 1 created
+- [2026-12-27] **ingest** | NVIDIA Auto Ontology | 4 pages updated, 1 created
+- [2026-12-27] **ingest** | Open Knowledge Format v0.3 | 3 pages updated, 1 created
+- [2026-12-27] **ingest** | Earendil Radius for Pi | 2 pages updated, 0 created
+- [2026-12-27] **ingest** | Perplexity multiplayer Teammates | 1 page updated, 0 created
+- [2026-12-27] **ingest** | Obsidian agent connectors | 2 pages updated, 1 created
+- [2026-12-27] **ingest** | Wonderful Workspace | 1 page updated, 1 created
+- [2026-12-27] **ingest** | Aside 2.0 | 1 page updated, 1 created
+- [2026-12-27] **ingest** | ChatGPT dots email address | 1 page updated, 0 created
+- [2026-12-27] **ingest** | Gemini smart glasses on sale | 1 page updated, 0 created
+- [2026-12-27] **ingest** | Grok Bot point at screen | 1 page updated, 0 created

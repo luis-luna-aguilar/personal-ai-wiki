@@ -5,7 +5,7 @@ domains: [agents]
 subcategory: agent-orchestration
 tags: [openai, agentic, closed-source]
 as_of: 2026-12-24
-sources: [ainews-openai-devday-2026-dots-2026-09-30, every-vibe-check-openai-devday-2026-09-29, every-sam-altman-dots-ultrafast-2026-09-30, latent-space-openai-api-agents-api-2026-09-30, every-chatgpt-operating-system-dots-2026-10-04, ainews-openai-capacity-squeeze-codex-pledge-2026-10-06, every-dots-guide-2026-10-23, every-put-your-dot-to-work-2026-10-25, every-dots-texting-2026-10-29, openai-chatgpt-wallet-2026-11-13, every-what-we-let-our-agents-buy-2026-11-19, every-vibe-check-claude-duet-2026-10-21, openai-chatgpt-for-sales-2026-11-17, 2026-12-02-dots-to-more-people, 2026-12-02-openai-2128136924430991456, 2026-12-27-1password-for-agents, 2026-10-22-1password-2113276767582498943, 2026-11-20-openai-6825453-chatgpt-release-notes, 2026-12-24-latent-space-openai-agentic-modes]
+sources: [ainews-openai-devday-2026-dots-2026-09-30, every-vibe-check-openai-devday-2026-09-29, every-sam-altman-dots-ultrafast-2026-09-30, latent-space-openai-api-agents-api-2026-09-30, every-chatgpt-operating-system-dots-2026-10-04, ainews-openai-capacity-squeeze-codex-pledge-2026-10-06, every-dots-guide-2026-10-23, every-put-your-dot-to-work-2026-10-25, every-dots-texting-2026-10-29, openai-chatgpt-wallet-2026-11-13, every-what-we-let-our-agents-buy-2026-11-19, every-vibe-check-claude-duet-2026-10-21, openai-chatgpt-for-sales-2026-11-17, 2026-12-02-dots-to-more-people, 2026-12-02-openai-2128136924430991456, 2026-12-27-1password-for-agents, 2026-10-22-1password-2113276767582498943, 2026-11-20-openai-6825453-chatgpt-release-notes, 2026-12-24-latent-space-openai-agentic-modes, 2026-12-08-chatgpt-dotmail]
 ---
 
 # ChatGPT dots
@@ -17,6 +17,7 @@ OpenAI's always-on personal agents inside ChatGPT, launched at DevDay on 2026-09
 - Connects to 4,000+ apps and sits in Slack and Teams; connecting the user's own machine is optional
 - The user sets three boundaries: what the dot may do on its own, what needs approval, and what it must never do
 - **Wider access (2026-12-02):** Plus, Pro, Business Standard, Business Premium and Enterprise worldwide, including the EU, UK, EEA and Switzerland, with an updated mobile experience, 1Password vault sign-in and temporary extra usage. The ChatGPT Wallet is open to eligible US Plus and Pro users. The primary dot's own work does not draw on plan usage, but Codex tasks it spawns (bug triage, failing builds, PRs) do. It no longer requires the $100 Pro plan. Enterprise can try dots at no extra charge through 2027-01-13.
+- **Own email address (2026-12-08):** email, forward or cc a dot and it replies from that address, without the user connecting an inbox. Pro and Business first, Enterprise in preview, Plus coming.
 - **Texting (late October 2026):** a dot can send and receive text messages (iMessage or RCS). Users send a task by text, photo or voice note and get a text back when something needs attention. OpenAI's Nick Baumann routes alerts by urgency: ChatGPT for updates, Slack for work, a text for anything urgent.
 - **ChatGPT Wallet (2026-11-13):** a dot can pay for purchases the user approves one by one with Face ID or a fingerprint, without the agent or merchant seeing the card number; US Pro subscribers at launch. See [Agentic commerce](../trends/agentic-commerce.md).
 - Launched with two companion shared human/agent surfaces, [ChatGPT Space](chatgpt-space.md) (where a dot can be tagged in a comment) and [ChatGPT Pages](chatgpt-pages.md).
@@ -39,6 +40,7 @@ OpenAI's framing is ChatGPT as the operating system for work: agents, documents 
 
 - [2026-12-24] Added an OpenAI developer lead’s daily dot routine.
 - [2026-12-22] Added meeting transcription and notes.
+- [2026-12-08] Dots can have their own email address.
 - [2026-12-02] Extended to Plus and up, worldwide including Europe; 1Password sign-in; Wallet for US Plus and Pro.
 - [2026-11-17] ChatGPT for Sales: a dot can use the Sales and partner plugins to prepare meeting briefs, track deal updates and propose next steps; with Rox it checks a deal each morning and flags changes.
 - [2026-11-13] ChatGPT Wallet: dots pay with tokenized cards after per-purchase Face ID or fingerprint approval; US Pro first.
@@ -46,7 +48,6 @@ OpenAI's framing is ChatGPT as the operating system for work: agents, documents 
 - [2026-10-23] Every's dots guide: seven team workflows (commitments list, cross-app consistency checks, inbox rules with an approval boundary, Slack-started jobs); silent failures and dropped tasks reported.
 - [2026-10-21] Anthropic launched Claude Duet, a direct rival; Shipper rates its email drafts below his dot's.
 - [2026-10-05] Capacity squeeze after DevDay; critics note dots require the $100+ Pro plan.
-- [2026-10-04] Every's Dots vibe check: main way Shipper uses ChatGPT, but drops messages and loses its computer connection.
 
 ## Sources
 
@@ -69,3 +70,4 @@ OpenAI's framing is ChatGPT as the operating system for work: agents, documents 
 - [1Password (@1Password) on X](../sources/tweets/2026-10-22-1password-2113276767582498943.md)
 - [Latent Space — persistent mode, Skydive and dots](../sources/newsletters/2026-12-24-latent-space-openai-agentic-modes.md)
 - [ChatGPT release notes](../sources/articles/2026-11-20-openai-6825453-chatgpt-release-notes.md)
+- [ChatGPT: dots get their own email address](../sources/tweets/2026-12-08-chatgpt-dotmail.md)

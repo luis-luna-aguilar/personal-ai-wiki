@@ -4,7 +4,7 @@ type: concept
 domains: [agents]
 tags: [knowledge-cluster]
 as_of: 2026-12-10
-sources: [llm-wikis-paperwiki-2026-07-06, agent-memory-systems-layer-2026-06, femke-plantinga-company-brains-2026-08-27, ontologies-agentic-systems-2026-07-30, posthog-semantic-layer-2026-08-21, deeplethe-utopia-2026-09-09, helixdb-helix-foundry-2026-10-19, cognition-agent-memory-repo-2026-10, ainews-devin-dreaming-2026-10-06, latent-space-airbnb-inside-out-ai-2026-10-02, every-agent-claude-managed-agents-2026-10-08, latent-space-runway-worldprompt-2026-09-25, eugenalpeza-fde-boom-product-gap-2026-09-29, thorstenball-how-i-work-with-agents-2026-10-25, palantir-autoresearch-fine-tuning-ontology-2026-10-24, tamaratran-fast-jev-compaction, anthropic-components-of-agent-memory-2026-11, openai-chatgpt-data-agent-2026-09-10, hwchase17-knowledge-factory-2026-11-21, conduct-company-site-2026-12]
+sources: [llm-wikis-paperwiki-2026-07-06, agent-memory-systems-layer-2026-06, femke-plantinga-company-brains-2026-08-27, ontologies-agentic-systems-2026-07-30, posthog-semantic-layer-2026-08-21, deeplethe-utopia-2026-09-09, helixdb-helix-foundry-2026-10-19, cognition-agent-memory-repo-2026-10, ainews-devin-dreaming-2026-10-06, latent-space-airbnb-inside-out-ai-2026-10-02, every-agent-claude-managed-agents-2026-10-08, latent-space-runway-worldprompt-2026-09-25, eugenalpeza-fde-boom-product-gap-2026-09-29, thorstenball-how-i-work-with-agents-2026-10-25, palantir-autoresearch-fine-tuning-ontology-2026-10-24, tamaratran-fast-jev-compaction, anthropic-components-of-agent-memory-2026-11, openai-chatgpt-data-agent-2026-09-10, hwchase17-knowledge-factory-2026-11-21, conduct-company-site-2026-12, 2026-11-18-okf-v0-3]
 ---
 
 # Knowledge term map
@@ -19,6 +19,7 @@ The lookup table for the knowledge, memory, company-brain, and ontology cluster:
 |---|---|---|
 | second brain | Knowledge layer (personal scope) | alias; a personal-scope knowledge layer |
 | LLM wiki, PaperWiki | Knowledge layer | Karpathy's name for the pattern and a research instance of it |
+| Open Knowledge Format (OKF), OKF bundle | Knowledge layer (file format) | Google's open markdown-and-YAML format for agent-readable knowledge; see [Open Knowledge Format](open-knowledge-format.md) |
 | knowledge base | depends on use | as a product feature (a Notion workspace, a support KB) it is a document store, not a concept; as a pattern it is a knowledge layer. Concept pages say which |
 | wiki memory, maintained context surface | Knowledge layer | descriptive phrasings from newsletter coverage |
 | living map (Conduct), system context | Knowledge layer (enterprise-system scope) | Conduct's marketing name for a compiled map of a company's ERP custom code, configuration and processes that its change agents read; a knowledge layer over code, like OpenWiki, not a company brain |
@@ -63,6 +64,7 @@ Terms for metric definitions, ontologies, knowledge graphs and the like are on [
 - [2026-11-24] Mapped "context editing", "compaction" and "mutable agent state" to the new [Context editing](context-editing.md) page, outside the cluster, after its split from Agent memory.
 - [2026-11-23] Page created, split out of [Knowledge architectures](knowledge-architectures.md)'s "Term map" section.
 - [2026-11-21] Mapped "knowledge factory" and "curator agent" (LangChain, Harrison Chase) to Company brain as names for its agent-run refresh loop.
+- [2026-11-18] Mapped Open Knowledge Format to Knowledge layer.
 - [2026-10-25] Mapped "company memory" (Amp's shared, commit-linked agent threads) to Company brain.
 - [2026-10-08] Mapped "company agent" (Every Agent) to Multiplayer AI, outside the cluster, with its memory part pointed at Agent memory.
 - [2026-10-06] Mapped "memory repo / Agent Memory Repo" and "dreaming / dreams" (Cognition's Devin Dreaming, Anthropic's Managed Agents Dreams) to Agent memory.
@@ -89,3 +91,4 @@ Terms for metric definitions, ontologies, knowledge graphs and the like are on [
 - [Anthropic — The components of agent memory](../sources/articles/anthropic-components-of-agent-memory-2026-11.md)
 - [OpenAI — Now everyone can put data to work (Data agent in ChatGPT Work)](../sources/articles/openai-chatgpt-data-agent-2026-09-10.md)
 - [Harrison Chase (@hwchase17) — How to build a knowledge factory](../sources/tweets/hwchase17-knowledge-factory-2026-11-21.md)
+- [What's new in OKF v0.3](../sources/articles/2026-11-18-okf-v0-3.md)

@@ -4,16 +4,17 @@ type: tool
 domains: [agents]
 subcategory: agent-orchestration
 tags: [closed-source, agentic]
-as_of: 2026-04-23
-sources: [microsoft-foundry-agents-2026]
+as_of: 2026-10-28
+sources: [microsoft-foundry-agents-2026, 2026-10-28-microsoft-copilot-harness]
 ---
 
 # Microsoft Foundry Hosted Agents
 
 Microsoft Foundry Hosted Agents is Microsoft's hosted enterprise agent runtime inside Foundry Agent Service. The main architectural claim is stronger isolation than the typical shared-container pattern: each agent session gets its own hypervisor-isolated VM sandbox with a persistent filesystem that survives scale-to-zero and resume.
 
-## Current status (as of 2026-04-23)
+## Current status (as of 2026-10-28)
 
+- **Copilot harness in Foundry (2026-10-28):** developers can build on the [GitHub-built](github-copilot.md) harness that runs Microsoft's own Copilot products, hosted (Microsoft runs the agent loop and sandbox, the builder brings instructions, skills, tools and model choice) or as a downloadable SDK. Microsoft cites 20+ frontier models plus bring-your-own-key with task-based routing, MCP, agent skills and plugins, so a buyer can change models without rebuilding the agent. Other harnesses and frameworks remain usable.
 - Public preview inside Foundry Agent Service
 - Per-session hypervisor-isolated VM sandbox rather than container sharing
 - Persistent filesystem across scale-to-zero and resume, so agent state and files survive idle periods
@@ -37,8 +38,10 @@ Microsoft Foundry Hosted Agents is Microsoft's hosted enterprise agent runtime i
 
 ## Recent changes
 
+- [2026-10-28] Copilot harness offered through Foundry, hosted or as an SDK.
 - [2026-04-23] Public preview launch: per-session VM isolation, persistent filesystem, Entra Agent ID, Toolbox, Memory, and multi-framework / multi-model support
 
 ## Sources
 
 - [Introducing the new hosted agents in Foundry Agent Service](../sources/articles/microsoft-foundry-agents-2026.md)
+- [Introducing the Microsoft Copilot harness](../sources/articles/2026-10-28-microsoft-copilot-harness.md)

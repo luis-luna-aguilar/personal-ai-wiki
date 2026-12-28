@@ -15,6 +15,7 @@ Tools and products built on top of models. One page per tool.
 ### Agent orchestration
 
 - [tools/chatgpt-dots](../tools/chatgpt-dots.md) — OpenAI's always-on agents in ChatGPT (DevDay 2026): GPT-6 Astra, own Linux cloud computer, 4,000+ connectors, three-tier permission rules; mixed early reviews *(as_of: 2026-12-24)*
+- [tools/wonderful-workspace](../tools/wonderful-workspace.md) — Wonderful's shared workspace for employees and agents: Wonders, audit logs, spend controls (vendor claims) *(as_of: 2026-12-15)*
 - [tools/claude-app](../tools/claude-app.md) — Anthropic's unified Claude app (formerly Claude Cowork): Cowork and chat merged on 2026-09-16 (Enterprise GA 2026-10-23); delegated, background and scheduled work from any conversation, Claude Docs and Slides launched with it; industry bundles for small business, legal, and manufacturing *(as_of: 2026-12-23)*
 - [tools/claude-industry-bundles](../tools/claude-industry-bundles.md) — Claude for Small Business, Legal Professionals and Manufacturing: prebuilt workflows, skills and connectors *(as_of: 2026-11-12)*
 - [tools/claude-code-dynamic-workflows](../tools/claude-code-dynamic-workflows.md) — Claude Code's research-preview orchestration mode: Claude writes scripts fanning work to tens-hundreds of verified parallel subagents, checkpointed runs, `ultracode` effort setting, availability by plan, Every reliability pattern, Bun Zig→Rust port *(as_of: 2026-06-18)*
@@ -99,6 +100,7 @@ Tools and products built on top of models. One page per tool.
 
 ### Agent sandbox infra
 
+- [tools/aws-nitro-sandboxes](../tools/aws-nitro-sandboxes.md) — AWS per-agent hardware-isolated VMs for EKS, ECS and EC2 *(as_of: 2026-11-09)*
 - [tools/daytona](../tools/daytona.md) — bare-metal AI-agent sandbox provider; ~60ms sandbox startup, 50K sandboxes in ~75s, RL/eval now ~50% of usage *(as_of: 2026-05-22)*
 - [tools/digitalocean-managed-agents](../tools/digitalocean-managed-agents.md) — DigitalOcean's bring-your-own-harness agent runtime (public preview): Claude Code/Codex CLI/OpenCode in pausable Firecracker microVMs billed on active CPU, plus an MCP Action Gateway that keeps credentials out of the sandbox *(as_of: 2026-09-22)*
 - [tools/e2b](../tools/e2b.md) — isolated sandbox runtime for agent code execution, tests, and verification loops *(as_of: 2026-04-24)*
@@ -139,6 +141,7 @@ Tools and products built on top of models. One page per tool.
 ### Computer use
 
 - [tools/amazon-quick](../tools/amazon-quick.md) — Amazon's (AWS) work assistant with a personal knowledge graph from files, calendar and Slack; AI-native Quick Docs, Sheets and Slides previews, proactive assistant, voice mode, Kiro integration *(as_of: 2026-11-30)*
+- [tools/aside](../tools/aside.md) — browser built for agents: Aside 2.0, Agent Activity, sub-profiles, Aside Agent cloud agents *(as_of: 2026-12-04)*
 - [tools/cua](../tools/cua.md) — open computer-use stack: Cua Spaces desktop VMs that coding agents drive over MCP (nested runs, no host credentials copied in), Cua Driver, and the CUA-S1-FORMS decision model *(as_of: 2026-11-24)*
 - [tools/peekaboo](../tools/peekaboo.md) — open-source macOS CLI and MCP server for agent screen capture, UI detection, and GUI automation *(as_of: 2026-05-11)*
 - [tools/perplexity-computer](../tools/perplexity-computer.md) — Perplexity's 19-model orchestration agent connected to apps and financial institutions; can run fully local on Apple-silicon Macs (Pro, Max, Enterprise; no credits); secondary coverage adds professional-finance positioning *(as_of: 2026-12-23)*
@@ -147,6 +150,8 @@ Tools and products built on top of models. One page per tool.
 
 ### Knowledge platform
 
+- [tools/nvidia-auto-ontology](../tools/nvidia-auto-ontology.md) — NVIDIA's open-source library drafting an ontology (semantic layer) for text-to-SQL agents; BEAVER, BIRD-Interact, Apache Ossie *(as_of: 2026-11-03)*
+- [tools/obsidian](../tools/obsidian.md) — local-file note app with official agent connectors and skills (Bases, Canvas, CLI) *(as_of: 2026-11-25)*
 - [tools/beacon](../tools/beacon.md) — Asymptote Labs' open-source, local-first memory layer for coding agents: captures sessions from 20+ harnesses, extracts human-approved workflows and corrections, serves them back over MCP or skills; cloud forwarding is the setup default *(as_of: 2026-11-24)*
 - [tools/helix-foundry](../tools/helix-foundry.md) — HelixDB's open-source local-first data workspace: matches records across a company's databases and SaaS tools into one graph (marketed as "one ontology"), answers with cited SQL; installed by a coding agent *(as_of: 2026-10-19)*
 - [tools/open-ontologies](../tools/open-ontologies.md) — open-source (MIT) change control for production ontologies: semantic plan with blast radius, apply, rollback, and Lean-checked derivation certificates; MCP server *(as_of: 2026-10-28)*

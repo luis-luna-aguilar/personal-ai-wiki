@@ -108,3 +108,6 @@
 - [2026-10-19] Added [Helix Foundry](../../tools/helix-foundry.md) to Knowledge platforms: HelixDB's local-first data workspace that joins a company's data sources into one graph and answers with SQL cited to versioned snapshots.
 - [2026-10-23] Claude Cowork merged with chat into one Claude app (Pro/Max from 2026-09-16, Enterprise GA 2026-10-23); its leader line now points to the renamed [Claude app](../tools/claude-app.md) page.
 - [2026-10-24] Added [Palantir AutoResearch](../../tools/palantir-autoresearch.md) to Autonomous research agents: post-training on an institution's own Foundry records, with datasets and weights kept as licensable assets.
+- [2026-10-28] Added [Open Ontologies](../../tools/open-ontologies.md) to Knowledge platforms: open-source plan/apply/rollback for production ontologies, with derivation certificates an auditor can re-check offline.
+- [2026-11-03] Added [Siri AI](../../tools/siri-ai.md) developer preview.
+- [2026-11-03] Added [NVIDIA Auto Ontology](../../tools/nvidia-auto-ontology.md) to Knowledge platforms.

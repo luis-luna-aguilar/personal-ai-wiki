@@ -38,6 +38,7 @@ This gives the wiki's informal "agent loops go off the rails" problem a named, c
 
 - [Knowledge architectures](knowledge-architectures.md) — the hub that places this page against knowledge layers, agent memory, and company brains
 - [Harness (agent)](harness.md) — ontologies sit inside what this page calls the control/evaluation layer, but as a distinct, formally rule-based mechanism rather than prompts, evals, or permission logic
+- [NVIDIA Auto Ontology](../tools/nvidia-auto-ontology.md) — marketed as an ontology; in this cluster it is a [semantic layer](semantic-layer.md), with no machine-checked rules
 - [Knowledge layer](knowledge-layer.md) — compiled content for reading, as opposed to this page's formal rule layer for validation and constraint
 
 ## Recent changes

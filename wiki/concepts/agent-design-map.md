@@ -82,6 +82,7 @@ Day-to-day use of coding agents, code review, merge approval, repository setup a
 
 ## Related maps
 - [Coding-agent practice map](coding-agent-practice-map.md)
+- [Open Knowledge Format](open-knowledge-format.md) — Google's markdown-and-YAML format for agent knowledge: OKF v0.3, trust tiers, verified, superseded_by, okf-generate, okf-consume
 - [Knowledge architectures](knowledge-architectures.md) — hub for memory, knowledge layers, company brains and ontologies
 - [Model research map](model-research-map.md) — interpretability, training and compression of the models themselves
 - [State of Agents](../state-of/agents.md) · [State of Coding](../state-of/coding.md) · [State of Computer Use](../state-of/computer-use.md)
