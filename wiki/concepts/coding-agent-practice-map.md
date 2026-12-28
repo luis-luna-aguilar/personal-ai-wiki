@@ -25,7 +25,7 @@ How to work with coding agents: daily practice, review and merge, repository set
 
 - [Factory](../tools/factory.md) — a coding agent free for individuals who bring their own subscription or API keys.
 - [T3 Code](../tools/t3-code.md) — open-source multi-vendor agent workspace: multi-machine threads, telemetry dispute, PostHog.
-- [Software built by coding agents](../use-cases/agent-built-software.md) — what have people actually built? HackerTube, Ambient Town, ArtCraft, PS2 emulator, rea reverse engineering.
+- [Software built by coding agents](../use-cases/agent-built-software.md) — what have people actually built? HackerTube, Ambient Town, ArtCraft, PS2 emulator, rea reverse engineering, Umberto Eco library 3D reconstruction with Claude Projects.
 - [Employee-built apps](../trends/employee-built-apps.md) — where do non-engineers' apps run? Uber Vibe, Block App Kit, Ramp Glass, Stripe Harbor.
 
 ## Related maps

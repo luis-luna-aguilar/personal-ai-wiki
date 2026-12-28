@@ -3,8 +3,8 @@ title: Software built by coding agents
 type: use-case
 domains: [coding, agents]
 tags: [agentic]
-as_of: 2026-12-12
-sources: [2026-12-10-email-what-happens-when-power-users-build-their-own-software, 2026-11-13-artcraft-open-source-apps, 2026-11-13-photocraft-target-app-parity, 2026-11-13-latent-p-artcraft, 2026-11-06-danluu-ambitious-software, 2026-11-01-karpathy-2116957135661945283, 2026-11-26-karpathy-2125779541952246039, thecode-p-karpathy-turns-us-public-data-into-a-civ-game-2026-11-26, 2026-10-31-tabstationtoo-ps2-browser, latent-space-ainews-october-31-2026-10-31, 2026-11-10-rea-reverse-engineering-tool, latent-space-ainews-november-10-2026-11-10, 2026-10-27-github-deibler-openskycam, latent-ainews-anthropic-ends-coding-interviews-hunger-beats-2026-10-28, 2026-12-07-wharton-pre-obsoleted-report-games]
+as_of: 2026-12-25
+sources: [2026-12-10-email-what-happens-when-power-users-build-their-own-software, 2026-11-13-artcraft-open-source-apps, 2026-11-13-photocraft-target-app-parity, 2026-11-13-latent-p-artcraft, 2026-11-06-danluu-ambitious-software, 2026-11-01-karpathy-2116957135661945283, 2026-11-26-karpathy-2125779541952246039, thecode-p-karpathy-turns-us-public-data-into-a-civ-game-2026-11-26, 2026-10-31-tabstationtoo-ps2-browser, latent-space-ainews-october-31-2026-10-31, 2026-11-10-rea-reverse-engineering-tool, latent-space-ainews-november-10-2026-11-10, 2026-10-27-github-deibler-openskycam, latent-ainews-anthropic-ends-coding-interviews-hunger-beats-2026-10-28, 2026-12-07-wharton-pre-obsoleted-report-games, 2026-09-17-emollick-bsky-eco-library, emollick-eco-library]
 ---
 
 # Software built by coding agents
@@ -28,12 +28,17 @@ Concrete projects that show what one person or a small team now builds with codi
 - **ArtCraft** (2026-11-13) released open-source Rust clones of creative software built with AI: 17 at announcement, 18 listed on its site, several early alpha or still in development. Its PhotoCraft project rates its own feature breadth at about 79% of Photoshop 2026.
 - **A Rust interpreter** (Dan Luu, 2026-11-06): an agent built one with roughly a 50x speedup on cold compiles and 2x on cached builds, by his informal estimate.
 
+## Research and archive reconstruction
+
+- **Umberto Eco's library in 3D** (Ethan Mollick, 2026-09-17): he asked [Claude Code Projects](../tools/claude-code-projects.md), in early access, to go through the images, videos and records and rebuild the library with book locations; he called the result impressive but not perfect. A version redone with Opus 5.6 (2026-12-25) draws 27,471 books and names 5,461 from two library catalogues, photographs and films, marking how certain each place is. Room measures are estimates and unnamed books fill the other shelves ([published repository](https://github.com/emollick/eco-library)).
+
 ## Games
 
 - **Wharton's game pipeline** (2026-12-07, open-sourced): phased skills with build-and-playtest loops in Unity and Blender; a human playtester was needed to get the first fun game. Newer models now build familiar genres from a prompt, but games often look far better than they play (see [Harness](../concepts/harness.md)).
 
 ## Recent changes
 
+- [2026-12-25] Added the Umberto Eco library reconstruction (announced 2026-09-17, redone 2026-12-25).
 - [2026-12-12] Page created.
 - [2026-12-07] Added Wharton's game-building pipeline.
 - [2026-10-27] Added openskycam.
@@ -61,3 +66,5 @@ Concrete projects that show what one person or a small team now builds with codi
 - [openskycam repository](../sources/articles/2026-10-27-github-deibler-openskycam.md)
 - [Latent Space AINews — CFSG formalization and FrontierCode 2.0](../sources/newsletters/latent-ainews-anthropic-ends-coding-interviews-hunger-beats-2026-10-28.md)
 - [Wharton GAIL — Building Games with AI](../sources/articles/2026-12-07-wharton-pre-obsoleted-report-games.md)
+- [Ethan Mollick: Claude Projects reconstructs Eco's library](../sources/articles/2026-09-17-emollick-bsky-eco-library.md)
+- [emollick/eco-library repository](../sources/repos/emollick-eco-library.md)

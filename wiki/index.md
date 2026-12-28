@@ -95,8 +95,8 @@ See `wiki/sources/` — source summaries are not indexed here. Use `grep` or Glo
 - workflows: 17
 - concepts: 62
 - trends: 54
-- training: 29
+- training: 30
 - use-cases: 6
 - robotics: 1
 
-**Total content pages: 416.**
+**Total content pages: 417.**

@@ -1120,3 +1120,6 @@ grep "^- \[" wiki/log.md | tail -20
 - [2026-12-27] **ingest** | Multiagent checklist map line | 1 page updated, 0 created
 - [2026-12-27] **lint** | refactor concepts/decision-models | added subheads to Current status
 - [2026-12-27] **lint** | fact check of the second saved-links ingest | corrected claims on 10 pages
+- [2026-12-27] **ingest** | Umberto Eco library reconstructed with Claude Projects | 3 pages updated, 0 created
+- [2026-12-27] **ingest** | AI-native services companies (YC) | 1 page updated, 1 created
+- [2026-12-27] **ingest** | Contextual retrieval and whole-prompt knowledge bases | 2 pages updated, 0 created

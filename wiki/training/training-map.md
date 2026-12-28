@@ -51,6 +51,9 @@ Every practical enablement page in the wiki, grouped by who it is for. Training 
 - [Cost-aware routing: evidence from practice](cost-aware-routing-evidence.md) — for those making the routing case: named model/harness comparisons, Bridgewater, effort laddering, cost per completed task, cost-variance cases.
 - [Routing as infrastructure: evidence from practice](routing-infrastructure-evidence.md) — for teams deciding whether to buy or build a router: Vals Router Index, eval-data moat, Devin Fusion, Databricks harness and FinOps data, OpenRouter/Glean, AT&T, ScaleDown, Jev cascades, Every Agent.
 
+## Founders
+- [Building an AI-native services company](ai-native-services-companies.md) — for founders selling finished work instead of software (YC playbook): market traits, "Sam Altman test", output variance, early demand trap, outcome and per-unit pricing, AI operating leverage, buy vs build.
+
 ## Hiring and talent
 - [AI-native hiring and the junior talent pipeline](ai-native-hiring-and-junior-talent.md) — for hiring managers and talent leads: interviewing when agents pass coding tests (Karat, live AI-assisted builds), the shrinking junior pipeline.
 

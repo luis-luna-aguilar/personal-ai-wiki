@@ -108,7 +108,7 @@ Concrete applications and repeatable business/workflow use cases.
 - [use-cases/ai-assisted-healthcare-triage](../use-cases/ai-assisted-healthcare-triage.md) — AI-assisted prescription renewal and patient-side self-triage workflows where AI prepares recommendations/questions and clinicians retain judgment *(as_of: 2026-12-24)*
 - [use-cases/agent-scripted-vfx](../use-cases/agent-scripted-vfx.md) — general-purpose agents doing professional VFX by scripting Blender, Nuke and segmentation models (Afterimage test); rigid objects work, organic forms fail; SAM 3.1 pricing *(as_of: 2026-11-24)*
 - [use-cases/agent-run-commercial-production](../use-cases/agent-run-commercial-production.md) — directing an agent to produce a commercial on an AI canvas, with costs *(as_of: 2026-11-24)*
-- [use-cases/agent-built-software](../use-cases/agent-built-software.md) — what individuals and small teams have built with coding agents, with costs and caveats *(as_of: 2026-12-12)*
+- [use-cases/agent-built-software](../use-cases/agent-built-software.md) — what individuals and small teams have built with coding agents, with costs and caveats, including archive reconstruction (Umberto Eco library in 3D) *(as_of: 2026-12-25)*
 
 ## Robotics
 

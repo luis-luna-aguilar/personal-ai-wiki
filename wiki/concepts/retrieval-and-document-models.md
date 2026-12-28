@@ -4,12 +4,19 @@ type: concept
 domains: [models]
 tags: [open-weights]
 as_of: 2026-12-23
-sources: [2026-11-30-mistral-mistral-multimodal-embed, 2026-11-30-mistralai-2127405079850271079, latent-ainews-situational-awareness-2-years-in-to-the-decade-ahead-2026-11-30, ainews-claude-opus-sonnet-5-6-2026-12-22, 2026-12-18-linkup-introducing-racine-by-linkup, 2026-12-22-tomaarsen-2135360925309780140, ainews-openhands-micro1-2026-12-23, 2026-10-22-llamaindex-parse-ocria-1, 2026-11-24-huggingface-llamaindex-ocria-1, 2026-10-22-jerryjliu0-2113291928292790725, 2026-11-24-jerryjliu0-2125266115874144473, 2026-10-23-latent-p-ainews-black-october, 2026-11-25-latent-news-gemini-4-neon-marks-gdm-s-full-return-as-a-frontier-lab, 2026-10-27-huggingface-openbmb-minicpm-ocr-1-0, 2026-10-27-arankomatsuzaki-2115169795251614152, latent-ainews-anthropic-ends-coding-interviews-hunger-beats-2026-10-28, 2026-10-28-datalab-chandra-2-6, 2026-10-28-vikparuchuri-2115253893059735597, 2026-11-24-datalab-indra-ocr-1-2, 2026-11-24-vikparuchuri-2125297129468096925, 2026-10-28-arxiv-2610-37364, 2026-10-28-dair_ai-2115439702572716129, ainews-aa-v5-gap-2026-10-29, 2026-10-26-arxiv-2610-35868, 2026-10-29-omarsar0-2115810394614960516]
+sources: [2026-11-30-mistral-mistral-multimodal-embed, 2026-11-30-mistralai-2127405079850271079, latent-ainews-situational-awareness-2-years-in-to-the-decade-ahead-2026-11-30, ainews-claude-opus-sonnet-5-6-2026-12-22, 2026-12-18-linkup-introducing-racine-by-linkup, 2026-12-22-tomaarsen-2135360925309780140, ainews-openhands-micro1-2026-12-23, 2026-10-22-llamaindex-parse-ocria-1, 2026-11-24-huggingface-llamaindex-ocria-1, 2026-10-22-jerryjliu0-2113291928292790725, 2026-11-24-jerryjliu0-2125266115874144473, 2026-10-23-latent-p-ainews-black-october, 2026-11-25-latent-news-gemini-4-neon-marks-gdm-s-full-return-as-a-frontier-lab, 2026-10-27-huggingface-openbmb-minicpm-ocr-1-0, 2026-10-27-arankomatsuzaki-2115169795251614152, latent-ainews-anthropic-ends-coding-interviews-hunger-beats-2026-10-28, 2026-10-28-datalab-chandra-2-6, 2026-10-28-vikparuchuri-2115253893059735597, 2026-11-24-datalab-indra-ocr-1-2, 2026-11-24-vikparuchuri-2125297129468096925, 2026-10-28-arxiv-2610-37364, 2026-10-28-dair_ai-2115439702572716129, ainews-aa-v5-gap-2026-10-29, 2026-10-26-arxiv-2610-35868, 2026-10-29-omarsar0-2115810394614960516, 2024-09-19-anthropic-contextual-retrieval]
 ---
 
 # Retrieval and document-parsing models
 
 Small specialised models that turn documents, images and audio into searchable text or vectors, usually the first step of a retrieval pipeline.
+
+## When to retrieve at all
+
+Anthropic's guidance (2024-09-19, so from earlier models and prices):
+
+- **Small knowledge bases skip retrieval.** Under about 200,000 tokens (about 500 pages), put all of it in the prompt and cache it; Anthropic cites over 2x lower latency and up to 90% lower cost from caching.
+- **Contextual retrieval** for larger ones: a model writes a sentence or two situating each chunk in its document, added before both embedding and keyword (BM25) indexing. In Anthropic's tests failed top-20 retrievals fell 49%, and 67% with a reranker.
 
 ## Embedding models
 
@@ -30,6 +37,7 @@ Small specialised models that turn documents, images and audio into searchable t
 
 - [2026-12-23] Page created.
 - [2026-10-26] Added DecisionRAG.
+- [2024-09-19] Added Anthropic's guidance on whole-prompt knowledge bases and contextual retrieval.
 
 ## Related
 
@@ -62,3 +70,4 @@ Small specialised models that turn documents, images and audio into searchable t
 - [(AINews) Gemini 4 Carbon tops leaderboards, launches for cyber defenders](../sources/newsletters/ainews-aa-v5-gap-2026-10-29.md)
 - [DecisionRAG: retriever-free retrieval](../sources/papers/2026-10-26-arxiv-2610-35868.md)
 - [Summary of DecisionRAG](../sources/tweets/2026-10-29-omarsar0-2115810394614960516.md)
+- [Anthropic: Introducing Contextual Retrieval](../sources/articles/2024-09-19-anthropic-contextual-retrieval.md)
