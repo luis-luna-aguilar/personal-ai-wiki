@@ -37,7 +37,7 @@ Navigation map for everything the wiki tracks as a moving trend, plus the applie
 - [AI in Science](ai-in-science.md) — How is AI changing research beyond biology? Claude Science, Google ERA "optimize anything scoreable", discoveries by agents and individuals, Discovery Loop, research access programs.
 - [AI in Biology](ai-in-biology.md) — What can AI do in drug discovery and biology? GPT-Rosalind, Noetik, Chai Discovery, Anthropic ART phage system, Mithril Medicine, Claude Conjectures.
 - [AI genomics, protein design and virtual cells](ai-genomics-and-protein-design.md) — AlphaGenome 2 and Atlas, CellGemma, GPT-6 protein design, AI-designed phages, Carbon-X, ESMFold2, X-Cell.
-- [AI in mathematics](ai-in-mathematics.md) — Have models solved open math problems? Erdős unit-distance disproof, Riemann Hypothesis bound, 722 OpenAI manuscripts, Navier-Stokes priority dispute, Devin factoring RSA-260.
+- [AI in mathematics](ai-in-mathematics.md) — Have models solved open math problems? Erdős unit-distance disproof, Riemann Hypothesis bound, 722 OpenAI manuscripts, Navier-Stokes priority dispute, Devin factoring RSA-260, Levine's hat puzzle.
 - [AI-claimed proofs of major open problems](ai-math-claimed-proofs.md) — Has AI proved the Riemann Hypothesis? VP vs VNP, matrix multiplication, Birch and Swinnerton-Dyer, exotic 4-spheres.
 - [AI math verification](ai-math-verification.md) — Who checks AI-produced proofs? Tao's "proof indigestion", Fermat's Last Theorem fully formalized in Lean, Fable 5.2 redo in 30 hours, AI Co-Mathematician.
 - [Self-driving labs](self-driving-labs.md) — Can AI run experiments? Radical AI, Lila Sciences, Periodic Labs Neon, Model Hardware Standard, Warp Sciences.

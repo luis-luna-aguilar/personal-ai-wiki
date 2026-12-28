@@ -43,7 +43,7 @@ Ideas and techniques.
 - [concepts/prompt-injection](../concepts/prompt-injection.md) — AI-specific attack where untrusted content steers a model or agent, especially dangerous when agents combine private context, tools, and action authority *(as_of: 2026-10-31)*
 - [concepts/rl-harness-quality](../concepts/rl-harness-quality.md) — eight failure modes when a harness doubles as an RL training environment; "environment failure rate above 5% is a harness problem, not a model problem"; environment-design choices from a non-verifiable RL run; open RL environments (Xiaomi MiMo) *(as_of: 2026-10-14)*
 - [concepts/science-and-knowledge-work-benchmarks](../concepts/science-and-knowledge-work-benchmarks.md) — research, professional-work and forecasting benchmarks: CritPt, FrontierPhysics, OWE-Bench, Time Portal *(as_of: 2026-12-24)*
-- [concepts/spec-driven-development](../concepts/spec-driven-development.md) — SDD concept, three-level taxonomy, and critiques *(as_of: 2026-04-22)*
+- [concepts/spec-driven-development](../concepts/spec-driven-development.md) — SDD concept, three-level taxonomy, and critiques; AEL machine-checked specs *(as_of: 2026-12-13)*
 
 ### Knowledge and memory (hub: knowledge-architectures)
 

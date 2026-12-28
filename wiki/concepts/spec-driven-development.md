@@ -4,8 +4,8 @@ type: concept
 domains: [coding, agents]
 subcategory: spec-driven-development
 tags: [spec-driven]
-as_of: 2026-04-22
-sources: [sdd-3-tools-fowler, spec-is-new-code]
+as_of: 2026-12-13
+sources: [sdd-3-tools-fowler, spec-is-new-code, 2026-12-27-ael-sh, 2026-12-13-ram4_dev-2132226786075582686]
 ---
 
 # Spec-Driven Development (SDD)
@@ -54,6 +54,9 @@ Monitors your issue tracker, identifies new issues, spins up autonomous coding a
 ### Plan mode as lightweight SDD
 Built-in plan modes in Claude Code (shift-tab) and Cursor act as a minimal spec-and-plan step before execution. The ecosystem is absorbing SDD at the platform level for users who never use a dedicated SDD tool.
 
+### Machine-checked specs: AEL
+[AEL](https://ael.sh) (Agentic Engineering Language, open source, Apache-2.0, release 0.3.0; announced by 2026-12-13) replaces prose architecture documents with a typed, checkable spec of a repository's intent, architecture, behaviour and reasoning under `.ael/`. An agent reads the contract for a file before editing it; `ael check` then fails when code drifts from the boundaries, signatures or bound tests, offline, and can run as an agent hook, at commit (spec changes need a person's approval) and in CI. It supports Rust, TypeScript and C, with Go and Python listed as coming. The claims are the project's own.
+
 ## Open questions and critiques
 
 From the Fowler review:
@@ -67,6 +70,7 @@ From the Fowler review:
 
 ## Recent changes
 
+- [2026-12-13] Added AEL, a machine-checked repository spec.
 - [2026-04-22] Added ecosystem convergence signal: Spec-Kit 77k stars, OpenAI Symphony, The Ralph Loop, and plan mode as built-in SDD step
 - [2025-10-15] Page created from Fowler's "Understanding Spec-Driven Development: Kiro, spec-kit, and Tessl"
 
@@ -74,3 +78,5 @@ From the Fowler review:
 
 - [Understanding Spec-Driven Development — Kiro, spec-kit, and Tessl (Fowler)](../sources/articles/sdd-3-tools-fowler.md)
 - ["The Spec Is the New Code" — Julian De Angelis](../sources/tweets/spec-is-new-code.md)
+- [AEL: The Agentic Engineering Language](../sources/articles/2026-12-27-ael-sh.md)
+- [Rama Dev relaying AEL's announcement](../sources/tweets/2026-12-13-ram4_dev-2132226786075582686.md)

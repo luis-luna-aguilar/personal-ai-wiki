@@ -60,7 +60,7 @@ Tools and products built on top of models. One page per tool.
 - [tools/claude-code](../tools/claude-code.md) — Anthropic's terminal-first AI coding agent; /goal, Agent View, cloud sessions (GA), AGENTS.md fallback (v2.1.277), experimental Code Mode, Claude Security plugin, `/ship` hand-off to Claude Ship, `/design-sync`; Mods, Projects and dynamic workflows split to sub-pages, practices and /ultrareview to workflows/claude-code-practices *(as_of: 2026-12-23)*
 - [tools/codex](../tools/codex.md) — OpenAI's cloud agent surface for coding, computer work, cyber-defense workflows (Codex Security CLI/CI/SDK, Daybreak plugin and Defense Factory), mobile supervision, subagents, cloud environments, code-writing computer use and App Shots, Ultrafast, DevDay plan re-tiering and capacity squeeze, ChatGPT for Sales plugin pack, and broader knowledge-work automation *(as_of: 2026-12-24)*
 - [tools/devin](../tools/devin.md) — Cognition's coding agent; in-house SWE-2 model, Fusion lead+sidekick harness (Cloud, Desktop, CLI), Security Swarm and Code Scans (Agentic MapReduce), Dynamic Workflows and Devin trees, Devin Dreaming, RSA-260 research swarm; Devin Oncall and Devin Bots on their own pages; Devin Review *(as_of: 2026-12-23)*
-- [tools/factory](../tools/factory.md) — Factory coding agent; free individual plan with bring-your-own inference; script-change monitoring *(as_of: 2026-12-21)*
+- [tools/factory](../tools/factory.md) — Factory coding agent; free individual plan with bring-your-own inference; script-change monitoring; Autoresearch multi-agent optimization *(as_of: 2026-12-21)*
 - [tools/devin-cloud](../tools/devin-cloud.md) — where Devin runs: Outposts (your own machines), single-tenant AWS, cross-OS VMs, terminal hand-off (`/handoff`, `devin ssh`), `/cloud-setup`, GPU sessions *(as_of: 2026-12-14)*
 - [tools/devin-security](../tools/devin-security.md) — Devin Red Teaming, Security Swarm, Code Scans (Agentic MapReduce), Security Remediation Bot and threat-scan auto-remediation *(as_of: 2026-12-09)*
 - [tools/kimi-code](../tools/kimi-code.md) — Moonshot AI open-source coding agent; 1-line CLI install, video-as-coding-context, ACP support, and Kimi Work Goal Mode *(as_of: 2026-12-22)*
@@ -151,7 +151,7 @@ Tools and products built on top of models. One page per tool.
 - [tools/peekaboo](../tools/peekaboo.md) — open-source macOS CLI and MCP server for agent screen capture, UI detection, and GUI automation *(as_of: 2026-05-11)*
 - [tools/perplexity-computer](../tools/perplexity-computer.md) — Perplexity's 19-model orchestration agent connected to apps and financial institutions; can run fully local on Apple-silicon Macs (Pro, Max, Enterprise; no credits); secondary coverage adds professional-finance positioning *(as_of: 2026-12-23)*
 - [tools/pig](../tools/pig.md) — Windows-focused computer-use platform with product, API, and SDK layers *(as_of: 2026-04-22)*
-- [tools/openai-skydive](../tools/openai-skydive.md) — OpenAI's near real-time voice and text computer use from live screen video, Mac and Windows *(as_of: 2026-12-24)*
+- [tools/openai-skydive](../tools/openai-skydive.md) — OpenAI's near real-time voice and text computer use from live screen video, Mac and Windows; Pocketdive phone relay *(as_of: 2026-12-24)*
 
 ### Knowledge platform
 
@@ -196,7 +196,7 @@ Tools and products built on top of models. One page per tool.
 
 ### Agent toolkits
 
-- [tools/gstack](../tools/gstack.md) — Garry Tan's open-source Claude Code config; 23 slash commands simulating a virtual engineering team; 810× pace claim *(as_of: 2026-12-21)*
+- [tools/gstack](../tools/gstack.md) — Garry Tan's open-source Claude Code config; 23 slash commands simulating a virtual engineering team; 810× pace claim *(as_of: 2026-12-24)*
 - [tools/shopify-ai-toolkit](../tools/shopify-ai-toolkit.md) — Shopify's plugin / skills / MCP integration layer for AI-assisted app development and agent-ready SaaS packaging *(as_of: 2026-06-29)*
 
 ### Autonomous research agent

@@ -31,7 +31,7 @@ How agents are built and run: the harness around the model, loop and multi-agent
 - [Advisor strategy](../workflows/advisor-strategy.md) — cheap executor that escalates to an Opus advisor: Anthropic's `advisor_20260301` tool, BrowseComp and SWE-bench cost results.
 - [Software factory](../workflows/software-factory.md) — agents across the whole SDLC: dark/light factory, Anthropic's AI-native SDLC playbook, stage hand-off artifacts, control bands, adoption (factory engineers, team-owned agent setups replacing personal cockpits).
 - [Software factory deployments](../workflows/software-factory-deployments.md) — what do companies report? Shopify River, Uber, Gumloop, Snyk, FDE.
-- [Spec-driven development](spec-driven-development.md) — writing a spec before agents code: GitHub Spec-Kit, OpenAI Symphony `SPEC.md`, Ralph Loop, spec-first/anchored/as-source levels, Tessl.
+- [Spec-driven development](spec-driven-development.md) — writing a spec before agents code: GitHub Spec-Kit, OpenAI Symphony `SPEC.md`, Ralph Loop, spec-first/anchored/as-source levels, Tessl, AEL.
 - [Claude Code dynamic workflows](../tools/claude-code-dynamic-workflows.md) — scripted parallel subagents; `ultracode`, Bun port.
 - [Claude Code Projects](../tools/claude-code-projects.md) — Claude Code's coordinator chat that runs parallel cloud threads; a shipped coordinator-specialist case.
 

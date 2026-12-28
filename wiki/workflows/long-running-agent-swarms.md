@@ -4,8 +4,8 @@ type: workflow
 domains: [agents, coding]
 subcategory: agentic-orchestration-patterns
 tags: [agentic]
-as_of: 2026-12-16
-sources: [cursor-self-driving-codebases-2026-09-09, cursor-agent-swarm-economics-2026-09-07, cursor-scaling-long-running-coding-2026-09-09, bessoussa-gpt-6-3-astra-code-2026-12-13, chatprd-gpt-6-3-astra-2026-12-14, codex-long-running-work-docs-2026-12-27, 2026-12-16-email-vibe-shift-your-agents-need-to-get-persistent, 2026-12-27-factory-workstreams-docs, 2026-12-14-devin-outcomes-and-budgets, 2026-12-27-devin-outcomes-docs, 2026-12-27-factory-workstreams-product, 2026-12-14-cognition-2132539722706956389, 2026-12-15-factory-2132899014794490058, 2026-12-16-thecode-p-factory-drops-always-on-agent-teams, 2026-10-31-xla-correctness-tpu-workloads, 2026-11-03-omarsar0-2117613273189376072]
+as_of: 2026-12-24
+sources: [cursor-self-driving-codebases-2026-09-09, cursor-agent-swarm-economics-2026-09-07, cursor-scaling-long-running-coding-2026-09-09, bessoussa-gpt-6-3-astra-code-2026-12-13, chatprd-gpt-6-3-astra-2026-12-14, codex-long-running-work-docs-2026-12-27, 2026-12-16-email-vibe-shift-your-agents-need-to-get-persistent, 2026-12-27-factory-workstreams-docs, 2026-12-14-devin-outcomes-and-budgets, 2026-12-27-devin-outcomes-docs, 2026-12-27-factory-workstreams-product, 2026-12-14-cognition-2132539722706956389, 2026-12-15-factory-2132899014794490058, 2026-12-16-thecode-p-factory-drops-always-on-agent-teams, 2026-10-31-xla-correctness-tpu-workloads, 2026-11-03-omarsar0-2117613273189376072, 2026-12-24-garrytan-2136219911873855935]
 ---
 
 # Long-running agent swarms
@@ -28,6 +28,17 @@ Case-study lessons from running hundreds of coding agents together for days with
 - **Set an end time and steer halfway.** Every compared five long GPT-6.3 Astra persistent runs: the four unsteered ones produced about 50% less brand-new material in the second half; the one steered late, with a new goal, kept about two thirds. Persistent jobs burn the usage allowance fast (one team's observation, 2026-12-16).
 - **Goals with a metric and a budget.** Three vendors now run long work against a measurable target: [Factory](https://factory.com/product/workstreams) Workstreams (an orchestrator plus cloud agents for days to months; a quoted customer saw 20% more merged PRs), [Devin](../tools/devin.md) Outcomes (metric, baseline and budget) and OpenAI's Agents API Outcomes, with retention from 1 minute to 30 days.
 
+## Fewer agents, hard caps
+
+Garry Tan reports cutting his coding-agent swarm from 165 threads in one day to 24 the next and merging about as much over the same 17 hours (87 changes against 86), with 69% fewer test runs (237 against 775). It is one person comparing two days on his own GBrain setup (2026-12-24). His rules:
+
+- A cap of 10 active threads, and no new work while more than 10 finished changes wait.
+- Whoever writes a change lands it, with no handoffs.
+- A runaway detector stops new agents when tokens burn without work landing.
+- Shorter instructions (the page that runs his agents went from 27KB to 6KB) and deleting skills that do not earn their cost.
+- Extra AI review only for harm that cannot be undone.
+- A cheaper model, particle-1, writes small fixes that Opus reads once (the first three merged for under $7 in total; he notes that YC is an investor in Particle).
+
 ## Design principles
 
 - **Accept a steady error rate over enforcing per-commit correctness.** Requiring 100% correctness before every single commit caused major serialization: a single small error (an API typo) would halt the whole system, and multiple workers would pile onto the same fix and trample each other. Allowing a small, stable, non-worsening error rate — on the trust that other agents will fix issues they encounter — kept throughput high; the tradeoff is a final "green branch" reconciliation pass before release. The same acceptance applies to merge/sync overhead: rather than architecting collisions away, let the system absorb some turbulence and converge naturally, which stays simpler to align, observe, and manage than a conflict-proof design would be. Named design principles: anti-fragile (expect and absorb individual-agent failure as scale increases probability of it), empirical over assumption-driven (adjust from observed data, not analogies to human orgs or classical distributed-systems designs), and design-for-throughput-explicitly (a stated tradeoff, not an accident). *Source: Cursor, "Towards self-driving codebases"*
@@ -39,6 +50,7 @@ Google verifies its XLA:TPU compiler with fuzzing plus agent swarms that write s
 
 ## Recent changes
 
+- [2026-12-24] Added Garry Tan's hard caps: a tenth of the threads a day, about the same merged work.
 - [2026-12-16] Added steer-halfway evidence and metric-and-budget goals from Factory, Cognition and OpenAI.
 - [2026-12-14] Early GPT-6.3 Astra reports of 5 to 12 hour unattended bug hunts and cleanups.
 - [2026-11-03] Added Google's agent swarm on its TPU compiler.
@@ -72,3 +84,4 @@ Google verifies its XLA:TPU compiler with fuzzing plus agent swarms that write s
 - [Factory drops always-on agent teams](../sources/newsletters/2026-12-16-thecode-p-factory-drops-always-on-agent-teams.md)
 - [(2611.00624) XLA from the Trenches: Correctness on TPU Workloads at Scale](../sources/papers/2026-10-31-xla-correctness-tpu-workloads.md)
 - [elvis (@omarsar0): agent swarms on the TPU compiler](../sources/tweets/2026-11-03-omarsar0-2117613273189376072.md)
+- [Garry Tan on capping his agent swarm](../sources/tweets/2026-12-24-garrytan-2136219911873855935.md)

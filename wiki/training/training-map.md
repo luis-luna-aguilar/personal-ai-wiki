@@ -54,6 +54,9 @@ Every practical enablement page in the wiki, grouped by who it is for. Training 
 ## Founders
 - [Building an AI-native services company](ai-native-services-companies.md) — for founders selling finished work instead of software (YC playbook): market traits, "Sam Altman test", output variance, early demand trap, outcome and per-unit pricing, AI operating leverage, buy vs build.
 
+## Consultants and implementers
+- [Implementing AI in small businesses](ai-implementation-for-small-businesses.md) — for consultants serving SMBs: niche, discovery and ROI, data cleaning, an internal owner, prototype-to-production timelines, when not to use AI.
+
 ## Hiring and talent
 - [AI-native hiring and the junior talent pipeline](ai-native-hiring-and-junior-talent.md) — for hiring managers and talent leads: interviewing when agents pass coding tests (Karat, live AI-assisted builds), the shrinking junior pipeline.
 

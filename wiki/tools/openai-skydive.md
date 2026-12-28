@@ -5,7 +5,7 @@ domains: [computer-use, agents]
 subcategory: computer-use
 tags: [openai, closed-source, agentic]
 as_of: 2026-12-24
-sources: [2026-12-14-meet-skydive, 2026-12-27-skydive-help-mac-windows, 2026-12-18-chatgpt-2134029835479499198, 2026-12-24-latent-space-openai-agentic-modes]
+sources: [2026-12-14-meet-skydive, 2026-12-27-skydive-help-mac-windows, 2026-12-18-chatgpt-2134029835479499198, 2026-12-24-latent-space-openai-agentic-modes, 2026-12-16-samraaj-2133274246801707243, samraaj-pocketdive]
 ---
 
 # OpenAI Skydive
@@ -30,11 +30,13 @@ OpenAI's near real-time computer use, steered by voice or text while it works, i
 
 - It can draw and annotate on an on-screen overlay, for example to teach a tool by circling where to click.
 - OpenAI's Vaibhav Srivastav: the company's engineers use it to explore and orchestrate workflows and to QA across app versions; he had it find and delete large downloaded files. Latent Space flags privacy (a live desktop feed) and heavy token cost.
+- **Pocketdive** (third party, free, GPL-3.0; [GitHub](https://github.com/Samraaj/Pocketdive)) lets a phone's browser show the Mac's screens, talk to Skydive and show it what the phone camera sees, so it can be used away from the desk. It calls itself an independent beta with no affiliation with OpenAI, and voice needs an Apple silicon Mac with macOS 14 or later plus Skydive's own requirements.
 
 ## Recent changes
 
 - [2026-12-24] Added usage limits, controls, privacy terms and use notes.
 - [2026-12-18] Windows added.
+- [2026-12-16] Third-party Pocketdive relay puts Skydive on a phone.
 - [2026-12-14] Launched on Mac: voice or text computer use from live screen video.
 
 ## Sources
@@ -43,3 +45,5 @@ OpenAI's near real-time computer use, steered by voice or text while it works, i
 - [Latent Space — persistent mode, Skydive and dots](../sources/newsletters/2026-12-24-latent-space-openai-agentic-modes.md)
 - [Using Skydive on Mac and Windows | OpenAI Help Center](../sources/articles/2026-12-27-skydive-help-mac-windows.md)
 - [ChatGPT (@ChatGPT) on X](../sources/tweets/2026-12-18-chatgpt-2134029835479499198.md)
+- [Samraaj on Pocketdive](../sources/tweets/2026-12-16-samraaj-2133274246801707243.md)
+- [Samraaj/Pocketdive README](../sources/repos/samraaj-pocketdive.md)

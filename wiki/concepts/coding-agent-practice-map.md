@@ -21,7 +21,7 @@ How to work with coding agents: daily practice, review and merge, repository set
 - [gstack](../tools/gstack.md) — Garry Tan's 23-slash-command Claude Code setup acting as a virtual engineering team; the 810× productivity claim.
 - [Crabbox](../tools/crabbox.md) — run tests and builds on remote runners from a local edit loop (`crabbox run`), with auditable proof output.
 - [Shepherd](../tools/shepherd.md) — Git-like checkpoint, rollback and fork for live agent runs.
-- [Agent-ready repository and CI](../workflows/agent-ready-repository.md) — what the codebase needs for agents: lint rules over instructions, AGENTS.md, DESIGN.md, SKILL.md, fast CI, Vercel CI, ty, Composio, exhale duplication gate.
+- [Agent-ready repository and CI](../workflows/agent-ready-repository.md) — what the codebase needs for agents: lint rules over instructions, AGENTS.md, DESIGN.md, SKILL.md, fast CI, Vercel CI, ty, Composio, exhale duplication gate, codebase as agent memory, ablating rules.
 
 - [Factory](../tools/factory.md) — a coding agent free for individuals who bring their own subscription or API keys.
 - [T3 Code](../tools/t3-code.md) — open-source multi-vendor agent workspace: multi-machine threads, telemetry dispute, PostHog.

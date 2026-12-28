@@ -3,8 +3,8 @@ title: State of Legal
 type: state-of
 domains: [legal]
 tags: []
-as_of: 2026-12-17
-sources: [harvey-legal-is-next, wilson-homepage, legacy-ai-tools-roadmap-xlsx, microsoft-word-legal-agent, openai-astra-for-law-2026-09-17, harvey-astra-for-law-plugin-2026-09-17, openai-introducing-gpt-6-2-astra-sol, openai-astra-for-law-6-2-2026-11-17, amiruci-2125267897606099436-2026-11-24, claude-for-legal-artifacts-2026-10-28, superhuman-claude-for-legal-workflows-2026-10-29, 2026-12-11-superhuman-p-anthropic-s-proactive-agent-gets-a-broader-rollout, undated-astra-for-law-benchmarks-cost-and-capabilities-vals-ai, 2026-12-17-valsai-2133666118128783638, 2026-12-17-gregkamradt-2133610197042266264]
+as_of: 2026-12-22
+sources: [harvey-legal-is-next, wilson-homepage, legacy-ai-tools-roadmap-xlsx, microsoft-word-legal-agent, openai-astra-for-law-2026-09-17, harvey-astra-for-law-plugin-2026-09-17, openai-introducing-gpt-6-2-astra-sol, openai-astra-for-law-6-2-2026-11-17, amiruci-2125267897606099436-2026-11-24, claude-for-legal-artifacts-2026-10-28, superhuman-claude-for-legal-workflows-2026-10-29, 2026-12-11-superhuman-p-anthropic-s-proactive-agent-gets-a-broader-rollout, undated-astra-for-law-benchmarks-cost-and-capabilities-vals-ai, 2026-12-17-valsai-2133666118128783638, 2026-12-17-gregkamradt-2133610197042266264, 2026-12-22-kimmonismus-2135494961789600117]
 ---
 
 # State of Legal
@@ -25,6 +25,7 @@ End-to-end AI products built specifically for legal workflows (matters, contract
 - [Microsoft Word Legal Agent](../tools/microsoft-word-legal-agent.md) — Microsoft; contract review and redlining agent inside Word, with playbook review, cited changes, tracked changes, version comparison, and deterministic document-edit resolution *(as of 2026-05-01)*
 - **Claude for Legal** — pre-built legal workflows, 60+ connectors since launch, and artifacts for legal work *(as of 2026-10-28)*
 - **Lexifina** — converted US federal law into code and reported surfacing 65,000 bugs (a viral post, second-hand) *(as of 2026-12-11)*
+- **mike-realtime-1** (Index Law, experimental) — real-time agent that listens to a client and lawyer talking and does legal work in parallel; its maker calls it an experiment *(as of 2026-12-22)*
 
 ## Benchmark leaders
 
@@ -33,6 +34,7 @@ End-to-end AI products built specifically for legal workflows (matters, contract
 
 ## Recent changes
 
+- [2026-12-22] Added Index Law's experimental mike-realtime-1: a relayed demo says it drafts patent drawings and incorporation paperwork during the call.
 - [2026-12-17] Added Astra for Law's Vals results and the LAB 2.0 usability figure.
 - [2026-11-24] Post-trained Muse Spark Open tops Harvey LAB all-pass
 - [2026-11-23] Astra for Law moved to GPT-6.2 Astra; OpenAI reports it above the base model on Harvey LAB-AA.
@@ -42,7 +44,6 @@ End-to-end AI products built specifically for legal workflows (matters, contract
 - [2026-06-04] Updated the Harvey line with its June hybrid-routing benchmark result (18% all-pass at ~60% lower cost); removed the page's stale "very sparse" framing now that three tools are tracked; added a `## Sources` section
 - [2026-05-01] Added [Microsoft Word Legal Agent](../tools/microsoft-word-legal-agent.md) under `Legal AI`; first native-Word contract-redlining agent with a deterministic edit resolution layer
 - [2026-04-22] Added [Wilson](../tools/wilson.md) under `Legal AI`; sharper in-house contract-operations signal than the earlier Harvey-only snapshot
-- [2026-04-02] First content. Created the `legal` domain and `legal-ai` subcategory after ingesting Harvey's "Legal is Next" post.
 
 ## Sources
 
@@ -60,3 +61,4 @@ End-to-end AI products built specifically for legal workflows (matters, contract
 - [Astra for Law Benchmarks, Cost and Capabilities | Vals AI](../sources/articles/undated-astra-for-law-benchmarks-cost-and-capabilities-vals-ai.md)
 - [Vals AI (@ValsAI) on X](../sources/tweets/2026-12-17-valsai-2133666118128783638.md)
 - [Greg Kamradt (@GregKamradt) on X](../sources/tweets/2026-12-17-gregkamradt-2133610197042266264.md)
+- [Chubby on Index Law's real-time legal agent](../sources/tweets/2026-12-22-kimmonismus-2135494961789600117.md)

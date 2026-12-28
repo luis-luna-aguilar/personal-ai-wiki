@@ -4,15 +4,15 @@ type: tool
 domains: [coding, agents]
 subcategory: agent-toolkits
 tags: [open-source, anthropic, agentic]
-as_of: 2026-12-21
-sources: [garrytan-gstack-repo, latent-space-how-y-combinator-reinvented-itself-for-ai-2026-12-21]
+as_of: 2026-12-24
+sources: [garrytan-gstack-repo, latent-space-how-y-combinator-reinvented-itself-for-ai-2026-12-21, 2026-12-24-garrytan-2136219911873855935]
 ---
 
 # gstack
 
 Garry Tan's open-source Claude Code configuration. 23 slash commands that turn Claude Code into a virtual engineering team: CEO (product rethinking), designer (AI slop detection), eng manager (architecture lock), release manager, QA lead (real browser), security officer (OWASP/STRIDE), and more. Free, MIT-licensed.
 
-## Current status (as of 2026-12-21)
+## Current status (as of 2026-12-24)
 
 - 23 slash commands (April 2026), all Markdown, all free, MIT license
 - Roles included: CEO, designer, eng manager, doc engineer, QA lead, security officer, release manager
@@ -21,6 +21,7 @@ Garry Tan's open-source Claude Code configuration. 23 slash commands that turn C
 - Includes 8 "power tools" beyond the role slash commands
 - Methodology and LOC controversy addressed in `/docs/ON_THE_LOC_CONTROVERSY.md`
 - Jared Friedman of YC (December 2026) lists it with the QM harness and gbrain as [YC's first open-source projects](../trends/y-combinator-ai-native.md)
+- Tan says a runaway-swarm detector, which stops new agents that burn tokens without landing work, is coming to gstack (2026-12-24); see [his swarm rules](../workflows/long-running-agent-swarms.md)
 
 ## Why it matters
 
@@ -36,3 +37,4 @@ gstack is one of the first open-source, practitioner-validated Claude Code setup
 
 - [gstack — Garry Tan's Claude Code virtual engineering team](../sources/repos/garrytan-gstack-repo.md)
 - [Latent Space: how Y Combinator reinvented itself for AI](../sources/newsletters/latent-space-how-y-combinator-reinvented-itself-for-ai-2026-12-21.md)
+- [Garry Tan on capping his agent swarm](../sources/tweets/2026-12-24-garrytan-2136219911873855935.md)

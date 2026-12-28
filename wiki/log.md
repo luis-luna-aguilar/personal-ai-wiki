@@ -1123,3 +1123,12 @@ grep "^- \[" wiki/log.md | tail -20
 - [2026-12-27] **ingest** | Umberto Eco library reconstructed with Claude Projects | 3 pages updated, 0 created
 - [2026-12-27] **ingest** | AI-native services companies (YC) | 1 page updated, 1 created
 - [2026-12-27] **ingest** | Contextual retrieval and whole-prompt knowledge bases | 2 pages updated, 0 created
+- [2026-12-27] **ingest** | Garry Tan's agent swarm caps | 2 pages updated, 0 created
+- [2026-12-27] **ingest** | Index Law real-time legal agent | 1 pages updated, 0 created
+- [2026-12-27] **ingest** | Factory Autoresearch | 2 pages updated, 0 created
+- [2026-12-27] **ingest** | Pocketdive | 1 pages updated, 0 created
+- [2026-12-27] **ingest** | AI implementation in small businesses | 1 pages updated, 1 created
+- [2026-12-27] **ingest** | Reinventing the SDLC (Grok Build guide) | 1 pages updated, 0 created
+- [2026-12-27] **ingest** | OpenAI on preserving human understanding | 1 pages updated, 0 created
+- [2026-12-27] **ingest** | Modelling AI capability acceleration | 1 pages updated, 0 created
+- [2026-12-27] **ingest** | AEL machine-checked specs | 1 pages updated, 0 created
