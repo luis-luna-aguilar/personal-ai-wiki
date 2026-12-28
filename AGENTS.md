@@ -51,6 +51,7 @@ personal/                  # User's opinions. Separate from the factual wiki.
   philosophies/
   takes/
 
+vibe/                      # Weekly vibe check records and positions over time. Opinion, not wiki.
 digests/                   # Working folder for the daily digest and the weekly vibe check. Gitignored, never committed.
 opinion-people.csv         # Whose opinions the vibe check follows, if not kept online. Gitignored.
 proposals/                 # Old approval files, kept as an archive. Add nothing new here.
@@ -461,9 +462,9 @@ Triggered by **"ask-verify:"**, **"check the web"**, **"verify against web"**.
 
 ### 8. Weekly vibe check
 
-Runs once a week as a Claude cloud scheduled task, or when the user says **"make the vibe check"**. One episode on how people feel about the week's AI news. **It never writes to `wiki/` or `raw/`, and nothing from it is committed.** There is nothing to approve.
+Runs once a week as a Claude cloud scheduled task, or when the user says **"make the vibe check"**. One episode on how people feel about the week's AI news. **It never writes to `wiki/` or `raw/`.** Its one committed output is the written record under `vibe/` (step 7). There is nothing to approve.
 
-**Nothing is stored between runs.** During the week, forwarded opinion collects in the feed mailbox under the label `AI-Wiki-Vibe` (Workflow 1 adds it). People's posts are not collected daily: the script searches the past 7 days when the vibe check runs, which is as far back as X's search goes, so the run must not be more than 7 days after the last one.
+**The mailbox and X are not an archive; `vibe/` is.** During the week, forwarded opinion collects in the feed mailbox under the label `AI-Wiki-Vibe` (Workflow 1 adds it). People's posts are not collected daily: the script searches the past 7 days when the vibe check runs, which is as far back as X's search goes, so the run must not be more than 7 days after the last one.
 
 **Steps:**
 1. **The people.** Each user keeps their own list outside the repo: the `OPINION_PEOPLE` environment variable holds the address of an online table (Name, X Profile, Area) that opens without a login, or, on a computer, `opinion-people.csv` holds the table itself (gitignored). The script finds either one. If there is no list, say so and use only the emails.
@@ -472,6 +473,15 @@ Runs once a week as a Claude cloud scheduled task, or when the user says **"make
 4. **Nothing else.** Do not read public replies, comments or trending posts.
 5. **Write the script** to `digests/vibe-<date>/vibe.md`, make the audio with `scripts/make_audio.py --max-minutes 10`, and put `vibe.json` (`id` `vibe-<date>`, `kind` "Vibe check", `reply` false) and `vibe.mp3` on the digest page, leaving the daily files alone.
 6. After delivery, label the emails you used `AI-Wiki-Vibe-Done`.
+7. **Keep the history.** Save the record, commit it and push (format below).
+
+**The record in `vibe/`** is history, so that positions can be compared over time. It is separate from the wiki: opinions are never facts, and wiki pages never link to it.
+- `vibe/<date>.md`, one per vibe check: the mood in a sentence, then per subject who held what, each take in our own words with its date and a link to the public post. At most one short quote per source. It is never edited afterwards.
+- `vibe/positions.md`, the running view: one section per lasting subject, with dated entries (`YYYY-MM-DD, person: position`). Add an entry when someone takes a new position or changes one; never overwrite the old one. Say "changed from" only when both posts show it.
+- Never write the user's own views, notes or reactions, the list of people, or who the user follows. Audio and post copies are not committed.
+- When the question is how a take has changed, read `vibe/positions.md`; otherwise do not load `vibe/`.
+
+**The catch-up baseline** happens once, after the saved links have been sorted: one longer episode, up to 20 minutes (`--max-minutes 20`), on what mattered in opinion over the past months. Its material is the saved opinion links and the emails labelled `AI-Wiki-Vibe`, older ones included. X search cannot reach that far back, so say that it covers only what was saved or emailed. Keep what still matters or shows a position that may change, not every post. It becomes the first record and the start of `positions.md`.
 
 **Script rules** (the writing-for-the-ear rules of Workflow 1 apply; 10 minutes at most, and shorter in a quiet week):
 - Open with the mood in one sentence, then the three to five subjects people really cared about.
@@ -596,7 +606,7 @@ Once out of bootstrap:
 
 - Do not modify existing `raw/` files. New ones are added only when their item is approved.
 - Do not modify `wiki/` in response to new sources before the user has approved the digest item.
-- Do not commit the user's notes, the digest text or the audio, and do not quote them in any committed file or commit message.
+- Do not commit the user's notes, the digest text or the audio (the written record in `vibe/` is the one exception), and do not quote them in any committed file or commit message.
 - Do not archive a page because it is old.
 - Do not put opinion, community mood or anything from the vibe check in `wiki/` or `raw/`, and never commit `opinion-people.csv` or name the people on it in a committed file as people the user follows.
 - Do not create a custom search CLI in `scripts/`. Use Claude Code's or Codex's Grep/Glob/Read.
