@@ -22,18 +22,11 @@ Older recent-change entries spilled from [Devin](../../tools/devin.md).
 ## Archived from current page on 2026-12-27
 
 - [2026-09-09] A Devin Cloud swarm (up to 18 concurrent sessions, 233 total) rebuilt CADO-NFS for GPUs and factored RSA-260 and 2^1277−1.
-
-## Archived from current page on 2026-12-27
-
 - [2026-09-10] SWE-2 replaces SWE-1.7 as Cognition's model: post-trained from Kimi K3, 50.0% FrontierCode 1.1 Main within a point of Fable 5.1 at 64% lower cost.
-
-## Archived from current page on 2026-12-27
-
 - [2026-09-11] Fusion reaches Devin Desktop and CLI; with SWE-2 as sidekick it cuts cost 11–46% across five benchmarks; Cognition argues for pricing per task, not per token.
-
-## Archived from current page on 2026-12-27
 - [2026-09-15] AWS Strategic Collaboration Agreement: Devin on AWS Marketplace and deployable single-tenant in a customer-chosen region inside a dedicated VPC.
-
-## Archived from current page on 2026-12-27
 - [2026-09-21] Devin Cloud in the terminal: `devin --cloud`, two-way `/handoff` between the local CLI and a cloud VM, `/open web|desktop`, `--resume`, and `devin ssh` into the agent's VM.
 - [2026-10-06] Devin Dreaming (overnight memory prune-and-link) launched; storage format open-sourced as Agent Memory Repo.
+- [2026-10-13] Devin Dynamic Workflows: deterministic Python orchestration of Devin sessions with record-and-replay resume; Devins can also spawn trees of managed Devins.
+- [2026-11-23] [Devin Bots](../../tools/devin-bots.md) launched: persistent AI teammates that split a goal across parallel Devin sessions on separate VMs, reachable by text, Slack or phone; own page.
+- [2026-11-05] Added Devin Review 2.0.

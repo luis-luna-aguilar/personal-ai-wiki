@@ -4,7 +4,7 @@ type: state-of
 domains: [coding]
 tags: []
 as_of: 2026-12-23
-sources: [sdd-3-tools-fowler, cursor-3-launch, stripe-cli, claude-code-monitor, openai-pro-100, cursor-pr-demos, shopify-ai-toolkit, cursor-bugbot-learning, claude-code-routines, openai-codex-ongoing-tasks, orca-homepage, coding-agent-control-planes, claude-code-leak-architecture, cursor-3-orchestration-bet, skills-and-plugin-packaging-late-march, cursor-cloud-agents-march, claude-code-scheduled-tasks-march, codex-security-march, agentic-devops-deep-research, cursor-sdk-agent-runtime-2026-04-30, symphony-devin-terminal-orchestration-2026-04-28, end-of-finetuning-debate-2026-05-13, claude-code-goal-fastmode-fleetview-2026-05-13, claude-code-agent-view-2026-05-13, model-harness-fit-2026-05-13, agent-first-ide-convergence-may-2026, dynamic-workflows-claude-code, fable-ban-june-2026, spacex-cursor-june-2026, ainews-frontiercode-june-2026, ainews-not-much-happened-2026-07-02, every-sonnet-5-vibe-check-2026-07-02, the-code-devin-security-2026-07-02, every-tale-of-two-models-2026-07-05, claude-code-getting-started-with-loops-2026-06-30, claude-sonnet-5-official-2026-06-30, cursor-ios-mobile-app-2026-06, devinai-blog-windsurf-adaptive, devinai-blog-agentic-map-reduce, cognitioncom-blog-devin-fusion, every-copilot-studio-microsoft-2026-08-03, dietrichgebert-ponytail, rauchg-gdp-ts-2026-10, tester-army-e2e, ainews-muse-wonder-launch-2026-10-13, claude-ship-launch-2026-11-23, cursor-projects-launch-2026-09-10, cognition-swe-2-2026-09-10, cognition-code-scans-2026-09-16, conduct-series-b-2026-12-10, conduct-company-site-2026-12, claude-opus-sonnet-5-6-launch, openai-introducing-gpt-6-3-astra, cognition-swe-2-1, artificialanlys-2133622264377847972-2026-12-17, cursor-is-now-grok-build-2026-11-30, batch-384-2026-12-18, 2026-12-17-cohere-introducing-north-code, 2026-12-17-cohere-2133571424124338343]
+sources: [sdd-3-tools-fowler, cursor-3-launch, stripe-cli, claude-code-monitor, openai-pro-100, cursor-pr-demos, shopify-ai-toolkit, cursor-bugbot-learning, claude-code-routines, openai-codex-ongoing-tasks, orca-homepage, coding-agent-control-planes, claude-code-leak-architecture, cursor-3-orchestration-bet, skills-and-plugin-packaging-late-march, cursor-cloud-agents-march, claude-code-scheduled-tasks-march, codex-security-march, agentic-devops-deep-research, cursor-sdk-agent-runtime-2026-04-30, symphony-devin-terminal-orchestration-2026-04-28, end-of-finetuning-debate-2026-05-13, claude-code-goal-fastmode-fleetview-2026-05-13, claude-code-agent-view-2026-05-13, model-harness-fit-2026-05-13, agent-first-ide-convergence-may-2026, dynamic-workflows-claude-code, fable-ban-june-2026, spacex-cursor-june-2026, ainews-frontiercode-june-2026, ainews-not-much-happened-2026-07-02, every-sonnet-5-vibe-check-2026-07-02, the-code-devin-security-2026-07-02, every-tale-of-two-models-2026-07-05, claude-code-getting-started-with-loops-2026-06-30, claude-sonnet-5-official-2026-06-30, cursor-ios-mobile-app-2026-06, devinai-blog-windsurf-adaptive, devinai-blog-agentic-map-reduce, cognitioncom-blog-devin-fusion, every-copilot-studio-microsoft-2026-08-03, dietrichgebert-ponytail, rauchg-gdp-ts-2026-10, tester-army-e2e, ainews-muse-wonder-launch-2026-10-13, claude-ship-launch-2026-11-23, cursor-projects-launch-2026-09-10, cognition-swe-2-2026-09-10, cognition-code-scans-2026-09-16, conduct-series-b-2026-12-10, conduct-company-site-2026-12, claude-opus-sonnet-5-6-launch, openai-introducing-gpt-6-3-astra, cognition-swe-2-1, artificialanlys-2133622264377847972-2026-12-17, cursor-is-now-grok-build-2026-11-30, batch-384-2026-12-18, 2026-12-17-cohere-introducing-north-code, 2026-12-17-cohere-2133571424124338343, 2026-11-06-pdd-kit-readme, 2026-11-05-devin-review-2]
 ---
 
 # State of Coding
@@ -78,6 +78,7 @@ Packages that make coding agents follow a discipline across hosts, through a ski
 
 - [Ponytail](../tools/ponytail.md) — cross-agent "write only what the task needs" skill; maintainer's agentic benchmark reports -54% LOC and -20% cost at 100% safety *(as of 2026-09-09)*
 - [gdp-ts](../tools/gdp-ts.md) — TypeScript library, lint preset, and agent skill that make skipped or mismatched authorization checks a compile error *(as of 2026-10-19)*
+- [PDD Kit](../tools/pdd-kit.md) — Microsoft Research and GitHub Next; agent skills that prove code against approved rules in six languages; research prototype *(as of 2026-11-06)*
 
 ### AI end-to-end testing
 
@@ -90,6 +91,7 @@ Testing frameworks in which an agent drives a web or mobile app through natural-
 Tools that review pull requests, fix failing checks and review feedback, or decide what can merge under a policy the team sets.
 
 - [Claude Ship](../tools/claude-ship.md) — Anthropic; Code Review plus beta fixer (PR Steward) and policy-file approver (Claude Approvals) agents; `/ship` in Claude Code or per-repository admin enablement *(as of 2026-11-23)*
+- [Devin](../tools/devin.md) Review — Cognition; typically $0.25-0.75 a review (vendor figure), with an Ultra level and custom reviewers in beta *(as of 2026-11-05)*
 
 ### Enterprise systems change
 
@@ -105,10 +107,10 @@ Agents that change the custom code and configuration inside a company's systems 
 - [2026-12-16] Cline joins Replit.
 - [2026-12-10] New "Enterprise systems change" section (new `enterprise-systems-change` subcategory) with Conduct, which raised a $100M Series B at $1.35B for agents that plan, build and test changes to SAP and Salesforce customizations.
 - [2026-11-23] New "AI code review" section (new `ai-code-review` subcategory) with Claude Ship: Anthropic's review, fix, and policy-based approval agents for pull requests, in beta.
+- [2026-11-06] Added PDD Kit (proofs for agent-written code) to coding discipline skills and Devin Review to AI code review.
 - [2026-10-19] New "AI end-to-end testing" section (new `ai-e2e-testing` subcategory) with TesterArmy e2e: agent-driven end-to-end tests for web and mobile that record verified agent steps and replay them without model calls.
 - [2026-10-19] New "Coding discipline skills" section: gdp-ts (compile-time authorization proofs for TypeScript, with an agent skill) joins Ponytail.
 - [2026-10-12] Added Muse Code to Terminal coding agent: with Meta's new Muse Wonder Full it scores 68 on Artificial Analysis's Coding Agents Index, tying Claude Code + Sonnet 5.5.
-- [2026-09-16] Devin line refreshed: SWE-2 replaces SWE-1.7 as Cognition's model, Fusion reaches Desktop and CLI, and Code Scans extend Agentic MapReduce beyond security.
 
 ## Sources
 
@@ -120,3 +122,5 @@ Agents that change the custom code and configuration inside a company's systems 
 - [The Batch issue 384](../sources/newsletters/batch-384-2026-12-18.md)
 - [Introducing North Code (Cohere)](../sources/articles/2026-12-17-cohere-introducing-north-code.md)
 - [North Code launch thread](../sources/tweets/2026-12-17-cohere-2133571424124338343.md)
+- [githubnext/pdd-kit — Proof-Driven Development Kit (GitHub)](../sources/repos/2026-11-06-pdd-kit-readme.md)
+- [Devin Review 2.0](../sources/articles/2026-11-05-devin-review-2.md)

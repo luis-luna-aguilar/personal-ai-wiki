@@ -44,3 +44,4 @@ Older recent-change entries spilled from [Harness (agent)](../../concepts/harnes
 
 - [2026-08-15] Flue 2 (Fred Schott, Astro creator) launched as a second concrete "harness is foundational, not a feature" framework alongside eve — React-style Agent Hooks that let an agent re-render its own tools/state on every turn.
 - [2026-05-21] Reliability and design principles split out to harness design principles
+- [2026-08-21] Added DeepSeek Harness (DSH)/Cordis and TrueFoundry's open-source TrueForge as new harness-as-competitive-layer examples; Claude Platform reaches GA for computer use, browser tool, Skills API, and Files API, plus an AG-UI adapter; added harness continual learning (guarded harness evolution) as a new harness-research finding; added OpenAI's Joe Gershenson on harnesses simplifying as models improve, and a solo builder's specialist-Codex-agent-roster example.

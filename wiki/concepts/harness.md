@@ -3,8 +3,8 @@ title: Harness (agent)
 type: concept
 domains: [agents]
 tags: [agentic]
-as_of: 2026-11-25
-sources: [agentic-thinking-lin, langchain-better-harness, openai-agents-sdk-evolution, notion-token-town, ainews-openclaw-2026-04-18, garrytan-confusion-protocol, matt-pocock-ddd-adr, harness-engineering-patterns, claude-code-leak-architecture, harness-engineering-early-april, skills-and-plugin-packaging-late-march, harness-engineering-march, harness-debate-march, shopify-latent-space-april-2026, agent-infrastructure-harness-2026-05-01, mattpocock-dictionary-of-ai-coding, model-harness-fit-2026-05-13, gas-city-software-factory-2026-05, cloudflare-glasswing-2026-05, loopcraft-june-2026, aiewf-loops-debate-2026-07-03, autoresearch-agent-recipes-2026-07, claude-tag-slack-agent-2026-06, gray-swan-ai-security-2026-06, effective-feedback-compute-harness-2026-05, code-as-agent-harness-paper, aiewf-2026-five-trends-latentspace, zawinskis-law-multiagents-2026-08-08, flue-2-react-for-agents-2026-08-15, ainews-poolside-nvidia-2026-08-21, engineering-team-cost-of-codex-2026-08-19, ainews-openai-agi-bar-2026-08-28, ainews-openai-shuts-off-cursor-2026-08-29, primeintellect-prime-agent-2026-08-05, ainews-fal-h3-max-live-2026-09-01, ainews-muse-spark-13-2026-09-03, every-folder-is-the-agent-2026-09-04, ainews-navier-stokes-2026-09-09, latent-p-ainews-riemann-hypothesis-proved-twice-independentl-2026-11-21, 2026-11-25-latent-news-gemini-4-neon-marks-gdm-s-full-return-as-a-frontier-lab, harnesses-compositional-generalizers-2026-11-20, a1zhang-2123774098241147225-2026-11-20, dair-ai-2125230967833190632-2026-11-24]
+as_of: 2026-12-09
+sources: [agentic-thinking-lin, langchain-better-harness, openai-agents-sdk-evolution, notion-token-town, ainews-openclaw-2026-04-18, garrytan-confusion-protocol, matt-pocock-ddd-adr, harness-engineering-patterns, claude-code-leak-architecture, harness-engineering-early-april, skills-and-plugin-packaging-late-march, harness-engineering-march, harness-debate-march, shopify-latent-space-april-2026, agent-infrastructure-harness-2026-05-01, mattpocock-dictionary-of-ai-coding, model-harness-fit-2026-05-13, gas-city-software-factory-2026-05, cloudflare-glasswing-2026-05, loopcraft-june-2026, aiewf-loops-debate-2026-07-03, autoresearch-agent-recipes-2026-07, claude-tag-slack-agent-2026-06, gray-swan-ai-security-2026-06, effective-feedback-compute-harness-2026-05, code-as-agent-harness-paper, aiewf-2026-five-trends-latentspace, zawinskis-law-multiagents-2026-08-08, flue-2-react-for-agents-2026-08-15, ainews-poolside-nvidia-2026-08-21, engineering-team-cost-of-codex-2026-08-19, ainews-openai-agi-bar-2026-08-28, ainews-openai-shuts-off-cursor-2026-08-29, primeintellect-prime-agent-2026-08-05, ainews-fal-h3-max-live-2026-09-01, ainews-muse-spark-13-2026-09-03, every-folder-is-the-agent-2026-09-04, ainews-navier-stokes-2026-09-09, latent-p-ainews-riemann-hypothesis-proved-twice-independentl-2026-11-21, 2026-11-25-latent-news-gemini-4-neon-marks-gdm-s-full-return-as-a-frontier-lab, harnesses-compositional-generalizers-2026-11-20, a1zhang-2123774098241147225-2026-11-20, dair-ai-2125230967833190632-2026-11-24, 2026-12-09-ramp-laminar-harness]
 ---
 
 # Harness (agent)
@@ -52,6 +52,10 @@ Permission boundaries, critique loops, feedback measurement, the security bounda
 
 Self-rewriting harnesses are on [Automated harness optimization](automated-harness-optimization.md) and [Harness evolution research](harness-evolution-research.md); Harvey and Baseten's recursive due-diligence harness is on [Harness vs model](harness-vs-model.md).
 
+### Plugin-based harnesses
+
+Ramp's in-house agent platform, Laminar, makes every part a swappable plugin, including how sessions are stored: a team can replace the default database with its own store and encryption key without touching other agents. The reason given is that better models and patterns keep making harness code obsolete (compaction logic, orchestration), so changing one part should be cheap. Ramp says it runs millions of sessions a day across 100+ agents (2026-12-09). The design follows DeepSeek's Cordis, which Ramp ported to Python as the open-source Pydis.
+
 ## Harness vs folder-level context
 
 - **Folder-level context** packages what the agent knows: codebase, instructions, skills, conventions, and durable local memory
@@ -74,6 +78,7 @@ An MIT CSAIL paper argues that sub-agents, context offloading and programmatic t
 
 ## Recent changes
 
+- [2026-12-09] Added plugin-based harnesses (Ramp's Laminar).
 - [2026-11-25] Added MIT CSAIL result on harness-driven generalisation to longer tasks
 - [2026-10-19] Moved JIT-Agent and Prime Agent to [Automated harness optimization](automated-harness-optimization.md); model-harness fit and model-specific profiles to [Harness vs model](harness-vs-model.md); the OpenAI Agents SDK example, deployment-manifest implementations, and org-embedded identity to [Agent runtime platforms](agent-runtime-platforms.md); CommerceAgentBench to [Agent evals](agent-evals.md).
 - [2026-10-19] Split runtime, fleet, and distribution material (tooling/fleet and managed-platform subsections, Cloudflare isolates, cloud-resident agents, late-March packaging) out to [Agent runtime platforms](agent-runtime-platforms.md); moved the skill-wiki and context-editing research to [Agent memory](agent-memory.md), Skill Lift, T3 Code's instruction-file result, and the Retrieval-Invoked Actual-Use Effect to [Agent skill methodology](../training/agent-skill-methodology.md), and the Harvey + Baseten harness-swap numbers, openJiuwen's fixed-model result, and FSM trace induction to [Harness vs model](harness-vs-model.md); trimmed "Why it matters", gave the Claude Platform GA fact a body home on Agent runtime platforms, and folded LangChain's deepagents primitives into the deployment-manifest bullet.
@@ -83,7 +88,6 @@ An MIT CSAIL paper argues that sub-agents, context offloading and programmatic t
 - [2026-09-01] Added a harness/context-engineering research cluster: WikiSkill/SKILL.state, ContextPilot, HarnessDev, the Retrieval-Invoked Actual-Use Effect paper, openJiuwen, and Miles.
 - [2026-08-29] Added Google's skill-wiki ablation result (wiki carries most of the gain; skills transfer cross-model-family), T3 Code's agents.md/claude.md fine-tuning result, Google's AGY harness patterns, and the cloud-resident-agent shift (Claude Code `/resume`, Kimi Code Remote Control, OpenAI appshots, Ollama-hosted GLM-5.3-Flash backend); also added JIT-Agent, FSM trace induction, Hermes Agent's real-Chrome-profile browsing, Claude Managed Agents + Vercel Chat SDK cookbook, and CommerceAgentBench.
 - [2026-08-25] Added NVIDIA's Skill Lift metric, two self-modifying agent harnesses (Headlong, exo), a single-harness-standardization position paper, and Anthropic's enterprise-managed MCP connector auth.
-- [2026-08-21] Added DeepSeek Harness (DSH)/Cordis and TrueFoundry's open-source TrueForge as new harness-as-competitive-layer examples; Claude Platform reaches GA for computer use, browser tool, Skills API, and Files API, plus an AG-UI adapter; added harness continual learning (guarded harness evolution) as a new harness-research finding; added OpenAI's Joe Gershenson on harnesses simplifying as models improve, and a solo builder's specialist-Codex-agent-roster example.
 
 ## Related
 
@@ -141,3 +145,4 @@ An MIT CSAIL paper argues that sub-agents, context offloading and programmatic t
 - [Language model harnesses can be compositional generalizers (paper)](../sources/papers/harnesses-compositional-generalizers-2026-11-20.md)
 - [Alex Zhang on harness generalization](../sources/tweets/a1zhang-2123774098241147225-2026-11-20.md)
 - [DAIR.AI on harness generalization](../sources/tweets/dair-ai-2125230967833190632-2026-11-24.md)
+- [Ramp — What every Agent Harness is missing](../sources/articles/2026-12-09-ramp-laminar-harness.md)

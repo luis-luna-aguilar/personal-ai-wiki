@@ -5,7 +5,7 @@ domains: [coding, agents]
 subcategory: agentic-orchestration-patterns
 tags: [agentic]
 as_of: 2026-12-23
-sources: [ai-code-review-eval-integrity-2026-06, agent-review-artifacts-2026-05-13, dashbench-code-review-understanding-2026-07, crabbox-remote-execution-2026-07, cognition-async-agents-testing-2026-05, lavaee-verification-pyramid-2026-10, agents-evals-deep-research, thorstenball-how-i-work-with-agents-2026-10-25, claude-ship-launch-2026-11-23, claudedev-claude-code-team-verification-2026-11-25, belay-coding-agent-models-2026-12-27, aws-emulator-built-by-agents-2026-11-11, 2026-10-12-poteto-2109436202554372476, 2026-12-17-googlecloudtech-2133604470655180843, 2026-10-24-no-mistakes-push-gate, 2026-11-18-coderabbit-verify, 2026-07-02-understanding-is-the-new-bottleneck, 2026-10-31-do-coding-agents-catch-their-own-bugs, 2026-11-04-shaswat_patel-2118043824270238022, 2026-12-01-dboskovic-2127800138802266148, 2026-12-02-obvious-home, claude-code-team-code-review-2026-10-15, openaidevs-2135824420178682339-2026-12-23, 2026-12-27-openai-agents-api-code-review-agent]
+sources: [ai-code-review-eval-integrity-2026-06, agent-review-artifacts-2026-05-13, dashbench-code-review-understanding-2026-07, crabbox-remote-execution-2026-07, cognition-async-agents-testing-2026-05, lavaee-verification-pyramid-2026-10, agents-evals-deep-research, thorstenball-how-i-work-with-agents-2026-10-25, claude-ship-launch-2026-11-23, claudedev-claude-code-team-verification-2026-11-25, belay-coding-agent-models-2026-12-27, aws-emulator-built-by-agents-2026-11-11, 2026-10-12-poteto-2109436202554372476, 2026-12-17-googlecloudtech-2133604470655180843, 2026-10-24-no-mistakes-push-gate, 2026-11-18-coderabbit-verify, 2026-07-02-understanding-is-the-new-bottleneck, 2026-10-31-do-coding-agents-catch-their-own-bugs, 2026-11-04-shaswat_patel-2118043824270238022, 2026-12-01-dboskovic-2127800138802266148, 2026-12-02-obvious-home, claude-code-team-code-review-2026-10-15, openaidevs-2135824420178682339-2026-12-23, 2026-12-27-openai-agents-api-code-review-agent, 2026-12-09-github-next-projections-readme]
 ---
 
 # AI PR and code review
@@ -85,6 +85,8 @@ Useful artifacts include:
 - Remote-run transcripts from tools such as Crabbox, showing the leased machine, command, output, and release/cleanup state
 - Cloud or sandbox evidence from async agents, including screenshots and video proof for PRs where runtime behavior matters
 
+**Views instead of every line.** GitHub Next's [Projections](https://github.com/githubnext/projections) (early prototype, 2026-12-09) draws a codebase as views such as public API, CI pipeline, security policy or database schema, and shows what a change did to each. An extractor, a comparator and a renderer, deterministic by default, with custom views possible.
+
 Artifacts should make review faster and more accurate. They should not become decorative paperwork that hides the underlying diff.
 
 ## Failure modes
@@ -128,6 +130,7 @@ Artifacts should make review faster and more accurate. They should not become de
 
 - [2026-12-17] Added verification proof, push gates, per-PR app testing, large-PR review and the Foresight-SWE result.
 - [2026-12-17] Split out [Risk-tiered merge approval](risk-tiered-merge-approval.md) (fixer/approver policy, blast-radius review) and [Evaluating code reviewers](code-review-evals.md) (judge calibration, historical replay, reviewer grading); added the test-rewriting failure mode and local cloud emulators.
+- [2026-12-09] Added structural views of changes (GitHub Next Projections).
 - [2026-12-01] Added Obvious Seal: agent PR approval with up to $1M of insurance cover.
 - [2026-11-23] Added fixer/approver separation with a repo-file approval policy run observe-only first, and the Claude Code team's merge and revert numbers, from Anthropic's Claude Ship launch.
 - [2026-11-16] Added the Claude Code team's review practice: tune one reviewer via REVIEW.md, base-branch rules, commit-pinned review, a diff-triggered reliability checklist, reviewer grading (reverts, answer-key eval, per-stage recall, severity tags), and turning misses into rules.
@@ -135,7 +138,6 @@ Artifacts should make review faster and more accurate. They should not become de
 - [2026-10-19] Added Judge calibration (calibrated rubrics, reference answers, 5–10% human audits with inter-rater agreement), moved from [Evals for agentic software development](../training/evals-for-agentic-software-development.md)'s "LLM-as-judge for code review" section.
 - [2026-10-15] Added the Claude Code team’s convergence rules: three-round cap, diff-only re-review, voted findings, incidents as evals.
 - [2026-10-14] Added fresh-session review guidance: criteria-first checks, P0–P2 findings, coded two-reviewer approval, capped review rounds, and change-to-criterion mapping.
-- [2026-07-08] Added remote execution and proof artifacts as first-class PR-review infrastructure for agent-authored work.
 
 ## Sources
 
@@ -163,3 +165,4 @@ Artifacts should make review faster and more accurate. They should not become de
 - [Obvious home page](../sources/articles/2026-12-02-obvious-home.md)
 - [OpenAI Developers on X — prebuilt agents](../sources/tweets/openaidevs-2135824420178682339-2026-12-23.md)
 - [OpenAI docs: prebuilt code review agent](../sources/articles/2026-12-27-openai-agents-api-code-review-agent.md)
+- [githubnext/projections — review code changes through views (GitHub)](../sources/repos/2026-12-09-github-next-projections-readme.md)

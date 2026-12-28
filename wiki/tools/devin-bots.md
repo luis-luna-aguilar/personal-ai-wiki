@@ -5,7 +5,7 @@ domains: [agents, coding]
 subcategory: agent-orchestration
 tags: [cognition, agentic]
 as_of: 2026-12-22
-sources: [devinai-bots, devin-docs-all-bots, 2026-11-17-cognition-2122737511684587551, 2026-11-17-xujennyc-2122736068072198168, 2026-12-27-devin-mobile, 2026-12-14-devin-outcomes-and-budgets]
+sources: [devinai-bots, devin-docs-all-bots, 2026-11-17-cognition-2122737511684587551, 2026-11-17-xujennyc-2122736068072198168, 2026-12-27-devin-mobile, 2026-12-14-devin-outcomes-and-budgets, 2026-12-04-max18martin-2128947828466794962]
 ---
 
 # Devin Bots
@@ -29,6 +29,8 @@ Bilt's VP of Engineering says its Bots merged about 1,600 PRs in one week; Firew
 
 Cognition says beta testers merged 4.5x more PRs per message. A mobile game studio owner reports going from 50 PRs a week to 1,900 and 6x revenue with about 20 AI teammates doing builds, QA, store reviews and analytics (self-reported, not audited).
 
+Serval used a Bot to run a hill-climb on a browser agent: the Bot read a spec kept in the repo, started one Devin per change, had a different model check the work and kept a change only if the median of three runs beat the baseline, with budgets per run and per climb. One hard task went from a 24% median to 100% in about two days (the team's own report).
+
 ## Weaknesses / caveats
 
 - No pricing published.
@@ -39,6 +41,7 @@ Cognition says beta testers merged 4.5x more PRs per message. A mobile game stud
 
 - [2026-12-22] Bots in the iPhone app, with an iOS Engineer template.
 - [2026-12-14] Outcomes and budgets for Bots.
+- [2026-12-04] Added Serval's measured hill-climb.
 - [2026-11-25] All Bots view documented: Canvas, List and Gallery layouts across every Bot's sessions, Needs you / Working / Done status, team-shared and archived Bots.
 - [2026-11-23] Launched: persistent AI teammates that split a goal across parallel Devin sessions on separate VMs, reachable by text, Slack or phone, with schedules, triggers and bot-to-bot handoff.
 - [2026-11-17] Added launch-thread results and a studio owner's self-reported numbers.
@@ -51,3 +54,4 @@ Cognition says beta testers merged 4.5x more PRs per message. A mobile game stud
 - [A studio owner on running about 20 agents](../sources/tweets/2026-11-17-xujennyc-2122736068072198168.md)
 - [Devin Mobile product page](../sources/articles/2026-12-27-devin-mobile.md)
 - [Devin Outcomes and budgets](../sources/articles/2026-12-14-devin-outcomes-and-budgets.md)
+- [Max Martin on X — Serval hill-climbs a browser agent with Devin Bots](../sources/tweets/2026-12-04-max18martin-2128947828466794962.md)

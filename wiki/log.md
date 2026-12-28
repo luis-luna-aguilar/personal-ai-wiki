@@ -1040,3 +1040,19 @@ grep "^- \[" wiki/log.md | tail -20
 - [2026-12-27] **ingest** | ElevenLabs SFX v3 | 1 pages updated, 0 created
 - [2026-12-27] **ingest** | ElevenLabs Voice Changer v2 | 1 pages updated, 0 created
 - [2026-12-27] **ingest** | Bland Oatmeal-1 open availability | 1 pages updated, 0 created
+- [2026-12-27] **ingest** | Google Stitch Loop | 2 pages updated, 0 created
+- [2026-12-27] **ingest** | Anthropic idea-to-production playbook | 1 pages updated, 1 created
+- [2026-12-27] **ingest** | Devin Security remediation | 1 pages updated, 0 created
+- [2026-12-27] **ingest** | PDD Kit | 2 pages updated, 1 created
+- [2026-12-27] **ingest** | Warp Factories | 1 pages updated, 0 created
+- [2026-12-27] **ingest** | Devin Review 2.0 | 2 pages updated, 0 created
+- [2026-12-27] **ingest** | Every editing checks | 1 pages updated, 0 created
+- [2026-12-27] **ingest** | Serval hill-climb with Devin Bots | 2 pages updated, 0 created
+- [2026-12-27] **ingest** | Ramp Laminar harness | 1 pages updated, 0 created
+- [2026-12-27] **ingest** | GitHub Next Projections | 2 pages updated, 0 created
+- [2026-12-27] **ingest** | Factory script monitoring | 2 pages updated, 0 created
+- [2026-12-27] **ingest** | exhale duplication gate | 2 pages updated, 0 created
+- [2026-12-27] **ingest** | decision-docket skill | 2 pages updated, 0 created
+- [2026-12-27] **ingest** | Workers IO | 1 pages updated, 0 created
+- [2026-12-27] **ingest** | Claude Code Projects thread updates | 1 pages updated, 0 created
+- [2026-12-27] **ingest** | Devin cloud setup and updates | 1 pages updated, 0 created

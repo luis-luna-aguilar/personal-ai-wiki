@@ -3,7 +3,7 @@ title: Acceptance contracts and test oracles
 type: training
 domains: [coding]
 as_of: 2026-12-22
-sources: [lavaee-verification-pyramid-2026-10, rauchg-gdp-ts-2026-10, bcherny-formal-verification-agent-sdk-2026-09-22, openai-low-resource-programming-languages-2026-10-19, anthropic-formal-verification-2026-10-22, anthropic-messages-api-rust-migration-2026-11-25, claudedev-claude-code-team-verification-2026-11-25, belay-coding-agent-models-2026-12-27, belay-gemini-2026-12-27, belay-claude-2026-12-27, belay-grok-2026-12-27]
+sources: [lavaee-verification-pyramid-2026-10, rauchg-gdp-ts-2026-10, bcherny-formal-verification-agent-sdk-2026-09-22, openai-low-resource-programming-languages-2026-10-19, anthropic-formal-verification-2026-10-22, anthropic-messages-api-rust-migration-2026-11-25, claudedev-claude-code-team-verification-2026-11-25, belay-coding-agent-models-2026-12-27, belay-gemini-2026-12-27, belay-claude-2026-12-27, belay-grok-2026-12-27, 2026-11-06-pdd-kit-readme, 2026-11-02-chaaai-2117331381206516115]
 ---
 
 # Acceptance contracts and test oracles
@@ -44,6 +44,8 @@ An oracle is whatever decides pass/fail against something trusted. Fixed example
 - **Proof-carrying types** make a check impossible to skip: the sensitive function demands a compile-time proof about its exact arguments that only one trusted module can mint, so a missing, stale, or mismatched authorization check is a type error, and a lint preset blocks forged proofs ([gdp-ts](../tools/gdp-ts.md) for TypeScript).
 - **Model-checked specifications** have the agent write a formal model of the risky part of the code (TLA+ for concurrency and races, Lean for state and data flow), let the checker search for counterexamples, then reproduce each one in the real code before fixing it. Boris Cherny reports that a couple of prompts to Opus 5.5 turned the Claude Agent SDK into 16 bug- and race-fix PRs, without his knowing either language well. The caveat: models have been weak at choosing the high-level properties worth checking, so a person should review those (Hillel Wayne).
 - **Proved fuzz tests** turn a fuzz test you already have into a statement ("this entry point never crashes for any input under 64 MB") and have the agent prove it over the compiled binary. A proof checker, not a reviewer, validates the proof, so you only need to trust the statement, the machine model and the checker. Anthropic and Theorem did this for 239 OSS-Fuzz entry points in 123 libraries, and the attempt itself surfaced bugs fuzzing would rarely reach, such as an underflow that only triggered on rare ~20 MB inputs. The caveat: the proof holds only for the modeled machine (here single-threaded static RISC-V builds with musl) and only for what the test checks. More on [AI formal verification](../trends/ai-formal-verification.md).
+- **Proofs against approved rules** let the agent prove the code itself follows rules a person signed off, and add the proof check to CI ([PDD Kit](../tools/pdd-kit.md), a research prototype). A wrong or missing rule passes.
+- **Whole-system fault simulation** runs the system and its dependencies in a deterministic hypervisor that injects network, disk, clock and process failures, so each failure can be replayed. Workers IO launched offering this (2026-11-02); no results are published.
 
 The agent can write property tests; a person decides which matter. Treat coverage as a record of what ran, not of what was checked.
 
@@ -60,6 +62,7 @@ The agent can write property tests; a person decides which matter. Treat coverag
 - [2026-12-22] Added the Belay audit of models rewriting tests on broken-test tasks.
 - [2026-11-25] Added production as the differential oracle (Anthropic's Messages API Rust migration: model-output replay, checkpoints, fingerprints, 98% of tests passing vs a quarter of production inputs matching) and verifier gaming as a failure mode.
 - [2026-11-16] Added E2E tests as the first oracle to invest in, the four common property families, differential-test practice (production inputs, normalization, approved differences), base-branch check rules, and flaky and slow tests as failure modes, from the Claude Code team's verification post.
+- [2026-11-06] Added PDD Kit proofs and whole-system fault simulation (Workers IO).
 - [2026-10-22] Added proved fuzz tests as an oracle: Anthropic and Theorem had Claude prove 239 OSS-Fuzz entry points crash-free on compiled RISC-V binaries.
 - [2026-10-20] Page created, split out of [Evals for agentic software development](evals-for-agentic-software-development.md).
 - [2026-10-19] Added proof-carrying types (gdp-ts) as an oracle: authorization checks enforced by the TypeScript compiler and a lint preset rather than by review.
@@ -88,3 +91,5 @@ The agent can write property tests; a person decides which matter. Treat coverag
 - [Belay — Gemini](../sources/articles/belay-gemini-2026-12-27.md)
 - [Belay — Claude](../sources/articles/belay-claude-2026-12-27.md)
 - [Belay — Grok](../sources/articles/belay-grok-2026-12-27.md)
+- [githubnext/pdd-kit — Proof-Driven Development Kit (GitHub)](../sources/repos/2026-11-06-pdd-kit-readme.md)
+- [Chaitanya on X — announcing Workers IO](../sources/tweets/2026-11-02-chaaai-2117331381206516115.md)

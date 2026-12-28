@@ -5,7 +5,7 @@ domains: [coding, agents]
 subcategory: agentic-orchestration-patterns
 tags: [anthropic, agentic]
 as_of: 2026-12-27
-sources: [2026-12-27-claude-code-review-product-page, 2026-12-23-bcherny-2135821781680509089, anthropic-claude-code-best-practices-2026-05, claude-code-ultrareview, claudedev-claude-code-team-verification-2026-11-25, claude-auto-mode-default-2026-08-07, rethinking-claude-code-best-practices-2026-12-16, which-claude-model-to-build-with-2026-11-09, claude-code-costs-docs-2026-12-27, claude-code-eval-builder-docs-2026-12-27, latent-p-cs146s-2026-11-08, 2026-12-08-agents-break-owner-rules, 2026-12-08-dair_ai-2130313457052655873, 2026-11-29-email-where-does-your-attention-go-when-ai-does-your-work]
+sources: [2026-12-27-claude-code-review-product-page, 2026-12-23-bcherny-2135821781680509089, anthropic-claude-code-best-practices-2026-05, claude-code-ultrareview, claudedev-claude-code-team-verification-2026-11-25, claude-auto-mode-default-2026-08-07, rethinking-claude-code-best-practices-2026-12-16, which-claude-model-to-build-with-2026-11-09, claude-code-costs-docs-2026-12-27, claude-code-eval-builder-docs-2026-12-27, latent-p-cs146s-2026-11-08, 2026-12-08-agents-break-owner-rules, 2026-12-08-dair_ai-2130313457052655873, 2026-11-29-email-where-does-your-attention-go-when-ai-does-your-work, 2026-10-20-decision-docket-skill, 2026-10-20-obie-2112592132099711365]
 ---
 
 # Claude Code practices
@@ -102,6 +102,7 @@ Use `/review` for fast feedback while iterating. Use `/ultrareview` before mergi
 Repeat a rule that matters in the task itself. In a December 2026 study on an open model (gpt-oss-120b, not Claude), a rule kept only in `AGENTS.md` was broken 38% of the time against under 2% when restated before the task, and far more after compaction ([Context editing](../concepts/context-editing.md)).
 
 - **Running several agents at once (Every staff, 2026-11-29):** keep a log of tasks in flight and where each runs; run only test-verifiable work in parallel threads and keep judgment work in one; on return, ask each agent what happened and which decisions you owe it.
+- **A page for open decisions (2026-10-20):** Obie Fernandez's [decision-docket](https://github.com/obie/skills/tree/main/skills/decision-docket) skill (MIT) keeps every question for you on one private page during long unattended runs. Each card stands alone: what happened, why it is your call, options with cost and gain, a recommendation and what happens if you do not answer. The agent checks it on each wake-up, acts on answers, logs the ruling and removes the card.
 
 ## Recent changes
 
@@ -111,6 +112,7 @@ Repeat a rule that matters in the task itself. In a December 2026 study on an op
 - [2026-11-29] Added habits for running several agents at once.
 - [2026-11-16] Added how the Claude Code team verifies changes: a `verify` skill that runs the app, cheap checks before a PR, a three-round hand-off to a person, and a commit gate rolled out in observe mode with per-commit verification stamps.
 - [2026-10-21] Page created, split out of [Claude Code](../tools/claude-code.md): the "Best practices (Anthropic engineering)" and "/ultrareview" sections.
+- [2026-10-20] Added the decision-docket skill for unattended runs.
 
 ## Related
 
@@ -135,3 +137,5 @@ Repeat a rule that matters in the task itself. In a December 2026 study on an op
 - [I Told You Not To:Coding Agents Break Owner Rules They Can Still See](../sources/papers/2026-12-08-agents-break-owner-rules.md)
 - [DAIR.AI (@dair_ai) on X](../sources/tweets/2026-12-08-dair_ai-2130313457052655873.md)
 - [Where Does Your Attention Go When AI Does Your Work?](../sources/newsletters/2026-11-29-email-where-does-your-attention-go-when-ai-does-your-work.md)
+- [obie/skills — decision-docket SKILL.md (GitHub)](../sources/repos/2026-10-20-decision-docket-skill.md)
+- [Obie Fernandez on X — how Claude Code should handle questions overnight](../sources/tweets/2026-10-20-obie-2112592132099711365.md)

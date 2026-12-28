@@ -64,19 +64,9 @@ Older recent-change entries spilled from [Claude Code](../../tools/claude-code.m
 ## Archived from current page on 2026-12-27
 
 - [2026-09-19] v2.1.277 reads AGENTS.md when no CLAUDE.md is present, with a config toggle.
-
-## Archived from current page on 2026-12-27
-
 - [2026-09-23] Cloud sessions left research preview (`claude --cloud`, web, mobile, desktop): work continues with the laptop closed on normal plan usage, plus a one-time $100 Pro / $250 Max credit; Projects launched alongside and now also run locally.
-
-## Archived from current page on 2026-12-27
 - [2026-09-29] Thariq Shihipar (Latent Space) details Claude Mods (in-process function hooks: forked cache-sharing subagents, UI changes, composable modes), Projects, the "cloud brain, local hands" direction, and advice to start new projects without a CLAUDE.md.
-
-## Archived from current page on 2026-12-27
 - [2026-10-21] Split: the "Best practices (Anthropic engineering)" and "/ultrareview" sections moved to [Claude Code practices](../../workflows/claude-code-practices.md); one-line pointers remain.
 - [2026-10-19] Split: the loop-taxonomy table and loop guidance moved to [Agent loop design](../../workflows/agent-loop-design.md) (one-line pointer remains); Claude Security detail (Enterprise public beta on Mythos 5.1, adversarial self-verification, per-finding patches, Claude Code plugin beta, as of 2026-09-09) moved here from the [State of Cybersecurity](../../state-of/cybersecurity.md) leader line.
 - [2026-11-04] Cheaper subagent status lines; October recap (session handling, usage insight, API credits).
-
-## Archived from current page on 2026-12-27
-
 - [2026-11-16] iPhone Duo support in the desktop iOS simulator.

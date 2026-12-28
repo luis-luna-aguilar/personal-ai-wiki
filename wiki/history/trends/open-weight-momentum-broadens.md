@@ -50,11 +50,5 @@
 ## Archived from current page on 2026-12-27
 
 - [2026-08-04] Qwen 3.8 Max ships in full (2.4T/~95B active): strong third-party benchmarks, open weights promised for Max + a 27B sibling — but license reportedly restricts use/download in US/EU/UK/Korea, echoing a similar MiniMax H3 complaint.
-
-## Archived from current page on 2026-12-27
-
 - [2026-08-11] Meta returns to open weights: ships Muse Glimmer (30B dense multimodal, Apache 2.0, AA Intelligence Index 35, Openness Index 44) for always-on local agents; Muse Spark 1.2's own weights promised "soon" per Alexandr Wang.
-
-## Archived from current page on 2026-12-27
-
 - [2026-08-12] Unsloth Desktop launches: open-source local-AI app (Mac/Windows/Linux) spanning training, inference, tool calling, sandboxed execution, RAG, and MCP — framed by observers as a full local-AI operating environment.

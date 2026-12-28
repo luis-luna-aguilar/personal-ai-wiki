@@ -56,9 +56,9 @@ Tools and products built on top of models. One page per tool.
 - [tools/claude-code-projects](../tools/claude-code-projects.md) — Claude Code Projects: a coordinator chat that routes a goal to parallel cloud-session threads with shared memory and a library (beta 2026-09-17, now also local) *(as_of: 2026-12-23)*
 - [tools/claude-code](../tools/claude-code.md) — Anthropic's terminal-first AI coding agent; /goal, Agent View, cloud sessions (GA), AGENTS.md fallback (v2.1.277), experimental Code Mode, Claude Security plugin, `/ship` hand-off to Claude Ship, `/design-sync`; Mods, Projects and dynamic workflows split to sub-pages, practices and /ultrareview to workflows/claude-code-practices *(as_of: 2026-12-23)*
 - [tools/codex](../tools/codex.md) — OpenAI's cloud agent surface for coding, computer work, cyber-defense workflows (Codex Security CLI/CI/SDK, Daybreak plugin and Defense Factory), mobile supervision, subagents, cloud environments, code-writing computer use and App Shots, Ultrafast, DevDay plan re-tiering and capacity squeeze, ChatGPT for Sales plugin pack, and broader knowledge-work automation *(as_of: 2026-12-24)*
-- [tools/devin](../tools/devin.md) — Cognition's coding agent; in-house SWE-2 model, Fusion lead+sidekick harness (Cloud, Desktop, CLI), Security Swarm and Code Scans (Agentic MapReduce), AWS single-tenant and cross-OS VMs, Devin Cloud in the terminal, Dynamic Workflows and Devin trees, Devin Dreaming, RSA-260 research swarm; Devin Oncall and Devin Bots on their own pages *(as_of: 2026-12-23)*
-- [tools/factory](../tools/factory.md) — Factory coding agent; free individual plan with bring-your-own inference *(as_of: 2026-12-21)*
-- [tools/devin-security](../tools/devin-security.md) — Devin Red Teaming, Security Swarm, Code Scans (Agentic MapReduce) *(as_of: 2026-12-07)*
+- [tools/devin](../tools/devin.md) — Cognition's coding agent; in-house SWE-2 model, Fusion lead+sidekick harness (Cloud, Desktop, CLI), Security Swarm and Code Scans (Agentic MapReduce), AWS single-tenant and cross-OS VMs, Devin Cloud in the terminal, Dynamic Workflows and Devin trees, Devin Dreaming, RSA-260 research swarm; Devin Oncall and Devin Bots on their own pages; Devin Review and /cloud-setup *(as_of: 2026-12-23)*
+- [tools/factory](../tools/factory.md) — Factory coding agent; free individual plan with bring-your-own inference; script-change monitoring *(as_of: 2026-12-21)*
+- [tools/devin-security](../tools/devin-security.md) — Devin Red Teaming, Security Swarm, Code Scans (Agentic MapReduce), Security Remediation Bot and threat-scan auto-remediation *(as_of: 2026-12-09)*
 - [tools/kimi-code](../tools/kimi-code.md) — Moonshot AI open-source coding agent; 1-line CLI install, video-as-coding-context, ACP support, and Kimi Work Goal Mode *(as_of: 2026-12-22)*
 - [tools/muse-code](../tools/muse-code.md) — Meta's terminal coding agent (beta August 2026, GA September); only surface for Muse Wonder Full; AA Coding Agents Index 68, tying Claude Code + Sonnet 5.5 *(as_of: 2026-10-13)*
 - [tools/claude-code-security](../tools/claude-code-security.md) — Claude Code auto mode and deny rules, hijacked extension, secrets in saved commands, Claude Security pull-request review *(as_of: 2026-12-18)*
@@ -196,6 +196,7 @@ Tools and products built on top of models. One page per tool.
 
 ### Coding discipline skill
 
+- [tools/pdd-kit](../tools/pdd-kit.md) — Microsoft Research and GitHub Next skills that let coding agents prove code against approved rules (Lean, Rust, TypeScript, C, C#, Go) *(as_of: 2026-11-06)*  ·  _coding-discipline-skill_
 - [tools/gdp-ts](../tools/gdp-ts.md) — rauchg's TypeScript library, lint preset, and agent skill that make skipped or mismatched authorization checks a compile error (Ghosts of Departed Proofs) *(as_of: 2026-10-19)*
 - [tools/ponytail](../tools/ponytail.md) — open-source cross-agent "write only what the task needs" coding-discipline skill; agentic benchmark shows -54% LOC / -22% tokens / -20% cost / -27% time at 100% safety *(as_of: 2026-09-09)*
 
@@ -233,6 +234,6 @@ Tools and products built on top of models. One page per tool.
 - [tools/hebbia](../tools/hebbia.md) — finance-oriented AI knowledge-work platform for document-heavy analysis *(as_of: 2026-04-22)*  ·  _finance-ai_
 - [tools/heygen](../tools/heygen.md) — synthetic-avatar video platform for communication, training, and marketing *(as_of: 2026-04-22)*  ·  _ai-avatar-video_
 - [tools/shirudo](../tools/shirudo.md) — OpenAI and Cisco's open-source Linux runtime that deploys signed eBPF shields to block a known exploit on running services until the patch lands; Codex-generated Java4Shell demo *(as_of: 2026-11-23)*  ·  _runtime-security_
-- [tools/stitch](../tools/stitch.md) — Google's UI-generation surface at the design-to-code boundary *(as_of: 2026-04-22)*  ·  _ui-generation_
+- [tools/stitch](../tools/stitch.md) — Google's UI-generation surface at the design-to-code boundary; Stitch Loop, a product agent that opens pull requests from live metrics *(as_of: 2026-11-18)*  ·  _ui-generation_
 - [tools/tester-army-e2e](../tools/tester-army-e2e.md) — TesterArmy's open-source agent-driven end-to-end testing framework for web and mobile: natural-language agent steps plus deterministic assertions, verified steps replayed without model calls *(as_of: 2026-10-19)*  ·  _ai-e2e-testing_
 - [tools/openai-prebuilt-agents](../tools/openai-prebuilt-agents.md) — OpenAI Agents API code review, CI diagnosis and security review agents *(as_of: 2026-12-23)*

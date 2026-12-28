@@ -3,8 +3,8 @@ title: Automated harness optimization
 type: concept
 domains: [agents]
 tags: [agentic]
-as_of: 2026-10-26
-sources: [langchain-better-harness, self-improving-skills, ainews-andrew-ng-ai-engineering-2026-08-25, ainews-openai-agi-bar-2026-08-28, primeintellect-prime-agent-2026-08-05, claude-api-build-eval-hillclimb]
+as_of: 2026-12-04
+sources: [langchain-better-harness, self-improving-skills, ainews-andrew-ng-ai-engineering-2026-08-25, ainews-openai-agi-bar-2026-08-28, primeintellect-prime-agent-2026-08-05, claude-api-build-eval-hillclimb, 2026-11-15-every-newsletter-edits-ai-checks, 2026-12-04-max18martin-2128947828466794962]
 ---
 
 # Automated harness optimization
@@ -35,6 +35,11 @@ Tested with Claude Sonnet 4.6 and GLM-5. Results showed near-full generalization
 
 Anthropic's `/claude-api hillclimb` productizes the same loop. The user picks what may change (prompt, skills, tool descriptions, model and effort, harness code) and the goal (quality, or cost at equal quality). A random test split is never read, and the eval's noise must be smaller than the smallest gain worth acting on. Each round makes one root-cause patch, kept only if train and test both rise. Failing transcripts never go into the prompt. After two or three flat rounds Claude sorts the remaining failures by cause, which catches broken tasks and graders. It advises against merging gains within noise. Cheap, attributable surfaces (prompt text, skill descriptions) climb best; open-ended harness rewrites and near-saturated evals stall. Eval design is on [Evals for workflow and task agents](../training/evals-for-agentic-work.md).
 
+## Measured hill-climbs from practice
+
+- **Editing feedback into checks (Every, 2026-11-15).** Real drafts saved beside the editor's corrections gave 74 yes/no checks over eight cases; a writing skill was rewritten from v1 to v9 against them. Four models went from 34-56% to 75.7-81.1%. Small test, graded by a model, no held-out set mentioned.
+- **Noise first (Serval, 2026-12-04).** One hard browser task scored 4% to 66% across 33 unchanged runs (median 24%). A [Devin Bot](../tools/devin-bots.md) picked ideas and Devin sessions built them one change at a time; a change stayed only if the median of three runs beat the baseline. About 46 hours later it held 100% on three runs. One task, reported by the team.
+
 ## Research on evolved harnesses
 
 Research systems that evolve the harness with no answer key or offline against held-out tasks (Google's label-free Harness², OO-Harness's specialized subclasses, Simular's Agent S4 evolved interfaces, guarded harness evolution, and ByteDance's HarnessDev comparison with human-engineered harnesses) are on [Harness evolution research](harness-evolution-research.md).
@@ -62,6 +67,7 @@ This mirrors the Better-Harness pattern at the prompt level. The loop is based o
 
 ## Recent changes
 
+- [2026-12-04] Added measured hill-climbs from Every and Serval.
 - [2026-11-24] Split "Recursive harnessing without ground truth", "Harness continual learning", "Self-evolved harnesses vs human-engineered ones" and the new OO-Harness/Agent S4 material out to [Harness evolution research](harness-evolution-research.md); the Harness² and OO-Harness/Agent S4 entries moved with them.
 - [2026-10-26] Added Anthropic's `/claude-api hillclimb`: train/test split, noise check, one patch per round kept only if both sets rise, failure sorting by cause when the score stalls.
 - [2026-10-19] Added JIT-Agent (runtime-synthesized harness) and Prime Agent's self-modifiable Continual Harness, moved from [Harness (agent)](harness.md).
@@ -84,3 +90,5 @@ This mirrors the Better-Harness pattern at the prompt level. The loop is based o
 - [[AINews] OpenAI to reach AGI bar by end-2026](../sources/newsletters/ainews-openai-agi-bar-2026-08-28.md)
 - [Prime Intellect on X: \"Introducing Prime Agent: A self-improving RLM harness\](../sources/tweets/primeintellect-prime-agent-2026-08-05.md)
 - [Anthropic — Automating eval design and hillclimbing with Claude](../sources/articles/claude-api-build-eval-hillclimb.md)
+- [Every — Turn your daily newsletter edits into AI checks](../sources/articles/2026-11-15-every-newsletter-edits-ai-checks.md)
+- [Max Martin on X — Serval hill-climbs a browser agent with Devin Bots](../sources/tweets/2026-12-04-max18martin-2128947828466794962.md)

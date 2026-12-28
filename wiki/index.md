@@ -90,13 +90,13 @@ See `wiki/sources/` — source summaries are not indexed here. Use `grep` or Glo
 
 - state-of: 13
 - models: 59
-- tools: 146
+- tools: 147
 - benchmarks: 21
 - workflows: 17
 - concepts: 61
 - trends: 54
-- training: 28
+- training: 29
 - use-cases: 6
 - robotics: 1
 
-**Total content pages: 406.**
+**Total content pages: 408.**

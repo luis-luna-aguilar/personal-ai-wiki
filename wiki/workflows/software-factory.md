@@ -4,8 +4,8 @@ type: workflow
 domains: [agents, coding]
 subcategory: agentic-orchestration-patterns
 tags: [agentic]
-as_of: 2026-12-21
-sources: [gas-city-software-factory-2026-05, aiewf-loops-debate-2026-07-03, software-factories-fde-2026-07, aiewf-2026-five-trends-latentspace, latent-space-pr-not-welcome-2026-09-01, ubereng-software-factory-2026-08-28, composio-anti-slop-software-factory-2026-10-12, rauchg-gdp-ts-2026-10, thorstenball-how-i-work-with-agents-2026-10-25, claude-ai-native-sdlc-playbook-2026-08-21, zachlloyd-software-factory-adoption-2026-11-16, lauren-tan-all-code-is-slop-transcript-2026-11-14, gumloop-software-factory-2026-12-27, snyk-software-factory-2026-12-16, 2026-12-17-ai-native-sdlc-how-to-start, 2026-12-09-compound-engineering-plugin, 2026-12-09-email-the-nsa-asked-ai-labs-to-please-stop, 2026-12-11-warp-open-factory-spec, 2026-12-09-kalfactory-home]
+as_of: 2026-12-27
+sources: [gas-city-software-factory-2026-05, aiewf-loops-debate-2026-07-03, software-factories-fde-2026-07, aiewf-2026-five-trends-latentspace, latent-space-pr-not-welcome-2026-09-01, ubereng-software-factory-2026-08-28, composio-anti-slop-software-factory-2026-10-12, rauchg-gdp-ts-2026-10, thorstenball-how-i-work-with-agents-2026-10-25, claude-ai-native-sdlc-playbook-2026-08-21, zachlloyd-software-factory-adoption-2026-11-16, lauren-tan-all-code-is-slop-transcript-2026-11-14, gumloop-software-factory-2026-12-27, snyk-software-factory-2026-12-16, 2026-12-17-ai-native-sdlc-how-to-start, 2026-12-09-compound-engineering-plugin, 2026-12-09-email-the-nsa-asked-ai-labs-to-please-stop, 2026-12-11-warp-open-factory-spec, 2026-12-09-kalfactory-home, 2026-12-27-warp-factories, 2026-11-27-0xblacklight-2126369126629433769]
 ---
 
 # Software factory
@@ -20,6 +20,8 @@ A software factory is an agent pipeline that covers most of the software lifecyc
 - **Dark factory / light factory.** Split agentic workflows into a **light** layer (planning, review, and human-agent interaction stay visible) and a **dark** layer (clearly defined execution runs in the background without human monitoring). As trust builds in the dark layer's output, more work moves out of the visible layer. Distinct from simple background execution: the light/dark split is a deliberate architectural boundary, not just async scheduling. *Source: Gas City workshop, Every (2026-05-19)*
 - **Agents that pick their own jobs.** Every's Kieran Klaassen runs AFG, a skill in the compound-engineering plugin: about once an hour it picks the next job in a repository (a failing build, a bug, a security fix). A per-repository contract file says which work is allowed, which checks must pass and whether a change merges itself or waits for approval. He reports 1,078 merges in five days with none needing to be undone (2026-12-09).
 - **The factory as a spec.** Warp's [Open Factory Spec](https://github.com/warpdotdev/open-factory-spec) describes agents, workflows, triggers, execution environments, governance and evaluation loops as version-controlled Markdown and YAML, independent of the infrastructure that runs them (2026-12-11).
+- **Warp Factories (product page, 2026-12-27).** Warp's product for running a factory, separate from its terminal: agents, stages and approval points are defined in `factory.yaml` and agent files in the repository; past tasks can be replayed to compare models and harnesses; every run is scored and observer agents open pull requests against the factory config. Warp says any model or coding agent works, on its cloud or self-hosted, and the merge stays with a person (vendor claims). Early access is by request; pricing is per agent run.
+- **Plain trigger, agent on change.** To watch third-party website scripts, Factory runs an ordinary scheduled job that diffs them against a known-safe baseline; only a change wakes an agent, which judges it, alerts the owner or opens a pull request to remove the script, and keeps notes on past calls. The shape works with any agent (2026-11-27).
 - **KalFactory (Kalmantic, December 2026).** An MIT-licensed Mac app over existing agents: a Maker and a Checker behind a pass/fail check, a failed check sends the work back, and a bottleneck inspector shows where work waited.
 
 ### Stage hand-offs
@@ -79,6 +81,7 @@ Named company results (Shopify, Uber, Gumloop, Snyk) and the forward-deployed ex
 
 ## Recent changes
 
+- [2026-12-27] Added the Warp Factories product and the script-monitoring pattern from Factory.
 - [2026-12-21] Split the repository prerequisites to [Agent-ready repository and CI](agent-ready-repository.md); added AFG job picking, Warp's Open Factory Spec and Anthropic's starting steps.
 - [2026-12-09] Added KalFactory.
 - [2026-11-16] Added "Adoption": Zach Lloyd's (Warp) reframing of engineers as factory designers, the move from personal agent setups to team-owned cloud agent infrastructure (contrasted with Composio's bring-your-own-agent repo), and advice on senior-engineer pushback.
@@ -88,7 +91,6 @@ Named company results (Shopify, Uber, Gumloop, Snyk) and the forward-deployed ex
 - [2026-10-19] Page created, split out of [Agentic orchestration patterns](agentic-orchestration-patterns.md): the dark/light factory, control-layer, software-factory-loop, and PRs-closed-by-default patterns, plus the AI Engineer World's Fair FDE examples.
 - [2026-10-12] Added "Repository as the factory": Composio's seven-step ordering (co-location, end-to-end types, duplication, 38 lint rules instead of skills, global E2E tests, review bots last, fast CI) before a shared cloud agent (Zen, 1,300+ merged PRs since February), plus the "slop compounds" failure mode.
 - [2026-09-01] Added the "PRs closed by default" software-factory pattern with three named production examples (Vercel AI SDK, Astro/Flue, tldraw) and their concrete PR/issue-closure numbers.
-- [2026-08-21] Added "Stage hand-offs" from Anthropic's AI-native SDLC playbook: stage-to-artifact chain (`intent.md` → `spec.md` → `plan.md` → diff → reviewed PR → incident), hooks and branch protection as gates, source of truth beside legacy tools, and control-band loop closure.
 
 ## Related
 
@@ -120,3 +122,5 @@ Named company results (Shopify, Uber, Gumloop, Snyk) and the forward-deployed ex
 - [Every: The NSA Asked AI Labs to Please Stop](../sources/newsletters/2026-12-09-email-the-nsa-asked-ai-labs-to-please-stop.md)
 - [warpdotdev/open-factory-spec (GitHub)](../sources/repos/2026-12-11-warp-open-factory-spec.md)
 - [KalFactory home page](../sources/articles/2026-12-09-kalfactory-home.md)
+- [Warp Factories product page](../sources/articles/2026-12-27-warp-factories.md)
+- [Kyle Mistele on X — a software factory that secures itself](../sources/tweets/2026-11-27-0xblacklight-2126369126629433769.md)
