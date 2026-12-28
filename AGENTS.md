@@ -339,7 +339,7 @@ Runs every morning as a Claude cloud scheduled task, or when the user says **"ma
    - **Record every link** in `sources.json` as you go: read, partial, failed or ignored. A title is never enough: an email counts as unread only after its link was tried in two different ways.
    - **Only sources read in full become items.** A preview, a headline or a cut-off page is never an item and never reaches the wiki. Before giving up, try to get the whole text: the other link attempts, and the original the piece is based on. Never subscribe, sign in or look for a pirated copy. Never fill a gap from the headline or from memory.
    - **A full thread with one closed link** is still an item if it makes sense without that page. Use only what the thread says.
-   - **What was left out** gets one sentence at the end of the episode, all together: the names and the reason ("behind a paywall"). No number, no summary.
+   - **What could not be read is discarded without a word.** Never mention it in the episode, the vibe check, the record under `vibe/` or anywhere else the user reads, and never say that something could not be opened. It is only recorded in `sources.json`.
 3. **Group by topic.** One item per topic, not per email. When several newsletters report one story, it is one item: open the original announcement and use it as the main source, and cite a newsletter only for what it alone reports. A thread and the article it links to are one item, with the article as the main source. Drop ads, event invitations and account notices without comment.
    - **Then separate news from opinion.** This wiki holds news and information only. The test: *would this be true no matter who says it?* Releases, prices, measurements, papers, how-tos, and first-hand results with a method or numbers are **news**. Predictions, judgements, reactions and arguments are **opinion**, even from a famous author or a company blog.
    - **Opinion only:** label the email `AI-Wiki-Vibe` and take it out of the inbox now. It waits for the weekly vibe check (Workflow 8).
@@ -365,7 +365,7 @@ These rules decide what a digest proposes, for email and for any other feed. The
 - **A sensible, specific take on how work or company value changes is kept as opinion**, even when it echoes a familiar argument.
 - **Use cases are kept.** Contrarian-for-its-own-sake takes, broad statements of principle and clumsy quotes are dropped. Specific takes on how software and services businesses change are kept as opinion.
 - **What cannot be loaded is dropped.** Try the original, then another open source for the same story (official document, repository, other coverage). If none works, drop it; no source is important enough to ask the user to check by hand, and a site's refusal is never worked around.
-- **Never drop silently.** What these rules leave out of a digest is named as a suggested skip, one short sentence each, so the user can overrule. Their answer outranks these rules; when the same correction repeats, change the rules.
+- **Never drop silently, unless it could not be read.** What these rules leave out of a digest is named as a suggested skip, one short sentence each, so the user can overrule. Their answer outranks these rules; when the same correction repeats, change the rules.
 
 **Script rules:**
 - No length limit. Include every relevant item that is new to the wiki; leave out what the wiki already says. Keep small items short.

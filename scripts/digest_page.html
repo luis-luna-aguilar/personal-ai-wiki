@@ -5,34 +5,34 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;600;800&display=swap">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#fff,#04140d);--ink:light-dark(#0b0b0b,#eafff5);--top:light-dark(#00a86b,#006b45);--topink:light-dark(#000,#fff);--reply:light-dark(#ffd6e0,#4a1f2c);--line:light-dark(#0003,#fff3)}
+:root{color-scheme:light dark;--bg:light-dark(#fff,#111);--ink:light-dark(#161616,#e8e8e8);--top:light-dark(#f2f2f2,#1b1b1b);--topink:light-dark(#161616,#e8e8e8);--reply:light-dark(#fafafa,#161616);--line:light-dark(#0000001f,#ffffff24)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Schibsted Grotesk",system-ui,sans-serif;overflow-x:clip}
 header,#reply,main{padding:28px max(18px,calc(50vw - 340px))}
-header{background:var(--top);color:var(--topink)}
-h1{font-weight:800;font-size:clamp(34px,9vw,52px);line-height:1.05;margin:0 0 6px}
-h2{font-weight:800;font-size:24px;line-height:1.1;margin:0 0 8px}
+header{background:var(--top);color:var(--topink);border-bottom:1px solid var(--line)}
+h1{font-weight:600;font-size:clamp(26px,6.5vw,36px);line-height:1.15;margin:0 0 6px}
+h2{font-weight:600;font-size:20px;line-height:1.1;margin:0 0 8px}
 p{margin:0 0 14px}
 #tabs{margin:0 0 18px}
 audio{width:100%;margin:14px 0 10px;display:block}
 .row{display:flex;flex-wrap:wrap;gap:8px}
-button{font:600 16px/1 inherit;font-family:inherit;min-height:44px;padding:0 16px;border:2px solid currentColor;background:transparent;color:inherit;border-radius:4px;cursor:pointer}
+button{font:600 16px/1 inherit;font-family:inherit;min-height:44px;padding:0 16px;border:1px solid currentColor;background:transparent;color:inherit;border-radius:4px;cursor:pointer}
 button[aria-pressed=true],#send,#approve{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 header button[aria-pressed=true]{background:var(--topink);color:var(--top);border-color:var(--topink)}
 button:disabled{opacity:.45;cursor:default}
 :focus-visible{outline:3px solid var(--ink);outline-offset:2px}
-#reply{background:var(--reply)}
-textarea{width:100%;min-height:130px;font:16px/1.5 inherit;font-family:inherit;padding:12px;border:2px solid var(--ink);border-radius:4px;background:var(--bg);color:var(--ink);margin:0 0 10px;resize:vertical}
+#reply{background:var(--reply);border-bottom:1px solid var(--line)}
+textarea{width:100%;min-height:130px;font:16px/1.5 inherit;font-family:inherit;padding:12px;border:1px solid var(--ink);border-radius:4px;background:var(--bg);color:var(--ink);margin:0 0 10px;resize:vertical}
 #state{margin:12px 0 0;font-weight:600}
-#bar{position:fixed;left:0;right:0;bottom:0;z-index:2;background:var(--top);color:var(--topink);border-top:2px solid var(--topink);padding:8px max(12px,calc(50vw - 340px)) calc(8px + env(safe-area-inset-bottom,0px))}
+#bar{position:fixed;left:0;right:0;bottom:0;z-index:2;background:var(--top);color:var(--topink);border-top:1px solid var(--line);padding:8px max(12px,calc(50vw - 340px)) calc(8px + env(safe-area-inset-bottom,0px))}
 #pos{margin:0 0 6px;text-align:center;font-weight:600;font-variant-numeric:tabular-nums}
 #bar .row{flex-wrap:nowrap}
 #bar button{min-height:84px;touch-action:manipulation;-webkit-user-select:none;user-select:none}
 #back,#fwd{flex:0 0 74px;padding:0}
-#toggle{flex:1;font-size:26px;font-weight:800;background:var(--topink);color:var(--top);border-color:var(--topink)}
+#toggle{flex:1;font-size:22px;font-weight:600;background:var(--topink);color:var(--top);border-color:var(--topink)}
 body.playing-bar{padding-bottom:calc(132px + env(safe-area-inset-bottom,0px))}
-#list{padding:28px max(18px,calc(50vw - 340px));border-bottom:2px solid var(--line)}
+#list{padding:28px max(18px,calc(50vw - 340px));border-bottom:1px solid var(--line)}
 #list p{font-weight:600}
 #list ul{list-style:none;margin:0;padding:0}
 #list li{border-top:1px solid var(--line)}
