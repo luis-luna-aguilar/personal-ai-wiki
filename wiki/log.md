@@ -1102,3 +1102,20 @@ grep "^- \[" wiki/log.md | tail -20
 - [2026-12-27] **ingest** | Karpathy on understanding model output | 1 page updated, 0 created
 - [2026-12-27] **ingest** | Hyperknow AI tutor | 1 page updated, 1 created
 - [2026-12-27] **ingest** | Second Brain OS resource | 1 page updated, 0 created
+- [2026-12-27] **ingest** | Helix Foundry hosted and enterprise tiers | 5 pages updated, 0 created
+- [2026-12-27] **ingest** | FSMB draft on autonomous clinical AI | 2 pages updated, 0 created
+- [2026-12-27] **ingest** | GitHub layered security scanning | 1 page updated, 0 created
+- [2026-12-27] **ingest** | Punctua, Headway pods and a static-ad agency | 1 page updated, 0 created
+- [2026-12-27] **ingest** | iHermes hosted assistant | 2 pages updated, 1 created
+- [2026-12-27] **ingest** | Kylon self-driving CRM | 1 page updated, 1 created
+- [2026-12-27] **ingest** | OrbMol-v4 folding demonstration | 1 page updated, 0 created
+- [2026-12-27] **ingest** | Parallel constrained decoding on Apple Silicon | 2 pages updated, 0 created
+- [2026-12-27] **ingest** | Steve Yegge factory account | 2 pages updated, 0 created
+- [2026-12-27] **ingest** | Pay for judging coding agents | 1 page updated, 0 created
+- [2026-12-27] **ingest** | Devin parallel VMs | 1 page updated, 0 created
+- [2026-12-27] **ingest** | treg Reviews API | 1 page updated, 0 created
+- [2026-12-27] **ingest** | Warehouse-agent guardrail checklist | 1 page updated, 0 created
+- [2026-12-27] **ingest** | Every kate-lint | 2 pages updated, 0 created
+- [2026-12-27] **ingest** | ShadowLane | 2 pages updated, 1 created
+- [2026-12-27] **ingest** | Multiagent checklist map line | 1 page updated, 0 created
+- [2026-12-27] **lint** | refactor concepts/decision-models | added subheads to Current status

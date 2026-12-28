@@ -1,8 +1,8 @@
 ---
 title: AI style guides
 type: training
-as_of: 2026-12-06
-sources: [how-to-build-an-ai-style-guide, every-instruction-bloat-parrott-2026-10-05, every-write-like-me-optimized-skill-2026-11-16, every-writing-arena-2026-11-13, 2026-10-29-nateliason-2115803497773904292, 2026-11-30-email-five-setups-for-getting-ai-to-write-like-you, 2026-12-06-email-let-your-agent-learn-on-the-job]
+as_of: 2026-12-09
+sources: [how-to-build-an-ai-style-guide, every-instruction-bloat-parrott-2026-10-05, every-write-like-me-optimized-skill-2026-11-16, every-writing-arena-2026-11-13, 2026-10-29-nateliason-2115803497773904292, 2026-11-30-email-five-setups-for-getting-ai-to-write-like-you, 2026-12-06-email-let-your-agent-learn-on-the-job, 2026-12-09-hammer_mt-post-2130780257620005027, 2026-12-09-every-kate-lint]
 ---
 
 # AI style guides
@@ -57,6 +57,10 @@ Working setups pair a drafting model with a judge built from your own past writi
 - **Turn criticism into a rubric.** Anthropic's Jeremy Hadfield has the model keep a running list of each complaint and reads it through regularly.
 - **Stop at about three rounds.** Eliason found that more tend to sand the voice flat.
 
+## Linting prose like code
+
+Every's kate-lint (December 2026, exploring, no result yet) checks drafts against its editor's 153 rules while writing: mechanical rules run as code, and [Jev](../models/jev.md) answers the judgment calls as yes/no probabilities.
+
 ## Failure modes
 
 - Treating a style guide as only a punctuation sheet
@@ -76,6 +80,7 @@ As more writing gets produced through AI, the real risk is not only factual erro
 
 ## Recent changes
 
+- [2026-12-09] Added the kate-lint experiment.
 - [2026-12-06] Added "Writer and judge loop": drafting model plus judge built from past work, rubric from criticisms, about three rounds.
 - [2026-11-16] Added "Test the skill, don't just describe it": Mike Taylor's brief + pairwise-judge + optimizer method (written guide lost on 80–95% of held-out posts; GEPA best; skills are model-specific) and the Writing Arena result.
 - [2026-10-05] Added "Instruction bloat": Katie Parrott's 759 → 3,855-word style guide, why checkable rules crowd out judgment, and her three rebuild principles (guides cut from 6,109 to 513 words).
@@ -89,3 +94,5 @@ As more writing gets produced through AI, the real risk is not only factual erro
 - [Nat Eliason (@nateliason) on X](../sources/tweets/2026-10-29-nateliason-2115803497773904292.md)
 - [Five Setups for Getting AI to Write Like You](../sources/newsletters/2026-11-30-email-five-setups-for-getting-ai-to-write-like-you.md)
 - [Let Your Agent Learn on the Job](../sources/newsletters/2026-12-06-email-let-your-agent-learn-on-the-job.md)
+- [Mike Taylor: Jev as a linter for knowledge work](../sources/tweets/2026-12-09-hammer_mt-post-2130780257620005027.md)
+- [Every Frontier — Kate-lint: linting prose like code](../sources/articles/2026-12-09-every-kate-lint.md)

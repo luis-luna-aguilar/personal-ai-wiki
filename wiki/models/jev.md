@@ -5,7 +5,7 @@ domains: [models]
 subcategory: decision-model
 tags: [closed-source]
 as_of: 2026-12-17
-sources: [latent-space-jev-diogo-almeida-2026-09-21, every-how-to-get-most-out-of-jev-2026-09-23, ainews-jev-judge-clm-critique-2026-09-25, cloudflare-clef-decision-models-2026-10-02, ainews-decisions-api-beta-vals-jev-2026-10-07, ainews-decision-models-product-category-2026-10-10, ainews-aa-decision-index-2026-10-14, ainews-liquid-d1-ultra-pplx-decider-2026-10-17, tamaratran-fast-jev-compaction, typesafe-docs-images-2026-11-24, typesafe-docs-use-case-map-2026-11-23, 2026-12-16-email-vibe-shift-your-agents-need-to-get-persistent, 2026-09-21-browserbase-what-is-jev, 2026-10-27-ontosmith-jev-came-first]
+sources: [latent-space-jev-diogo-almeida-2026-09-21, every-how-to-get-most-out-of-jev-2026-09-23, ainews-jev-judge-clm-critique-2026-09-25, cloudflare-clef-decision-models-2026-10-02, ainews-decisions-api-beta-vals-jev-2026-10-07, ainews-decision-models-product-category-2026-10-10, ainews-aa-decision-index-2026-10-14, ainews-liquid-d1-ultra-pplx-decider-2026-10-17, tamaratran-fast-jev-compaction, typesafe-docs-images-2026-11-24, typesafe-docs-use-case-map-2026-11-23, 2026-12-16-email-vibe-shift-your-agents-need-to-get-persistent, 2026-09-21-browserbase-what-is-jev, 2026-10-27-ontosmith-jev-came-first, 2026-12-09-hammer_mt-post-2130780257620005027, 2026-12-09-every-kate-lint]
 ---
 
 # Jev
@@ -29,6 +29,7 @@ TypeSafe's API-only decision model, released 2026-09-15 and marketed as a "Syste
 - Browserbase (a Stagehand user, not TypeSafe) reports that in early testing, picking the browser action with Jev and falling back to a language model below 0.7 confidence cut median `act()` latency in [Stagehand](../tools/stagehand.md) from 1.97 s to 0.46 s. It also says Jev is not good as a standalone agent (2026-09-21).
 - [OntoSmith](../concepts/knowledge-layer.md), a knowledge-graph builder, uses Jev to judge every proposed fact; its author reports 91.1% precision after re-audit and publishes no comparison with frontier judges (2026-10-27).
 - Every's team found Jev could take over tasks it had been sending to Claude Fable, at a fraction of the cost and time; no figures were given (2026-12-16).
+- Every's kate-lint experiment uses Jev's yes/no probabilities for the judgment calls among 153 editing rules; it is at the exploring stage with no published result (2026-12-09).
 
 ## Weaknesses / caveats
 
@@ -61,3 +62,5 @@ TypeSafe's API-only decision model, released 2026-09-15 and marketed as a "Syste
 - [Vibe Shift: Your Agents Need to Get Persistent](../sources/newsletters/2026-12-16-email-vibe-shift-your-agents-need-to-get-persistent.md)
 - [What Jev is, with an example from Stagehand](../sources/articles/2026-09-21-browserbase-what-is-jev.md)
 - [Jev Came First: ontology, knowledge graphs, and the decision model that judges them](../sources/articles/2026-10-27-ontosmith-jev-came-first.md)
+- [Mike Taylor: Jev as a linter for knowledge work](../sources/tweets/2026-12-09-hammer_mt-post-2130780257620005027.md)
+- [Every Frontier — Kate-lint: linting prose like code](../sources/articles/2026-12-09-every-kate-lint.md)

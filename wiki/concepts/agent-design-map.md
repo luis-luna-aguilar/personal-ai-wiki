@@ -68,6 +68,7 @@ Day-to-day use of coding agents, code review, merge approval, repository setup a
 - [Agent-readable web](agent-readable-web.md) — sites serving agents Markdown, MCP or tool schemas: Vercel, Cloudflare Monetization Gateway, `llms.txt`, Web Bot Auth, WebMCP, Expand Fetch.
 - [Agent answer-engine optimization](agent-answer-engine-optimization.md) — which tools models recommend (AEO): ecosystem self-bias, 161 tracked categories, citation counts per model.
 - [Prompt injection](prompt-injection.md) — how untrusted content hijacks agents: indirect injection, Simon Willison's lethal trifecta, why prompt-level defenses fail.
+- [Zero trust for AI agents](../training/zero-trust-for-ai-agents.md) — multiagent checklist: idle and bursty infrastructure, workload identity, agent versus user, injection spreading between agents, tracing agents cannot edit, kill switches.
 
 ## Routing, cost and specialised models in the loop
 - [Decision models](decision-models.md) — one-pass typed-answer models for routing and gates: Jev, Clef, Decisions API, "System One", decision indices, the zero-shot-classifier critique.

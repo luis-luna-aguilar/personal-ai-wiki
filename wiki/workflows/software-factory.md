@@ -5,7 +5,7 @@ domains: [agents, coding]
 subcategory: agentic-orchestration-patterns
 tags: [agentic]
 as_of: 2026-12-27
-sources: [gas-city-software-factory-2026-05, aiewf-loops-debate-2026-07-03, software-factories-fde-2026-07, aiewf-2026-five-trends-latentspace, latent-space-pr-not-welcome-2026-09-01, ubereng-software-factory-2026-08-28, composio-anti-slop-software-factory-2026-10-12, rauchg-gdp-ts-2026-10, thorstenball-how-i-work-with-agents-2026-10-25, claude-ai-native-sdlc-playbook-2026-08-21, zachlloyd-software-factory-adoption-2026-11-16, lauren-tan-all-code-is-slop-transcript-2026-11-14, gumloop-software-factory-2026-12-27, snyk-software-factory-2026-12-16, 2026-12-17-ai-native-sdlc-how-to-start, 2026-12-09-compound-engineering-plugin, 2026-12-09-email-the-nsa-asked-ai-labs-to-please-stop, 2026-12-11-warp-open-factory-spec, 2026-12-09-kalfactory-home, 2026-12-27-warp-factories, 2026-11-27-0xblacklight-2126369126629433769, 2026-09-26-himarkyi-2103688241904046369]
+sources: [gas-city-software-factory-2026-05, aiewf-loops-debate-2026-07-03, software-factories-fde-2026-07, aiewf-2026-five-trends-latentspace, latent-space-pr-not-welcome-2026-09-01, ubereng-software-factory-2026-08-28, composio-anti-slop-software-factory-2026-10-12, rauchg-gdp-ts-2026-10, thorstenball-how-i-work-with-agents-2026-10-25, claude-ai-native-sdlc-playbook-2026-08-21, zachlloyd-software-factory-adoption-2026-11-16, lauren-tan-all-code-is-slop-transcript-2026-11-14, gumloop-software-factory-2026-12-27, snyk-software-factory-2026-12-16, 2026-12-17-ai-native-sdlc-how-to-start, 2026-12-09-compound-engineering-plugin, 2026-12-09-email-the-nsa-asked-ai-labs-to-please-stop, 2026-12-11-warp-open-factory-spec, 2026-12-09-kalfactory-home, 2026-12-27-warp-factories, 2026-11-27-0xblacklight-2126369126629433769, 2026-09-26-himarkyi-2103688241904046369, 2026-12-02-steve_yegge-2127977854944288923, 2026-12-27-shadowlane-site]
 ---
 
 # Software factory
@@ -23,6 +23,8 @@ A software factory is an agent pipeline that covers most of the software lifecyc
 - **Warp Factories (product page, 2026-12-27).** Warp's product for running a factory, separate from its terminal: agents, stages and approval points are defined in `factory.yaml` and agent files in the repository; past tasks can be replayed to compare models and harnesses; every run is scored and observer agents open pull requests against the factory config. Warp says any model or MCP-capable coding agent works, on its cloud or self-hosted, and the merge stays with a person (vendor claims). Early access is by request; pricing is per agent run.
 - **Plain trigger, agent on change.** To watch third-party website scripts, Factory runs an ordinary scheduled job that diffs them against a known-safe baseline; only a change wakes an agent, which judges it, alerts the owner or opens a pull request to remove the script, and can keep notes on past calls. The author says the principles apply broadly (2026-11-27).
 - **KalFactory (Kalmantic, December 2026).** An MIT-licensed Mac app over existing agents: a Maker and a Checker behind a pass/fail check, a failed check sends the work back, and a bottleneck inspector shows where work waited.
+- **Human attention becomes the limit.** Steve Yegge (2026-12-02, one person's sixth factory) says that once his factory ran smoothly, what remained was waiting on people: manual account, credential and command work, taste decisions, and approval for actions that are hard to undo. His figures are on [Software factory deployments](software-factory-deployments.md).
+- **ShadowLane Foundry (site, 2026-12-27).** An open-source, self-hosted factory: write the spec with it, specialist agents build each story, and a person reviews evidence for every acceptance criterion before shipping. See [ShadowLane](../tools/shadowlane.md).
 
 ### Stage hand-offs
 
@@ -83,16 +85,16 @@ Named company results (Shopify, Uber, Gumloop, Snyk) and the forward-deployed ex
 
 ## Recent changes
 
+- [2026-12-27] Added ShadowLane Foundry.
 - [2026-12-27] Added the Warp Factories product and the script-monitoring pattern from Factory.
 - [2026-12-21] Split the repository prerequisites to [Agent-ready repository and CI](agent-ready-repository.md); added AFG job picking, Warp's Open Factory Spec and Anthropic's starting steps.
 - [2026-12-09] Added KalFactory.
+- [2026-12-02] Added Yegge's report that human attention now limits his factory.
 - [2026-11-16] Added "Adoption": Zach Lloyd's (Warp) reframing of engineers as factory designers, the move from personal agent setups to team-owned cloud agent infrastructure (contrasted with Composio's bring-your-own-agent repo), and advice on senior-engineer pushback.
 - [2026-11-14] Added Lauren Tan’s lint-and-types practice; named deployments moved to [Software factory deployments](software-factory-deployments.md).
 - [2026-10-25] Added "Lifecycle legibility" (agents see and act on logs, deploys, rollouts, flags, bug reports, and customer email through SDLC plugins; remote machines over local dev) and Thorsten Ball's dissent on the slop failure mode.
 - [2026-10-19] Added the "make unsafe agent code fail to compile" prerequisite, with gdp-ts as the example.
 - [2026-10-19] Page created, split out of [Agentic orchestration patterns](agentic-orchestration-patterns.md): the dark/light factory, control-layer, software-factory-loop, and PRs-closed-by-default patterns, plus the AI Engineer World's Fair FDE examples.
-- [2026-10-12] Added "Repository as the factory": Composio's seven-step ordering (co-location, end-to-end types, duplication, 38 lint rules instead of skills, global E2E tests, review bots last, fast CI) before a shared cloud agent (Zen, 1,300+ merged PRs since February), plus the "slop compounds" failure mode.
-- [2026-09-26] Pointed to verification skills (pstack).
 
 ## Related
 
@@ -127,3 +129,5 @@ Named company results (Shopify, Uber, Gumloop, Snyk) and the forward-deployed ex
 - [Warp Factories product page](../sources/articles/2026-12-27-warp-factories.md)
 - [Kyle Mistele on X — a software factory that secures itself](../sources/tweets/2026-11-27-0xblacklight-2126369126629433769.md)
 - [The Complete Guide to pstack, parts 1 and 2 (poteto, shared by @himarkyi)](../sources/tweets/2026-09-26-himarkyi-2103688241904046369.md)
+- [Steve Yegge on his sixth software factory](../sources/tweets/2026-12-02-steve_yegge-2127977854944288923.md)
+- [ShadowLane site](../sources/articles/2026-12-27-shadowlane-site.md)

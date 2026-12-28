@@ -4,7 +4,7 @@ type: trend
 domains: [agents, coding]
 tags: [agentic]
 as_of: 2026-12-21
-sources: [harvey-legal-is-next, ramp-ai-adoption-playbook, postman-ai-org-chart, mckinsey-agentic-org, ai-adoption-is-management, agent-native-organizations-early-april, agent-coworkers-operating-pattern, cursor-third-era, knowledge-work-os-agent-apps-2026-04-28, frontier-labs-deployment-services-2026-05-13, ai-native-organizations-operating-model-2026-05-13, stanford-labor-june-2026, ainews-fable5-june-2026, github-kyle-daigle-june-2026, software-factories-fde-2026-07, anthropic-81k-economics, satya-nadella-no-priors-june-2026, anthropic-employment-report-2026-10, anthropic-working-with-ai-2026-11, openai-enterprise-ai-in-2027-2026-12-15, openai-enterprise-usage-data-2026-12-15, a16z-charts-of-the-week-agents-take-cache-2026-12-11, latent-space-how-y-combinator-reinvented-itself-for-ai-2026-12-21, 2026-10-31-iwashi86-2116679237956780372]
+sources: [harvey-legal-is-next, ramp-ai-adoption-playbook, postman-ai-org-chart, mckinsey-agentic-org, ai-adoption-is-management, agent-native-organizations-early-april, agent-coworkers-operating-pattern, cursor-third-era, knowledge-work-os-agent-apps-2026-04-28, frontier-labs-deployment-services-2026-05-13, ai-native-organizations-operating-model-2026-05-13, stanford-labor-june-2026, ainews-fable5-june-2026, github-kyle-daigle-june-2026, software-factories-fde-2026-07, anthropic-81k-economics, satya-nadella-no-priors-june-2026, anthropic-employment-report-2026-10, anthropic-working-with-ai-2026-11, openai-enterprise-ai-in-2027-2026-12-15, openai-enterprise-usage-data-2026-12-15, a16z-charts-of-the-week-agents-take-cache-2026-12-11, latent-space-how-y-combinator-reinvented-itself-for-ai-2026-12-21, 2026-10-31-iwashi86-2116679237956780372, 2026-12-09-unite-punctua-launch, 2026-12-27-punctua-site, 2026-12-09-a16z-post-2130761980755743168, 2026-12-09-headway-hiring-engineers-and-product, 2026-11-17-simon__rob-post-2122694657020764570]
 ---
 
 # Agents reshape organizations (leverage moves from individual to org)
@@ -29,6 +29,7 @@ This is a knowledge-work trend, not a legal-specific one. Engineering is the fir
 - **Triggers move beyond explicit prompts.** Some of these systems are triggered by monitoring incidents, bug reports, customer feedback, and Slack messages — not by a human typing a request.
 - **Inside the labs and software companies.** How many agents run, what they take on and where people become the bottleneck (Anthropic, Cursor, Linear) is on [Agent scale inside companies](agent-scale-inside-labs.md).
 - **Frontier labs and agent-tool vendors are moving downstream into deployment services.** Current coverage frames OpenAI, Anthropic, Cursor, Warp, and Sierra-style teams as selling workflow design, context wiring, permissions, evals, human handoff systems, and forward-deployed implementation around agents rather than only model or tool access.
+- **A startup built for that move (Punctua, 2026-12-09).** Launched with a Lightspeed-led round that Anthropic joined (terms undisclosed), led by former Accenture vice chair Alex Holt. It embeds squads of three to six forward-deployed engineers, with its own platform and a training academy, to put Claude into very large enterprises, and targets a first production workflow within weeks (company claims). See [Forward-deployed engineering](../training/forward-deployed-engineering.md).
 
 ### Adoption, labor, and economic evidence
 
@@ -45,6 +46,8 @@ Adoption, labor-market, and productivity statistics (a16z, Ramp, McKinsey, Stanf
 - **Value tracks how much the org changes (Anthropic customer interviews, November 2026).** Across ~300 AI applications at 58 companies, light-touch uses that fit the existing structure were mostly rated low value; high-value ones changed processes or roles, and most value came from producing more rather than cutting costs. The authors sort strategies into three: top-down automation (cuts hiring but meets expert resistance and surveillance fears, and vendor-built tools go stale as models improve), bottom-up experimentation (power users and personal apps that stall on review load, uneven adoption and functions that cannot keep up), and reorganizing around AI (broader roles that own whole workflows, people moved to the bottleneck tasks models cannot do yet, company data opened to everyone). Most bottlenecks were internal; customer skepticism and regulation were rarely cited. Case detail is on [AI adoption: evidence from practice](../training/ai-adoption-evidence.md).
 
 - **Deciding what to build becomes the bottleneck (FurtherAI, 2026-10-31).** With building far faster, planning and review took a larger share of feature time. FurtherAI's answer is to give engineers ownership of a problem from customer to production, and to ask managers to use the product themselves and make product decisions, without adding management layers. Its figures are on [Software factory deployments](../workflows/software-factory-deployments.md).
+- **Team ratios shift (Headway, 2026-12-09).** The head of product says more efficient engineers mean more product managers per engineer; many of its roughly 50 pods are one PM, one engineer and one user researcher. The source is a hiring post on a16z's jobs newsletter.
+- **A service business whose product got commoditized (Statiq, 2026-11-17).** The agency grew to about $350k monthly recurring revenue in 18 months, mostly producing static ads, until clients could make them with models. Churn rose to about 1.5x, growth stopped in January and not every departure was replaced. It is moving to broader marketing service, added video with an AI editing workflow that pays for creators inside the retainer, and is building a static-ad agent (unfinished; the CEO's own account).
 
 ### Autonomy, trust, and operating architecture
 
@@ -84,13 +87,13 @@ Adoption, labor-market, and productivity statistics (a16z, Ramp, McKinsey, Stanf
 - [2026-12-27] Split: Y Combinator startup shape moved to [Y Combinator as an AI-native company](y-combinator-ai-native.md).
 - [2026-12-21] Added enterprise agent-usage data and Y Combinator startup shape.
 - [2026-12-15] Split: agent-scale and attention-bottleneck figures moved to [Agent scale inside companies](agent-scale-inside-labs.md).
+- [2026-12-09] Added Punctua's forward-deployed launch, Headway's pod ratios and a static-ad agency's commoditization account.
 - [2026-11-25] Added Anthropic's 58-company customer interviews: high-value deployments require reorganization; top-down automation vs bottom-up experimentation vs reorganizing around AI; bottlenecks are mostly internal.
 - [2026-10-31] Added FurtherAI: planning and review become the bottleneck; more engineer ownership and product-minded managers.
 - [2026-10-19] Moved practice-level autonomy examples (trust battery, AI sandwich, Shipper's org-model prediction, Tempo) to [AI adoption: evidence from practice](../training/ai-adoption-evidence.md); archived the March 2026 OpenClaw bullets to history; marked the "is this happening in practice" open question resolved.
 - [2026-10-19] Split adoption, labor-market, and productivity statistics out to [AI labor-market effects](ai-labor-market-effects.md); this page keeps the organizational consequences.
 - [2026-09-09] Consolidated macro adoption/labor statistics onto this page from [Company-wide AI enablement](../training/company-wide-ai-enablement.md), which kept only practice-level case studies: added a16z's Fortune-500/Global-2000 adoption counter-signal, Anthropic's 81K-person economics survey in full, the consumption-pricing shift (Satya Nadella), and extended the McKinsey and Ramp bullets with figures that page had duplicated. Regrouped "Concrete signals" under `###` subheads (scale/infrastructure, adoption/labor/economics, organizational design, autonomy/trust/architecture).
 - [2026-07-01] AIEWF/Latent Space coverage connects software factories to FDE and agent-engineer teams that bind agents into customer systems, SOPs, release paths, and change management.
-- [2026-06-02] GitHub 14x commit growth: 275M AI agent commits/week (April 2026), pace for 14B in 2026 vs 1B in 2025; infrastructure breaking: MySQL One permissioning, Actions CPU, monorepo systems; 200M+ users with "developer" being redefined
 
 ## Sources
 
@@ -113,3 +116,8 @@ Adoption, labor-market, and productivity statistics (a16z, Ramp, McKinsey, Stanf
 - [a16z Charts of the Week: Agents Take Cache](../sources/articles/a16z-charts-of-the-week-agents-take-cache-2026-12-11.md)
 - [Latent Space: how Y Combinator reinvented itself for AI](../sources/newsletters/latent-space-how-y-combinator-reinvented-itself-for-ai-2026-12-21.md)
 - [Building an AI-native engineering org (FurtherAI, shared by @iwashi86)](../sources/tweets/2026-10-31-iwashi86-2116679237956780372.md)
+- [Punctua launches with Lightspeed-led funding to deploy Claude](../sources/articles/2026-12-09-unite-punctua-launch.md)
+- [Punctua company site](../sources/articles/2026-12-27-punctua-site.md)
+- [a16z on Headway pods (@a16z)](../sources/tweets/2026-12-09-a16z-post-2130761980755743168.md)
+- [a16z jobs newsletter — Headway is hiring engineers and product leaders](../sources/articles/2026-12-09-headway-hiring-engineers-and-product.md)
+- [Simon Robert on a static-ad agency disrupted by AI](../sources/tweets/2026-11-17-simon__rob-post-2122694657020764570.md)

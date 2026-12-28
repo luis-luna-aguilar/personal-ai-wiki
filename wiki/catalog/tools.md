@@ -33,6 +33,8 @@ Tools and products built on top of models. One page per tool.
 - [tools/paperclip](../tools/paperclip.md) — open-source MIT agent management platform; org-chart metaphor with heartbeats, per-agent budgets, board-of-directors governance, and Kubernetes hosting; 69.9k stars *(as_of: 2026-06-10)*
 - [tools/uipath-maestro](../tools/uipath-maestro.md) — enterprise orchestration layer for agents, robots, people, and long-running workflows *(as_of: 2026-04-22)*
 - [tools/vercel-board](../tools/vercel-board.md) — Vercel's experimental headless task board for agent fleets across harnesses: leased claims, task dependencies, watchers, Slack/GitHub two-way sync, per-board grants; v0's factory on it merges over 50% of PRs *(as_of: 2026-11-18)*
+- [tools/kylon-self-driving-crm](../tools/kylon-self-driving-crm.md) — Kylon's open-source self-driving CRM: agents update deals and draft follow-ups, a person sends *(as_of: 2026-12-27)*
+- [tools/shadowlane](../tools/shadowlane.md) — open-source product-engineer tools led by Foundry, a spec-to-review software factory *(as_of: 2026-12-27)*
 
 ### Agent framework
 
@@ -59,7 +61,7 @@ Tools and products built on top of models. One page per tool.
 - [tools/codex](../tools/codex.md) — OpenAI's cloud agent surface for coding, computer work, cyber-defense workflows (Codex Security CLI/CI/SDK, Daybreak plugin and Defense Factory), mobile supervision, subagents, cloud environments, code-writing computer use and App Shots, Ultrafast, DevDay plan re-tiering and capacity squeeze, ChatGPT for Sales plugin pack, and broader knowledge-work automation *(as_of: 2026-12-24)*
 - [tools/devin](../tools/devin.md) — Cognition's coding agent; in-house SWE-2 model, Fusion lead+sidekick harness (Cloud, Desktop, CLI), Security Swarm and Code Scans (Agentic MapReduce), Dynamic Workflows and Devin trees, Devin Dreaming, RSA-260 research swarm; Devin Oncall and Devin Bots on their own pages; Devin Review *(as_of: 2026-12-23)*
 - [tools/factory](../tools/factory.md) — Factory coding agent; free individual plan with bring-your-own inference; script-change monitoring *(as_of: 2026-12-21)*
-- [tools/devin-cloud](../tools/devin-cloud.md) — where Devin runs: Outposts (your own machines), single-tenant AWS, cross-OS VMs, terminal hand-off (`/handoff`, `devin ssh`), `/cloud-setup`, GPU sessions *(as_of: 2026-12-09)*
+- [tools/devin-cloud](../tools/devin-cloud.md) — where Devin runs: Outposts (your own machines), single-tenant AWS, cross-OS VMs, terminal hand-off (`/handoff`, `devin ssh`), `/cloud-setup`, GPU sessions *(as_of: 2026-12-14)*
 - [tools/devin-security](../tools/devin-security.md) — Devin Red Teaming, Security Swarm, Code Scans (Agentic MapReduce), Security Remediation Bot and threat-scan auto-remediation *(as_of: 2026-12-09)*
 - [tools/kimi-code](../tools/kimi-code.md) — Moonshot AI open-source coding agent; 1-line CLI install, video-as-coding-context, ACP support, and Kimi Work Goal Mode *(as_of: 2026-12-22)*
 - [tools/muse-code](../tools/muse-code.md) — Meta's terminal coding agent (beta August 2026, GA September); only surface for Muse Wonder Full; AA Coding Agents Index 68, tying Claude Code + Sonnet 5.5 *(as_of: 2026-10-13)*
@@ -139,6 +141,7 @@ Tools and products built on top of models. One page per tool.
 - [tools/siri-ai](../tools/siri-ai.md) — Apple's Siri acting inside apps through App Intents (developer preview) *(as_of: 2026-11-08)*
 - [tools/chatgpt](../tools/chatgpt.md) — OpenAI's general assistant: iCloud Mail and Calendar plugins, Finances, Health, Live Dictation, dot meeting notes *(as_of: 2026-12-23)*
 - [tools/hyperknow](../tools/hyperknow.md) — AI tutor that turns a goal or course files into a course with practice and exams, taught on a whiteboard *(as_of: 2026-12-27)*
+- [tools/ihermes](../tools/ihermes.md) — hosted Hermes Agent personal assistant in iMessage with GBrain memory *(as_of: 2026-09-16)*
 
 ### Computer use
 
@@ -155,7 +158,7 @@ Tools and products built on top of models. One page per tool.
 - [tools/nvidia-auto-ontology](../tools/nvidia-auto-ontology.md) — NVIDIA's open-source library drafting an ontology (semantic layer) for text-to-SQL agents; BEAVER, BIRD-Interact, Apache Ossie *(as_of: 2026-11-03)*
 - [tools/obsidian](../tools/obsidian.md) — local-file note app with official agent connectors and skills (Bases, Canvas, CLI) *(as_of: 2026-11-25)*
 - [tools/beacon](../tools/beacon.md) — Asymptote Labs' open-source, local-first memory layer for coding agents: captures sessions from 20+ harnesses, extracts human-approved workflows and corrections, serves them back over MCP or skills; cloud forwarding is the setup default *(as_of: 2026-11-24)*
-- [tools/helix-foundry](../tools/helix-foundry.md) — HelixDB's open-source local-first data workspace: matches records across a company's databases and SaaS tools into one graph (marketed as "one ontology"), answers with cited SQL; installed by a coding agent *(as_of: 2026-10-19)*
+- [tools/helix-foundry](../tools/helix-foundry.md) — HelixDB's open-source knowledge graph builder over databases, SaaS tools and documents, hosted, enterprise or local, with source-following access control *(as_of: 2026-12-27)*
 - [tools/open-ontologies](../tools/open-ontologies.md) — open-source (MIT) change control for production ontologies: semantic plan with blast radius, apply, rollback, and Lean-checked derivation certificates; MCP server *(as_of: 2026-10-28)*
 - [tools/openwiki](../tools/openwiki.md) — LangChain codebase documentation tool for maintained, agent-consumable context; a team-scope knowledge layer (subcategory `knowledge-platform`) *(as_of: 2026-07-02)*
 - [tools/utopia](../tools/utopia.md) — DeepLethe's open-source bitemporal knowledge graph and ontology engine, marketed as an "enterprise world model"; air-gapped one-binary deployment, agent harness over MCP, Ontology2SQL *(as_of: 2026-09-09)*

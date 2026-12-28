@@ -3,7 +3,7 @@ title: AI governance and policy
 type: trend
 domains: [models, agents]
 as_of: 2026-12-18
-sources: [superhuman-ai-governance-economists-2026-07, openai-research-acceleration-2026-09-06, ainews-services-australia-transluce-unsc-2026-09-24, metr-anthropic-ai-rd-acceleration-2026-11-05, openai-research-acceleration-jagged-frontier-2026-11-18, openai-embedded-assessments-2026-11-16, npr-states-sue-ai-labs-over-safety-2026-12-16, 2026-12-17-latent-ainews-gemini-titanium-frontier-blue-red-team-cybersecurity, paris-call-for-ai-safety-and-security-2026-11-09, ainews-minimax-m4-aa-2026-12-08, ainews-claude-opus-sonnet-5-6-2026-12-22, axios-nsa-asks-ai-labs-to-slow-down-on-encryption-math-2026-12-06, nsa-says-it-is-not-slowing-down-ai-2026-12-08, senator-booker-on-recursive-self-improvement-2026-11-22, 2026-10-29-openai-updated-model-spec, 2026-10-29-openai-2026-10-29-html, 2026-10-29-jeffrsebo-2115881529691820261, 2026-10-29-w01fe-2115852555762929732, 2026-10-27-the-uneven-rise-of-ai-generated-web-content, 2026-11-17-superhuman-p-ask-maps-gets-more-helpful-ahead-of-the-holidays, 2026-12-16-house-democrats-ai-bill-of-rights, 2026-12-16-nextgov-ai-bill-of-rights, 2026-11-05-nstm-6-nucleic-acid-screening, 2026-12-18-superhuman-covers-tens-of-thousands-of-potential-scientific-discoveries]
+sources: [superhuman-ai-governance-economists-2026-07, openai-research-acceleration-2026-09-06, ainews-services-australia-transluce-unsc-2026-09-24, metr-anthropic-ai-rd-acceleration-2026-11-05, openai-research-acceleration-jagged-frontier-2026-11-18, openai-embedded-assessments-2026-11-16, npr-states-sue-ai-labs-over-safety-2026-12-16, 2026-12-17-latent-ainews-gemini-titanium-frontier-blue-red-team-cybersecurity, paris-call-for-ai-safety-and-security-2026-11-09, ainews-minimax-m4-aa-2026-12-08, ainews-claude-opus-sonnet-5-6-2026-12-22, axios-nsa-asks-ai-labs-to-slow-down-on-encryption-math-2026-12-06, nsa-says-it-is-not-slowing-down-ai-2026-12-08, senator-booker-on-recursive-self-improvement-2026-11-22, 2026-10-29-openai-updated-model-spec, 2026-10-29-openai-2026-10-29-html, 2026-10-29-jeffrsebo-2115881529691820261, 2026-10-29-w01fe-2115852555762929732, 2026-10-27-the-uneven-rise-of-ai-generated-web-content, 2026-11-17-superhuman-p-ask-maps-gets-more-helpful-ahead-of-the-holidays, 2026-12-16-house-democrats-ai-bill-of-rights, 2026-12-16-nextgov-ai-bill-of-rights, 2026-11-05-nstm-6-nucleic-acid-screening, 2026-12-18-superhuman-covers-tens-of-thousands-of-potential-scientific-discoveries, 2026-12-08-fsmb-draft-clinical-ai-recommendations]
 ---
 
 # AI governance and policy
@@ -30,6 +30,7 @@ The pressure spread inside the labs from July 2026, and by late 2026 labs report
 - **Senator Cory Booker (2026-11-22)** called for Congress to rein in recursive self-improvement and require reporting on compute allocation and algorithmic progress and verifiable shutdown protocols.
 - **Synthetic DNA screening (2026-11-05).** The White House set government-wide screening for nucleic-acid synthesis (NSTM-6): suppliers verify customers and screen sequences, replacing self-attestation; NIST writes standards.
 - **Paris Call for AI Safety and Security (2026-11-09).** States and companies including Anthropic, Black Forest Labs, Cohere, Domyn, Hugging Face, Microsoft, Mistral, OpenAI, Sakana and Synthesia back independent third-party evaluation, incident reporting and fail-safes.
+- **State medical boards (FSMB draft, 2026-12-08, not adopted).** Autonomous diagnosis and treatment would count as practising medicine, with staged evaluation, a shared national registry and named accountable clinicians. Detail on [AI-assisted healthcare triage](../use-cases/ai-assisted-healthcare-triage.md).
 - **Elsewhere:** China's NPC Standing Committee scheduled a 28-31 December review of a draft AI law, and SpaceXSI joined the Frontier Model Forum (newsletter report).
 - AI and minors is on [AI and children](ai-and-children.md); China, weapons talks and other cross-border items on [AI between states](ai-international-policy.md).
 
@@ -66,6 +67,7 @@ This is a distinct thread from [restricted frontier deployment](restricted-front
 
 - [2026-12-16] Added the House Democrats' AI Bill of Rights framework and synthetic-DNA screening; children and cross-border items have their own pages.
 - [2026-12-16] Added the four-state lawsuit, the Paris Call, new US bills and the NSA pause reports; moved lab pacing to [Frontier pacing](frontier-pacing.md).
+- [2026-12-08] Added the Federation of State Medical Boards' draft on autonomous clinical AI.
 - [2026-11-18] OpenAI repeats its call for mandatory reporting of recursive-self-improvement indicators as Anthropic, Google DeepMind and METR publish acceleration measurements; METR's Anthropic assessment (2026-11-05) shows the limit of third-party disclosure, with most key evidence redacted.
 - [2026-10-29] OpenAI updates its Model Spec around five values and adds animal welfare.
 - [2026-10-27] Added measurements of AI-generated web content.
@@ -103,3 +105,4 @@ This is a distinct thread from [restricted frontier deployment](restricted-front
 - [House Democrats release AI Bill of Rights](../sources/articles/2026-12-16-nextgov-ai-bill-of-rights.md)
 - [NSTM-6 nucleic acid synthesis screening policy](../sources/articles/2026-11-05-nstm-6-nucleic-acid-screening.md)
 - [Claude uncovers tens of thousands of potential scientific discoveries](../sources/newsletters/2026-12-18-superhuman-covers-tens-of-thousands-of-potential-scientific-discoveries.md)
+- [FSMB Workgroup draft report on the regulation of AI in the practice of medicine](../sources/articles/2026-12-08-fsmb-draft-clinical-ai-recommendations.md)

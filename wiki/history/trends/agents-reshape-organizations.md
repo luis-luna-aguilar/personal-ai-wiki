@@ -25,3 +25,7 @@ Organizational-design signal bullets from the March 2026 OpenClaw reporting, rem
 ## Archived from current page on 2026-12-27
 
 - [2026-05-13] Added frontier-lab deployment-services framing and AI-native operating-model signal: the bottleneck is increasingly workflow design, context, permissions, evals, handoffs, and human attention allocation.
+
+## Archived from current page on 2026-12-27
+
+- [2026-06-02] GitHub 14x commit growth: 275M AI agent commits/week (April 2026), pace for 14B in 2026 vs 1B in 2025; infrastructure breaking: MySQL One permissioning, Actions CPU, monorepo systems; 200M+ users with "developer" being redefined

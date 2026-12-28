@@ -4,8 +4,8 @@ type: concept
 domains: [agents]
 tags: [knowledge-cluster]
 hub: true
-as_of: 2026-12-10
-sources: [knowledge-layer-architecture, llm-wikis-paperwiki-2026-07-06, agent-memory-systems-layer-2026-06, femke-plantinga-company-brains-2026-08-27, ontologies-agentic-systems-2026-07-30, dhravyashah-supermemory-company-brain-2026-07-28, posthog-semantic-layer-2026-08-21, deeplethe-utopia-2026-09-09, helixdb-helix-foundry-2026-10-19, cognition-agent-memory-repo-2026-10, latent-space-airbnb-inside-out-ai-2026-10-02, fabio-rovai-open-ontologies-2026-10-28, thorstenball-how-i-work-with-agents-2026-10-25, asymptote-labs-agent-beacon, hwchase17-knowledge-factory-2026-11-21, conduct-company-site-2026-12, 2026-11-03-nvidia-auto-ontology, 2026-11-18-okf-v0-3, 2026-11-25-obsidian-connectors-help]
+as_of: 2026-12-27
+sources: [knowledge-layer-architecture, llm-wikis-paperwiki-2026-07-06, agent-memory-systems-layer-2026-06, femke-plantinga-company-brains-2026-08-27, ontologies-agentic-systems-2026-07-30, dhravyashah-supermemory-company-brain-2026-07-28, posthog-semantic-layer-2026-08-21, deeplethe-utopia-2026-09-09, helixdb-helix-foundry-2026-10-19, cognition-agent-memory-repo-2026-10, latent-space-airbnb-inside-out-ai-2026-10-02, fabio-rovai-open-ontologies-2026-10-28, thorstenball-how-i-work-with-agents-2026-10-25, asymptote-labs-agent-beacon, hwchase17-knowledge-factory-2026-11-21, conduct-company-site-2026-12, 2026-11-03-nvidia-auto-ontology, 2026-11-18-okf-v0-3, 2026-11-25-obsidian-connectors-help, 2026-12-27-helix-foundry-readme]
 ---
 
 # Knowledge architectures
@@ -28,7 +28,7 @@ Every system in this cluster can be placed by asking three questions:
 | [Agent memory](agent-memory.md) | one agent, or one user's agents | episodic facts, preferences, and outcomes extracted from past sessions, managed as a lifecycle (extract, dedupe, reconcile, scope, expire) | the agent, under governed write rules | [Beacon](../tools/beacon.md), Supermemory, Engram, mem0, Letta, Cognition's Agent Memory Repo |
 | [Company brain](company-brain.md) | the organization | a *system*, not one store: a knowledge layer plus agent memory plus tool access plus a refresh loop that pulls signals, prunes, and answers | hybrid; agents draft, humans gate rule changes | GBrain, Slite Agent, Gorgias Cortex, Lovable capabilities, Cloudflare OS, Supermemory Company Brain, Airbnb Everest, Amp's shared threads, LangChain's knowledge factory |
 | [Semantic layer](semantic-layer.md) | the organization's data | definitions only: what each metric means, which tables to trust, how sources join, on top of an existing warehouse with no data copied | agents propose, humans approve; edits reset approval | PostHog semantic layer, [NVIDIA Auto Ontology](../tools/nvidia-auto-ontology.md) |
-| [Semantic layer](semantic-layer.md), local data-workspace variant | one person, over the organization's data | copied snapshots of the organization's records, matched across sources into one graph of objects and relationships, queried with SQL | an agent proposes the matching model and changes; the user confirms | [Helix Foundry](../tools/helix-foundry.md) |
+| [Semantic layer](semantic-layer.md), data-workspace variant | an organization, or one person in the local install | copied records and documents matched into one graph of objects and relationships, answered with cited queries | an agent drafts the model and changes; a person reviews | [Helix Foundry](../tools/helix-foundry.md) |
 | [Ontologies as agent guardrails](ontology-agent-guardrails.md) | a domain | classes, relations, and axioms used as machine-checked rules that validate or constrain what an agent asserts or does | human-authored packs (schema.org, OWL, FOAF); agent-maintained upkeep is proposed, not proven | Neo4j's three-layer ontology stack, [Utopia](../tools/utopia.md), [Open Ontologies](../tools/open-ontologies.md) (change control for the ontology itself) |
 
 The data-workspace row is a variant of the semantic layer: both give agents one governed view of an organization's data to answer from, but the workspace copies the records and matches them across sources instead of only defining metrics over a warehouse that stays in place. The rows are not rivals. A company brain typically contains a knowledge layer and agent memory; a semantic layer or an ontology can sit under any of them as the governed definitions or rules the others read from.
@@ -51,6 +51,7 @@ The table that maps every term seen in sources (second brain, LLM wiki, context 
 
 ## Recent changes
 
+- [2026-12-27] Widened the data-workspace row: Helix Foundry now has hosted and enterprise multi-user tiers and ingests documents.
 - [2026-11-25] Added Obsidian vaults to the Knowledge layer row.
 - [2026-11-24] Beacon added as the Agent memory row's first tool page (cross-harness, human-approved memory from coding-agent traces).
 - [2026-11-23] Split the term map out to [Knowledge term map](knowledge-term-map.md); this page keeps the three axes, the canonical-pages matrix, and a pointer. Recent-changes entries about term-map rows moved with it.
@@ -60,7 +61,6 @@ The table that maps every term seen in sources (second brain, LLM wiki, context 
 - [2026-10-28] Open Ontologies added as an ontology-row example (change control for the ontology itself).
 - [2026-10-25] Added Amp's shared threads to the Company brain row's examples; the "company memory" mapping is on the [term map](knowledge-term-map.md).
 - [2026-10-19] Added a local data-workspace variant row under the semantic layer (one person, copied and matched organization records, SQL answers) with Helix Foundry as its example.
-- [2026-10-06] Added Cognition's Agent Memory Repo to the Agent memory row's examples.
 
 ## Sources
 
@@ -82,3 +82,4 @@ The table that maps every term seen in sources (second brain, LLM wiki, context 
 - [NVIDIA/auto-ontology (GitHub)](../sources/repos/2026-11-03-nvidia-auto-ontology.md)
 - [What's new in OKF v0.3](../sources/articles/2026-11-18-okf-v0-3.md)
 - [Obsidian Help: Connectors](../sources/articles/2026-11-25-obsidian-connectors-help.md)
+- [HelixDB/helix-foundry README (hosted edition)](../sources/repos/2026-12-27-helix-foundry-readme.md)

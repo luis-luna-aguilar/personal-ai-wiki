@@ -4,7 +4,7 @@ type: trend
 domains: [science]
 tags: []
 as_of: 2026-12-18
-sources: [noetik-cancer-trials, gpt-rosalind-launch, chai-discovery-bioai-phase-shift-2026-08-11, anthropic-claude-art-enzyme-system-2026-09, ainews-claude-art-amodei-2026-09-24, ainews-art-critique-2026-09-25, anthropic-early-progress-drug-development-2026-10-27, anthropic-claude-conjectures-2026-12-17, ainews-koa-mistral-5-2026-12-18, 2026-11-11-latent-p-ainews-mercor-750m-series-d-at-20b-valuation-3b-run-rate, ainews-muse-ember-1-1-2026-12-12, 2026-12-16-diagenstech-2133231639040004557, 2026-11-04-investigating-vault-particles-with-claude, 2026-12-04-mit-tech-review-pfizer-ai]
+sources: [noetik-cancer-trials, gpt-rosalind-launch, chai-discovery-bioai-phase-shift-2026-08-11, anthropic-claude-art-enzyme-system-2026-09, ainews-claude-art-amodei-2026-09-24, ainews-art-critique-2026-09-25, anthropic-early-progress-drug-development-2026-10-27, anthropic-claude-conjectures-2026-12-17, ainews-koa-mistral-5-2026-12-18, 2026-11-11-latent-p-ainews-mercor-750m-series-d-at-20b-valuation-3b-run-rate, ainews-muse-ember-1-1-2026-12-12, 2026-12-16-diagenstech-2133231639040004557, 2026-11-04-investigating-vault-particles-with-claude, 2026-12-04-mit-tech-review-pfizer-ai, 2026-12-09-orbital_ind-post-2130745924330938801, 2026-12-09-orbmol-v4-from-atoms-to-experiment]
 ---
 
 # AI in Biology
@@ -57,6 +57,7 @@ Anthropic's agents narrowed 2.3 million research leads to 270 curated conjecture
 - **NovaAtom-Lite** reports 79.07% on antibody-antigen structure prediction against 47.90% for AlphaFold 3 (developer's figures, second-hand).
 - **Vault particles:** Anthropic's biology team used Claude to map the first 3D structure of a vault particle from bacteria.
 - **DIAGENS** announced iMed-6 Horus, marketed as a "world model of the human body"; no results or numbers were given.
+- **Folding from atomic forces (OrbMol-v4, Orbital Industries, 2026-12-09).** Trained on energies and forces of small structures, not on folding. A student model distilled from it folded the 10-residue mini-protein chignolin to within about 0.5 Å of the crystal structure, but only 1 of 16 runs started unfolded folded and stayed folded; the company calls it an early demonstration. It also reports liquid densities within 2.2% of experiment over 44 liquids, after scaling a dispersion term down 20%. Access is by CurieOS waitlist.
 
 ## Related pages
 
@@ -66,6 +67,7 @@ Protein world models, genomic language models, virtual cells and cell-response p
 
 - [2026-12-17] Added Claude Conjectures; genomics, protein and cell models split out to a new page
 - [2026-12-16] Added AlphaFold Kinome, NovaAtom-Lite, the bacterial vault structure and DIAGENS' marketed body model.
+- [2026-12-09] Added OrbMol-v4 folding chignolin from atomic forces.
 - [2026-12-04] Added Pfizer's account of AI across its drug development.
 - [2026-10-27] Added Claude across the drug pipeline: Anthropic acquired one-person Mithril Medicine (Claude coordinated 11 outside labs; mouse results in under 18 months) and reported preclinical results with Generate, Divergence, BigHat, Enveda, The Column Group and BMS.
 - [2026-10-21] Page split out from [AI in Science](ai-in-science.md): protein world models, virtual cells, AI-native drug design, ART, and genomic language models moved here.
@@ -88,3 +90,5 @@ Protein world models, genomic language models, virtual cells and cell-response p
 - [DIAGENS (@DiagensTech) on X](../sources/tweets/2026-12-16-diagenstech-2133231639040004557.md)
 - [Investigating vault particles with Claude](../sources/articles/2026-11-04-investigating-vault-particles-with-claude.md)
 - [MIT Technology Review — Pfizer on AI in drug development](../sources/articles/2026-12-04-mit-tech-review-pfizer-ai.md)
+- [Orbital Industries on OrbMol-v4 (@Orbital_Ind)](../sources/tweets/2026-12-09-orbital_ind-post-2130745924330938801.md)
+- [OrbMol-v4: a wet lab on a single GPU](../sources/articles/2026-12-09-orbmol-v4-from-atoms-to-experiment.md)

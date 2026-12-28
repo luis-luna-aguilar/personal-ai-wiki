@@ -115,3 +115,7 @@
 ## Archived from current page on 2026-12-27
 
 - [2026-10-01] Added [Hyperknow](../../tools/hyperknow.md).
+
+## Archived from current page on 2026-12-27
+
+- [2026-11-18] Added [Vercel Board](../../tools/vercel-board.md) to Agent orchestration: Vercel's experimental headless coordination layer where agents from different harnesses claim leased tasks, wait on dependencies and sync with Slack and GitHub.

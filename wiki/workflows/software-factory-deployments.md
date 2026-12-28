@@ -5,7 +5,7 @@ domains: [agents, coding]
 subcategory: agentic-orchestration-patterns
 tags: [agentic]
 as_of: 2026-12-21
-sources: [software-factories-fde-2026-07, aiewf-2026-five-trends-latentspace, ubereng-software-factory-2026-08-28, port-shopify-software-factory-2026-12-16, uber-portcon-factory-deck-2026-12-27, vishalsingh2972-2125208627460141093-2026-11-24, gumloop-software-factory-2026-12-27, snyk-software-factory-2026-12-16, 2026-11-01-davidfowl-2117020540628340983, 2026-11-11-theturingpost-2120607968408531110, thecode-qwen4-max-2026-11-16, 2026-12-08-thecode-s-new-model-comes-with-real-time-vision-and-unlimited-memory, 2026-07-09-monaco-agent-developer-workspaces, latent-p-cs146s-2026-11-08, 2026-10-31-iwashi86-2116679237956780372]
+sources: [software-factories-fde-2026-07, aiewf-2026-five-trends-latentspace, ubereng-software-factory-2026-08-28, port-shopify-software-factory-2026-12-16, uber-portcon-factory-deck-2026-12-27, vishalsingh2972-2125208627460141093-2026-11-24, gumloop-software-factory-2026-12-27, snyk-software-factory-2026-12-16, 2026-11-01-davidfowl-2117020540628340983, 2026-11-11-theturingpost-2120607968408531110, thecode-qwen4-max-2026-11-16, 2026-12-08-thecode-s-new-model-comes-with-real-time-vision-and-unlimited-memory, 2026-07-09-monaco-agent-developer-workspaces, latent-p-cs146s-2026-11-08, 2026-10-31-iwashi86-2116679237956780372, 2026-12-02-steve_yegge-2127977854944288923]
 ---
 
 # Software factory deployments
@@ -21,6 +21,7 @@ What named companies report from running agent pipelines across the software lif
 - **ASP.NET Core (2026-11-01).** A one-day experiment with GitHub cloud agents and Opus 5.5 produced about 90 performance PRs for about $230 in tokens.
 - **Grok Bot team.** Engineer Lauren Tan reports her team shipped 11,000 pull requests to production in a month (she sent 3,000 herself) at a revert rate of about 0.5% (self-reported). Its practices: clean up the code agents copy, turn corrections into checks, give agents a way to run the product, and review evidence of behaviour.
 - **FurtherAI (2026-10-31).** Code changes merged per engineer per day are up about 5x since January with a revert rate under 0.5%. Agents write nearly all code and the tests (91% of changes include tests, from 15%), AI reviews 99% of changes before a person, and up to a third of low-risk changes merge with no person. When a bug or review comment exposed an unwritten rule, it became a small Python check on every commit (21 rules). Claude Tag files 60% of bug tickets. Each faster step piled work onto the next: customer-facing changes per engineer stayed at 17-30 a month until 45 in September.
+- **Steve Yegge (2026-12-02, one developer on a long-running video game).** Cut from 22 Claude Ultra subscriptions to 11 and reports more output, after over half a trillion tokens. Several hundred tasks are blocked on a person, and he closes about 20 a day.
 - **Spawn.** A 10-person team reports shipping 70,000 PRs a month, with agents shipping to production without human approval (self-reported).
 - **Monaco (2026-07-09).** Built its own cloud agent workspaces on the open-source Coder while buying review tools (Devin, Hex). Its AI lead's rule of thumb: you buy to learn, and you build to keep.
 
@@ -38,6 +39,7 @@ What named companies report from running agent pipelines across the software lif
 
 - [2026-12-21] Page created, split out of [Software factory](software-factory.md)’s forward-deployed section, with Shopify, Uber, Gumloop and Snyk deployments.
 - [2026-12-08] Added the ASP.NET Core run, Grok Bot and Spawn PR volumes and Monaco's workspaces.
+- [2026-12-02] Added Steve Yegge's first-hand factory figures.
 - [2026-10-31] Added FurtherAI.
 
 ## Sources
@@ -56,3 +58,4 @@ What named companies report from running agent pipelines across the software lif
 - [Build or Buy? Agent-Developer Workspaces | Monaco](../sources/articles/2026-07-09-monaco-agent-developer-workspaces.md)
 - [How Stanford teaches AI-native engineering (Latent Space)](../sources/newsletters/latent-p-cs146s-2026-11-08.md)
 - [Building an AI-native engineering org (FurtherAI, shared by @iwashi86)](../sources/tweets/2026-10-31-iwashi86-2116679237956780372.md)
+- [Steve Yegge on his sixth software factory](../sources/tweets/2026-12-02-steve_yegge-2127977854944288923.md)

@@ -4,7 +4,7 @@ type: concept
 domains: [agents]
 tags: [agentic]
 as_of: 2026-12-22
-sources: [2026-10-22-artificialanlys-2113124084410425362, 2026-10-23-latent-p-ainews-black-october, 2026-11-13-deepseek_ai-2121247896918253875, 2026-11-27-sid-models, 2026-11-18-thecode-p-sid-ai-s-new-models-swap-your-rag-pipeline-for-ai-agents, 2026-11-25-cloudflare-search-for-agents, 2026-11-27-github-cloudflare-kitesurf, ainews-claude-opus-sonnet-5-6-2026-12-22, 2026-12-01-parallel-parallel-for-model-labs, 2026-11-25-perplexity-freeze-the-web-with-perplexity-time-machine, 2026-09-17-exa-exa-snapshot, 2026-11-24-epochal-introducing-epochal, 2026-11-24-epochal-home, 2026-12-08-latent-p-time-travel, 2026-11-27-github-superdesigndev-treg, 2026-11-27-superhuman-p-nvidia-hits-pause-on-shipments-to-southeast-asia]
+sources: [2026-10-22-artificialanlys-2113124084410425362, 2026-10-23-latent-p-ainews-black-october, 2026-11-13-deepseek_ai-2121247896918253875, 2026-11-27-sid-models, 2026-11-18-thecode-p-sid-ai-s-new-models-swap-your-rag-pipeline-for-ai-agents, 2026-11-25-cloudflare-search-for-agents, 2026-11-27-github-cloudflare-kitesurf, ainews-claude-opus-sonnet-5-6-2026-12-22, 2026-12-01-parallel-parallel-for-model-labs, 2026-11-25-perplexity-freeze-the-web-with-perplexity-time-machine, 2026-09-17-exa-exa-snapshot, 2026-11-24-epochal-introducing-epochal, 2026-11-24-epochal-home, 2026-12-08-latent-p-time-travel, 2026-11-27-github-superdesigndev-treg, 2026-11-27-superhuman-p-nvidia-hits-pause-on-shipments-to-southeast-asia, 2026-12-09-treg_ai-post-2130618868079133161, 2026-12-27-treg-reviews-api]
 ---
 
 # Web search for agents
@@ -35,6 +35,10 @@ Sizes are vendor figures and are not comparable.
 
 treg's People API looks people up for agents from $0.07 a search (2026-11). Critics say such a tool could make tracking anyone easy without guardrails; treat lookups of private people as a privacy decision, not a feature.
 
+## Reviews lookup
+
+treg's Reviews API (2026-12-09) pulls public reviews for agents from 16 platforms, strips names, removes duplicates and sorts each one with [Jev](../models/jev.md). The "2.5B+" figure adds up totals the platforms publish themselves. The seller says 5,133 reviews cost $0.136 and that the [code](https://github.com/superdesigndev/treg) is open with no markup.
+
 ## Related
 
 - [Agent-readable web](agent-readable-web.md) — how sites present themselves to agents
@@ -62,3 +66,5 @@ treg's People API looks people up for agents from $0.07 a search (2026-11). Crit
 - [How Web Time Travel Helps Post-Train Models in Forecasting](../sources/newsletters/2026-12-08-latent-p-time-travel.md)
 - [superdesigndev/treg repository](../sources/articles/2026-11-27-github-superdesigndev-treg.md)
 - [Superhuman: people-lookup API sparks backlash](../sources/newsletters/2026-11-27-superhuman-p-nvidia-hits-pause-on-shipments-to-southeast-asia.md)
+- [treg introduces a Reviews API (@treg_ai)](../sources/tweets/2026-12-09-treg_ai-post-2130618868079133161.md)
+- [treg Reviews API page](../sources/articles/2026-12-27-treg-reviews-api.md)

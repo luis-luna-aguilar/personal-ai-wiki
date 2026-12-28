@@ -4,7 +4,7 @@ type: concept
 domains: [agents]
 tags: [knowledge-cluster]
 as_of: 2026-12-03
-sources: [lovable-future-of-saas-2026-08-26, cloudflare-os-launch-2026-09-07, femke-plantinga-company-brains-2026-08-27, cerebras-knowledge-base, dhravyashah-supermemory-company-brain-2026-07-28, latent-space-airbnb-inside-out-ai-2026-10-02, thorstenball-how-i-work-with-agents-2026-10-25, hwchase17-knowledge-factory-2026-11-21, 2026-12-03-notion-a-new-shape-for-work, 2026-10-26-balter-documentation-quality-is-ai-quality, 2026-12-03-github-benbalter-word-to-markdown-js]
+sources: [lovable-future-of-saas-2026-08-26, cloudflare-os-launch-2026-09-07, femke-plantinga-company-brains-2026-08-27, cerebras-knowledge-base, dhravyashah-supermemory-company-brain-2026-07-28, latent-space-airbnb-inside-out-ai-2026-10-02, thorstenball-how-i-work-with-agents-2026-10-25, hwchase17-knowledge-factory-2026-11-21, 2026-12-03-notion-a-new-shape-for-work, 2026-10-26-balter-documentation-quality-is-ai-quality, 2026-12-03-github-benbalter-word-to-markdown-js, 2026-09-16-dankrieg-post-2100260309336535218]
 ---
 
 # Company brain
@@ -23,7 +23,7 @@ A widely-shared survey of 9 real implementations (Slite's Femke Plantinga, Augus
 
 ### Production examples
 
-Supermemory, Lovable, Cloudflare OS, Cerebras, Airbnb's Everest and Amp's commit-linked threads are compared on [Company brain implementations](company-brain-implementations.md).
+Supermemory, Lovable, Cloudflare OS, Cerebras, Airbnb's Everest and Amp's commit-linked threads are compared on [Company brain implementations](company-brain-implementations.md). GBrain also serves as the memory of a personal assistant, [iHermes](../tools/ihermes.md) (2026-09-16).
 
 ### Maintaining it: agent flags and a curator agent
 
@@ -63,3 +63,4 @@ The four-function convergence (signals, memory, pruning, retrieval) suggests "co
 - [A new shape for work (Notion field guide)](../sources/articles/2026-12-03-notion-a-new-shape-for-work.md)
 - [Your docs quality is your AI quality now (Ben Balter)](../sources/articles/2026-10-26-balter-documentation-quality-is-ai-quality.md)
 - [word-to-markdown-js](../sources/articles/2026-12-03-github-benbalter-word-to-markdown-js.md)
+- [Dan Krieger introduces iHermes](../sources/tweets/2026-09-16-dankrieg-post-2100260309336535218.md)

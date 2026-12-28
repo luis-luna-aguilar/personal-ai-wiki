@@ -4,7 +4,7 @@ type: concept
 domains: [agents]
 tags: [agentic, knowledge-cluster]
 as_of: 2026-12-16
-sources: [posthog-semantic-layer-2026-08-21, helixdb-helix-foundry-2026-10-19, openai-chatgpt-data-agent-2026-09-10, databricks-introducing-unity-ontology-2026-12-16]
+sources: [posthog-semantic-layer-2026-08-21, helixdb-helix-foundry-2026-10-19, openai-chatgpt-data-agent-2026-09-10, databricks-introducing-unity-ontology-2026-12-16, 2026-12-11-mardehaym-post-2131302467367535098]
 ---
 
 # Semantic layer
@@ -28,6 +28,16 @@ Metrics layer, governed metric catalog. "Context warehouse" is PostHog's product
 
 Agent hallucination on business metrics is a governance problem, not a model-capability problem — a smarter model still has to invent an answer if the definition genuinely doesn't exist anywhere machine-readable. A semantic layer is the concrete fix: give every agent (and human) exactly one place to check whether a governed answer already exists before it derives its own.
 
+## Letting agents query the warehouse (as of 2026-12-11)
+
+A consultancy's checklist (it sells this work and reports no results):
+
+- Expose a certified, versioned semantic layer and narrow curated marts with explicit join paths and freshness tags, not raw tables.
+- Enforce row and column security in the engine, never in a system prompt.
+- Dry-run and cost-check SQL; block full scans and accidental cross joins; run agents on separate read-only, credit-capped compute.
+- Keep about 100 verified executive questions as tests in CI.
+- Attach the query, tables and filters to every number.
+
 ## Unity Ontology (as of 2026-12-16)
 
 Databricks renamed Genie Ontology to Unity Ontology, moved it into Unity Catalog and open sourced it in Unity Catalog OSS. See [Databricks](../tools/databricks.md).
@@ -38,12 +48,13 @@ Databricks renamed Genie Ontology to Unity Ontology, moved it into Unity Catalog
 - [Knowledge layer](knowledge-layer.md) — compiles raw documents into LLM-maintained pages for reading; a semantic layer governs metric and data-source *definitions* over an existing warehouse and copies no data
 - [Ontologies as agent guardrails](ontology-agent-guardrails.md) — another governed-ground-truth mechanism, formalized as classes and axioms rather than a metrics catalog
 - [Company brain](company-brain.md) — the organization-scope system a semantic layer can sit under as the definitions its agents read from
-- [Helix Foundry](../tools/helix-foundry.md) — the hub's local data-workspace variant: one person's workspace that copies the organization's records into snapshots and matches them across sources, rather than defining metrics over a warehouse in place
+- [Helix Foundry](../tools/helix-foundry.md) — the hub's data-workspace variant: a hosted or local workspace that copies the organization's records and documents and matches them across sources, rather than defining metrics over a warehouse in place
 - [Codex](../tools/codex.md) — ChatGPT Work's Data agent is the first mainstream consumer of semantic layers recorded here
 
 ## Recent changes
 
 - [2026-12-16] Databricks open sources Unity Ontology.
+- [2026-12-11] Added a guardrail and test checklist for agents querying a warehouse.
 - [2026-10-19] Linked the local data-workspace variant (Helix Foundry) now recorded under this row on the Knowledge architectures hub.
 - [2026-09-10] OpenAI's Data agent in ChatGPT Work grounds warehouse analysis in semantic layers (dbt, Snowflake Horizon, Databricks Genie Ontology, BI dashboards) and enforces per-user table, row and column permissions.
 - [2026-08-21] Page created from PostHog's account of building a semantic layer into its context warehouse.
@@ -54,3 +65,4 @@ Databricks renamed Genie Ontology to Unity Ontology, moved it into Unity Catalog
 - [HelixDB/helix-foundry (GitHub)](../sources/repos/helixdb-helix-foundry-2026-10-19.md)
 - [OpenAI — Now everyone can put data to work (Data agent in ChatGPT Work)](../sources/articles/openai-chatgpt-data-agent-2026-09-10.md)
 - [Databricks: Introducing Unity Ontology](../sources/articles/databricks-introducing-unity-ontology-2026-12-16.md)
+- [Mark Ajzenstadt: making enterprise data safe for agents](../sources/tweets/2026-12-11-mardehaym-post-2131302467367535098.md)

@@ -34,7 +34,7 @@ Practical guidance for teaching teams and businesses to use AI well.
 
 ### Everyday chat users and writers
 
-- [training/ai-style-guides](../training/ai-style-guides.md) — how to externalize editorial taste and anti-patterns so AI writing stops drifting generic, keep guides short so checkable rules don't crowd out judgment, and optimize a writing skill against your own work with a blind pairwise judge *(as_of: 2026-12-06)*
+- [training/ai-style-guides](../training/ai-style-guides.md) — how to externalize editorial taste and anti-patterns so AI writing stops drifting generic, keep guides short so checkable rules don't crowd out judgment, and optimize a writing skill against your own work with a blind pairwise judge *(as_of: 2026-12-09)*
 - [training/chat-context-management](../training/chat-context-management.md) — for everyday chat users: seven ways context goes wrong (distraction to underspecification), signs to watch for, and when to start a fresh thread *(as_of: 2026-10-16)*
 
 ### Delegation and managing agents

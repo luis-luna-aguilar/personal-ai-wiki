@@ -4,8 +4,8 @@ type: tool
 domains: [coding, agents]
 subcategory: terminal-coding-agent
 tags: [cognition, agentic, closed-source]
-as_of: 2026-12-09
-sources: [cognition-devin-outposts-2026-07-21, cognition-aws-sca-2026-09-15, cognition-code-scans-2026-09-16, devin-cloud-in-your-terminal-2026-09-21, 2026-12-05-devin-cloud-setup-docs, 2026-12-05-devindevelopers-2129055548788117924, 2026-12-09-devindevelopers-2130804315791261710]
+as_of: 2026-12-14
+sources: [cognition-devin-outposts-2026-07-21, cognition-aws-sca-2026-09-15, cognition-code-scans-2026-09-16, devin-cloud-in-your-terminal-2026-09-21, 2026-12-05-devin-cloud-setup-docs, 2026-12-05-devindevelopers-2129055548788117924, 2026-12-09-devindevelopers-2130804315791261710, 2026-12-14-dabit3-post-2132523250173509641]
 ---
 
 # Devin Cloud
@@ -28,9 +28,11 @@ Where [Devin](devin.md), Cognition's coding agent, runs: cloud VMs, customer-con
 
 - **`/cloud-setup` (2026-12-05):** from Devin Desktop, sends the local skills, rules, subagents, MCPs, plugins, secrets, memory and a draft environment blueprint to Devin Cloud. It reads setups from Claude Code, Codex, Copilot, Gemini CLI, Antigravity and Grok Build; you choose what is sent.
 - **GPU sessions (2026-12-09):** sessions with a dedicated NVIDIA T4 GPU.
+- **Many VMs at once (2026-12-14):** a product demo shows Devin creating and steering 100+ virtual machines in parallel from natural-language requests, with configurable size, memory and disk; no limits or prices are given.
 
 ## Recent changes
 
+- [2026-12-14] Demo of 100+ parallel VMs with configurable size, memory and disk.
 - [2026-12-09] GPU sessions.
 - [2026-12-05] Added `/cloud-setup`.
 - [2026-09-21] Devin Cloud in the terminal; page split from [Devin](devin.md) on 2026-12-27.
@@ -44,3 +46,4 @@ Where [Devin](devin.md), Cognition's coding agent, runs: cloud VMs, customer-con
 - [Devin Cloud Setup from Local Agents](../sources/articles/2026-12-05-devin-cloud-setup-docs.md)
 - [Devin Developers on X — introducing /cloud-setup](../sources/tweets/2026-12-05-devindevelopers-2129055548788117924.md)
 - [Devin Developers on X — What's new in Devin (December 2026)](../sources/tweets/2026-12-09-devindevelopers-2130804315791261710.md)
+- [Nader Dabit on controlling 100+ Devin VMs](../sources/tweets/2026-12-14-dabit3-post-2132523250173509641.md)
