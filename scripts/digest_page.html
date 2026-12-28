@@ -76,7 +76,7 @@ const SPEEDS=[1,1.15,1.3,1.5],savedSpeed=()=>{const s=Number(keep('speed'))||1;r
 const setSpeed=s=>{audio.playbackRate=audio.defaultPlaybackRate=s;keep('speed',String(s));for(const b of $('speeds').children)b.setAttribute('aria-pressed',b.dataset.s===String(s))};
 for(const s of SPEEDS){const b=document.createElement('button');b.textContent=s+'×';b.dataset.s=s;b.onclick=()=>setSpeed(s);$('speeds').append(b)}
 // Daily episodes are named by their date, so an unanswered day stays apart from today's.
-const tab=e=>{const m=/^daily-(\d{4}-\d\d-\d\d)$/.exec(e.id||'');return m?'News '+new Date(m[1]+'T12:00').toLocaleDateString('en-US',{month:'short',day:'numeric'}):e.kind||e.title};
+const tab=e=>{const m=/^daily-(\d{4}-\d\d-\d\d)$/.exec(e.id||'');return m?'News '+new Date((e.covers||m[1])+'T12:00').toLocaleDateString('en-US',{month:'short',day:'numeric'}):e.kind||e.title};
 const chapters=()=>ep&&ep.chapters||null, cur=()=>chapters()?chapters()[ch]:ep;
 // A chapter keeps its own number after others have been added to the wiki and removed.
 const num=(c,i)=>c.n||i+1;
