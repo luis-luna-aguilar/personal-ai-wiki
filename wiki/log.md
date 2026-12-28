@@ -1015,3 +1015,13 @@ grep "^- \[" wiki/log.md | tail -20
 - [2026-12-27] **ingest** | Claude saved logins, widgets, holiday terms, Duet and Projects | 3 pages updated, 0 created
 - [2026-12-27] **ingest** | Claude 5.6 cryptography, pretraining and biology safeguards | 4 pages updated, 0 created
 - [2026-12-27] **lint** | refactor tools/claude-app | industry bundles moved to tools/claude-industry-bundles
+- [2026-12-27] **ingest** | GPT-Ada, Voyager and the GPT-Ada system card | 11 pages updated, 2 created
+- [2026-12-27] **ingest** | physics preprints and GPT-Ada game demos | 4 pages updated, 0 created
+- [2026-12-27] **ingest** | Nemotron-Labs Cascade 3 | 3 pages updated, 1 created
+- [2026-12-27] **ingest** | OpenAI prebuilt agents | 3 pages updated, 1 created
+- [2026-12-27] **ingest** | Anthropic alignment overview | 1 pages updated, 0 created
+- [2026-12-27] **ingest** | Y Combinator as an AI-native company | 6 pages updated, 1 created
+- [2026-12-27] **ingest** | Devin on iPhone | 2 pages updated, 0 created
+- [2026-12-27] **ingest** | ChatGPT and Codex sound generation | 2 pages updated, 0 created
+- [2026-12-27] **ingest** | Pymander and Openpipe Health | 1 pages updated, 0 created
+- [2026-12-27] **lint** | refactor trends/agents-reshape-organizations | Y Combinator bullet moved to trends/y-combinator-ai-native

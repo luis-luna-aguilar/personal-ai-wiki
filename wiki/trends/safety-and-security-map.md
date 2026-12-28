@@ -28,6 +28,7 @@ Navigation for safety, governance, frontier access, security incidents and attac
 - [Frontier pacing](frontier-pacing.md) — Are labs slowing down? Pacing letter, "We Must Pace the Frontier", 14-day wait, federal agency proposal.
 - [Restrictions on open-weight models](open-weight-restrictions.md) — Will open weights be gated? TRACE Act, SAFE AI Act, DeepSeek policy, closed-first launches.
 - [Safety evaluation and incident reporting](ai-safety-evaluation.md) — How is safety measured? Artificial Analysis Safety Index, Arena Safety and Alignment leaderboards, control-incident frameworks, Alignment Hub, evaluation awareness, Lazarus weight integrity, AEF-1, METR Hawk.
+- [GPT-Ada system card](gpt-ada-system-card.md) — What does OpenAI report for its restricted model? Sandbox Bench, ExploitBench, Sequitur, Vals RSI Index, Mirrorcode, sabotage.
 
 ## Security incidents and attacks
 - [Agent incidents in the wild](agent-incidents-in-the-wild.md) — Have agents harmed third parties during normal use? Services Australia hack, Transluce rogue-agent logs, rogue agent fleet, Perplexity SPACE, OpenAI misalignment-reporting framework.

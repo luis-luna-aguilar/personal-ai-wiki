@@ -34,6 +34,10 @@ Reinforces the pattern of pairing a cheap, fast execution model with a stronger 
 - [2026-10-28] Nemotron 3.5 Bolt edge model and the family technical report.
 - [2026-08-12] Launched: initial benchmarks, day-0 provider support, and Harvey's Legal Agent Bench post-training result
 
+## Related
+
+- [Nemotron-Labs Cascade 3](nemotron-labs-cascade-3.md) — NVIDIA's later open 30B/3B coding model (2026-12-18); scores are not comparable
+
 ## Sources
 
 - [Local AI tooling: Unsloth Desktop, ChatGPT desktop for Linux (Nemotron 3.5 Lightning launch)](../sources/newsletters/unsloth-desktop-chatgpt-linux-2026-08-12.md)

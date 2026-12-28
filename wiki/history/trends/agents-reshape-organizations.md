@@ -17,3 +17,7 @@ Organizational-design signal bullets from the March 2026 OpenClaw reporting, rem
 - [2026-04-10] Added weak supporting signal from Postman founder's AI-era org-chart thesis (wider spans, fewer layers)
 - [2026-04-10] Ramp adds a concrete company-reported example of org-wide AI building and non-engineer PR creation
 - [2026-04-02] Trend opened from Harvey's "Legal is Next" post
+
+## Archived from current page on 2026-12-27
+
+- [2026-05-05] Workflow-container switching costs emerging: Every argues that left-sidebar desktop apps with agentic terminals (Codex, Claude, Cursor) are converging on a common interface shape; sticky workflow state across sessions creates platform-lock dynamics as organizations commit to one knowledge-work container

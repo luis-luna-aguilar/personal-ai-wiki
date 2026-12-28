@@ -4,7 +4,7 @@ type: state-of
 domains: [science]
 tags: []
 as_of: 2026-12-23
-sources: [curiosity-driven-imagination, noetik-cancer-trials, gpt-rosalind-launch, futurehouse-homepage, legacy-ai-tools-roadmap-xlsx, openai-gpt-5-5-launch, ai-co-mathematician-2026-05-13, genesis-ai-gene-26-5-2026-05-09, self-driving-lab-radical-ai, axiom-math-june-2026, claude-science-beta-2026-07-06, every-tale-of-two-models-2026-07-05, claude-science-workbench-2026-07, esmfold2-protein-world-model-2026-05, openai-erdos-unit-distance-2026-05, anthropic-claude-art-enzyme-system-2026-09, john-platt-google-era-2026-09-22, openai-sharing-ai-progress-in-mathematics-2026-10-06, ainews-openai-722-math-manuscripts-2026-10-07, ainews-openai-math-release-pushback-2026-10-08, anthropic-early-progress-drug-development-2026-10-27, periodic-labs-neon-xrd-2026-09-15, anthropic-claude-conjectures-2026-12-17, openai-science-at-the-frontier-2026-11-16, deepmind-alphagenome-2-2026-11-11, google-cellgemma-2026-12-01, 2026-11-23-finding-faster-quantum-algorithms-with-agents-and-formal-ver, 2026-11-23-pushmeet-2124914424326525182, 2026-12-23-advancing-chip-design-with-openai-models]
+sources: [curiosity-driven-imagination, noetik-cancer-trials, gpt-rosalind-launch, futurehouse-homepage, legacy-ai-tools-roadmap-xlsx, openai-gpt-5-5-launch, ai-co-mathematician-2026-05-13, genesis-ai-gene-26-5-2026-05-09, self-driving-lab-radical-ai, axiom-math-june-2026, claude-science-beta-2026-07-06, every-tale-of-two-models-2026-07-05, claude-science-workbench-2026-07, esmfold2-protein-world-model-2026-05, openai-erdos-unit-distance-2026-05, anthropic-claude-art-enzyme-system-2026-09, john-platt-google-era-2026-09-22, openai-sharing-ai-progress-in-mathematics-2026-10-06, ainews-openai-722-math-manuscripts-2026-10-07, ainews-openai-math-release-pushback-2026-10-08, anthropic-early-progress-drug-development-2026-10-27, periodic-labs-neon-xrd-2026-09-15, anthropic-claude-conjectures-2026-12-17, openai-science-at-the-frontier-2026-11-16, deepmind-alphagenome-2-2026-11-11, google-cellgemma-2026-12-01, 2026-11-23-finding-faster-quantum-algorithms-with-agents-and-formal-ver, 2026-11-23-pushmeet-2124914424326525182, 2026-12-23-advancing-chip-design-with-openai-models, 2026-12-21-openai-gpt-ada-physics]
 ---
 
 # State of Science
@@ -52,6 +52,7 @@ General-purpose frontier models whose published evaluation or reported use now m
 - **AI Co-Mathematician** — Google DeepMind; asynchronous, stateful research workbench for mathematicians; supports ideation, literature discovery, computational analysis, theorem verification, and formal proof outputs; 48% on FrontierMath Tier 4 (research-level math above olympiad-style, authored by 64 mathematicians); paper: arxiv.org/abs/2605.06651 *(as of 2026-05-13)*
 - **OpenAI internal reasoning models** — OpenAI; unreleased general-purpose models behind the Erdős unit-distance disproof (May, externally verified) and a 722-manuscript release of research results (October; 3 withdrawn and 14 revised within two days, contested by the Association for Human Mathematics); see [AI in mathematics](../trends/ai-in-mathematics.md) *(as of 2026-10-15)*
 - **OpenAI models in chip design** — improved circuit designs for AMD hardware by up to 14% against optimized baselines, with some changes in a manufactured design (OpenAI's own report) *(as of 2026-12-23)*
+- [GPT-Ada](../models/gpt-ada.md) — OpenAI, restricted; two physics preprints (M-theory expansion, lattice Standard Model) *(as of 2026-12-21)*
 
 ### Formal verification and theorem proving
 
@@ -86,3 +87,4 @@ AI systems that generate or verify formal mathematical proofs, providing machine
 - [Finding faster quantum algorithms with agents and formal verification](../sources/articles/2026-11-23-finding-faster-quantum-algorithms-with-agents-and-formal-ver.md)
 - [Pushmeet Kohli (@pushmeet) on X](../sources/tweets/2026-11-23-pushmeet-2124914424326525182.md)
 - [Advancing chip design with OpenAI models](../sources/articles/2026-12-23-advancing-chip-design-with-openai-models.md)
+- [OpenAI: GPT-Ada helps physicists with decades-old problems](../sources/articles/2026-12-21-openai-gpt-ada-physics.md)

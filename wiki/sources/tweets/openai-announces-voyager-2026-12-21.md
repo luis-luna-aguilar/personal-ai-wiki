@@ -15,6 +15,7 @@ OpenAI announces the Voyager program.
 
 ## Influenced pages
 - [OpenAI frontier-model gating](../../trends/openai-frontier-gating.md)
+- [GPT-Ada](../../models/gpt-ada.md)
 
 ## Key claims extracted
 - OpenAI announces the Voyager program

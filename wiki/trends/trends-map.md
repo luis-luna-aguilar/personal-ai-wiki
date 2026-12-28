@@ -23,6 +23,7 @@ Navigation map for everything the wiki tracks as a moving trend, plus the applie
 - [Employee-built apps](employee-built-apps.md) — Where do apps built by non-engineers run safely? Uber Vibe, Block App Kit, Ramp Glass, Stripe Harbor.
 - [Anthropic's S-1 and IPO](anthropic-ipo.md) — what did Anthropic's filing and listing show? (S-1, ANT, commitments, roadshow)
 - [AI funding, deals and people moves](ai-funding-and-deals.md) — who raised, bought whom or moved? (Sierra, Baseten, Legora, AMD–World Labs, Situational Awareness, Neel Nanda, METR)
+- [Y Combinator as an AI-native company](y-combinator-ai-native.md) — How do YC startups and YC work with agents? $2M ARR in batch, AgentMail, Bookface, QM, gbrain, Conductor, cmux.
 
 ## Safety, security and governance
 - [Safety and security map](safety-and-security-map.md) — alignment, evaluations, governance, frontier access, export controls, security incidents, cyber capabilities and attacks.

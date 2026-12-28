@@ -4,7 +4,7 @@ type: trend
 domains: [science]
 tags: []
 as_of: 2026-12-21
-sources: [self-driving-lab-radical-ai, claude-science-beta-2026-07-06, every-tale-of-two-models-2026-07-05, claude-science-workbench-2026-07, openai-erdos-unit-distance-2026-05, lila-sciences-automated-wet-lab-2026-07-16, anthropic-riemann-hypothesis-2026-08-11, gdm-reshuffle-discovery-loop-2026-08-06, john-platt-google-era-2026-09-22, model-hardware-standard-research-preview-2026-08-27, periodic-labs-neon-xrd-2026-09-15, anthropic-claude-conjectures-2026-12-17, openai-access-for-academic-researchers-2026-11-16, openai-science-at-the-frontier-2026-11-16, openai-2122377585523126615-2026-11-16, openai-2122380010287960095-2026-11-16, discovery-loop-our-seed-round-2026-12-02, 2026-11-24-historygpt-2125213218045858149, 2026-11-24-gpt-6-2-astra-solves-a-historical-mystery, 2026-12-21-searching-for-distant-planets-with-astra, 2026-11-25-an-algebraic-quantization-of-gravity-from-the-null-cone, 2026-12-08-using-claude-to-find-a-new-dwarf-planet-candidate-in-public, 2026-11-28-latent-p-ainews-inside-the-exploding-coding-data-market, 2026-12-21-redflagrsrch-2134879965216751928, latent-l-is-better-and-20-600-cheaper-but-has-mixed-reviews-2026-11-18, 2026-11-26-kimi-for-science-more-scientific-ideas-made-possible, 2026-12-10-shared-representations-discovery-regime, 2026-11-24-openai-2125305606685053416, 2026-12-15-icml-submission-fees]
+sources: [self-driving-lab-radical-ai, claude-science-beta-2026-07-06, every-tale-of-two-models-2026-07-05, claude-science-workbench-2026-07, openai-erdos-unit-distance-2026-05, lila-sciences-automated-wet-lab-2026-07-16, anthropic-riemann-hypothesis-2026-08-11, gdm-reshuffle-discovery-loop-2026-08-06, john-platt-google-era-2026-09-22, model-hardware-standard-research-preview-2026-08-27, periodic-labs-neon-xrd-2026-09-15, anthropic-claude-conjectures-2026-12-17, openai-access-for-academic-researchers-2026-11-16, openai-science-at-the-frontier-2026-11-16, openai-2122377585523126615-2026-11-16, openai-2122380010287960095-2026-11-16, discovery-loop-our-seed-round-2026-12-02, 2026-11-24-historygpt-2125213218045858149, 2026-11-24-gpt-6-2-astra-solves-a-historical-mystery, 2026-12-21-searching-for-distant-planets-with-astra, 2026-11-25-an-algebraic-quantization-of-gravity-from-the-null-cone, 2026-12-08-using-claude-to-find-a-new-dwarf-planet-candidate-in-public, 2026-11-28-latent-p-ainews-inside-the-exploding-coding-data-market, 2026-12-21-redflagrsrch-2134879965216751928, latent-l-is-better-and-20-600-cheaper-but-has-mixed-reviews-2026-11-18, 2026-11-26-kimi-for-science-more-scientific-ideas-made-possible, 2026-12-10-shared-representations-discovery-regime, 2026-11-24-openai-2125305606685053416, 2026-12-15-icml-submission-fees, 2026-12-21-openai-gpt-ada-physics]
 ---
 
 # AI in Science
@@ -43,6 +43,7 @@ All are single reports, mostly unreviewed.
 - Claude helped find a new dwarf planet candidate in public archives.
 - An OpenAI-linked preprint proposes a new quantization of gravity; unreviewed.
 - An MIT paper reports that a swarm of agents rewiring their own weights through physics experiments found human-readable laws with 7x lower error than existing theory (authors' claim).
+- Two preprints written with OpenAI's restricted [GPT-Ada](../models/gpt-ada.md): De Luca, Silverstein and Torroba give the simplest model yet of stable accelerated expansion in M-theory, using the Casimir force; Nathaniel Craig gives a proof of principle for the full Standard Model on a spatial lattice with continuous time, with chiral fermions and no unwanted partners, building on a November post with GPT-6 Astra. Not peer reviewed.
 
 ## Research agents and peer review (as of 2026-12-21)
 
@@ -61,6 +62,7 @@ Discovery Loop, founded in August by Jeff Dean, Sanjay Ghemawat, Oriol Vinyals a
 
 ## Recent changes
 
+- [2026-12-21] Added two GPT-Ada physics preprints.
 - [2026-12-21] Added individual and agent discovery reports, peer-review signals and research access programs; self-driving labs moved to [Self-driving labs](self-driving-labs.md).
 - [2026-12-17] Added OpenAI researcher access and productivity survey, and Claude Conjectures
 - [2026-12-02] Discovery Loop raises a $1.2B seed.
@@ -70,7 +72,6 @@ Discovery Loop, founded in August by Jeff Dean, Sanjay Ghemawat, Oriol Vinyals a
 - [2026-09-07] Pure-mathematics signals (OpenAI's Erdős disproof, Anthropic's Riemann Hypothesis bound) split out into a new dedicated page, [AI in Mathematics](ai-in-mathematics.md), at the user's request.
 - [2026-08-27] Anthropic's [Model Hardware Standard](../concepts/model-hardware-standard.md) research preview (with HHMI Janelia): a common driver so agents can discover, run, and coordinate lab instruments; Tecan, QIAGEN, Danaher, MBF Bioscience, and Automata building support.
 - [2026-08-11] Anthropic reported an unreleased research Claude variant improved a Riemann Hypothesis-related bound (proportion of zeta zeros proven on the critical line: 41.6% → 67.2%), via ~31M output tokens of retries/exploration — a second pure-math signal alongside OpenAI's Erdős disproof; not yet independently verified.
-- [2026-08-06] Jeff Dean, Sanjay Ghemawat, Oriol Vinyals, and Quoc Le left Google DeepMind to found autoresearch startup Discovery Loop; accompanied by a DeepMind leadership reshuffle (Hassabis to Chair of GDM/Chief Scientist of Alphabet, Kavukcuoglu to SVP of DeepMind)
 
 ## Sources
 
@@ -103,3 +104,4 @@ Discovery Loop, founded in August by Jeff Dean, Sanjay Ghemawat, Oriol Vinyals a
 - [By Their Own Making: Shared Representations, Emergent Capabilities, and the Discovery Regime in Science](../sources/articles/2026-12-10-shared-representations-discovery-regime.md)
 - [OpenAI (@OpenAI) on X](../sources/tweets/2026-11-24-openai-2125305606685053416.md)
 - [Introducing ICML submission fees](../sources/articles/2026-12-15-icml-submission-fees.md)
+- [OpenAI: GPT-Ada helps physicists with decades-old problems](../sources/articles/2026-12-21-openai-gpt-ada-physics.md)

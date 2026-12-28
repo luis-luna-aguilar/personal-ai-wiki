@@ -17,6 +17,7 @@ The sound model generates new audio from text and does not support editing exist
 
 - [State of Creative](../../state-of/creative.md)
 - [State of Voice AI](../../state-of/voice.md)
+- [Codex](../../tools/codex.md)
 
 ## Key claims extracted
 

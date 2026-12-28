@@ -16,6 +16,10 @@ Safety documentation for GPT-Ada, the first model offered through Voyager.
 ## Influenced pages
 - [OpenAI frontier-model gating](../../trends/openai-frontier-gating.md)
 - [AI in mathematics](../../trends/ai-in-mathematics.md)
+- [GPT-Ada](../../models/gpt-ada.md)
+- [GPT-Ada system card](../../trends/gpt-ada-system-card.md)
+- [State of Models](../../state-of/models.md)
+- [State of Cybersecurity](../../state-of/cybersecurity.md)
 
 ## Key claims extracted
 - GPT-Ada solved 25 of 68 open Erdős problems (vendor figure)

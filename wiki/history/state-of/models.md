@@ -158,3 +158,7 @@
 ## Archived from current page on 2026-12-27
 
 - [2026-11-23] GPT-6.2 Astra and GPT-6.2 Sol replace GPT-6 Astra and GPT-6.1 Sol in Frontier models. Astra drops to $8/$40 and, by OpenAI's numbers, leads Agents' Last Exam; Sol keeps $2/$10. Both meet OpenAI's Critical cyber threshold.
+
+## Archived from current page on 2026-12-27
+
+- [2026-12-07] Respan Span-03 live-video model added.

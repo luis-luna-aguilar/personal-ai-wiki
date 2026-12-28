@@ -3,8 +3,8 @@ title: 'Compute economics: lab accounts, earnings and GPU markets'
 type: trend
 domains: [models]
 tags: [anthropic, openai]
-as_of: 2026-12-03
-sources: [openai-economics-june-2026, latent-space-sf-compute-order-book-2026-10-20, cnbc-openai-funding-round-led-by-uae-investors-2026-10-22, techcrunch-brockman-on-ipo-readiness-2026-11-05, ainews-argon-removed-agy-2026-12-02, superhuman-december-3-2026-12-03, 2026-10-29-artificialanlys-2115848471244886081, 2026-10-29-new-global-ai-computing-capacity-is-doubling-every-9-months, 2026-11-18-ai-inference-capacity-grew-4-6-in-one-year, 2026-10-30-melvininvests-2116026764631658546, 2026-10-23-apollo-ai-payoff, 2026-11-05-cloudflare-q3-2026, 2026-11-18-nvidia-q3-fy2027, 2026-10-21-meta-nonvoting-share-class, 2026-10-28-alphabet-q3-2026, 2026-10-29-jaminball-2115905121444135188, 2026-10-27-epochairesearch-2115186242459767006, 2026-11-01-semianalysis_-2116950855718998288, 2026-10-23-superhuman-p-black-october-the-internet-is-under-attack, 2026-10-30-superhuman-p-ai-performs-brain-surgery-on-a-mouse-claims-oxford-phd, ainews-phonic-1-2026-10-30, latent-space-ainews-october-31-2026-10-31]
+as_of: 2026-12-21
+sources: [openai-economics-june-2026, latent-space-sf-compute-order-book-2026-10-20, cnbc-openai-funding-round-led-by-uae-investors-2026-10-22, techcrunch-brockman-on-ipo-readiness-2026-11-05, ainews-argon-removed-agy-2026-12-02, superhuman-december-3-2026-12-03, 2026-10-29-artificialanlys-2115848471244886081, 2026-10-29-new-global-ai-computing-capacity-is-doubling-every-9-months, 2026-11-18-ai-inference-capacity-grew-4-6-in-one-year, 2026-10-30-melvininvests-2116026764631658546, 2026-10-23-apollo-ai-payoff, 2026-11-05-cloudflare-q3-2026, 2026-11-18-nvidia-q3-fy2027, 2026-10-21-meta-nonvoting-share-class, 2026-10-28-alphabet-q3-2026, 2026-10-29-jaminball-2115905121444135188, 2026-10-27-epochairesearch-2115186242459767006, 2026-11-01-semianalysis_-2116950855718998288, 2026-10-23-superhuman-p-black-october-the-internet-is-under-attack, 2026-10-30-superhuman-p-ai-performs-brain-surgery-on-a-mouse-claims-oxford-phd, ainews-phonic-1-2026-10-30, latent-space-ainews-october-31-2026-10-31, latent-space-how-y-combinator-reinvented-itself-for-ai-2026-12-21, 2026-12-21-email-how-y-combinator-reinvented-itself-for-ai-jared-friedma, openai-voyager-program-2026-12-21]
 ---
 
 # Compute economics: lab accounts, earnings and GPU markets
@@ -33,6 +33,12 @@ GPU time is starting to trade like a commodity, and the grid-like framing on [Co
 - **Neutrality:** Conrad argues no chip maker, cloud or large inference business can run a trusted exchange, because it could move the forward price; SF Compute owns no hardware for that reason.
 - **Progress and supply** (2026-11): Artificial Analysis's Progress Index has the frontier rising about 65–70 points a year with open weights about 4 months behind. Epoch puts AI chip compute sales growth at about 2.5x a year since 2024, down from about 6x in 2023, while agent-workload inference capacity sold grew 4.6x in the year to Q2 2026 against 2.6x for peak 8-bit compute.
 
+## Inference as cost of goods (as of 2026-12-21)
+
+Jared Friedman (YC partner and investor) contrasts traditional SaaS, where serving costs a few percent of revenue (Dropbox resells storage at over 10x markup), with AI products, where inference is a real cost of goods. In his account B2B AI such as Legora can be profitable per unit early, while consumer agents such as Instinct, and OpenCode, subsidize free users. He names TSMC, ASML, grid power, transformers and political opposition as bottlenecks, and says Boom Supersonic's data-center turbine sales are to fund its plane and that Starcloud has launched test GPUs to orbit to work on radiation and heat. These are his descriptions.
+
+OpenAI also reports that kernels written by its restricted [GPT-Ada](../models/gpt-ada.md) could cut a $100M serving hardware bill to as little as $28M (vendor benchmarks, validated by SemiAnalysis).
+
 ## Earnings, capex and compute share (as of 2026-11-18)
 
 - **Cloud growth (Q3 2026):** Google Cloud grew 103% to $30.7B; an analyst puts run rates at AWS $184B (+39%), Azure about $138B (+48%, estimate) and Google Cloud $123B.
@@ -54,6 +60,7 @@ GPU time is starting to trade like a commodity, and the grid-like framing on [Co
 ## Recent changes
 
 - [2026-12-27] Split: Anthropic's S-1 and IPO moved to [Anthropic's S-1 and IPO](anthropic-ipo.md).
+- [2026-12-21] Added inference as cost of goods, from a YC partner's account.
 - [2026-12-03] OpenAI funding round, burn and operating-loss reports.
 - [2026-11-29] Page created, split out of [Compute infrastructure](compute-infrastructure.md)'s "Lab and subscription economics" and "Compute markets" sections.
 - [2026-11-23] Lab and subscription economics section (June 2026: OpenAI FY2025 financials, SemiAnalysis subscriber compute costs, Scale "6% Report", Oracle) moved to [Compute infrastructure](compute-infrastructure.md) from [State of Models](../state-of/models.md).
@@ -85,3 +92,6 @@ GPU time is starting to trade like a commodity, and the grid-like framing on [Co
 - [AI performs brain surgery on a mouse, claims Oxford PhD](../sources/newsletters/2026-10-30-superhuman-p-ai-performs-brain-surgery-on-a-mouse-claims-oxford-phd.md)
 - [AINews — Phonic-1 tops speech-to-speech](../sources/newsletters/ainews-phonic-1-2026-10-30.md)
 - [Latent Space: AINews, October 31](../sources/newsletters/latent-space-ainews-october-31-2026-10-31.md)
+- [Latent Space: how Y Combinator reinvented itself for AI](../sources/newsletters/latent-space-how-y-combinator-reinvented-itself-for-ai-2026-12-21.md)
+- [How Y Combinator Reinvented Itself for AI | Jared Friedman, Y Combinator](../sources/newsletters/2026-12-21-email-how-y-combinator-reinvented-itself-for-ai-jared-friedma.md)
+- [OpenAI Voyager program](../sources/articles/openai-voyager-program-2026-12-21.md)

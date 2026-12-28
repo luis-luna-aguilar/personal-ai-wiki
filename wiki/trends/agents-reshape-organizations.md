@@ -61,7 +61,7 @@ Adoption, labor-market, and productivity statistics (a16z, Ramp, McKinsey, Stanf
 
 - **Enterprise usage (OpenAI's own data, 2026-12-15):** agentic products are 76% of enterprise output tokens, up from 38% six months earlier. Firms in the top 10% use 8.1x the output tokens per active user of typical firms (4.9x in May) and regular browser or computer use is 15% of users against 2%.
 - **Token economics (a16z on OpenRouter data):** agents produce 79% of tokens and 21% of generations; 93% of their input tokens are cache reads against about 28% for people, and agentic token prices fell almost 90% year to date.
-- **Y Combinator:** companies now routinely go from zero to $2M ARR within the three-month batch, some reach $10M ARR with four people, and some early teams hire two salespeople per engineer. Hard tech rose from 5-10% of a batch to over 20% (Jared Friedman, newsletter interview).
+- **Y Combinator:** startup team shape, revenue pace and YC's own agent stack are on [Y Combinator as an AI-native company](y-combinator-ai-native.md).
 
 ## Related
 
@@ -79,6 +79,7 @@ Adoption, labor-market, and productivity statistics (a16z, Ramp, McKinsey, Stanf
 
 ## Recent changes
 
+- [2026-12-27] Split: Y Combinator startup shape moved to [Y Combinator as an AI-native company](y-combinator-ai-native.md).
 - [2026-12-21] Added enterprise agent-usage data and Y Combinator startup shape.
 - [2026-12-15] Split: agent-scale and attention-bottleneck figures moved to [Agent scale inside companies](agent-scale-inside-labs.md).
 - [2026-11-25] Added Anthropic's 58-company customer interviews: high-value deployments require reorganization; top-down automation vs bottom-up experimentation vs reorganizing around AI; bottlenecks are mostly internal.
@@ -88,7 +89,6 @@ Adoption, labor-market, and productivity statistics (a16z, Ramp, McKinsey, Stanf
 - [2026-07-01] AIEWF/Latent Space coverage connects software factories to FDE and agent-engineer teams that bind agents into customer systems, SOPs, release paths, and change management.
 - [2026-06-02] GitHub 14x commit growth: 275M AI agent commits/week (April 2026), pace for 14B in 2026 vs 1B in 2025; infrastructure breaking: MySQL One permissioning, Actions CPU, monorepo systems; 200M+ users with "developer" being redefined
 - [2026-05-13] Added frontier-lab deployment-services framing and AI-native operating-model signal: the bottleneck is increasingly workflow design, context, permissions, evals, handoffs, and human attention allocation.
-- [2026-05-05] Workflow-container switching costs emerging: Every argues that left-sidebar desktop apps with agentic terminals (Codex, Claude, Cursor) are converging on a common interface shape; sticky workflow state across sessions creates platform-lock dynamics as organizations commit to one knowledge-work container
 
 ## Sources
 

@@ -26,6 +26,7 @@ Things being watched that haven't solidified yet.
 - [trends/llm-as-discovery-channel](../trends/llm-as-discovery-channel.md) — LLM-referred shoppers convert 54% more and spend 53% more time on site vs non-AI-referred traffic (Adobe Analytics, June 2026) *(as_of: 2026-06-15)*
 - [trends/synthetic-human-simulation](../trends/synthetic-human-simulation.md) — models trained on interviews, transaction data, and RCTs to reproduce real human behavior for concept testing and synthetic panels, led by Simile AI *(as_of: 2026-12-21)*
 - [trends/ai-adoption-and-productivity](../trends/ai-adoption-and-productivity.md) — how widely AI is used and what it changes in output: Anthropic Economic Index, Goldman investment estimate, JPMorganChase small-business data, McKinsey, Adecco, Anthropic 81K survey, Ramp, DeepMind transition model *(as_of: 2026-12-15)*
+- [trends/y-combinator-ai-native](../trends/y-combinator-ai-native.md) — YC startup shape and YC's own stack (Bookface, QM, gbrain, AgentMail, Office Hours) per a YC partner *(as_of: 2026-12-21)*
 
 ### Safety, governance and frontier access
 
@@ -44,6 +45,7 @@ Things being watched that haven't solidified yet.
 - [trends/restricted-frontier-deployment](../trends/restricted-frontier-deployment.md) — frontier labs and governments may withhold, selectively deploy, or restrict highest-capability systems through partner programs, policy, export controls, or restricted previews; OpenAI's own gating split out to trends/openai-frontier-gating *(as_of: 2026-12-21)*
 - [trends/frontier-pacing](../trends/frontier-pacing.md) — labs slowing their own development: the 2026 pacing letter, Amodei's two essays, Anthropic's training delay and 14-day wait, OpenAI's principles, Altman's federal-agency proposal *(as_of: 2026-12-23)*
 - [trends/open-weight-restrictions](../trends/open-weight-restrictions.md) — TRACE Act, SAFE AI draft, China-model warning, DeepSeek withholding, weights released after launch *(as_of: 2026-12-12)*
+- [trends/gpt-ada-system-card](../trends/gpt-ada-system-card.md) — GPT-Ada cyber, biology, self-improvement and behaviour results *(as_of: 2026-12-21)*
 
 ### Security incidents and attacks
 

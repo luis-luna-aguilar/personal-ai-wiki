@@ -4,8 +4,8 @@ type: tool
 domains: [agents, coding]
 subcategory: agent-orchestration
 tags: [cognition, agentic]
-as_of: 2026-11-25
-sources: [devinai-bots, devin-docs-all-bots, 2026-11-17-cognition-2122737511684587551, 2026-11-17-xujennyc-2122736068072198168]
+as_of: 2026-12-22
+sources: [devinai-bots, devin-docs-all-bots, 2026-11-17-cognition-2122737511684587551, 2026-11-17-xujennyc-2122736068072198168, 2026-12-27-devin-mobile]
 ---
 
 # Devin Bots
@@ -19,6 +19,7 @@ Cognition's entry into the AI-teammate category, alongside [Grok Bot](grok-bot.m
 - Runs on schedules and triggers, e.g. watching a support channel for customer bugs, checking CI health nightly, or watching Linear for blocked tickets.
 - Bots hand work to one another in Slack: in Cognition's demo a QA Bot finds a bug, a Developer Bot fixes it, the QA Bot retests and a PM Bot reports progress.
 - Built on Devin's existing stack (codebase understanding, a cloud computer per agent, Devin Review, automated browser testing); six launch templates: Software Factory, Android Engineer, Chief of Staff, Latency Optimizer, Product Engineer, QA Engineer.
+- In the iPhone app (December 2026): Oncall, QA and Docs bots, and an iOS Engineer template (SwiftUI, TestFlight) among the templates shown.
 - Enterprise controls: per-session VM, zero data retention with model providers, audit logs, RBAC/SSO/SCIM/OIDC, private networking.
 
 ## Evidence from practice
@@ -35,6 +36,7 @@ Cognition says beta testers merged 4.5x more PRs per message. One solo mobile ga
 
 ## Recent changes
 
+- [2026-12-22] iPhone app shows Oncall, QA and Docs bots and an iOS Engineer template.
 - [2026-11-25] All Bots view documented: Canvas, List and Gallery layouts across every Bot's sessions, Needs you / Working / Done status, team-shared and archived Bots.
 - [2026-11-23] Launched: persistent AI teammates that split a goal across parallel Devin sessions on separate VMs, reachable by text, Slack or phone, with schedules, triggers and bot-to-bot handoff.
 - [2026-11-17] Added launch-thread results and a studio owner's self-reported numbers.
@@ -45,3 +47,4 @@ Cognition says beta testers merged 4.5x more PRs per message. One solo mobile ga
 - [Devin docs — All Bots views for Devin Bots](../sources/articles/devin-docs-all-bots.md)
 - [Devin Bots launch thread](../sources/tweets/2026-11-17-cognition-2122737511684587551.md)
 - [A studio owner on running about 20 agents](../sources/tweets/2026-11-17-xujennyc-2122736068072198168.md)
+- [Devin Mobile product page](../sources/articles/2026-12-27-devin-mobile.md)

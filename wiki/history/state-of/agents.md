@@ -109,3 +109,7 @@
 
 ## Archived from current page on 2026-12-27
 - [2026-10-23] Claude Cowork merged with chat into one Claude app (Pro/Max from 2026-09-16, Enterprise GA 2026-10-23); its leader line now points to the renamed [Claude app](../tools/claude-app.md) page.
+
+## Archived from current page on 2026-12-27
+
+- [2026-10-24] Added [Palantir AutoResearch](../../tools/palantir-autoresearch.md) to Autonomous research agents: post-training on an institution's own Foundry records, with datasets and weights kept as licensable assets.

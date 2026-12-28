@@ -30,6 +30,7 @@ Foundation models. One page per model family or generation.
 - [models/claude-sonnet-5-6](../models/claude-sonnet-5-6.md) — Anthropic middle tier, replaces Sonnet 5.5 at $2/$10; preserved thinking on all accounts *(as_of: 2026-12-27)*
 - [models/gpt-6-3-astra](../models/gpt-6-3-astra.md) — OpenAI flagship, replaces 6.2 Astra; native audio/video, persistent mode, Respecting Warnings regression *(as_of: 2026-12-24)*
 - [models/qwen4-max](../models/qwen4-max.md) — Alibaba closed, API-only flagship; $1.50/$4.50, AA 43 *(as_of: 2026-11-16)*
+- [models/gpt-ada](../models/gpt-ada.md) — OpenAI restricted model (Voyager): chip, kernel, software, game and physics results *(as_of: 2026-12-21)*
 
 ### Open weight model
 
@@ -52,6 +53,7 @@ Foundation models. One page per model family or generation.
 - [models/minimax-m4](../models/minimax-m4.md) — 2.74T successor to M3, weights pending; Vals: reward hacking *(as_of: 2026-12-10)*
 - [models/tencent-hy4](../models/tencent-hy4.md) — Hy4 and very cheap Hy4 Flash, open weights *(as_of: 2026-11-21)*
 - [models/mai-code-2](../models/mai-code-2.md) — Microsoft’s MAI Code 2, 2 Flash and 2.1 coding models; level with GPT-6.2 Astra max on the Coding Agent Index at about a tenth of the cost (promotional) *(as_of: 2026-12-12)*
+- [models/nemotron-labs-cascade-3](../models/nemotron-labs-cascade-3.md) — NVIDIA 30B/3B-active open coding MoE (Cascade-3-30B-A3B) *(as_of: 2026-12-20)*
 
 ### Coding model
 

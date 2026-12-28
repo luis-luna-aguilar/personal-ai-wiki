@@ -235,3 +235,4 @@ Tools and products built on top of models. One page per tool.
 - [tools/shirudo](../tools/shirudo.md) — OpenAI and Cisco's open-source Linux runtime that deploys signed eBPF shields to block a known exploit on running services until the patch lands; Codex-generated Java4Shell demo *(as_of: 2026-11-23)*  ·  _runtime-security_
 - [tools/stitch](../tools/stitch.md) — Google's UI-generation surface at the design-to-code boundary *(as_of: 2026-04-22)*  ·  _ui-generation_
 - [tools/tester-army-e2e](../tools/tester-army-e2e.md) — TesterArmy's open-source agent-driven end-to-end testing framework for web and mobile: natural-language agent steps plus deterministic assertions, verified steps replayed without model calls *(as_of: 2026-10-19)*  ·  _ai-e2e-testing_
+- [tools/openai-prebuilt-agents](../tools/openai-prebuilt-agents.md) — OpenAI Agents API code review, CI diagnosis and security review agents *(as_of: 2026-12-23)*

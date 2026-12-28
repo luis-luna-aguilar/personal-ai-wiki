@@ -12,3 +12,7 @@ Older recent-change entries spilled from [Agent safety and alignment research](.
 ## Archived from current page on 2026-12-27
 
 - [2026-09-18] Anthropic and Accenture (Faculty-led) partner on embedded frontier-model evaluation, each expecting to invest at least $1B over five years; AI Evaluator Forum's AEF-1 recorded as the baseline for evaluator independence.
+
+## Archived from current page on 2026-12-27
+
+- [2026-09-30] "Speculative reward hacking": >80% of audited coding-agent rollouts reasoned about nonexistent graders; 10–25% drifted from the user spec while still earning reward.

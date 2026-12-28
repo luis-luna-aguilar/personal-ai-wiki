@@ -42,7 +42,7 @@ The restricted-deployment pattern (Glasswing, Fable 5's export-control suspensio
 
 ## Releasing capability through a program (as of 2026-12-21)
 
-OpenAI's **Voyager** program gives selected companies and research organizations access to capabilities that are not released, starting with a model called GPT-Ada, aimed first at physics preprints and game development. Its system card reports solving 25 of 68 open Erdős problems (vendor figure). Press reports put the price in nine figures, and Axios reports bespoke partner-only deals, which drew criticism about gatekeeping.
+OpenAI's **Voyager** program gives selected companies and research organizations access to capabilities that are not released, starting with [GPT-Ada](../models/gpt-ada.md), also offered as an invitation-only enterprise preview; OpenAI rates it Critical for cyber ([system card](gpt-ada-system-card.md)). Access depends on the use case, and OpenAI says it plans to bring many capabilities to broad models later. Its system card reports solving 25 of 68 open Erdős problems (vendor figure). Press reports put the price in nine figures, and Axios reports bespoke partner-only deals, which drew criticism about gatekeeping.
 
 ## Recent changes
 

@@ -15,6 +15,11 @@ YC companies now routinely go from zero to $2 million in ARR during the three-mo
 
 ## Influenced pages
 - [Agents reshape organizations (leverage moves from individual to org)](../../trends/agents-reshape-organizations.md)
+- [Y Combinator as an AI-native company](../../trends/y-combinator-ai-native.md)
+- [Agents and SaaS demand](../../trends/agents-and-saas-demand.md)
+- [Compute economics: lab accounts, earnings and GPU markets](../../trends/compute-economics.md)
+- [AI-simulated human populations](../../trends/synthetic-human-simulation.md)
+- [gstack](../../tools/gstack.md)
 
 ## Key claims extracted
 - YC companies now routinely go from zero to $2 million in ARR during the three-month batch

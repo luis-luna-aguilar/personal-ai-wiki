@@ -17,6 +17,9 @@ YC has started post-training open models; the first public result is the Office 
 - [AI-simulated human populations](../../trends/synthetic-human-simulation.md)
 - [Engineering AI adoption: evidence from practice](../../training/engineering-ai-adoption-evidence.md) — YC code volume
 - [Compute supply: prices, memory, power and data centers](../../trends/compute-supply-constraints.md)
+- [Y Combinator as an AI-native company](../../trends/y-combinator-ai-native.md)
+- [Agents and SaaS demand](../../trends/agents-and-saas-demand.md)
+- [Compute economics: lab accounts, earnings and GPU markets](../../trends/compute-economics.md)
 
 ## Key claims extracted
 

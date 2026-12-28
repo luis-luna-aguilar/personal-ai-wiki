@@ -16,6 +16,10 @@ Voyager gives selected companies and researchers access to unreleased capabiliti
 ## Influenced pages
 - [OpenAI frontier-model gating](../../trends/openai-frontier-gating.md)
 - [AI in mathematics](../../trends/ai-in-mathematics.md)
+- [GPT-Ada](../../models/gpt-ada.md)
+- [State of Models](../../state-of/models.md)
+- [Physical AI deployment curve](../../trends/physical-ai-deployment.md)
+- [Compute economics: lab accounts, earnings and GPU markets](../../trends/compute-economics.md)
 
 ## Key claims extracted
 - Voyager gives selected companies and researchers access to unreleased capabilities, starting with GPT-Ada

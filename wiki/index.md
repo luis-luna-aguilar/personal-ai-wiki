@@ -55,11 +55,11 @@ Read-me-first dashboards per domain.
 - [state-of/coding](state-of/coding.md) — current state of AI coding tools and workflows *(as_of: 2026-12-23)*
 - [state-of/models](state-of/models.md) — current state of foundation models: frontier, small and fast, image, utility, domain and decision models *(as_of: 2026-12-23)*
 - [state-of/open-models](state-of/open-models.md) — open-weight, local and coding-tier models and architecture experiments (Kimi, GLM, DeepSeek, Qwen, Mistral) *(as_of: 2026-12-24)*
-- [state-of/agents](state-of/agents.md) — current state of agentic systems and tool use *(as_of: 2026-12-16)*
+- [state-of/agents](state-of/agents.md) — current state of agentic systems and tool use *(as_of: 2026-12-23)*
 - [state-of/agent-infrastructure](state-of/agent-infrastructure.md) — what agents run on: sandboxes and compute, agentic DevOps, web data extraction *(as_of: 2026-10-28)*
 - [state-of/legal](state-of/legal.md) — current state of AI in legal practice *(as_of: 2026-12-17)*
 - [state-of/computer-use](state-of/computer-use.md) — current state of AI computer-use agents and agent-readable web infrastructure *(as_of: 2026-12-18)*
-- [state-of/finance](state-of/finance.md) — current state of AI in finance *(as_of: 2026-12-08)*
+- [state-of/finance](state-of/finance.md) — current state of AI in finance *(as_of: 2026-12-23)*
 - [state-of/science](state-of/science.md) — current state of AI in scientific research *(as_of: 2026-12-23)*
 - [state-of/creative](state-of/creative.md) — current state of AI image generation and editing, UI generation, design, music and sound *(as_of: 2026-12-24)*
 - [state-of/video](state-of/video.md) — current state of AI video: generation, editing and dubbing, world models, avatar video *(as_of: 2026-12-23)*
@@ -89,14 +89,14 @@ See `wiki/sources/` — source summaries are not indexed here. Use `grep` or Glo
 ## Page count
 
 - state-of: 13
-- models: 57
-- tools: 145
+- models: 59
+- tools: 146
 - benchmarks: 20
 - workflows: 17
 - concepts: 61
-- trends: 52
+- trends: 54
 - training: 28
 - use-cases: 6
 - robotics: 1
 
-**Total content pages: 402.**
+**Total content pages: 407.**

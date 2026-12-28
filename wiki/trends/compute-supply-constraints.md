@@ -26,6 +26,7 @@ The trend: compute is getting harder and costlier to obtain, through memory shor
 
 - **Construction:** US data-center construction spending is nearly equal to multifamily housing and about a quarter of single-family (a16z).
 - **Power:** Boom sells gas turbines derived from its supersonic engine work to data centers (announced December 2025, first customer Crusoe).
+- **Bottlenecks named by a YC partner (December 2026):** TSMC, ASML, grid power, transformers and high-voltage equipment, and political opposition.
 - **Water and electricity:** OpenAI reports a median ChatGPT query uses 0.002 mL of water at the data center and 0.91 mL through US electricity generation; March–July averages fell 49% for data-center water and 27% for electricity (company figures).
 - **Orbit:** the FCC approved SpaceX's plan for up to one million data-center satellites, with full deployment allowed to 2040 (2026-11-25). Google's Project Suncatcher prototype booted a TPU in orbit and returned a Gemma response; two satellites are to test distributed computing in 2027.
 

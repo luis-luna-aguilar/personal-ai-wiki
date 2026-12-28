@@ -4,8 +4,8 @@ type: tool
 domains: [coding, agents]
 subcategory: agent-toolkits
 tags: [open-source, anthropic, agentic]
-as_of: 2026-04-22
-sources: [garrytan-gstack-repo]
+as_of: 2026-12-21
+sources: [garrytan-gstack-repo, latent-space-how-y-combinator-reinvented-itself-for-ai-2026-12-21]
 ---
 
 # gstack
@@ -21,6 +21,8 @@ Garry Tan's open-source Claude Code configuration. 23 slash commands that turn C
 - Includes 8 "power tools" beyond the role slash commands
 - Methodology and LOC controversy addressed in `/docs/ON_THE_LOC_CONTROVERSY.md`
 
+- Jared Friedman of YC (December 2026) lists it with the QM harness and gbrain as [YC's first open-source projects](../trends/y-combinator-ai-native.md)
+
 ## Why it matters
 
 gstack is one of the first open-source, practitioner-validated Claude Code setups with published productivity numbers and a replicable methodology. The 810× claim is more credible than typical hype because the metric is logical-code-change (not raw LOC, which inflates with AI) and Tan published the methodology for reproduction. The role-simulation approach shows a practical way to avoid "blank prompt" paralysis in agentic development.
@@ -34,3 +36,4 @@ gstack is one of the first open-source, practitioner-validated Claude Code setup
 ## Sources
 
 - [gstack — Garry Tan's Claude Code virtual engineering team](../sources/repos/garrytan-gstack-repo.md)
+- [Latent Space: how Y Combinator reinvented itself for AI](../sources/newsletters/latent-space-how-y-combinator-reinvented-itself-for-ai-2026-12-21.md)

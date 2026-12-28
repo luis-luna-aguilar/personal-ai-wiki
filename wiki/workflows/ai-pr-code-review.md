@@ -4,8 +4,8 @@ type: workflow
 domains: [coding, agents]
 subcategory: agentic-orchestration-patterns
 tags: [agentic]
-as_of: 2026-12-17
-sources: [ai-code-review-eval-integrity-2026-06, agent-review-artifacts-2026-05-13, dashbench-code-review-understanding-2026-07, crabbox-remote-execution-2026-07, cognition-async-agents-testing-2026-05, lavaee-verification-pyramid-2026-10, agents-evals-deep-research, thorstenball-how-i-work-with-agents-2026-10-25, claude-ship-launch-2026-11-23, claudedev-claude-code-team-verification-2026-11-25, belay-coding-agent-models-2026-12-27, aws-emulator-built-by-agents-2026-11-11, 2026-10-12-poteto-2109436202554372476, 2026-12-17-googlecloudtech-2133604470655180843, 2026-10-24-no-mistakes-push-gate, 2026-11-18-coderabbit-verify, 2026-07-02-understanding-is-the-new-bottleneck, 2026-10-31-do-coding-agents-catch-their-own-bugs, 2026-11-04-shaswat_patel-2118043824270238022, 2026-12-01-dboskovic-2127800138802266148, 2026-12-02-obvious-home, claude-code-team-code-review-2026-10-15]
+as_of: 2026-12-23
+sources: [ai-code-review-eval-integrity-2026-06, agent-review-artifacts-2026-05-13, dashbench-code-review-understanding-2026-07, crabbox-remote-execution-2026-07, cognition-async-agents-testing-2026-05, lavaee-verification-pyramid-2026-10, agents-evals-deep-research, thorstenball-how-i-work-with-agents-2026-10-25, claude-ship-launch-2026-11-23, claudedev-claude-code-team-verification-2026-11-25, belay-coding-agent-models-2026-12-27, aws-emulator-built-by-agents-2026-11-11, 2026-10-12-poteto-2109436202554372476, 2026-12-17-googlecloudtech-2133604470655180843, 2026-10-24-no-mistakes-push-gate, 2026-11-18-coderabbit-verify, 2026-07-02-understanding-is-the-new-bottleneck, 2026-10-31-do-coding-agents-catch-their-own-bugs, 2026-11-04-shaswat_patel-2118043824270238022, 2026-12-01-dboskovic-2127800138802266148, 2026-12-02-obvious-home, claude-code-team-code-review-2026-10-15, openaidevs-2135824420178682339-2026-12-23, 2026-12-27-openai-agents-api-code-review-agent]
 ---
 
 # AI PR and code review
@@ -53,6 +53,8 @@ A practical AI PR review stack is layered:
 8. **Eval capture** - record accepted comments, rejected comments, missed issues, and post-merge failures as future review eval data.
 
 The review agent should have access to the task brief, diff, relevant files, tests, local instructions, and prior review standards. It should not be asked to infer the team's norms from the patch alone.
+
+OpenAI's Agents API beta ships ready-made [code review, CI diagnosis and security review agents](../tools/openai-prebuilt-agents.md) (2026-12-23); the review agent looks for regressions by tracing inputs through both versions.
 
 ## Understanding-preserving review
 
@@ -159,3 +161,5 @@ Artifacts should make review faster and more accurate. They should not become de
 - [Shaswat Patel: introducing Foresight-SWE](../sources/tweets/2026-11-04-shaswat_patel-2118043824270238022.md)
 - [Obvious launch thread (David Boskovic)](../sources/tweets/2026-12-01-dboskovic-2127800138802266148.md)
 - [Obvious home page](../sources/articles/2026-12-02-obvious-home.md)
+- [OpenAI Developers on X — prebuilt agents](../sources/tweets/openaidevs-2135824420178682339-2026-12-23.md)
+- [OpenAI docs: prebuilt code review agent](../sources/articles/2026-12-27-openai-agents-api-code-review-agent.md)

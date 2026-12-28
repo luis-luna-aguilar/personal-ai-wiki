@@ -4,7 +4,7 @@ type: trend
 domains: [agents]
 tags: [agentic]
 as_of: 2026-12-22
-sources: [physical-ai-deployment-2026-05-13, ainews-openai-agi-bar-2026-08-28, ainews-openai-shuts-off-cursor-2026-08-29, latent-space-dyna-robotics-2026-10-13, model-hardware-standard-research-preview-2026-08-27, 2026-12-22-figure-the-loop, 2026-11-04-xiaomi-humanoid-8-hour-shift, 2026-11-26-xpeng-humanoid-chores, 2026-10-21-tesla-optimus-production, 2026-12-01-china-humanoid-export-controls, 2026-12-03-china-human-robot-rules, 2026-12-10-bfl-acquires-mimic, 2026-11-16-alexkoch_ai-2122404327864348990, 2026-10-21-unitree-h2x, 2026-10-29-agibot-record, 2026-12-03-asylon-agility-release, 2026-12-03-asylon-digit, 2026-10-21-delivery-robot-biometrics, 2026-11-10-ring-drone, 2026-12-08-amazon-delivery-robots, 2026-12-14-kodiak-ikea, 2026-12-17-roobot, 2026-12-08-neuralink-arm, 2026-11-09-caltech-astra, 2026-11-05-mit-robot-memory, 2026-11-25-openmind-neurons, 2026-12-09-amazon-technicians, 2026-12-05-superhuman-p-robotics-special-openmind-puts-the-human-in-humanoid, 2026-12-12-superhuman-p-robotics-special-eric-trump-backed-robot-startup-implodes, 2026-12-19-superhuman-p-robotics-special-physical-intelligence-launches-new-model, 2026-10-28-robotics-imports-proclamation, 2026-10-23-idc-robot-curbs-forecast, 2026-10-31-superhuman-p-robotics-special-unitree-s-first-earnings-report-is-in]
+sources: [physical-ai-deployment-2026-05-13, ainews-openai-agi-bar-2026-08-28, ainews-openai-shuts-off-cursor-2026-08-29, latent-space-dyna-robotics-2026-10-13, model-hardware-standard-research-preview-2026-08-27, 2026-12-22-figure-the-loop, 2026-11-04-xiaomi-humanoid-8-hour-shift, 2026-11-26-xpeng-humanoid-chores, 2026-10-21-tesla-optimus-production, 2026-12-01-china-humanoid-export-controls, 2026-12-03-china-human-robot-rules, 2026-12-10-bfl-acquires-mimic, 2026-11-16-alexkoch_ai-2122404327864348990, 2026-10-21-unitree-h2x, 2026-10-29-agibot-record, 2026-12-03-asylon-agility-release, 2026-12-03-asylon-digit, 2026-10-21-delivery-robot-biometrics, 2026-11-10-ring-drone, 2026-12-08-amazon-delivery-robots, 2026-12-14-kodiak-ikea, 2026-12-17-roobot, 2026-12-08-neuralink-arm, 2026-11-09-caltech-astra, 2026-11-05-mit-robot-memory, 2026-11-25-openmind-neurons, 2026-12-09-amazon-technicians, 2026-12-05-superhuman-p-robotics-special-openmind-puts-the-human-in-humanoid, 2026-12-12-superhuman-p-robotics-special-eric-trump-backed-robot-startup-implodes, 2026-12-19-superhuman-p-robotics-special-physical-intelligence-launches-new-model, 2026-10-28-robotics-imports-proclamation, 2026-10-23-idc-robot-curbs-forecast, 2026-10-31-superhuman-p-robotics-special-unitree-s-first-earnings-report-is-in, openai-voyager-program-2026-12-21]
 ---
 
 # Physical AI deployment curve
@@ -50,6 +50,7 @@ The models behind the robots are on [Robot foundation models](robot-foundation-m
 - **Unitree H2-X** "guardian" video lifts a car and disarms an attacker; the scenes are staged and Unitree does not say whether they are autonomous.
 - **AgiBot** set a record with 110 humanoids dancing in sync, a choreographed routine.
 - **OpenMind** linked lab-grown human neurons to its Iris humanoid: they influence its mood, ordinary AI does movement and reasoning.
+- **GPT-Ada** (OpenAI, restricted, December 2026) reportedly controlled real and simulated robots across 50 tasks, ahead of earlier OpenAI models; OpenAI offers partners a real-time robotics API ([GPT-Ada](../models/gpt-ada.md)).
 
 ### Rules and standards
 
@@ -118,3 +119,4 @@ The models behind the robots are on [Robot foundation models](robot-foundation-m
 - [Adjusting imports of robotics and industrial machinery](../sources/articles/2026-10-28-robotics-imports-proclamation.md)
 - [IDC on US curbs on foreign robots](../sources/articles/2026-10-23-idc-robot-curbs-forecast.md)
 - [Robotics Special: Unitree''s first earnings report is in](../sources/newsletters/2026-10-31-superhuman-p-robotics-special-unitree-s-first-earnings-report-is-in.md)
+- [OpenAI Voyager program](../sources/articles/openai-voyager-program-2026-12-21.md)
