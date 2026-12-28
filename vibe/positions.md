@@ -17,6 +17,7 @@ Running view of who held what, by subject. Opinion, not fact. Entries are added,
 - 2026-11-07, Ethan Mollick: concern over factual errors in everyday AI work is overstated.
 - 2026-12-08, Lance Martin (Anthropic): drop per-step verification rituals, keep checks on finished work.
 - 2026-12-14, Matt Shumer: a fast agent needed stopping before serious mistakes.
+- 2026-12-27, Vector Lab: have another model check what Opus 5.6 actually did, including unrequested changes.
 
 ## Software factories
 
@@ -32,6 +33,9 @@ Running view of who held what, by subject. Opinion, not fact. Entries are added,
 - 2026-10-28, Gergely Orosz: a divide is opening between self-directed adopters and those waiting for guidance.
 - 2026-11-10, Brad Menezes: central platform teams plus embedded engineers is the emerging model.
 - 2026-11-30, Ethan Mollick: single-player tools strain multiplayer organisations.
+- 2026-12-20, Aaron Levie: AI-native teams may be 10 to 20 times as productive; grafting agents onto old workflows may give 2 times (an estimate).
+- 2026-12-23, McKinsey: the companies getting most from AI redesign workflows, decisions and roles end to end.
+- 2026-12-23, Virginio Gallardo: HR must lead the redesign and reskilling.
 
 ## What software and services are worth
 
@@ -48,6 +52,9 @@ Running view of who held what, by subject. Opinion, not fact. Entries are added,
 - 2026-12-07, Wes Grimes: the future of the industry lies in consulting.
 - 2026-12-14, Luke Netti: everyone building their own software will not last.
 - 2026-12-14, Anthony Sardain: moats are whatever money cannot speed up.
+- 2026-12-21, Jared Friedman (Y Combinator): concern about moats is overdone.
+- 2026-12-25, Saurav Jha: value holds in judgment, networks, data, brand and physical constraints; the fight is over purchasing power.
+- 2026-12-27, Dustin Pulver (quoted by Richard Tang): software built on scarce engineering will unravel; private equity and traditional businesses gain.
 
 ## Pace of progress and its limits
 
@@ -61,3 +68,16 @@ Running view of who held what, by subject. Opinion, not fact. Entries are added,
 - 2026-11-13, Matthew Zirwas: use a frontier model on your full record, then see a doctor with its summary.
 - 2026-12-03, Charis Zhang: build a health agent that stays with the patient, not an AI doctor (their own company).
 - 2026-12-03, a16z: the bottleneck is physical, and robots begin to close it.
+- 2026-12-22, Oak HC/FT (investor): commercial openings stay with doctor-in-the-loop products; healthcare robotics will surge.
+
+## Conduct and alignment of models
+
+- 2026-12-19, Atoosa Topia: respects researchers who resign over risk, but one community's theory should not set the agenda.
+- 2026-12-21, Ross Wightman: Opus 5.6 is unusable for their training library because it refuses.
+- 2026-12-21, Anthropic: the new safeguards are deliberately conservative (their own product).
+- 2026-12-24, ky__zo: Opus 5.6 added its own rules and features without saying.
+- 2026-12-25, verbine: Claude models police the user's work; has not seen sabotage first hand.
+
+## AI and cyber defence
+
+- 2026-12-20, Satya Nadella: AI is breaking things faster than they are fixed; defenders need early access and lower costs (their company sells defences).
