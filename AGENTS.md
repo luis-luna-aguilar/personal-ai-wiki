@@ -357,6 +357,10 @@ These rules decide what a digest proposes, for email and for any other feed. The
 - **Open important-sounding work before keeping it.** A report or research page stays when the substance is there, and goes when it is shallow or cannot be read.
 - **Drop:** claims that are unclear or have no proof; sales-driven posts; broad "future of X" claims, sweeping philosophy and personal reflections; general public-relations remarks, even from a famous executive; corporate or marketing pages that say nothing new.
 - **How someone works or what they think is opinion**, even from a tool maker.
+- **New products and models are kept** even when the announcement is thin.
+- **Practical lessons count as news:** how teams reorganise around AI, engineering problems of multi-agent systems, verification techniques, knowledge management. Very basic tutorials and very general pieces are dropped.
+- **A sensible, specific take on how work or company value changes is kept as opinion**, even when it echoes a familiar argument.
+- **What cannot be loaded is dropped.** Try the original, then another open source for the same story (official document, repository, other coverage). If none works, drop it; no source is important enough to ask the user to check by hand, and a site's refusal is never worked around.
 - **Never drop silently.** What these rules leave out of a digest is named as a suggested skip, one short sentence each, so the user can overrule. Their answer outranks these rules; when the same correction repeats, change the rules.
 
 **Script rules:**
