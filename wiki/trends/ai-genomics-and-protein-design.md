@@ -4,7 +4,7 @@ type: trend
 domains: [science]
 tags: [openai]
 as_of: 2026-12-01
-sources: [deepmind-alphagenome-2-2026-11-11, google-cellgemma-2026-12-01, openai-gpt-6-protein-design-2026-11-24, radical-numerics-ai-phages-2026-10-20, carbon-x-model-card-2026-10-22, finedna-dataset-card-2026-11-01, esmfold2-protein-world-model-2026-05, radical-numerics-genomic-lms-biosecurity-2026-09-23, xaira-x-cell-causal-virtual-cell-2026-07-21, googledeepmind-2120532824465805749-2026-11-11, cellgemma-report-2026-12-01, openai-2125334383490105601-2026-11-24, lewtun-2116817535932789059-2026-11-01, lewtun-2113214040516268126-2026-10-22]
+sources: [deepmind-alphagenome-2-2026-11-11, google-cellgemma-2026-12-01, openai-gpt-6-protein-design-2026-11-24, radical-numerics-ai-phages-2026-10-20, carbon-x-model-card-2026-10-22, finedna-dataset-card-2026-11-01, esmfold2-protein-world-model-2026-05, radical-numerics-genomic-lms-biosecurity-2026-09-23, xaira-x-cell-causal-virtual-cell-2026-07-21, googledeepmind-2120532824465805749-2026-11-11, cellgemma-report-2026-12-01, openai-2125334383490105601-2026-11-24, lewtun-2116817535932789059-2026-11-01, lewtun-2113214040516268126-2026-10-22, 2026-09-08-google-alphagenome-atlas]
 ---
 
 # AI genomics, protein design and virtual cells
@@ -14,6 +14,7 @@ Models that read and write DNA, design proteins and predict how cells respond. S
 ## Current status (as of 2026-12-01)
 
 - **Variant effects (DeepMind, 2026-11-11):** AlphaGenome 2 identifies 30% of causal variants against 16% on TenK10K, and 43% against 23% on effect direction; the API is non-commercial.
+- **Precomputed variant map (DeepMind, 2026-09-08):** AlphaGenome Atlas holds predicted effects for all 9 billion single-letter variants (1 petabyte) with one AlphaGenome Variant Impact score for coding and non-coding DNA and a free web portal. A Broad Institute team used it as supporting evidence to solve a rare-disease case; on 54,000+ UK Biobank participants it found 22% more non-coding associations.
 - **Cell response (Google, 2026-12-01):** CellGemma, an open model on Gemma 4 E4B trained on 564M+ cell states, predicts drug and perturbation responses on one workstation GPU; some predictions held up in a lab proof of concept.
 - **Protein design with general models (OpenAI, 2026-11-24):** GPT-6 models designed proteins that bound in the lab: 14 of 107 from new sequences, 128 of 182 redesigned antibodies, 179 of 272 fragments (OpenAI's preprint).
 - **First clinical use of AI-designed phages (Radical Numerics, 2026-10-20):** given to one patient under compassionate use, not in a trial; efficacy unknown.
@@ -39,6 +40,7 @@ Most RNA-expression models (the dominant "Virtual Cell" approach, built on datas
 
 - [2026-12-01] Page split from AI in Biology; added AlphaGenome 2, CellGemma, GPT-6 protein design, AI-designed phages and Carbon-X
 - [2026-09-23] Added genomic language models and biosecurity: Radical Numerics reports in-context DNA optimization and argues defense is losing the arms race.
+- [2026-09-08] Added AlphaGenome Atlas.
 - [2026-07-21] Added Xaira Therapeutics' X-Cell/X-Atlas as a causal counterpoint to correlational RNA-expression virtual-cell models
 
 ## Sources
@@ -57,3 +59,4 @@ Most RNA-expression models (the dominant "Virtual Cell" approach, built on datas
 - [OpenAI thread on GPT-6 protein design](../sources/tweets/openai-2125334383490105601-2026-11-24.md)
 - [Lewis Tunstall on the FineDNA dataset](../sources/tweets/lewtun-2116817535932789059-2026-11-01.md)
 - [Lewis Tunstall on Carbon-X](../sources/tweets/lewtun-2113214040516268126-2026-10-22.md)
+- [Google DeepMind — AlphaGenome Atlas](../sources/articles/2026-09-08-google-alphagenome-atlas.md)

@@ -29,6 +29,7 @@ The Artificial Analysis Intelligence Index has no page of its own; current stand
 - [MultiLangBench](../benchmarks/multilangbench.md) — can models code in low-resource languages (COBOL, Fortran, Zig)? OpenAI's build-a-SQLite-engine test in 20 languages, plus a COBOL-migration eval.
 - [SWE-Marathon](../benchmarks/swe-marathon.md) — can agents sustain multi-day projects? 1B-token runs: Slack clone, JAX-to-PyTorch port, C compiler.
 - [InferenceBench](../benchmarks/inferencebench.md) — can agents optimize LLM inference serving on one H100? Agents beat vLLM defaults but lose to plain hyperparameter search.
+- [TinkerBench](../benchmarks/tinkerbench.md) — can agents fine-tune a model end to end? Thinking Machines, Tinker, $250 budget, Pareto lift, TinkerBench-AA.
 
 ## Agents, tool use and knowledge work
 - [Agents' Last Exam (ALE)](../benchmarks/agents-last-exam.md) — how well do agents do real professional work? 1,500+ tasks across 55 occupations mapped to US labor taxonomy; labor-displacement framing.

@@ -1028,3 +1028,15 @@ grep "^- \[" wiki/log.md | tail -20
 - [2026-12-27] **lint** | catch-up cleanup | after the two-month bulk ingest: eight page groups checked against raw/ and wrong or unsupported figures, dates and attributions fixed (most in model, tool, concept, training and workflow pages); superseded leaders and launch-era lines on state-of, benchmark, model, tool and trend pages replaced or dated; dated-news piles and batch headings folded into current-state structure; catalog lines, as_of dates and source pages' Influenced lists synced; citations to sources that never mention the page's subject removed; Latent Space decision-model security article added to raw with its source page and cost figures restored. No pages archived, merged or deleted; archive and fold candidates await approval.
 - [2026-12-27] **archive** | models/gpt-5-5 | replaced by models/gpt-6-3-astra
 - [2026-12-27] **archive** | models/qwen-3-7 | replaced by models/qwen-3-8
+- [2026-12-27] **ingest** | Hippocratic AI Polaris 6 Ultra | 2 pages updated, 0 created
+- [2026-12-27] **ingest** | TinkerBench | 1 pages updated, 1 created
+- [2026-12-27] **ingest** | OpenAI kernels for Etched chips | 1 pages updated, 0 created
+- [2026-12-27] **ingest** | Inco Splash | 2 pages updated, 0 created
+- [2026-12-27] **ingest** | Asari AI DeepSeek V4.1 Flash hosting | 1 pages updated, 0 created
+- [2026-12-27] **ingest** | AlphaGenome Atlas | 2 pages updated, 0 created
+- [2026-12-27] **ingest** | DeepMind CANOS grid models | 1 pages updated, 0 created
+- [2026-12-27] **ingest** | Lean-checked supersonic fracture proof | 1 pages updated, 0 created
+- [2026-12-27] **ingest** | ElevenAI and Scribe v3 | 2 pages updated, 0 created
+- [2026-12-27] **ingest** | ElevenLabs SFX v3 | 1 pages updated, 0 created
+- [2026-12-27] **ingest** | ElevenLabs Voice Changer v2 | 1 pages updated, 0 created
+- [2026-12-27] **ingest** | Bland Oatmeal-1 open availability | 1 pages updated, 0 created

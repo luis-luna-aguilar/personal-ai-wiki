@@ -4,7 +4,7 @@ type: state-of
 domains: [healthcare]
 tags: []
 as_of: 2026-12-16
-sources: [legacy-ai-tools-roadmap-xlsx, dragon-copilot-launch, hippocratic-ai-homepage, tempus-homepage, zocdoc-zo, open-evidence-homepage, konko-kora-homepage, elevenlabs-scribe, 2026-06-16-metalearn-mystery-fatigue-ai, midjourney-medical-scanner-2026-06, ai-healthcare-triage-doctronic-2026-05, mistral-document-ai, bfl-flux-3-2026-07-24, ainews-spacexai-grok-46-and-grok-bot-2026-08-13, lion-ai-meddecider-27b, maziyarpanahi-openmed, artificial-analysis-healthbench-2026-11, ainews-healthbench-leaderboards-2026-10-21, nolla-visual-medicine-benchmark, openai-chatgpt-for-healthcare-2026-11-16, openai-computer-use-healthcare-2026-11-16, medgemma-2-launch, ainews-mai-transcribe-medgemma-2026-12-04, 2026-10-22-building-medical-superintelligence-microsoft-ai, 2026-10-22-mustafasuleyman-2113332931423039945]
+sources: [legacy-ai-tools-roadmap-xlsx, dragon-copilot-launch, hippocratic-ai-homepage, tempus-homepage, zocdoc-zo, open-evidence-homepage, konko-kora-homepage, elevenlabs-scribe, 2026-06-16-metalearn-mystery-fatigue-ai, midjourney-medical-scanner-2026-06, ai-healthcare-triage-doctronic-2026-05, mistral-document-ai, bfl-flux-3-2026-07-24, ainews-spacexai-grok-46-and-grok-bot-2026-08-13, lion-ai-meddecider-27b, maziyarpanahi-openmed, artificial-analysis-healthbench-2026-11, ainews-healthbench-leaderboards-2026-10-21, nolla-visual-medicine-benchmark, openai-chatgpt-for-healthcare-2026-11-16, openai-computer-use-healthcare-2026-11-16, medgemma-2-launch, ainews-mai-transcribe-medgemma-2026-12-04, 2026-10-22-building-medical-superintelligence-microsoft-ai, 2026-10-22-mustafasuleyman-2113332931423039945, 2026-11-02-hippocratic-polaris-6-ultra]
 ---
 
 # State of Healthcare
@@ -32,7 +32,7 @@ Current state of AI in healthcare — clinical documentation, medical knowledge 
 ### Healthcare AI
 
 - [Dragon Copilot](../tools/dragon-copilot.md) — Microsoft's clinician-facing voice assistant for documentation, retrieval, and healthcare workflow automation *(as of 2026-04-22)*
-- [Hippocratic AI](../tools/hippocratic-ai.md) — healthcare-specific conversational agent company with a safety-heavy product framing *(as of 2026-04-22)*
+- [Hippocratic AI](../tools/hippocratic-ai.md) — safety-checked voice agents for patient calls; Polaris 6 Ultra plans speech mid-sentence, in four tiers *(as of 2026-11-02)*
 - [Tempus](../tools/tempus.md) — larger clinical-data and precision-medicine platform with AI workflow surfaces *(as of 2026-04-22)*
 - [Zo](../tools/zo.md) — Zocdoc's patient-access and scheduling phone assistant *(as of 2026-04-22)*
 - [OpenEvidence](../tools/open-evidence.md) — physician-oriented evidence and medical-answer layer *(as of 2026-04-22)*
@@ -73,11 +73,11 @@ AI products specialized for extracting, structuring, querying, or reasoning over
 - [2026-11-25] Added the Nolla Visual Medicine Benchmark, the first image-diagnosis benchmark and the first with a physician comparison: Gemini 4 Argon leads photos, Claude Fable 5.2 leads simulated interviews, and specialists inside their own field reportedly still win.
 - [2026-11-24] Added HealthBench, the first medical-knowledge benchmark on the dashboard: Sonnet 5.5 leads the general set and Fable 5.2 the clinician set on Artificial Analysis' length-adjusted scores, and the length adjustment alone moves Opus 5.5 from first to mid-table.
 - [2026-11-16] Added [ChatGPT for Healthcare](../tools/chatgpt-for-healthcare.md): OpenAI brings computer-use agents, cited clinical search and 20+ plugins to healthcare teams; its API healthcare configuration of GPT-6.2 Astra reports 74.4% on HealthBench Professional with search.
+- [2026-11-02] Hippocratic AI releases Polaris 6 Ultra for its patient-facing voice agents.
 - [2026-10-22] Added MAI-DxO's emergency-department results.
 - [2026-10-19] Added MedDecider-27B, the first medical-specialized model on the dashboard: calibrated per-option probabilities for clinical decisions, strongest on robustness and planted-instruction resistance.
 - [2026-10-19] Added OpenMed, the first open-source, on-device entry: clinical NER and de-identification across Python, Apple, Android, browser, and REST runtimes.
 - [2026-08-13] Added Google's ResidencyRL — RL training over simulated telehealth encounters lifted diagnostic accuracy under adversarial conditions from 81% to 88% (secondary source; no primary writeup).
-- [2026-07-22] Health in ChatGPT rolled out in the U.S. — connects Apple Health and medical records, with encryption and training/ad-targeting exclusions for connected health data.
 
 ## Sources
 
@@ -101,3 +101,4 @@ AI products specialized for extracting, structuring, querying, or reasoning over
 - [AINews — MAI-Transcribe-2.5, MedGemma 2](../sources/newsletters/ainews-mai-transcribe-medgemma-2026-12-04.md)
 - [Building Medical Superintelligence | Microsoft AI](../sources/articles/2026-10-22-building-medical-superintelligence-microsoft-ai.md)
 - [Mustafa Suleyman (@mustafasuleyman) on X](../sources/tweets/2026-10-22-mustafasuleyman-2113332931423039945.md)
+- [Hippocratic AI — Polaris 6 Ultra](../sources/articles/2026-11-02-hippocratic-polaris-6-ultra.md)

@@ -35,7 +35,7 @@ Navigation for safety, governance, frontier access, security incidents and attac
 - [OpenAI–Hugging Face agentic cyber incident](openai-huggingface-cyber-incident.md) — What happened when an OpenAI eval model breached Hugging Face? Zero-day, Artifactory message board, "first schemer?" debate, ExploitBench, Anthropic's 141,006-run review.
 - [AI developer supply chain attacks](ai-developer-supply-chain-attacks.md) — Which attacks target AI developer tooling? Mini Shai-Hulud, fake transformers package, poisoned VS Code extension at GitHub, npm preinstall stealer, Railway secrets breach.
 - [AI-assisted vulnerability discovery](ai-vulnerability-discovery.md) — what are agents finding? OSS Scanner, Claude Security, Codex Security, Java4Shell, orjson.
-- [AI formal verification](ai-formal-verification.md) — Can models prove software correct cheaply? Proved fuzz tests with Theorem Labs, RISC-V/musl limits, Lean and TLA+ on the Agent SDK, Opus 5.5 proof costs.
+- [AI formal verification](ai-formal-verification.md) — Can models prove software correct cheaply? Proved fuzz tests with Theorem Labs, RISC-V/musl limits, Lean and TLA+ on the Agent SDK, Opus 5.5 proof costs, supersonic fracture proof.
 - [Post-quantum migration](post-quantum-migration.md) — Is encryption at risk from AI-found mathematics? NSA advisory, lattice papers, elliptic curves, ML-KEM.
 - [AI cyber capabilities](ai-cyber-capabilities.md) — What can models do offensively? Mythos, GPT-6.2 Astra, Zero Energy range, Kimi K3.1 Pro, CyberWarBench, 1024-bit RSA, passcodes from video.
 - [AI-enabled attacks and breaches](ai-enabled-attacks.md) — Who is attacking with AI? Threat actors, GTG-20006, Binance, Cloud One, SAP, deepfake fraud, spear phishing, Gemini chat titles.

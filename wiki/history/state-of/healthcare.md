@@ -15,3 +15,7 @@
 ## Archived from current page on 2026-12-27
 
 - [2026-06-18] Midjourney Medical Scanner added as a speculative imaging-infrastructure signal with strong validation and regulatory caveats.
+
+## Archived from current page on 2026-12-27
+
+- [2026-07-22] Health in ChatGPT rolled out in the U.S. — connects Apple Health and medical records, with encryption and training/ad-targeting exclusions for connected health data.

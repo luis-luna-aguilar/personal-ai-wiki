@@ -78,7 +78,7 @@ Ideas and techniques.
 - [concepts/weight-space-programming](../concepts/weight-space-programming.md) — frontier models reading and editing a small model's weights directly, without training: Astra's Qwen3.5-0.8B loop fix (MATH-500 7.9%→48.1%) and Cmpnd's dspy-wsp optimizer for decision models *(as_of: 2026-11-13)*
 - [concepts/text-watermarking](../concepts/text-watermarking.md) — statistical watermarks in Claude and ChatGPT text, EU AI Act, detection limits *(as_of: 2026-12-21)*
 - [concepts/open-model-training](../concepts/open-model-training.md) — how are open base models built now? Olmicro, the next Olmo, Marin Mochi, INTELLECT-5-mini trained by agents, Model Factory, Sakana Sawara, Axion 1.0 *(as_of: 2026-12-23)*
-- [concepts/local-and-server-inference](../concepts/local-and-server-inference.md) — how to run and serve open models: 8GB VRAM and 64GB setups, Gyro, Unsloth, vLLM 0.33/0.34, Vera Rubin, ThunderAgent, DSpine, NVFP4, Pluralis, MacBook Pro M6, Opera, Harbor *(as_of: 2026-12-17)*
+- [concepts/local-and-server-inference](../concepts/local-and-server-inference.md) — how to run and serve open models: 8GB VRAM and 64GB setups, Gyro, Unsloth, vLLM 0.33/0.34, Vera Rubin, ThunderAgent, DSpine, NVFP4, Pluralis, MacBook Pro M6, Opera, Harbor, Splash *(as_of: 2026-12-17)*
 - [concepts/retrieval-and-document-models](../concepts/retrieval-and-document-models.md) — which small models do embeddings and OCR? Clipstral, EmbeddingGemma 2, Jina v5.1-omni, Racine, OCRia-1, MiniCPM-OCR, Chandra 2.6, Indra OCR *(as_of: 2026-12-23)*
 
 ### Security (see state-of/cybersecurity)

@@ -90,7 +90,7 @@ Tools and products built on top of models. One page per tool.
 
 - [tools/chatgpt-for-healthcare](../tools/chatgpt-for-healthcare.md) — OpenAI's healthcare workspace and free ChatGPT for Clinicians tier: computer-use agents in EHRs and payer portals (CVS Health, Cigna, Abridge, Ambience; HealthAdminBench), cited clinical search, 20+ plugins incl. UpToDate and ChartGPT, API healthcare configuration of GPT-6.2 Astra at 74.4% HealthBench Professional *(as_of: 2026-11-16)*
 - [tools/dragon-copilot](../tools/dragon-copilot.md) — Microsoft's clinician-facing voice assistant for healthcare documentation and workflow automation *(as_of: 2026-04-22)*
-- [tools/hippocratic-ai](../tools/hippocratic-ai.md) — safety-focused healthcare agent company centered on medical workflows *(as_of: 2026-04-22)*
+- [tools/hippocratic-ai](../tools/hippocratic-ai.md) — safety-checked healthcare voice agents; Polaris 6 Ultra model and four tiers *(as_of: 2026-11-02)*
 - [tools/kora](../tools/kora.md) — healthcare operations assistant for scheduling and patient-service workflows *(as_of: 2026-04-22)*
 - [tools/open-evidence](../tools/open-evidence.md) — physician-oriented medical evidence and clinical-question tool *(as_of: 2026-04-22)*
 - [tools/openmed](../tools/openmed.md) — open-source, local-first SDK for clinical NER and PII/PHI de-identification across Python, Apple, Android, browser, and REST runtimes; Privacy Filter-architecture model families; Apache-2.0 *(as_of: 2026-10-19)*
@@ -228,7 +228,7 @@ Tools and products built on top of models. One page per tool.
 - [tools/lyria-4](../tools/lyria-4.md) — Google music generation model with section and stem editing *(as_of: 2026-12-15)*
 - [tools/axiom-math](../tools/axiom-math.md) — formal mathematical reasoning startup; 12/12 Putnam 2025; 99% ProofGen; AXLE Lean toolkit *(as_of: 2026-06-03)*  ·  _formal-verification_
 - [tools/claude-ship](../tools/claude-ship.md) — Anthropic's post-PR agents (beta): Code Review, PR Steward fixes failing checks and feedback without approving, Claude Approvals applies a repo policy file; `/ship` in Claude Code or per-repository admin enablement *(as_of: 2026-12-27)*  ·  _ai-code-review_
-- [tools/elevenlabs-scribe](../tools/elevenlabs-scribe.md) — speech-to-text product line for real-time and enterprise transcription workflows *(as_of: 2026-04-22)*  ·  _speech-to-text_
+- [tools/elevenlabs-scribe](../tools/elevenlabs-scribe.md) — speech-to-text product line for real-time and enterprise transcription workflows; Scribe v3 and ElevenAI *(as_of: 2026-12-09)*  ·  _speech-to-text_
 - [tools/expand-fetch](../tools/expand-fetch.md) — Expand's agent web-fetch API: trained Markdown (Iris) and hidden-JSON (X-Ray) models, citable snapshots, Highlights, Crawl, WebSync *(as_of: 2026-10-14)*  ·  _web-data-extraction_
 - [tools/hebbia](../tools/hebbia.md) — finance-oriented AI knowledge-work platform for document-heavy analysis *(as_of: 2026-04-22)*  ·  _finance-ai_
 - [tools/heygen](../tools/heygen.md) — synthetic-avatar video platform for communication, training, and marketing *(as_of: 2026-04-22)*  ·  _ai-avatar-video_

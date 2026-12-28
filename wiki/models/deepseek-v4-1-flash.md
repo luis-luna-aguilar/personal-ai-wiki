@@ -5,7 +5,7 @@ domains: [models, coding, agents]
 subcategory: open-weight-model
 tags: [open-weights, agentic, long-context]
 as_of: 2026-12-16
-sources: [ainews-deepseek-v4-1-flash-architecture-2026-10-15, ainews-deepseek-v4-1-flash-1017-2026-10-20, ainews-deepseek-deepinfer-2026-10-21, deepseek-v4-1-flash-1214-card, deepseek-v4-1-flash-1214-tweet, deepseek-api-pricing-2026-12, ainews-deepseek-1214-aa-2026-12-16, 2026-11-01-teortaxestex-2116958313812316400, latent-rk-weights-weight-space-programming-cuts-autoresearch-2026-11-03, 2026-10-22-pilvar222-2113260594547524087, ainews-kimi-science-2026-12-15]
+sources: [ainews-deepseek-v4-1-flash-architecture-2026-10-15, ainews-deepseek-v4-1-flash-1017-2026-10-20, ainews-deepseek-deepinfer-2026-10-21, deepseek-v4-1-flash-1214-card, deepseek-v4-1-flash-1214-tweet, deepseek-api-pricing-2026-12, ainews-deepseek-1214-aa-2026-12-16, 2026-11-01-teortaxestex-2116958313812316400, latent-rk-weights-weight-space-programming-cuts-autoresearch-2026-11-03, 2026-10-22-pilvar222-2113260594547524087, ainews-kimi-science-2026-12-15, 2026-12-08-asari-ai-inference-post, 2026-12-08-asari-ai-site]
 ---
 
 # DeepSeek V4.1 Flash
@@ -20,6 +20,7 @@ DeepSeek's current low-cost open-weight model, superseding the V4 Flash tier of 
 - **1017 build at release (October):** #1 open-weight in Code Arena WebDev (#12 overall, 1670), Agent Arena (#11 overall, $0.20 median per task) and the Vals Index (#8 overall under v2.2).
 - The 1017 build matched [Claude Opus 5.5](../history/models/claude-opus-5-5.md) at 75/100 on a long-horizon browser-use eval, at $0.22 vs $2.35 per task. DeepSeek's release figures put Terminal-Bench 4.0 at 42.3 (was 31.2).
 - **Pricing:** $0.30 / $1.20 per 1M input/output tokens at peak, half off-peak, cache hits $0.006/1M. On DeepSeek's API, Fireworks, Baseten, DeepInfra, Cloudflare and Together; Unsloth GGUFs for llama.cpp, with the Engram tables quantizable to Q6_K and streamable from disk.
+- **Asari AI** hosts it as a fast tier (2026-12-08): the launch post says up to 1,400 tok/s per user, the company site says 500+; promotional $0.35 / $1.40 per 1M input/output. Both speeds are the seller's figures.
 - Epoch Capabilities Index (third-party report, 2026-11-01): the 1017 build scores 159, level with GPT-5.5, 3 points above the 0910 build and 10 above V4 Pro.
 - **Security work** (Aikido benchmark, 2026-10-22): rediscovers 87.5% of benchmark CVEs at pass@3, behind only GPT-6 Astra (90.6%), at $2.40 per CVE found against $135.23 for Astra
 
@@ -40,6 +41,7 @@ On 2026-10-20 DeepSeek open-sourced DeepInfer (Apache 2.0), the vLLM-derived eng
 ## Recent changes
 
 - [2026-12-14] 1214 build: parallel tool calls, AA 32 → 41 at the same price and size.
+- [2026-12-08] Asari AI launches a fast hosted version.
 - [2026-11-01] Third-party Epoch index report: the 1017 build scores 159.
 - [2026-10-22] Added CVE rediscovery results and cost.
 - [2026-10-20] DeepSeek open-sourced DeepInfer, the V4.1 Flash serving engine: 3-day agent KV cache on SSD, 96% input-cache hits, $38 revenue per accelerator-hour off-peak; vLLM matched its decode throughput within 6%.
@@ -59,3 +61,5 @@ On 2026-10-20 DeepSeek open-sourced DeepInfer (Apache 2.0), the vLLM-derived eng
 - [(AINews) LLMs can read & write neural network weights: "Weight Space Programming" cuts Autoresearch out of the RSI loop](../sources/newsletters/latent-rk-weights-weight-space-programming-cuts-autoresearch-2026-11-03.md)
 - [DeepSeek V4.1 Flash on a CVE rediscovery benchmark](../sources/tweets/2026-10-22-pilvar222-2113260594547524087.md)
 - [AINews — 15 December 2026 recap](../sources/newsletters/ainews-kimi-science-2026-12-15.md)
+- [Asari AI ultrafast inference launch (quoted by Eric Schmidt)](../sources/tweets/2026-12-08-asari-ai-inference-post.md)
+- [Asari AI — home page and pricing](../sources/articles/2026-12-08-asari-ai-site.md)

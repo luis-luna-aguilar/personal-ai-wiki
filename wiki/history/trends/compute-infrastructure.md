@@ -15,3 +15,7 @@
 ## Archived from current page on 2026-12-27
 
 - [2026-06-18] Added outputmaxxing / compute-utilization framing from AMP: the frontier compute bottleneck includes MFU, scheduling, power, and grid-like coordination, not only GPU count.
+
+## Archived from current page on 2026-12-27
+
+- [2026-06-30] Added hybrid local/cloud routing as a compute-control counterforce for private, low-latency, repeated, or cheaper tasks.

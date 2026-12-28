@@ -38,7 +38,7 @@ How models work inside and how they are trained, edited, compressed and overseen
 
 ## Building, serving and using open models
 - [Open pretraining and model-building](open-model-training.md) — how are open base models built now? Olmicro, the next Olmo, Marin Mochi, INTELLECT-5-mini trained by agents, Model Factory, Sakana Sawara, Axion 1.0.
-- [Local and server inference](local-and-server-inference.md) — how to run and serve open models: 8GB VRAM and 64GB setups, Gyro, Unsloth, vLLM 0.33/0.34, Vera Rubin, ThunderAgent, DSpine, NVFP4, Pluralis, MacBook Pro M6, Opera, Harbor.
+- [Local and server inference](local-and-server-inference.md) — how to run and serve open models: 8GB VRAM and 64GB setups, Gyro, Unsloth, vLLM 0.33/0.34, Vera Rubin, ThunderAgent, DSpine, NVFP4, Pluralis, MacBook Pro M6, Opera, Harbor, Splash.
 - [Retrieval and document-parsing models](retrieval-and-document-models.md) — which small models do embeddings and OCR? Clipstral, EmbeddingGemma 2, Jina v5.1-omni, Racine, OCRia-1, MiniCPM-OCR, Chandra 2.6, Indra OCR.
 - [Inference efficiency research](inference-efficiency-research.md) — how is serving getting cheaper? DCOCO, parallel language models, latent sparse attention, TokenGate, BeNice!, NVMe KV cache, MFlashKV, NF12, agent-written kernels.
 - [AI chips and serving hardware](../trends/ai-chips-and-serving-hardware.md) — Rubin, TPU, Trainium, Ascend, Jalapeño.

@@ -4,7 +4,7 @@ type: concept
 domains: [models]
 tags: [open-weights]
 as_of: 2026-12-17
-sources: [2026-10-27-huggingface-agentionai-qwen3-8-flash-next-gyro-gguf, latent-p-ainews-anthropic-s1-2026-10-27, latent-ainews-anthropic-ends-coding-interviews-hunger-beats-2026-10-28, 2026-10-30-unslothai-2116156587404562491, 2026-12-14-unsloth-deepseek-v4-1-flash, latent-space-ainews-october-31-2026-10-31, 2026-11-03-github-tag-v0-33-0, 2026-11-16-github-tag-v0-34-0, 2026-11-03-vllm_project-2117767095090053475, 2026-11-18-vllm_project-2123102778885276004, 2026-11-04-latent-ehind-latent-space-kill-my-saas-jev-ai-in-2026-aiei-shanghai, latent-p-ainews-gemini-4-neon-gdm-s-opus-sol-contender-2026-11-19, 2026-11-12-vllm-2026-11-12-deepseek-v41-flash-vera-rubin, 2026-11-12-vllm_project-2121008091538092393, 2026-11-13-latent-p-ainews-jensen-huang-resigns-after-33-years-leading-nvidia, 2026-11-12-latent-p-ainews-d-day-decision-models-day, 2026-11-03-mlsys_haokang-2117749580431544558, 2026-11-10-huggingface-tencent-qwen3-8-27b-dspine-b16, latent-space-ainews-november-10-2026-11-10, 2026-11-11-unsloth-qwen3-8, 2026-11-11-danielhanchen-2120544760041730294, 2026-12-17-huggingface-nvidia-qwen4-35b-a3b-nvfp4, 2026-12-16-pluralis-decentralized-serving-of-1t-models, 2026-10-27-apple-10-apple-introduces-the-new-14-inch-macbook-pro-with-m6, 2026-10-28-thecode-p-google-s-new-model-lets-you-steer-ai-generated-worlds, 2026-10-27-opera-27-opera-doubles-down-on-local-ai-shipping-models-directly-in-its-browsers, 2026-11-10-9to5mac-10-apple-has-new-mac-app-coming-to-make-running-local-ai-models-easy, 2026-11-11-latent-p-ainews-mercor-750m-series-d-at-20b-valuation-3b-run-rate, 2026-12-16-tokenizers-1-0-release, 2026-10-27-opencode-qwen-local-setup, 2026-11-06-zdnet-local-ai-coding-test, 2026-11-04-deepseek-v4-1-flash-coder-gguf, 2026-12-05-llama-app-moe-cache, ainews-qwen4-memory-2026-12-05, 2026-11-04-arxiv-2611-06841, 2026-11-05-omarsar0-2118339557154504969, 2026-10-31-github-thelastoxygen-mafdet, 2026-10-31-github-l-wn-clusterchat]
+sources: [2026-10-27-huggingface-agentionai-qwen3-8-flash-next-gyro-gguf, latent-p-ainews-anthropic-s1-2026-10-27, latent-ainews-anthropic-ends-coding-interviews-hunger-beats-2026-10-28, 2026-10-30-unslothai-2116156587404562491, 2026-12-14-unsloth-deepseek-v4-1-flash, latent-space-ainews-october-31-2026-10-31, 2026-11-03-github-tag-v0-33-0, 2026-11-16-github-tag-v0-34-0, 2026-11-03-vllm_project-2117767095090053475, 2026-11-18-vllm_project-2123102778885276004, 2026-11-04-latent-ehind-latent-space-kill-my-saas-jev-ai-in-2026-aiei-shanghai, latent-p-ainews-gemini-4-neon-gdm-s-opus-sol-contender-2026-11-19, 2026-11-12-vllm-2026-11-12-deepseek-v41-flash-vera-rubin, 2026-11-12-vllm_project-2121008091538092393, 2026-11-13-latent-p-ainews-jensen-huang-resigns-after-33-years-leading-nvidia, 2026-11-12-latent-p-ainews-d-day-decision-models-day, 2026-11-03-mlsys_haokang-2117749580431544558, 2026-11-10-huggingface-tencent-qwen3-8-27b-dspine-b16, latent-space-ainews-november-10-2026-11-10, 2026-11-11-unsloth-qwen3-8, 2026-11-11-danielhanchen-2120544760041730294, 2026-12-17-huggingface-nvidia-qwen4-35b-a3b-nvfp4, 2026-12-16-pluralis-decentralized-serving-of-1t-models, 2026-10-27-apple-10-apple-introduces-the-new-14-inch-macbook-pro-with-m6, 2026-10-28-thecode-p-google-s-new-model-lets-you-steer-ai-generated-worlds, 2026-10-27-opera-27-opera-doubles-down-on-local-ai-shipping-models-directly-in-its-browsers, 2026-11-10-9to5mac-10-apple-has-new-mac-app-coming-to-make-running-local-ai-models-easy, 2026-11-11-latent-p-ainews-mercor-750m-series-d-at-20b-valuation-3b-run-rate, 2026-12-16-tokenizers-1-0-release, 2026-10-27-opencode-qwen-local-setup, 2026-11-06-zdnet-local-ai-coding-test, 2026-11-04-deepseek-v4-1-flash-coder-gguf, 2026-12-05-llama-app-moe-cache, ainews-qwen4-memory-2026-12-05, 2026-11-04-arxiv-2611-06841, 2026-11-05-omarsar0-2118339557154504969, 2026-10-31-github-thelastoxygen-mafdet, 2026-10-31-github-l-wn-clusterchat, 2026-09-17-inco-splash, 2026-09-19-inco-splash-post]
 ---
 
 # Local and server inference
@@ -38,6 +38,10 @@ Running open-weight models on your own hardware or servers: fitting large models
 
 - **Pluralis** served the 1.6T DeepSeek V4 Pro on 11 RTX PRO 6000 GPUs across seven European countries over the public internet at 17.8 tok/s per sequence.
 
+## Engines built around one model
+
+- **Splash** (Inco, 2026-09-17): open-source (Apache 2.0) engine for Apple silicon with kernels and a draft model made for each supported model, so far Qwen3.8-27B and Qwen3.6-35B-A3B. Needs M3 or newer, macOS 26.4+ and 36 GB; also in LM Studio Bionic. Inco measures Qwen3.8-27B at 74 tok/s on a 48 GB M5 Pro against 38 for oMLX and 24 for Ollama, and 144 tok/s on an M5 Max.
+
 ## Consumer hardware and apps
 
 - **MacBook Pro M6** (2026-10-27, from $1,999): LLM prompt processing up to 25% faster than M5; memory still tops out at 32GB.
@@ -52,6 +56,7 @@ Running open-weight models on your own hardware or servers: fitting large models
 - [2026-12-16] Added llama.cpp MoE streaming, local coding tests and tokenizers 1.0.
 - [2026-11-04] Added ServerBench, agents designing serving systems.
 - [2026-10-31] Added MAFDET and ClusterChat.
+- [2026-09-17] Added Splash, a model-specific engine for Macs.
 
 ## Related
 
@@ -97,3 +102,5 @@ Running open-weight models on your own hardware or servers: fitting large models
 - [Summary of ServerBench](../sources/tweets/2026-11-05-omarsar0-2118339557154504969.md)
 - [MAFDET repository](../sources/articles/2026-10-31-github-thelastoxygen-mafdet.md)
 - [ClusterChat repository](../sources/articles/2026-10-31-github-l-wn-clusterchat.md)
+- [Inco AI — Splash: a local engine built around the model](../sources/articles/2026-09-17-inco-splash.md)
+- [Inco AI thread introducing Splash](../sources/tweets/2026-09-19-inco-splash-post.md)

@@ -21,3 +21,7 @@
 ## Archived from current page on 2026-12-27
 
 - [2026-10-26] Eleven v4 and v4 Turbo replace Eleven v3 under Voice models; the v3 page moved to history.
+
+## Archived from current page on 2026-12-27
+
+- [2026-10-28] Added Dessa (Block) to real-time voice / interaction: first full-duplex conversation model trained only on human speech; research access only.

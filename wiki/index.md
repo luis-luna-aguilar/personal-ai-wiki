@@ -91,7 +91,7 @@ See `wiki/sources/` — source summaries are not indexed here. Use `grep` or Glo
 - state-of: 13
 - models: 59
 - tools: 146
-- benchmarks: 20
+- benchmarks: 21
 - workflows: 17
 - concepts: 61
 - trends: 54
@@ -99,4 +99,4 @@ See `wiki/sources/` — source summaries are not indexed here. Use `grep` or Glo
 - use-cases: 6
 - robotics: 1
 
-**Total content pages: 405.**
+**Total content pages: 406.**

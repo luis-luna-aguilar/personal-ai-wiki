@@ -32,3 +32,7 @@
 ## Archived from current page on 2026-12-27
 
 - [2026-10-21] Image editing gets an open-weight leader: Bria's Fibo 2.0 (8B, non-commercial weights) tops Artificial Analysis's open-weight editing board; Krea 3 Ultra joins the closed editing top tier at #4–#8 depending on the arena. New AI image editing section gathers them with GPT-Image-2.5 and MAI-Image-2.5; Krea lines merged.
+
+## Archived from current page on 2026-12-27
+
+- [2026-10-29] ElevenLabs SFX v3 added to sound generation.

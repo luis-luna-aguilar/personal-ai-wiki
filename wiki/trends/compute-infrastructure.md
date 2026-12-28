@@ -3,15 +3,15 @@ title: Compute infrastructure as decisive competitive moat
 type: trend
 domains: [models]
 tags: [anthropic]
-as_of: 2026-11-14
-sources: [ainews-2026-04-21, runtime-improvements-improve-agent-economics, google-cloud-next-2026, ainews-2026-04-25, ai-earnings-capex-2026-04-30, inference-inflection-agent-runtime-2026-04-30, parallel-web-agent-apis-2026-04-30, persistent-cloud-computers-agents-2026-05-01, stripe-agent-native-commerce-fraud-2026-04-29, ainews-not-much-happened-2026-07-02, local-ai-infrastructure-2026-06, outputmaxxing-amp-compute-utilization-2026-06, railway-agent-native-cloud-2026-05-20, daytona-giving-agents-computers-2026-05-21, modal-agent-experience-2026-07-08, ainews-new-ai-infra-unicorns-2026-05-22, amd-acquires-taalas-2026-08-07, ainews-memory-prices-openai-pause-2026-08-19, anthropic-s1-filing-2026-10-26, ainews-deepseek-deepinfer-2026-10-21, ainews-inference-systems-2026-10-22, modular-the-max-license-2026-10-22, chris-lattner-on-max-source-availability-2026-10-23, 2026-11-09-blog-global-network-tpu-8i-max-and-8tx, 2026-11-13-sundarpichai-2121338095664808238, 2026-11-10-thecode-p-anthropic-s-new-claude-duo-codes-at-half-the-cost, 2026-11-14-latent-p-ainews-the-no-ai-slop-manifesto, latent-space-ainews-october-31-2026-10-31]
+as_of: 2026-12-18
+sources: [ainews-2026-04-21, runtime-improvements-improve-agent-economics, google-cloud-next-2026, ainews-2026-04-25, ai-earnings-capex-2026-04-30, inference-inflection-agent-runtime-2026-04-30, parallel-web-agent-apis-2026-04-30, persistent-cloud-computers-agents-2026-05-01, stripe-agent-native-commerce-fraud-2026-04-29, ainews-not-much-happened-2026-07-02, local-ai-infrastructure-2026-06, outputmaxxing-amp-compute-utilization-2026-06, railway-agent-native-cloud-2026-05-20, daytona-giving-agents-computers-2026-05-21, modal-agent-experience-2026-07-08, ainews-new-ai-infra-unicorns-2026-05-22, amd-acquires-taalas-2026-08-07, ainews-memory-prices-openai-pause-2026-08-19, anthropic-s1-filing-2026-10-26, ainews-deepseek-deepinfer-2026-10-21, ainews-inference-systems-2026-10-22, modular-the-max-license-2026-10-22, chris-lattner-on-max-source-availability-2026-10-23, 2026-11-09-blog-global-network-tpu-8i-max-and-8tx, 2026-11-13-sundarpichai-2121338095664808238, 2026-11-10-thecode-p-anthropic-s-new-claude-duo-codes-at-half-the-cost, 2026-11-14-latent-p-ainews-the-no-ai-slop-manifesto, latent-space-ainews-october-31-2026-10-31, 2026-12-18-openai-faster-inference-with-etched]
 ---
 
 # Compute infrastructure as decisive competitive moat
 
 Frontier AI labs are securing compute capacity at a scale that creates structural competitive advantages beyond what algorithm quality alone can overcome — but by mid-2026 the page's own evidence carries as many counterforces to that moat (open-weight models competing with far less disclosed infrastructure, runtime and inference-systems efficiency gains, hybrid local/cloud routing, and the "outputmaxxing" argument that utilization matters as much as cluster size) as signals reinforcing it. As of 2026, access to multi-gigawatt compute is diverging rapidly between labs with strategic infrastructure partnerships and those without, but the compute-moat thesis should be read alongside its limits, not in isolation.
 
-## Current status (as of 2026-11-09)
+## Current status (as of 2026-12-18)
 
 - Google TPU v8 announced at Cloud Next '26: split into 8t for training and 8i for inference; Google claims ~3× compute per pod vs Ironwood for 8t, 1,152 TPUs per pod for 8i, and up to 1 million TPUs in a single 8t cluster
 - Anthropic secured up to 5 GW of compute with Amazon alongside a $5B investment, with up to $20B more available
@@ -27,6 +27,7 @@ Frontier AI labs are securing compute capacity at a scale that creates structura
 - Compute moat is not only cluster size. AMP's "outputmaxxing" thesis argues that utilization, scheduling, power, and systems coordination determine how much useful work a lab extracts from its GPUs.
 - The source frames future AI infrastructure as more grid-like: FLOPs flowing across capacity similar to electricity, with scheduling and market coordination becoming core infrastructure problems.
 - Anthropic's S-1 (2026-10-26) gives the first audited frontier-lab accounts: compute contracts reach about $155B a year by 2028 (see [Anthropic's S-1 and IPO](anthropic-ipo.md)).
+- **Models can write the software for new chips** (OpenAI with Etched, 2026-12-18, OpenAI's own figures): given only Etched's documentation, a Kimi K3 attention kernel reached 97% of roofline (the hardware's theoretical ceiling) in 28 hours, and prefill on code already optimized by engineers and agents gained 14.2% in 30 hours. Kernel software has been a barrier for new silicon.
 
 Memory prices, GPU rents, power, water, orbital capacity and data-center opposition are on [Compute supply constraints](compute-supply-constraints.md).
 
@@ -74,6 +75,7 @@ Modular's MAX inference engine source is now available under a simplified, royal
 ## Recent changes
 
 - [2026-12-27] Split: compute in orbit moved to [Compute supply constraints](compute-supply-constraints.md).
+- [2026-12-18] OpenAI reports its models writing near-ceiling inference kernels for Etched chips from documentation.
 - [2026-11-29] Split: the Lab and subscription economics section (June 2026 OpenAI financials, subscriber compute costs, Scale "6% Report", Oracle, and the Anthropic S-1/IPO subsection) and the Compute markets section (SF Compute) moved to [Compute economics](compute-economics.md), with their three Recent-changes entries; a pointer remains.
 - [2026-11-09] Google adds two TPU 8 systems and native PyTorch support.
 - [2026-10-22] MAX source available under a royalty-free MAX License.
@@ -82,7 +84,6 @@ Modular's MAX inference engine source is now available under a simplified, royal
 - [2026-08-07] AMD (Lisa Su) acquired custom-ASIC inference startup Taalas, which etches specific model weights directly into silicon — a concrete vertical-integration move by a major GPU vendor, though the source itself notes unresolved skepticism about etched-LLM economics from its own podcast coverage.
 - [2026-07-08] Agent-execution-layer analog spun off into a dedicated page: [Agent-native compute infrastructure](agent-native-compute.md) covers Daytona/Modal/Railway sandbox economics, RL/eval workload shapes, and the infra funding wave (Exa, Turbopuffer, Hark, Modal).
 - [2026-07-02] Added inference-systems counterforce: DSpark/vLLM, TwoTower, WebGPU Gemma, and kernel-level work show competition moving below model weights into runtime speed and serving economics.
-- [2026-06-30] Added hybrid local/cloud routing as a compute-control counterforce for private, low-latency, repeated, or cheaper tasks.
 
 ## Sources
 
@@ -114,3 +115,4 @@ Modular's MAX inference engine source is now available under a simplified, royal
 - [Anthropic’s new Claude duo codes at half the cost](../sources/newsletters/2026-11-10-thecode-p-anthropic-s-new-claude-duo-codes-at-half-the-cost.md)
 - [(AINews) The No AI Slop Manifesto](../sources/newsletters/2026-11-14-latent-p-ainews-the-no-ai-slop-manifesto.md)
 - [(AINews) Google admits AI Mode hurts Search revenue; -15% $500B drop worst since 2004 IPO. AI Bear Market coming?](../sources/newsletters/latent-space-ainews-october-31-2026-10-31.md)
+- [OpenAI — From better models to faster inference with Etched](../sources/articles/2026-12-18-openai-faster-inference-with-etched.md)

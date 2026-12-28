@@ -4,7 +4,7 @@ type: trend
 domains: [cybersecurity, coding]
 tags: [anthropic]
 as_of: 2026-12-17
-sources: [anthropic-formal-verification-2026-10-22, bcherny-formal-verification-agent-sdk-2026-09-22, deepmind-alphaproof-code-2026-11-10, googledeepmind-2122366992376107167-2026-11-16, 2026-12-17-latent-ainews-gemini-titanium-frontier-blue-red-team-cybersecurity, ainews-kimi-science-2026-12-15, google-antigravity-teamwork-2026-11-13, theorem-verified-software-stack-2026-09-29, googledeepmind-2120484246401777737-2026-11-11, mirrokni-2121351383236436247-2026-11-13, latent-p-formal-verification-2026-11-20, 2026-11-09-broyojo42-2119846041214206286, 2026-11-09-formalizing-cpython]
+sources: [anthropic-formal-verification-2026-10-22, bcherny-formal-verification-agent-sdk-2026-09-22, deepmind-alphaproof-code-2026-11-10, googledeepmind-2122366992376107167-2026-11-16, 2026-12-17-latent-ainews-gemini-titanium-frontier-blue-red-team-cybersecurity, ainews-kimi-science-2026-12-15, google-antigravity-teamwork-2026-11-13, theorem-verified-software-stack-2026-09-29, googledeepmind-2120484246401777737-2026-11-11, mirrokni-2121351383236436247-2026-11-13, latent-p-formal-verification-2026-11-20, 2026-11-09-broyojo42-2119846041214206286, 2026-11-09-formalizing-cpython, 2026-12-11-buehler-supersonic-fracture-lean]
 ---
 
 # AI formal verification
@@ -25,6 +25,10 @@ The trend: models are making formal verification of ordinary software affordable
 - **OpenSSL:** Axiom formally verified core client paths in Lean, found multiple real bugs, and partnered with the OpenSSL Foundation (as reported).
 - **Tools:** Meta open-sourced Leanified Hoare Logic and the ProofCert C verifier (as reported).
 - **CPython in Lean (2026-11-09):** Claude Opus 5.5 agents wrote about 614,000 lines of Lean mirroring CPython, tested against the real interpreter. It surfaced 415 bug reports, about 55 able to crash the interpreter or corrupt memory. Independent review mattered because an accepted proof can still say nothing true about the program.
+
+## Machine-checked physics
+
+- **Supersonic fracture (Markus Buehler, MIT, 2026-12-11):** AI agents working under the author's direction built a Lean 4 library of 4,489 theorems (no unproved steps, standard axioms only) showing that a crack can outrun sound, starting from the forces between atoms. It holds for a one-dimensional chain of atoms with a two-slope bond law at set stiffness ratios, not for materials in general; uniqueness and stability are open.
 
 ## Why it matters
 
@@ -47,6 +51,7 @@ Once proof is cheap, the question shifts from "did the tests pass?" to "is the s
 ## Recent changes
 
 - [2026-12-17] Added AlphaProof Code on Signal, Axiom on OpenSSL and Meta verification releases
+- [2026-12-11] Added a Lean-checked physics result on supersonic fracture.
 - [2026-11-09] Added the CPython formalization.
 - [2026-10-22] Page created: Anthropic and Theorem formally verified 239 OSS-Fuzz entry points with Claude; existing formal-methods material on the wiki linked from here.
 
@@ -65,3 +70,4 @@ Once proof is cheap, the question shifts from "did the tests pass?" to "is the s
 - [Latent Space — formal verification companies and &Truth](../sources/newsletters/latent-p-formal-verification-2026-11-20.md)
 - [David Andrews: formalizing CPython with Opus 5.5](../sources/tweets/2026-11-09-broyojo42-2119846041214206286.md)
 - [Formalizing CPython](../sources/articles/2026-11-09-formalizing-cpython.md)
+- [Buehler — Supersonic fracture proved from the interatomic potential](../sources/papers/2026-12-11-buehler-supersonic-fracture-lean.md)
