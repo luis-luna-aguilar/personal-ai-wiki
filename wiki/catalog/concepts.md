@@ -1,7 +1,7 @@
 ---
 title: 'Catalog: Concepts'
 type: index
-as_of: 2026-12-27
+as_of: 2026-12-29
 ---
 
 # Catalog: Concepts
@@ -11,6 +11,7 @@ One line per page. Back to the [index](../index.md).
 ## Concepts
 
 Ideas and techniques.
+- [concepts/blood-language](../concepts/blood-language.md) — Anomaly's pre-alpha memory-safe language with model checking, property tests and an agent skill *(as_of: 2026-12-29)*
 - [concepts/agent-tool-surface](../concepts/agent-tool-surface.md) — bash versus typed tools; Microsoft’s bash study and Freehand *(as_of: 2026-12-07)*
 - [concepts/harness-cost](../concepts/harness-cost.md) — what the harness does to cost per task: HarnessTax, Artificial Analysis, Baseten, system-prompt sizes *(as_of: 2026-12-09)*
 

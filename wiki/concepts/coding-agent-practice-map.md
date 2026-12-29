@@ -3,7 +3,7 @@ title: Coding-agent practice map
 type: concept
 domains: [agents, coding]
 hub: true
-as_of: 2026-12-27
+as_of: 2026-12-29
 ---
 
 # Coding-agent practice map
@@ -22,6 +22,7 @@ How to work with coding agents: daily practice, review and merge, repository set
 - [Crabbox](../tools/crabbox.md) — run tests and builds on remote runners from a local edit loop (`crabbox run`), with auditable proof output.
 - [Shepherd](../tools/shepherd.md) — Git-like checkpoint, rollback and fork for live agent runs.
 - [Agent-ready repository and CI](../workflows/agent-ready-repository.md) — what the codebase needs for agents: lint rules over instructions, AGENTS.md, DESIGN.md, SKILL.md, fast CI, Vercel CI, ty, Composio, exhale duplication gate, codebase as agent memory, ablating rules.
+- [Blood (programming language)](blood-language.md) — what would a language built to be checked by coding agents look like? Anomaly, effects, model checking, property tests, incremental checks, agent skill.
 
 - [Factory](../tools/factory.md) — a coding agent free for individuals who bring their own subscription or API keys.
 - [T3 Code](../tools/t3-code.md) — open-source multi-vendor agent workspace: multi-machine threads, telemetry dispute, PostHog.

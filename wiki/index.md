@@ -1,7 +1,7 @@
 ---
 title: Wiki Index
 type: index
-as_of: 2026-12-27
+as_of: 2026-12-29
 ---
 
 # Wiki Index
@@ -39,7 +39,7 @@ Read this file, then take one hop to a dashboard or map, then to the page. Maps 
 Middle layer between this index and the pages (`hub: true`): every content page is linked from a state-of page or a map.
 
 - [concepts/agent-design-map](concepts/agent-design-map.md) — how agents are built and run: harness, loops, multi-agent patterns, context and memory, runtimes, protocols, routing *(as_of: 2026-12-27)*
-- [concepts/coding-agent-practice-map](concepts/coding-agent-practice-map.md) — working with coding agents: practices, review, merge approval, repository setup, add-ons *(as_of: 2026-12-27)*
+- [concepts/coding-agent-practice-map](concepts/coding-agent-practice-map.md) — working with coding agents: practices, review, merge approval, repository setup, add-ons *(as_of: 2026-12-29)*
 - [concepts/evals-and-benchmarks-map](concepts/evals-and-benchmarks-map.md) — measuring models and agents: eval concepts and playbooks, eval/testing tools, all benchmarks by coding, agents, computer use, domain *(as_of: 2026-12-27)*
 - [concepts/model-research-map](concepts/model-research-map.md) — model research: interpretability, chain-of-thought oversight and safety, RL and weight editing, quantization, open pretraining, local and server inference, retrieval and OCR models, world models *(as_of: 2026-12-27)*
 - [trends/trends-map](trends/trends-map.md) — all trend, use-case and robotics pages by theme: economy, safety and security (through its companion map), compute and open models, science, media and voice, physical AI (through its companion map) *(as_of: 2026-12-27)*
@@ -93,10 +93,10 @@ See `wiki/sources/` — source summaries are not indexed here. Use `grep` or Glo
 - tools: 158
 - benchmarks: 22
 - workflows: 17
-- concepts: 62
+- concepts: 63
 - trends: 54
 - training: 31
 - use-cases: 6
 - robotics: 1
 
-**Total content pages: 418.**
+**Total content pages: 419.**

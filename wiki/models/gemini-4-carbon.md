@@ -4,8 +4,8 @@ type: model
 domains: [models, coding, cybersecurity]
 subcategory: frontier-model
 tags: [google, closed-source]
-as_of: 2026-12-21
-sources: [google-introducing-gemini-4-carbon, google-introducing-gemini-4-hydrogen, every-vibe-check-gemini-4-carbon-2026-11-10, every-carbon-verdict-recap-2026-11-15, 2026-10-28-artificialanlys-2115494553780367384, ainews-aa-v5-gap-2026-10-29, 2026-11-10-blog-gemini-4-carbon-now-available, 2026-11-14-vectorlab-news-fable-5-2, 2026-11-11-latent-p-ainews-mercor-750m-series-d-at-20b-valuation-3b-run-rate, 2026-11-06-thebatch-the-batch-issue-378, thebatch-the-batch-issue-381-2026-11-27, 2026-11-10-google-2120186185423159331, 2026-11-12-latent-p-ainews-d-day-decision-models-day, latent-rk-weights-weight-space-programming-cuts-autoresearch-2026-11-03, 2026-12-21-google-learn-gemini-4-carbon-developer-guide, 2026-11-11-superhuman-p-anthropic-takes-on-microsoft-google-with-3-new-tools, 2026-11-13-superhuman-p-anthropic-brings-claude-into-your-video-calls]
+as_of: 2026-12-27
+sources: [google-introducing-gemini-4-carbon, google-introducing-gemini-4-hydrogen, every-vibe-check-gemini-4-carbon-2026-11-10, every-carbon-verdict-recap-2026-11-15, 2026-10-28-artificialanlys-2115494553780367384, ainews-aa-v5-gap-2026-10-29, 2026-11-10-blog-gemini-4-carbon-now-available, 2026-11-14-vectorlab-news-fable-5-2, 2026-11-11-latent-p-ainews-mercor-750m-series-d-at-20b-valuation-3b-run-rate, 2026-11-06-thebatch-the-batch-issue-378, thebatch-the-batch-issue-381-2026-11-27, 2026-11-10-google-2120186185423159331, 2026-11-12-latent-p-ainews-d-day-decision-models-day, latent-rk-weights-weight-space-programming-cuts-autoresearch-2026-11-03, 2026-12-21-google-learn-gemini-4-carbon-developer-guide, 2026-11-11-superhuman-p-anthropic-takes-on-microsoft-google-with-3-new-tools, 2026-11-13-superhuman-p-anthropic-brings-claude-into-your-video-calls, google-gemini-cryptanalysis-safeguards-2026-12-27]
 ---
 
 # Gemini 4 Carbon
@@ -20,6 +20,7 @@ Google DeepMind's strongest Gemini 4 model, announced 2026-10-28, two weeks afte
 - **Google's figures:** #1 on Artificial Analysis Intelligence Index v5.0 at launch (59); WebDev Arena #4 (1768, +89 over Argon); cyber: SEC-bench Pro 88.2%, ExploitGym 54.8%, CWE-bench 71.0%, more than 2x Argon's secure-code success rate.
 - **Alignment claims:** 0.0% successful cheating on Terminal-Bench 4.0 (0.4% attempts); about 80% fewer high-severity misalignment alerts in internal coding; about half Argon's unsupported claims; 0.0% attack success on Gray Swan's indirect prompt-injection benchmark.
 - **Reported scores:** FrontierCode 2.0 40.0% (Argon 26.3%, per Cognition), CursorBench 60.4% (per Cursor), ARC-AGI-3 99.1% with a provider adapter and 65.1% standard (ARC Prize). A Vector Lab review says it still hallucinates.
+- **Cryptanalysis safeguard (2026-12-27):** Google is rolling out blocks on using it to break widely used cryptography; defensive and post-quantum work stays allowed (see [Post-quantum migration](../trends/post-quantum-migration.md)).
 
 ## Reception
 
@@ -33,6 +34,7 @@ Every's seven testers found Carbon a much stronger coder than Argon and "a win f
 
 ## Recent changes
 
+- [2026-12-27] Cryptanalysis safeguards rolling out.
 - [2026-11-15] Every's verdict: stronger coder than Argon, does not stop on its own; start at low thinking.
 - [2026-11-14] Specs, general availability, reported scores and access added.
 - [2026-10-28] Announced as Google's strongest model; Fairwind defenders first; AA Intelligence Index v5.0 59; $2/$10 introductory.
@@ -56,3 +58,4 @@ Every's seven testers found Carbon a much stronger coder than Argon and "a win f
 - [Google AI Studio](../sources/articles/2026-12-21-google-learn-gemini-4-carbon-developer-guide.md)
 - [Anthropic takes on Microsoft & Google with 3 new tools](../sources/newsletters/2026-11-11-superhuman-p-anthropic-takes-on-microsoft-google-with-3-new-tools.md)
 - [Anthropic brings Claude into your video calls](../sources/newsletters/2026-11-13-superhuman-p-anthropic-brings-claude-into-your-video-calls.md)
+- [Google DeepMind — Cryptanalysis safeguards for Gemini](../sources/articles/google-gemini-cryptanalysis-safeguards-2026-12-27.md)

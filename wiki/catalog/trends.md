@@ -94,7 +94,7 @@ Things being watched that haven't solidified yet.
 - [trends/lab-safety-assessments](../trends/lab-safety-assessments.md) — risk ratings and outside assessment of frontier labs *(as_of: 2026-12-23)*
 - [trends/training-data-attacks-and-defences](../trends/training-data-attacks-and-defences.md) — poisoned and harmful training data, GRAFT, probe monitors *(as_of: 2026-12-22)*
 - [trends/ai-rd-acceleration](../trends/ai-rd-acceleration.md) — measured AI speed-up of AI research, time horizons, pretraining-loss pacing *(as_of: 2026-12-23)*
-- [trends/post-quantum-migration](../trends/post-quantum-migration.md) — AI-found cryptographic weaknesses and the move to post-quantum *(as_of: 2026-12-23)*
+- [trends/post-quantum-migration](../trends/post-quantum-migration.md) — AI-found cryptographic weaknesses and the move to post-quantum, including lab cryptanalysis safeguards *(as_of: 2026-12-27)*
 - [trends/ai-genomics-and-protein-design](../trends/ai-genomics-and-protein-design.md) — DNA models, protein design, cell-response models, AI-designed phages *(as_of: 2026-12-01)*
 - [trends/ai-math-claimed-proofs](../trends/ai-math-claimed-proofs.md) — claimed AI proofs of major open problems and their status *(as_of: 2026-12-21)*
 

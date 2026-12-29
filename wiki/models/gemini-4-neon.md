@@ -4,8 +4,8 @@ type: model
 domains: [models, coding, cybersecurity]
 subcategory: frontier-model
 tags: [google, closed-source]
-as_of: 2026-12-21
-sources: [google-introducing-gemini-4-neon, every-mini-vibe-check-gemini-4-neon-2026-11-20, every-neon-verdict-recap-2026-11-22, devin-neon-vs-opus-2026-12-17, devin-gemini-4-neon-2026-11-18, cognition-2123553121653944391-2026-11-19, valsai-2123168167879147542-2026-11-18, 2026-11-30-_philschmid-2127396858398159095, openrouter-google-passes-anthropic-in-daily-spend-2026-11-30, 2026-12-02-email-claude-code-projects-makes-everyone-a-director, 2026-11-19-thecode-google-s-new-model-codes-like-anthropic-s-flagship-for-less, 2026-11-18-antigravity-gemini-4-neon-in-google-antigravity, 2026-12-21-google-whats-new-gemini-4-neon, 2026-11-18-googledeepmind-2123167884411077030, the-code-agent-purchases-and-wells-fargo-2026-11-23, 2026-11-21-vectorlab-news-gpt-6-2-is-a-flop, thebatch-the-batch-issue-381-2026-11-27, 2026-11-24-email-google-s-neon-is-great-on-a-short-leash, 2026-11-29-email-where-does-your-attention-go-when-ai-does-your-work]
+as_of: 2026-12-27
+sources: [google-introducing-gemini-4-neon, every-mini-vibe-check-gemini-4-neon-2026-11-20, every-neon-verdict-recap-2026-11-22, devin-neon-vs-opus-2026-12-17, devin-gemini-4-neon-2026-11-18, cognition-2123553121653944391-2026-11-19, valsai-2123168167879147542-2026-11-18, 2026-11-30-_philschmid-2127396858398159095, openrouter-google-passes-anthropic-in-daily-spend-2026-11-30, 2026-12-02-email-claude-code-projects-makes-everyone-a-director, 2026-11-19-thecode-google-s-new-model-codes-like-anthropic-s-flagship-for-less, 2026-11-18-antigravity-gemini-4-neon-in-google-antigravity, 2026-12-21-google-whats-new-gemini-4-neon, 2026-11-18-googledeepmind-2123167884411077030, the-code-agent-purchases-and-wells-fargo-2026-11-23, 2026-11-21-vectorlab-news-gpt-6-2-is-a-flop, thebatch-the-batch-issue-381-2026-11-27, 2026-11-24-email-google-s-neon-is-great-on-a-short-leash, 2026-11-29-email-where-does-your-attention-go-when-ai-does-your-work, google-gemini-cryptanalysis-safeguards-2026-12-27]
 ---
 
 # Gemini 4 Neon
@@ -20,6 +20,7 @@ Google DeepMind's midweight Gemini 4 model, launched 2026-11-18 and the newest o
 - **Cost:** 32% lower cost per task than Carbon at high; Glean, quoted in Google's launch post, found it matched or beat Carbon at 3x the speed and 60% of the cost
 - **OpenRouter uptake (2026-11-30):** usage grew 524% in a week to 3.15T tokens twelve days after launch, ranking #2 for software implementation. On Sunday 2026-11-29 OpenRouter users spent more on Google models than on Anthropic's for the first time in 2026 (one day only).
 - **Speed and pitch:** about 110 output tokens per second; Google says it nearly matches Claude Opus 5.5 on two coding benchmarks for 25% less.
+- **Cryptanalysis safeguard (2026-12-27):** Google is rolling out blocks on using it to break widely used cryptography; defensive and post-quantum work stays allowed (see [Post-quantum migration](../trends/post-quantum-migration.md)).
 
 ## Reception
 
@@ -38,6 +39,7 @@ Every's Mini-Vibe Check: with a person steering, Neon shows more taste than any 
 
 ## Recent changes
 
+- [2026-12-27] Cryptanalysis safeguards rolling out.
 - [2026-12-17] Cognition’s live test moved much of Devin’s work from Opus to Neon.
 - [2026-11-30] Added OpenRouter uptake, speed, and reviewer and tester assessments.
 - [2026-11-22] Every's verdict: best for steered work, drifts and burns tokens when left alone.
@@ -64,3 +66,4 @@ Every's Mini-Vibe Check: with a person steering, Neon shows more taste than any 
 - [Google Orchestrator, llama.cpp 1.0, The "Token Tax," and Agent Messaging](../sources/newsletters/thebatch-the-batch-issue-381-2026-11-27.md)
 - [Google's Neon Is Great… On a Short Leash](../sources/newsletters/2026-11-24-email-google-s-neon-is-great-on-a-short-leash.md)
 - [Where Does Your Attention Go When AI Does Your Work?](../sources/newsletters/2026-11-29-email-where-does-your-attention-go-when-ai-does-your-work.md)
+- [Google DeepMind — Cryptanalysis safeguards for Gemini](../sources/articles/google-gemini-cryptanalysis-safeguards-2026-12-27.md)

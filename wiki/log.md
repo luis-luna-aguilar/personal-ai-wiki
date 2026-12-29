@@ -1135,3 +1135,5 @@ grep "^- \[" wiki/log.md | tail -20
 - [2026-12-28] **ingest** | Exception in Claude's training opt-out | 2 pages updated, 0 created
 - [2026-12-28] **ingest** | Goodfire probes for reward hacking | 2 pages updated, 0 created
 - [2026-12-28] **ingest** | Opus 5.6 guard-model user report | 1 pages updated, 0 created
+- [2026-12-29] **ingest** | Google cryptanalysis safeguards for Gemini | 3 pages updated, 0 created
+- [2026-12-29] **ingest** | Blood programming language | 1 pages updated, 1 created
