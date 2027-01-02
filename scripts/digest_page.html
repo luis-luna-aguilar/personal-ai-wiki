@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
-<title>AI wiki digest</title>
-<meta name="claude:search" content="A private audio page for the daily AI news digest and the weekly vibe check. One tab per unanswered day, the vibe check and newsletter status. Play, change the speed, read the text, and reply per day: approve everything or dictate notes by item number.">
+<title>AI News</title>
+<meta name="claude:search" content="A private audio page for the daily AI news digest and the weekly vibe check. One tab per unanswered day, the vibe check and newsletter status. Play, change the speed, read the text, and reply per day: approve everything or add notes on items from any place in the text. The player can be hidden for reading.">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;600;800&display=swap">
 <style>
@@ -22,8 +22,8 @@ button[aria-pressed=true],#send,#approve{background:var(--ink);color:var(--bg);b
 header button[aria-pressed=true]{background:var(--topink);color:var(--top);border-color:var(--topink)}
 button:disabled{opacity:.45;cursor:default}
 :focus-visible{outline:3px solid var(--ink);outline-offset:2px}
-#reply{background:var(--reply);border-bottom:1px solid var(--line)}
-textarea{width:100%;min-height:130px;font:16px/1.5 inherit;font-family:inherit;padding:12px;border:1px solid var(--ink);border-radius:4px;background:var(--bg);color:var(--ink);margin:0 0 10px;resize:vertical}
+#reply{background:var(--reply);border-top:1px solid var(--line)}
+textarea{width:100%;min-height:90px;font:16px/1.5 inherit;font-family:inherit;padding:12px;border:1px solid var(--ink);border-radius:4px;background:var(--bg);color:var(--ink);margin:0 0 10px;resize:vertical}
 #state{margin:12px 0 0;font-weight:600}
 #bar{position:fixed;left:0;right:0;bottom:0;z-index:2;background:var(--top);color:var(--topink);border-top:1px solid var(--line);padding:8px max(12px,calc(50vw - 340px)) calc(8px + env(safe-area-inset-bottom,0px))}
 #pos{margin:0 0 6px;text-align:center;font-weight:600;font-variant-numeric:tabular-nums}
@@ -31,7 +31,28 @@ textarea{width:100%;min-height:130px;font:16px/1.5 inherit;font-family:inherit;p
 #bar button{min-height:84px;touch-action:manipulation;-webkit-user-select:none;user-select:none}
 #back,#fwd{flex:0 0 74px;padding:0}
 #toggle{flex:1;font-size:22px;font-weight:600;background:var(--topink);color:var(--top);border-color:var(--topink)}
-body.playing-bar{padding-bottom:calc(132px + env(safe-area-inset-bottom,0px))}
+body.playing-bar{padding-bottom:calc(150px + env(safe-area-inset-bottom,0px))}
+body.playing-bar.reading{padding-bottom:calc(84px + env(safe-area-inset-bottom,0px))}
+#barhead{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:0 0 6px}
+#barhead #pos{margin:0;text-align:left}
+#hide{font-size:14px}
+#bar #barhead #hide{min-height:36px}
+#bar #note{flex:0 0 74px;padding:0;font-size:20px}
+#bar.noaudio #pos,#bar.noaudio #hide,#bar.noaudio #back,#bar.noaudio #toggle,#bar.noaudio #fwd{display:none}
+#bar.noaudio #note{flex:1}
+#float{position:fixed;right:12px;bottom:calc(12px + env(safe-area-inset-bottom,0px));z-index:2;display:flex;gap:8px}
+#float button{min-width:56px;min-height:56px;border-radius:28px;background:var(--top);color:var(--topink);border-color:var(--line);box-shadow:0 2px 10px #0005;font-size:18px}
+#shade{position:fixed;inset:0;z-index:3;background:#0006}
+#sheet{position:fixed;left:0;right:0;bottom:0;z-index:4;max-height:85vh;max-height:85dvh;overflow-y:auto;overscroll-behavior:contain;background:var(--reply);border-top:1px solid var(--line);border-radius:12px 12px 0 0;padding:14px max(14px,calc(50vw - 340px)) calc(14px + env(safe-area-inset-bottom,0px))}
+#sheethead{display:flex;align-items:center;justify-content:space-between;margin:0 0 10px}
+#sheethead h2{margin:0}
+#picks{display:flex;flex-direction:column;gap:6px;margin:0 0 10px}
+#picks button{font-weight:400;font-size:15px;text-align:left;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;flex:0 0 auto;border-color:var(--line)}
+#picks button[aria-pressed=true]{border-color:var(--ink)}
+#mine{list-style:none;margin:12px 0;padding:0}
+#mine li{display:flex;gap:10px;align-items:center;border-top:1px solid var(--line);padding:6px 0}
+#mine span{flex:1;font-size:15px;line-height:1.35;overflow-wrap:anywhere}
+#mine button{flex:0 0 44px;padding:0}
 #list{padding:28px max(18px,calc(50vw - 340px));border-bottom:1px solid var(--line)}
 #list p{font-weight:600}
 #list ul{list-style:none;margin:0;padding:0}
@@ -48,25 +69,36 @@ body.playing-bar{padding-bottom:calc(132px + env(safe-area-inset-bottom,0px))}
   <div class="row" id="speeds" role="group" aria-label="Playback speed" hidden></div>
 </header>
 <section id="list" hidden>
-  <h2>Waiting for you</h2>
+  <h2 id="listhead">Waiting for you</h2>
   <p id="left"></p>
   <ul id="todo"></ul>
 </section>
+<main id="text"></main>
 <section id="reply" hidden>
   <h2>Your reply</h2>
-  <p>Approve everything, or tap the box and dictate notes by item number. Items you don't mention count as approved only if you say so.</p>
-  <textarea id="notes" aria-label="Notes by item number" placeholder="Approve, but skip number four"></textarea>
-  <div class="row"><button id="approve">Approve all</button><button id="send">Send notes</button></div>
+  <p id="unsent"></p>
+  <div class="row"><button id="approve">Approve all</button><button id="review">Notes</button></div>
   <p id="state" role="status"></p>
 </section>
-<main id="text"></main>
 <div id="bar" hidden>
-  <p id="pos"></p>
-  <div class="row"><button id="back" aria-label="Back 10 seconds">−10s</button><button id="toggle">▶ Play</button><button id="fwd" aria-label="Forward 10 seconds">+10s</button></div>
+  <div id="barhead"><p id="pos"></p><button id="hide">Hide player</button></div>
+  <div class="row"><button id="back" aria-label="Back 10 seconds">−10s</button><button id="toggle">▶ Play</button><button id="fwd" aria-label="Forward 10 seconds">+10s</button><button id="note">✎</button></div>
+</div>
+<div id="float" hidden><button id="fnote">✎</button><button id="unhide" aria-label="Show player">▶</button></div>
+<div id="shade" hidden></div>
+<div id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheettitle" hidden>
+  <div id="sheethead"><h2 id="sheettitle">Notes</h2><button id="close" aria-label="Close notes">✕</button></div>
+  <div id="picks" role="group" aria-label="Which item"></div>
+  <textarea id="notes" aria-label="Your note"></textarea>
+  <div class="row"><button id="add">Add note</button></div>
+  <ul id="mine"></ul>
+  <div class="row"><button id="send">Send notes</button><button id="approve2">Approve all</button></div>
+  <p id="state2" role="status"></p>
 </div>
 <script>
 {
-const $=i=>document.getElementById(i), audio=$('audio'), notes=$('notes'), state=$('state');
+const $=i=>document.getElementById(i), audio=$('audio'), notes=$('notes');
+const say=m=>{$('state').textContent=$('state2').textContent=m};
 let ep=null, db=null, busy=false, blob=false, resume=0, ticked=0;
 const keep=(k,v)=>{try{if(v===undefined)return localStorage.getItem(k);v===null?localStorage.removeItem(k):localStorage.setItem(k,v)}catch{return null}};
 const SPEEDS=[1,1.15,1.3,1.5],savedSpeed=()=>{const s=Number(keep('speed'))||1;return SPEEDS.includes(s)?s:s>1.5?1.5:s>1?1.3:1};
@@ -74,14 +106,108 @@ const setSpeed=s=>{audio.playbackRate=audio.defaultPlaybackRate=s;keep('speed',S
 for(const s of SPEEDS){const b=document.createElement('button');b.textContent=s+'×';b.dataset.s=s;b.onclick=()=>setSpeed(s);$('speeds').append(b)}
 // Daily episodes are named by their date, so an unanswered day stays apart from today's.
 const tab=e=>{const m=/^daily-(\d{4}-\d\d-\d\d)$/.exec(e.id||'');return m?'News '+new Date((e.covers||m[1])+'T12:00').toLocaleDateString('en-US',{month:'short',day:'numeric'}):e.kind||e.title};
+// Notes are collected one by one and sent together. `list` is the whole reply for this day.
+let list=[],merged=false,picks=[],pick=null,resumeAfter=false;
+const lines=t=>String(t||'').split('\n').map(s=>s.trim()).filter(Boolean);
+const saved=()=>lines(ep&&replies[ep.id]&&replies[ep.id].text);
+const unsent=()=>{const s=saved();return list.filter(n=>!s.includes(n)).length};
+const dirty=()=>list.join('\n')!==saved().join('\n');
+const store=()=>ep&&keep('notes-'+ep.id,dirty()?JSON.stringify({list,merged}):null);
+// Puts the saved reply and what is kept on this phone together.
+function restore(){
+  let k=null;try{k=JSON.parse(keep('notes-'+ep.id))}catch{}
+  const s=saved();
+  if(!k){const d=keep('draft-'+ep.id);list=d&&d.trim()&&!s.includes(d.trim())?[...s,d.replace(/\s*\n\s*/g,' ').trim()]:s}
+  else list=k.merged?k.list:[...s,...k.list.filter(n=>!s.includes(n))];
+}
 // An approved day keeps its approve button off; notes can still be changed.
-const show=r=>{const ok=!!(r&&r.approved);$('approve').disabled=ok;$('approve').textContent=ok?'✓ Approved':'Approve all';state.textContent=r?(ok&&!r.text?'Approved.':r.text?'Saved: “'+r.text+'”':'')+' It will be applied in the next run. You can still add or change notes.':''};
+function render(){
+  if(!ep)return;
+  const r=replies[ep.id],ok=!!(r&&r.approved),n=unsent(),changed=dirty();
+  for(const i of ['approve','approve2']){$(i).disabled=busy||ok;$(i).textContent=ok?'✓ Approved':'Approve all'}
+  $('send').disabled=busy||!(changed&&(list.length||r)||notes.value.trim());
+  $('send').textContent=n?'Send '+n+(n>1?' notes':' note'):changed?'Send changes':'Send notes';
+  $('unsent').textContent=n?n+(n>1?' unsent notes.':' unsent note.'):changed?'Unsent changes.':'';
+  $('review').textContent=list.length?'Notes ('+list.length+')':'Notes';
+  for(const i of ['note','fnote']){$(i).textContent=n?'✎ '+n:'✎';$(i).setAttribute('aria-label','Add a note'+(n?', '+n+' unsent':''));$(i).hidden=!ep.reply}
+  $('mine').replaceChildren(...list.map((t,i)=>{
+    const li=document.createElement('li'),s=document.createElement('span'),x=document.createElement('button');
+    s.textContent=t+(saved().includes(t)?' · sent':'');x.textContent='✕';x.setAttribute('aria-label','Remove note: '+t);
+    x.onclick=()=>{list.splice(i,1);store();render()};
+    li.append(s,x);return li;
+  }));
+}
+const show=r=>{say(r?(r.approved&&!r.text?'Approved. ':'Sent. ')+'It will be applied in the next run. You can still add or change notes.':'');render()};
+// Items are the paragraphs that start with "Number four." and the like.
+const ONES='zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen'.split(' ');
+const TENS={twenty:20,thirty:30,forty:40,fifty:50,sixty:60};
+function itemOf(s){
+  const m=/^Number ([a-z -]+|\d+)\./i.exec(s);if(!m)return null;
+  if(/^\d+$/.test(m[1]))return Number(m[1]);
+  let n=0;for(const w of m[1].toLowerCase().split(/[ -]+/)){const v=ONES.indexOf(w);if(v>=0)n+=v;else if(TENS[w])n+=TENS[w];else return null}
+  return n;
+}
+// Only the items on screen are offered. With more than one, none is chosen for you.
+function onScreen(){
+  const bottom=$('bar').hidden||document.body.classList.contains('reading')?innerHeight:$('bar').getBoundingClientRect().top;
+  return [...$('text').querySelectorAll('p[data-n]')].filter(p=>{const r=p.getBoundingClientRect();return Math.min(r.bottom,bottom)-Math.max(r.top,0)>=Math.min(20,r.height)});
+}
+function drawPicks(){
+  const options=picks.length?[...picks,{n:0,label:'General, no item number'}]:[];
+  $('picks').replaceChildren(...options.map(o=>{
+    const b=document.createElement('button');b.textContent=o.label;b.setAttribute('aria-pressed',pick===o.n);
+    b.onclick=()=>{pick=o.n;say('');drawPicks()};return b;
+  }));
+  notes.placeholder=pick?'Note on number '+pick+'…':'Your note…';
+}
+function openSheet(){
+  if(!ep||!ep.reply)return;
+  picks=onScreen().map(p=>({n:Number(p.dataset.n),label:p.dataset.n+' · '+p.textContent.replace(/^Number [^.]+\.\s*/i,'')}));
+  // A half-written note keeps the item it was started on.
+  const typed=keep('typing-'+ep.id);let t=null;try{t=JSON.parse(typed)}catch{}
+  notes.value=t?t.text:'';
+  pick=t&&t.pick!==null?t.pick:picks.length===1?picks[0].n:picks.length?null:0;
+  if(pick&&!picks.some(o=>o.n===pick))picks.unshift({n:pick,label:pick+' · your unfinished note'});
+  resumeAfter=!audio.paused;if(resumeAfter)audio.pause();
+  say('');$('sheet').hidden=$('shade').hidden=false;drawPicks();render();$('sheet').scrollTop=0;
+  $('close').focus({preventScroll:true});
+}
+function closeSheet(){
+  if($('sheet').hidden)return;
+  $('sheet').hidden=$('shade').hidden=true;
+  if(resumeAfter){resumeAfter=false;toggle()}
+}
+const typing=()=>ep&&keep('typing-'+ep.id,notes.value.trim()?JSON.stringify({text:notes.value,pick}):null);
+// Moves what is in the box into the list. False if an item still has to be chosen.
+function add(){
+  const text=notes.value.replace(/\s*\n\s*/g,' ').trim();
+  if(!text)return true;
+  if(pick===null){say('Choose which item this is about, or General.');return false}
+  list.push((pick?pick+': ':'')+text);notes.value='';keep('typing-'+ep.id,null);keep('draft-'+ep.id,null);store();
+  pick=picks.length===1?picks[0].n:picks.length?null:0;say('');drawPicks();render();return true;
+}
+notes.oninput=()=>{typing();render()};
+$('note').onclick=$('fnote').onclick=$('review').onclick=openSheet;
+$('close').onclick=$('shade').onclick=()=>{typing();closeSheet()};
+$('add').onclick=()=>{if(!notes.value.trim()){say('Write or dictate your note first.');notes.focus()}else add()};
+addEventListener('keydown',e=>{if(e.key==='Escape'){typing();closeSheet()}});
+// Reading mode hides the player bar and leaves two small buttons.
+function chrome(){
+  const has=!!ep&&!!(ep.audio||ep.reply),reading=!!(ep&&ep.audio)&&keep('reading')==='1';
+  $('bar').hidden=!has||reading;$('bar').classList.toggle('noaudio',!(ep&&ep.audio));
+  $('float').hidden=!reading;
+  document.body.classList.toggle('playing-bar',has);document.body.classList.toggle('reading',reading);
+}
+let readingNow=v=>{keep('reading',v);chrome();label()};
+$('hide').onclick=()=>readingNow('1');$('unhide').onclick=()=>readingNow(null);
+// Keeps the panel above the on-screen keyboard where the browser reports it.
+if(window.visualViewport){const fit=()=>{const v=visualViewport;$('sheet').style.bottom=Math.max(0,innerHeight-v.height-v.offsetTop)+'px'};visualViewport.addEventListener('resize',fit);visualViewport.addEventListener('scroll',fit)}
 const where=()=>{if(ep&&ep.audio&&audio.currentTime>0)keep('pos-'+ep.id,JSON.stringify({t:Math.floor(audio.currentTime)}))};
 function play(t){
   blob=false;audio.pause();audio.removeAttribute('src');$('text').replaceChildren();
-  for(const s of String(ep.text||'').split(/\n{2,}/)){if(!s.trim())continue;const p=document.createElement('p');p.textContent=s.trim();$('text').append(p)}
-  audio.hidden=$('speeds').hidden=$('bar').hidden=!ep.audio;
-  document.body.classList.toggle('playing-bar',!!ep.audio);
+  for(const s of String(ep.text||'').split(/\n{2,}/)){if(!s.trim())continue;const p=document.createElement('p');p.textContent=s.trim();const n=itemOf(s.trim());if(n)p.dataset.n=n;$('text').append(p)}
+  audio.hidden=$('speeds').hidden=!ep.audio;
+  chrome();
   paused=false;
   if(!ep.audio)return;
   resume=t||0;audio.src=ep.audio;audio.preload=resume?'metadata':'none';setSpeed(savedSpeed());
@@ -106,25 +232,34 @@ $('toggle').onclick=toggle;$('back').onclick=()=>skip(-10);$('fwd').onclick=()=>
 for(const n of ['play','pause','timeupdate','loadedmetadata','emptied'])audio.addEventListener(n,label);
 audio.addEventListener('pause',()=>{paused=true});
 audio.addEventListener('play',()=>{paused=false});
-const spaceKey=e=>e.code==='Space'&&!e.ctrlKey&&!e.metaKey&&!e.altKey&&!e.target.closest('textarea,input,[contenteditable]')&&!$('bar').hidden;
+const spaceKey=e=>e.code==='Space'&&!e.ctrlKey&&!e.metaKey&&!e.altKey&&!e.target.closest('textarea,input,[contenteditable]')&&$('sheet').hidden&&!!(ep&&ep.audio);
 addEventListener('keydown',e=>{if(!spaceKey(e))return;e.preventDefault();e.stopPropagation();if(!e.repeat)toggle()},true);
 addEventListener('keyup',e=>{if(spaceKey(e)){e.preventDefault();e.stopPropagation()}},true);
 audio.addEventListener('loadedmetadata',()=>{if(resume){audio.currentTime=resume;resume=0}});
 audio.addEventListener('timeupdate',()=>{if(Date.now()-ticked>3000){ticked=Date.now();where()}});
 audio.addEventListener('pause',where);
-async function save(approved){
-  if(busy||!ep)return;
-  const text=notes.value.trim();
-  if(!approved&&!text){state.textContent='Write or dictate your notes first.';notes.focus();return}
-  if(!db){state.textContent='Replies are not available in this view. Open the page on claude.ai while signed in.';return}
-  busy=true;$('approve').disabled=$('send').disabled=true;state.textContent='Saving…';
-  const r={episode:ep.id,approved:approved||!!(replies[ep.id]&&replies[ep.id].approved),text,at:new Date().toISOString()};
-  try{await db.doc('replies/'+ep.id).set(r);keep('draft-'+ep.id,null);replies[ep.id]=r;show(r);waiting()}
-  catch(e){state.textContent='Not saved: '+(e&&e.message||'unknown error')+'. Your text is still in the box.'}
-  busy=false;$('send').disabled=false;$('approve').disabled=!!(replies[ep.id]&&replies[ep.id].approved);
+// Reads the saved reply once before anything is sent, so earlier notes are not lost.
+async function sync(e){
+  db=db||(window.claude?await claude.use('db'):null);
+  if(!db)return false;
+  const s=await db.doc('replies/'+e.id).get();
+  if(ep!==e)return false;
+  if(s.exists)replies[e.id]=s.data();
+  if(!merged){restore();merged=true;store()}
+  return true;
 }
-$('approve').onclick=()=>save(true);$('send').onclick=()=>save(false);
-notes.oninput=()=>ep&&keep('draft-'+ep.id,notes.value);
+async function save(approved){
+  if(busy||!ep||!add())return;
+  const e=ep;busy=true;render();say('Saving…');
+  try{
+    if(!merged&&!await sync(e)){say('Replies are not available in this view. Your notes are kept on this phone.');busy=false;render();return}
+    if(!approved&&!list.length&&!replies[e.id]){say('Write or dictate a note first.');busy=false;render();return}
+    const r={episode:e.id,approved:approved||!!(replies[e.id]&&replies[e.id].approved),text:list.join('\n'),at:new Date().toISOString()};
+    await db.doc('replies/'+e.id).set(r);replies[e.id]=r;keep('notes-'+e.id,null);keep('draft-'+e.id,null);busy=false;show(r);waiting();return;
+  }catch(x){say('Not sent: '+(x&&x.message||'unknown error')+'. Your notes are kept on this phone.')}
+  busy=false;render();
+}
+$('approve').onclick=$('approve2').onclick=()=>save(true);$('send').onclick=()=>save(false);
 // Every news day that asks for a reply, with whether it has one.
 let eps=[];const replies={};
 function waiting(){
@@ -132,12 +267,12 @@ function waiting(){
   $('todo').replaceChildren(...days.map(e=>{
     const ok=!!replies[e.id],li=document.createElement('li'),el=document.createElement('button'),mark=document.createElement('b'),t=document.createElement('span');
     if(!ok){left++;minutes+=Number(e.minutes)||0}
-    mark.textContent=ok?'●':'○';
+    mark.textContent=ok?'✓':'○';
     t.textContent=tab(e)+(e.minutes?' · '+e.minutes+' min':'')+(ok?' · replied, applied in the next run':'');
     el.append(mark,t);li.append(el);el.onclick=async()=>{if(ep!==e)await open(e);scrollTo(0,0)};
     return li;
   }));
-  $('list').hidden=!days.length;
+  $('list').hidden=!days.length;$('listhead').textContent=left?'Waiting for you':'Your replies';
   $('left').textContent=left?left+' waiting for your reply, '+Math.round(minutes)+' minutes at 1×.':'Nothing waiting for your reply.';
 }
 // Keep the phone's screen on while audio plays, and for five minutes after a pause so resuming is one tap.
@@ -156,7 +291,8 @@ addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'
 const load=async f=>{try{const r=await fetch(f,{cache:'no-store'});return r.ok?await r.json():null}catch{return null}};
 async function open(e){
   if(ep&&busy)return;
-  audio.pause();audio.removeAttribute('src');$('bar').hidden=true;ep=e;show(null);
+  resumeAfter=false;closeSheet();
+  audio.pause();audio.removeAttribute('src');$('bar').hidden=$('float').hidden=true;ep=e;merged=false;list=[];say('');
   for(const b of $('tabs').children)b.setAttribute('aria-pressed',b.dataset.id===e.id);
   $('title').textContent=e.title;
   $('when').textContent=e.date+(e.minutes?' · '+e.minutes+' minutes':'');
@@ -165,10 +301,8 @@ async function open(e){
   play(at.t||0);
   $('reply').hidden=!e.reply;
   if(!e.reply)return;
-  notes.value=keep('draft-'+e.id)||'';
-  db=db||(window.claude?await claude.use('db'):null);
-  if(!db||ep!==e)return;
-  try{const s=await db.doc('replies/'+e.id).get();if(s.exists&&ep===e){const r=replies[e.id]=s.data();show(r);if(!notes.value)notes.value=r.text||''}}catch{}
+  restore();show(replies[e.id]);
+  try{if(await sync(e))show(replies[e.id])}catch{}
 }
 audio.addEventListener('error',async()=>{ // some phones need the whole file first
   if(!ep||!ep.audio||blob||!audio.getAttribute('src'))return;
